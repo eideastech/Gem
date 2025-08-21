@@ -3,6 +3,7 @@ import { Link } from "wouter";
 import { ChevronDown, Menu, X } from "lucide-react";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
+import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -222,8 +223,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Ruby</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-selected-emeralds">
-                          <div className="w-6 h-6 bg-green-600 rounded-full shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-selected-emeralds">
+                          <img 
+                            src={ceylonEmeraldImage} 
+                            alt="Ceylon Emerald" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Emeralds</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-padparadscha">
