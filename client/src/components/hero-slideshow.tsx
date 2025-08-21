@@ -29,7 +29,7 @@ const slides = [
     buttonColor: "bg-emerald hover:bg-green-700"
   },
   {
-    image: "https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
+    image: "/src/assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png",
     alt: "Padparadscha Sapphire",
     title: "Investment Treasures",
     subtitle: "Rare Ceylon gemstones that preserve and grow wealth over generations",
