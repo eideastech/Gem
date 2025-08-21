@@ -1,0 +1,92 @@
+# Ceylon Crown Jewels
+
+## Overview
+
+Ceylon Crown Jewels is a luxury gemstone and jewelry e-commerce platform specializing in authentic Sri Lankan gems sourced from the renowned "Island of Gems." The application serves European collectors and investors by offering premium Ceylon sapphires, rubies, padparadscha, and handcrafted jewelry pieces. The platform emphasizes the investment value and authenticity of Ceylon gemstones while providing a sophisticated shopping experience with consultation services for discerning clients.
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+The frontend is built as a single-page application using React with TypeScript, implementing a modern component-based architecture:
+
+- **UI Framework**: React with Vite for fast development and building
+- **Styling**: Tailwind CSS with custom design system featuring luxury-focused color palette (pearl, ivory, charcoal, navy, sapphire)
+- **Component Library**: Radix UI primitives with shadcn/ui for consistent, accessible components
+- **State Management**: TanStack Query (React Query) for server state management and caching
+- **Routing**: Wouter for lightweight client-side routing
+- **Form Handling**: React Hook Form with Zod validation for type-safe form management
+
+### Backend Architecture
+Express.js-based RESTful API server with TypeScript:
+
+- **Runtime**: Node.js with ES modules
+- **Framework**: Express.js for HTTP server and middleware
+- **Data Layer**: In-memory storage with interface-based design allowing future database integration
+- **API Design**: RESTful endpoints for gems, jewelry, and consultation requests
+- **Error Handling**: Centralized error middleware with proper HTTP status codes
+- **Development**: Hot reload with tsx and custom Vite integration
+
+### Data Storage Solutions
+Currently implements in-memory storage with a well-defined interface structure:
+
+- **Storage Interface**: Abstract IStorage interface defining all data operations
+- **Entity Types**: Strongly typed schemas for Users, Gems, JewelryPieces, and ConsultationRequests
+- **Database Ready**: Drizzle ORM configured for PostgreSQL migration when scaling
+- **Schema Validation**: Zod schemas with Drizzle integration for runtime type safety
+
+### Authentication and Authorization
+Basic authentication structure prepared but not yet implemented:
+
+- **User Management**: User entities with username/password fields defined
+- **Session Handling**: connect-pg-simple configured for PostgreSQL session storage
+- **Future Implementation**: Ready for JWT or session-based authentication
+
+### Design System and Theming
+Sophisticated design system tailored for luxury gemstone commerce:
+
+- **Typography**: Google Fonts integration (Playfair Display, Inter, Geist Mono)
+- **Color Palette**: Custom luxury theme with gemstone-inspired colors
+- **Component Variants**: Extensive use of class-variance-authority for consistent styling
+- **Responsive Design**: Mobile-first approach with Tailwind's responsive utilities
+- **Accessibility**: Radix UI primitives ensure WCAG compliance
+
+## External Dependencies
+
+### Frontend Dependencies
+- **@radix-ui/**: Complete suite of accessible UI primitives for complex components
+- **@tanstack/react-query**: Server state management and data fetching
+- **@hookform/resolvers**: Form validation integration
+- **tailwindcss**: Utility-first CSS framework
+- **wouter**: Minimal routing library
+- **date-fns**: Date manipulation utilities
+- **embla-carousel-react**: Touch-friendly carousel component
+
+### Backend Dependencies
+- **express**: Web application framework
+- **drizzle-orm**: Type-safe ORM with PostgreSQL support
+- **@neondatabase/serverless**: Serverless PostgreSQL client
+- **connect-pg-simple**: PostgreSQL session store
+- **zod**: Schema validation library
+- **drizzle-zod**: Integration between Drizzle and Zod
+
+### Development Dependencies
+- **vite**: Fast build tool and dev server
+- **typescript**: Static type checking
+- **esbuild**: Fast JavaScript bundler for production
+- **tsx**: TypeScript execution environment
+- **@replit/vite-plugin-cartographer**: Replit development integration
+
+### Database Configuration
+- **PostgreSQL**: Primary database (configured via DATABASE_URL)
+- **Drizzle Kit**: Database migration and schema management
+- **Connection**: Neon Database serverless PostgreSQL client
+
+### Build and Deployment
+- **Development**: Vite dev server with HMR and TypeScript support
+- **Production**: Vite build for frontend, esbuild for backend bundling
+- **Environment**: ESM modules throughout the stack
+- **Platform**: Optimized for Replit deployment with specific plugins and configurations
