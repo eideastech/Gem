@@ -1,4 +1,6 @@
 import { useState, useEffect } from "react";
+import emeraldImage1 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799700065.png";
+import emeraldImage2 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png";
 
 const slides = [
   {
@@ -20,7 +22,7 @@ const slides = [
     buttonColor: "bg-emerald hover:bg-green-700"
   },
   {
-    image: "/src/assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799700065.png",
+    image: emeraldImage1,
     alt: "Ceylon Emerald Collection",
     title: "Emerald Elegance",
     subtitle: "Discover the mesmerizing beauty of Ceylon emeralds, nature's most captivating green treasures",
@@ -29,7 +31,7 @@ const slides = [
     buttonColor: "bg-emerald hover:bg-green-700"
   },
   {
-    image: "/src/assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png",
+    image: emeraldImage2,
     alt: "Padparadscha Sapphire",
     title: "Investment Treasures",
     subtitle: "Rare Ceylon gemstones that preserve and grow wealth over generations",
