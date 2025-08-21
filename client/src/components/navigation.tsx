@@ -4,6 +4,7 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
+import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -231,9 +232,13 @@ export default function Navigation() {
                           />
                           <span>Ceylon Emeralds</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-padparadscha">
-                          <div className="w-6 h-6 bg-gradient-to-r from-pink-400 to-orange-400 rounded-full shadow-sm"></div>
-                          <span>Padparadscha Sapphires</span>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
+                          <img 
+                            src={padparadschaImage} 
+                            alt="Padparadscha Sapphire" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
+                          <span>Padparadscha Sapphire</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-all-selected">
                           <div className="w-6 h-6 bg-gradient-to-r from-gold to-gold-dark rounded-full shadow-sm"></div>
