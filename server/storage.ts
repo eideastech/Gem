@@ -45,7 +45,7 @@ export class MemStorage implements IStorage {
         color: "Cornflower Blue",
         description: "Legendary Ceylon blue sapphires displaying the famous cornflower blue color with exceptional clarity and brilliance.",
         price: "3500.00",
-        imageUrl: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "/src/assets/1.jpg",
         certifications: ["GIA", "SSEF"],
         tags: ["Natural", "Certified", "Investment Grade"],
         isInvestmentGrade: true,
@@ -105,7 +105,7 @@ export class MemStorage implements IStorage {
         color: "Blue with Star",
         description: "Ceylon star sapphire displaying perfect six-ray asterism with a well-centered, bright star.",
         price: "1800.00",
-        imageUrl: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "/src/assets/1.jpg",
         certifications: ["GIA"],
         tags: ["Asterism", "Certified", "Phenomenon"],
         isInvestmentGrade: false,
@@ -160,7 +160,16 @@ export class MemStorage implements IStorage {
 
     gemData.forEach(gem => {
       const id = randomUUID();
-      this.gems.set(id, { ...gem, id });
+      this.gems.set(id, { 
+        ...gem, 
+        id,
+        origin: gem.origin || "Ratnapura, Sri Lanka",
+        price: gem.price || null,
+        certifications: gem.certifications || [],
+        tags: gem.tags || [],
+        isInvestmentGrade: gem.isInvestmentGrade || false,
+        isAvailable: gem.isAvailable !== undefined ? gem.isAvailable : true
+      });
     });
 
     // Initialize jewelry data
@@ -173,7 +182,7 @@ export class MemStorage implements IStorage {
         caratWeight: "3.45",
         price: "8950.00",
         description: "Elegant white gold ring featuring a center Ceylon blue sapphire surrounded by natural diamonds.",
-        imageUrl: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "/src/assets/1.jpg",
         certifications: ["GIA Certified"],
         isCustomMade: false,
         isAvailable: true,
@@ -199,7 +208,7 @@ export class MemStorage implements IStorage {
         caratWeight: "6.20",
         price: "6450.00",
         description: "Elegant white gold earrings featuring matching Ceylon star sapphires with perfect asterism.",
-        imageUrl: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        imageUrl: "/src/assets/1.jpg",
         certifications: ["Certified"],
         isCustomMade: false,
         isAvailable: true,
@@ -208,7 +217,13 @@ export class MemStorage implements IStorage {
 
     jewelryData.forEach(jewelry => {
       const id = randomUUID();
-      this.jewelry.set(id, { ...jewelry, id });
+      this.jewelry.set(id, { 
+        ...jewelry, 
+        id,
+        certifications: jewelry.certifications || [],
+        isCustomMade: jewelry.isCustomMade || false,
+        isAvailable: jewelry.isAvailable !== undefined ? jewelry.isAvailable : true
+      });
     });
   }
 
@@ -243,7 +258,16 @@ export class MemStorage implements IStorage {
 
   async createGem(insertGem: InsertGem): Promise<Gem> {
     const id = randomUUID();
-    const gem: Gem = { ...insertGem, id };
+    const gem: Gem = { 
+      ...insertGem, 
+      id,
+      origin: insertGem.origin || "Ratnapura, Sri Lanka",
+      price: insertGem.price || null,
+      certifications: insertGem.certifications || [],
+      tags: insertGem.tags || [],
+      isInvestmentGrade: insertGem.isInvestmentGrade || false,
+      isAvailable: insertGem.isAvailable !== undefined ? insertGem.isAvailable : true
+    };
     this.gems.set(id, gem);
     return gem;
   }
@@ -258,7 +282,13 @@ export class MemStorage implements IStorage {
 
   async createJewelry(insertJewelry: InsertJewelry): Promise<JewelryPiece> {
     const id = randomUUID();
-    const jewelry: JewelryPiece = { ...insertJewelry, id };
+    const jewelry: JewelryPiece = { 
+      ...insertJewelry, 
+      id,
+      certifications: insertJewelry.certifications || [],
+      isCustomMade: insertJewelry.isCustomMade || false,
+      isAvailable: insertJewelry.isAvailable !== undefined ? insertJewelry.isAvailable : true
+    };
     this.jewelry.set(id, jewelry);
     return jewelry;
   }

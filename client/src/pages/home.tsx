@@ -3,6 +3,7 @@ import type { Gem, JewelryPiece } from "@shared/schema";
 import Navigation from "@/components/navigation";
 import HeroSlideshow from "@/components/hero-slideshow";
 import GemShowcase from "@/components/gem-showcase";
+import CeylonGemsCabinet from "@/components/ceylon-gems-cabinet";
 import ContactForm from "@/components/contact-form";
 import { ArrowRight, Tag, Shield, Award, Truck, Facebook, Instagram, Linkedin } from "lucide-react";
 
@@ -19,6 +20,7 @@ export default function Home() {
     <div className="min-h-screen bg-pearl">
       <Navigation />
       <HeroSlideshow />
+      <CeylonGemsCabinet />
       <GemShowcase />
       
       {/* Investment Gemstones Section */}
