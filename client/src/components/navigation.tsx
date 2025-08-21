@@ -32,14 +32,153 @@ export default function Navigation() {
               >
                 Gemstones <ChevronDown className="ml-1 h-4 w-4" />
               </button>
-              <div className={`absolute top-full left-0 w-64 bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isGemsDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
-                <div className="p-4">
-                  <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md transition-colors" data-testid="nav-ceylon-cabinet">Ceylon Gems Cabinet</a>
-                  <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md transition-colors" data-testid="nav-ceylon-sapphire">Ceylon Blue Sapphire</a>
-                  <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md transition-colors" data-testid="nav-padparadscha">Padparadscha Sapphire</a>
-                  <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md transition-colors" data-testid="nav-ceylon-ruby">Ceylon Ruby</a>
-                  <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md transition-colors" data-testid="nav-cats-eye">Cat's Eye</a>
-                  <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md transition-colors" data-testid="nav-star-sapphire">Star Sapphire</a>
+              {/* Mega Menu */}
+              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isGemsDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+                <div className="p-8">
+                  <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+                    
+                    {/* Column 1: Selected Gems */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Selected Gems</h3>
+                      <div className="space-y-3">
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-selected-sapphires">
+                          <div className="w-6 h-6 bg-blue-600 rounded-full shadow-sm"></div>
+                          <span>Selected Sapphires</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-selected-rubies">
+                          <div className="w-6 h-6 bg-red-600 rounded-full shadow-sm"></div>
+                          <span>Selected Rubies</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-selected-emeralds">
+                          <div className="w-6 h-6 bg-green-600 rounded-full shadow-sm"></div>
+                          <span>Selected Emeralds</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-selected-tanzanites">
+                          <div className="w-6 h-6 bg-purple-600 rounded-full shadow-sm"></div>
+                          <span>Selected Tanzanites</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-all-selected">
+                          <div className="w-6 h-6 bg-gradient-to-r from-gold to-gold-dark rounded-full shadow-sm"></div>
+                          <span>All Selected Gems</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 2: Investment Gems */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Investment Gems</h3>
+                      <p className="text-sm text-navy mb-4 italic">Exclusive, High Value Gemstones</p>
+                      <div className="space-y-3">
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-alexandrite">
+                          <div className="w-6 h-6 bg-gradient-to-r from-green-500 to-purple-500 rounded-sm shadow-sm"></div>
+                          <span>Alexandrite</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-emerald">
+                          <div className="w-6 h-6 bg-emerald rounded-sm shadow-sm"></div>
+                          <span>Emerald</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ruby">
+                          <div className="w-6 h-6 bg-ruby rounded-sm shadow-sm"></div>
+                          <span>Ruby</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-sapphire">
+                          <div className="w-6 h-6 bg-sapphire rounded-sm shadow-sm"></div>
+                          <span>Sapphire</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-spinel">
+                          <div className="w-6 h-6 bg-pink-600 rounded-sm shadow-sm"></div>
+                          <span>Spinel</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-tanzanite">
+                          <div className="w-6 h-6 bg-blue-700 rounded-sm shadow-sm"></div>
+                          <span>Tanzanite</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 3: Popular Gems */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Popular Gems</h3>
+                      <div className="space-y-3">
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-amethyst">
+                          <div className="w-6 h-6 bg-purple-500 rounded-full shadow-sm"></div>
+                          <span>Amethyst</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-500 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-aquamarine">
+                          <div className="w-6 h-6 bg-blue-400 rounded-sm shadow-sm"></div>
+                          <span>Aquamarine</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-citrine">
+                          <div className="w-6 h-6 bg-yellow-500 rounded-full shadow-sm"></div>
+                          <span>Citrine</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-garnet">
+                          <div className="w-6 h-6 bg-red-700 rounded-sm shadow-sm"></div>
+                          <span>Garnet</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-morganite">
+                          <div className="w-6 h-6 bg-pink-400 rounded-sm shadow-sm"></div>
+                          <span>Morganite</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-opal">
+                          <div className="w-6 h-6 bg-gradient-to-r from-green-400 to-blue-400 rounded-full shadow-sm"></div>
+                          <span>Opal</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-500 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-peridot">
+                          <div className="w-6 h-6 bg-green-400 rounded-full shadow-sm"></div>
+                          <span>Peridot</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-topaz">
+                          <div className="w-6 h-6 bg-blue-500 rounded-sm shadow-sm"></div>
+                          <span>Topaz</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-tourmaline">
+                          <div className="w-6 h-6 bg-green-500 rounded-sm shadow-sm"></div>
+                          <span>Tourmaline</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 4: Rare & Collector's Gems */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Rare & Collector's Gems</h3>
+                      <div className="space-y-3">
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ametrine">
+                          <div className="w-6 h-6 bg-gradient-to-r from-purple-500 to-yellow-500 rounded-sm shadow-sm"></div>
+                          <span>Ametrine</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-apatite">
+                          <div className="w-6 h-6 bg-blue-600 rounded-sm shadow-sm"></div>
+                          <span>Apatite</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-beryl">
+                          <div className="w-6 h-6 bg-gray-300 rounded-sm shadow-sm"></div>
+                          <span>Beryl</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-imperial-topaz">
+                          <div className="w-6 h-6 bg-orange-500 rounded-sm shadow-sm"></div>
+                          <span>Imperial Topaz</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-kunzite">
+                          <div className="w-6 h-6 bg-pink-300 rounded-sm shadow-sm"></div>
+                          <span>Kunzite</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-sphalerite">
+                          <div className="w-6 h-6 bg-orange-600 rounded-full shadow-sm"></div>
+                          <span>Sphalerite</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-sphene">
+                          <div className="w-6 h-6 bg-green-600 rounded-sm shadow-sm"></div>
+                          <span>Sphene</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-spodumene">
+                          <div className="w-6 h-6 bg-blue-300 rounded-sm shadow-sm"></div>
+                          <span>Spodumene</span>
+                        </a>
+                      </div>
+                    </div>
+
+                  </div>
                 </div>
               </div>
             </div>
@@ -67,8 +206,16 @@ export default function Navigation() {
       {isMenuOpen && (
         <div className="md:hidden bg-white border-t border-gray-100">
           <div className="px-4 py-2 space-y-1">
+            <div className="border-b border-gray-100 pb-2 mb-2">
+              <p className="px-4 py-2 text-charcoal font-semibold">Gemstones</p>
+              <div className="pl-4 space-y-1">
+                <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-selected-gems">Selected Gems</a>
+                <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-investment-gems">Investment Gems</a>
+                <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-popular-gems">Popular Gems</a>
+                <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-rare-gems">Rare & Collector's Gems</a>
+              </div>
+            </div>
             <a href="#ceylon-gems" className="block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-ceylon-gems">Ceylon Gems</a>
-            <a href="#gems" className="block px-4 py-2 text-charcoal hover:text-sapphire" data-testid="mobile-nav-gemstones">All Gemstones</a>
             <a href="#jewelry" className="block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-jewelry">Jewelry</a>
             <a href="#investment" className="block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-investment">Investment</a>
             <a href="#about" className="block px-4 py-2 text-charcoal hover:text-ruby" data-testid="mobile-nav-about">About</a>
