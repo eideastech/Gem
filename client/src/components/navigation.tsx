@@ -7,6 +7,7 @@ import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 import ceylonAlexandriteImage from "@assets/converted_gemstone_1755860717200.webp";
+import ceylonCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -249,6 +250,14 @@ export default function Navigation() {
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Alexandrite</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-cats-eye">
+                          <img 
+                            src={ceylonCatsEyeImage} 
+                            alt="Ceylon Cat's Eye" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
+                          <span>Ceylon Cat's Eye</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-all-selected">
                           <img 
