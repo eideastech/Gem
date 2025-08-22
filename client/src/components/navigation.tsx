@@ -5,6 +5,7 @@ import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_175580106103
 import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
+import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -240,8 +241,12 @@ export default function Navigation() {
                           />
                           <span>Padparadscha Sapphire</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-all-selected">
-                          <div className="w-6 h-6 bg-gradient-to-r from-gold to-gold-dark rounded-full shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-all-selected">
+                          <img 
+                            src={allCeylonCollectionImage} 
+                            alt="All Ceylon Collection" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>All Ceylon Collection</span>
                         </a>
                       </div>
