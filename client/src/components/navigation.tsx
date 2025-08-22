@@ -6,7 +6,7 @@ import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.we
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
-import ceylonAlexandriteImage from "@assets/converted_gemstone_1755860602803.webp";
+import ceylonAlexandriteImage from "@assets/converted_gemstone_1755860717200.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
