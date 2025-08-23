@@ -243,12 +243,8 @@ export default function Navigation() {
                           />
                           <span>Padparadscha Sapphire</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-alexandrite">
-                          <img 
-                            src={ceylonAlexandriteImage} 
-                            alt="Ceylon Alexandrite" 
-                            className="w-[50px] h-auto object-contain rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-alexandrite">
+                          <div className="w-6 h-6 bg-gradient-to-r from-green-500 to-purple-500 rounded-sm shadow-sm"></div>
                           <span>Ceylon Alexandrite</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-cats-eye">
