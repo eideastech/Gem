@@ -7,7 +7,7 @@ import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 import ceylonAlexandriteImage from "@assets/1Sphene_1755966306576.avif";
-import ceylonCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+import ceylonCatsEyeImage from "@assets/ChatGPT Image Aug 23, 2025, 10_00_05 PM_1755966614652.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
