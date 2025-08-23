@@ -292,10 +292,6 @@ export default function Navigation() {
                           />
                           <span>Ceylon Alexandrite</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-cats-eye">
-                          <div className="w-6 h-6 bg-gradient-to-r from-yellow-600 to-amber-600 rounded-sm shadow-sm"></div>
-                          <span>Ceylon Cat's Eye</span>
-                        </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-star-sapphire-investment">
                           <img 
                             src={ceylonStarSapphireImage} 
