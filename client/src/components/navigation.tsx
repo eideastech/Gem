@@ -6,7 +6,7 @@ import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.we
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
-import ceylonAlexandriteImage from "@assets/ChatGPT Image Aug 23, 2025, 12_05_04 PM_1755931300446.png";
+import ceylonAlexandriteImage from "@assets/48ff1aab-2d04-40b8-93a8-7e40253d3cee_1755966016535.png";
 import ceylonCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 export default function Navigation() {
@@ -247,7 +247,7 @@ export default function Navigation() {
                           <img 
                             src={ceylonAlexandriteImage} 
                             alt="Ceylon Alexandrite" 
-                            className="w-[60px] h-auto object-contain rounded shadow-sm group-hover:scale-105 transition-transform duration-200 bg-white"
+                            className="w-[50px] h-auto object-contain rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Alexandrite</span>
                         </a>
