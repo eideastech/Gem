@@ -296,8 +296,12 @@ export default function Navigation() {
                           <div className="w-6 h-6 bg-gradient-to-r from-yellow-600 to-amber-600 rounded-sm shadow-sm"></div>
                           <span>Ceylon Cat's Eye</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-star-sapphire">
-                          <div className="w-6 h-6 bg-gradient-to-r from-sapphire to-blue-800 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-star-sapphire-investment">
+                          <img 
+                            src={ceylonStarSapphireImage} 
+                            alt="Ceylon Star Sapphire" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Star Sapphire</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-star-ruby">
