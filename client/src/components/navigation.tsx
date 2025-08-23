@@ -247,7 +247,7 @@ export default function Navigation() {
                           <img 
                             src={ceylonAlexandriteImage} 
                             alt="Ceylon Alexandrite" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                            className="w-[60px] h-auto object-contain rounded shadow-sm group-hover:scale-105 transition-transform duration-200 bg-white"
                           />
                           <span>Ceylon Alexandrite</span>
                         </a>
