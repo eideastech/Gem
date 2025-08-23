@@ -8,6 +8,7 @@ import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 import ceylonAlexandriteImage from "@assets/ceylon_alexandrite_equal_1755968020895.webp";
 import ceylonCatsEyeImage from "@assets/ChatGPT Image Aug 23, 2025, 10_30_09 PM_1755968418371.png";
+import ceylonStarSapphireImage from "@assets/ChatGPT Image Aug 23, 2025, 10_31_43 PM_1755968512488.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -258,6 +259,14 @@ export default function Navigation() {
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Cat's Eye</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-star-sapphire">
+                          <img 
+                            src={ceylonStarSapphireImage} 
+                            alt="Ceylon Star Sapphire" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
+                          <span>Ceylon Star Sapphire</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-all-selected">
                           <img 
