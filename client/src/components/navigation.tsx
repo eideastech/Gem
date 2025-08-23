@@ -275,8 +275,12 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Investment Ceylon Gems</h3>
                       <p className="text-sm text-navy mb-4 italic">Exclusive, High Value Ceylon Gemstones</p>
                       <div className="space-y-3">
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-alexandrite">
-                          <div className="w-6 h-6 bg-gradient-to-r from-green-500 to-purple-500 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-alexandrite-investment">
+                          <img 
+                            src={ceylonAlexandriteImage} 
+                            alt="Ceylon Alexandrite" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Alexandrite</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-cats-eye">
