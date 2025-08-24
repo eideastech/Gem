@@ -10,6 +10,7 @@ import ceylonAlexandriteImage from "@assets/ceylon_alexandrite_equal_17559680208
 import ceylonCatsEyeImage from "@assets/ChatGPT Image Aug 23, 2025, 10_30_09 PM_1755968418371.png";
 import ceylonStarSapphireImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
 import ceylonStarRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
+import ceylonSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -309,8 +310,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Star Ruby</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-spinel">
-                          <div className="w-6 h-6 bg-pink-600 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-spinel">
+                          <img 
+                            src={ceylonSpinelImage} 
+                            alt="Ceylon Spinel" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Spinel</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-tourmaline">
