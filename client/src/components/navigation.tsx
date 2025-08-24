@@ -34,6 +34,7 @@ import goldenEarringsImage from "@assets/ChatGPT Image Aug 24, 2025, 09_52_33 PM
 import goldenPendantImage from "@assets/Golden Heart with Diamond Halo_1756055230282.png";
 import goldenBraceletImage from "@assets/ChatGPT Image Aug 24, 2025, 10_42_16 PM_1756055546127.png";
 import silverRingsImage from "@assets/ChatGPT Image Aug 24, 2025, 10_44_55 PM_1756055704524.png";
+import silverEarringsImage from "@assets/ChatGPT Image Aug 24, 2025, 10_48_05 PM_1756055896939.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -610,7 +611,11 @@ export default function Navigation() {
                           <span>Silver Rings</span>
                         </a>
                         <a href="#silver-earrings" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-silver-earrings">
-                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">⚪</div>
+                          <img 
+                            src={silverEarringsImage} 
+                            alt="Silver Earrings" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Silver Earrings</span>
                         </a>
                         <a href="#silver-pendant" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-silver-pendant">
@@ -789,7 +794,10 @@ export default function Navigation() {
                   <img src={silverRingsImage} alt="Silver Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Rings</span>
                 </a>
-                <a href="#silver-earrings" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-earrings">⚪ Silver Earrings</a>
+                <a href="#silver-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-earrings">
+                  <img src={silverEarringsImage} alt="Silver Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Silver Earrings</span>
+                </a>
                 <a href="#silver-pendant" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-pendant">⚪ Silver Pendant</a>
                 <a href="#silver-bracelet" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-bracelet">⚪ Silver Bracelet</a>
                 
