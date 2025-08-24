@@ -12,6 +12,7 @@ import ceylonStarSapphireImage from "@assets/ceylon_star_sapphire_equal_17559975
 import ceylonStarRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 import ceylonSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
 import ceylonTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
+import ceylonAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -326,6 +327,14 @@ export default function Navigation() {
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Tourmaline</span>
+                        </a>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-amethyst">
+                          <img 
+                            src={ceylonAmethystImage} 
+                            alt="Ceylon Amethyst" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
+                          <span>Ceylon Amethyst</span>
                         </a>
                       </div>
                     </div>
