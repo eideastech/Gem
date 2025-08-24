@@ -22,6 +22,7 @@ import ceylonTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.we
 import ceylonChrysoberylImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
 import ceylonSapphirineImage from "@assets/ceylon_sapphirine_menu_1755999695511.webp";
 import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
+import ceylonKornerupineImage from "@assets/ceylon_kornerupine_menu_1756000046942.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -455,8 +456,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Zircon</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-kornerupine">
-                          <div className="w-6 h-6 bg-green-700 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-kornerupine">
+                          <img 
+                            src={ceylonKornerupineImage} 
+                            alt="Ceylon Kornerupine" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Kornerupine</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-sinhalite">
