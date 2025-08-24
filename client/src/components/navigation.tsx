@@ -352,8 +352,12 @@ export default function Navigation() {
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Popular Ceylon Gems</h3>
                       <div className="space-y-3">
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-amethyst">
-                          <div className="w-6 h-6 bg-purple-500 rounded-full shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-amethyst-popular">
+                          <img 
+                            src={ceylonAmethystImage} 
+                            alt="Ceylon Amethyst" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Amethyst</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-500 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-aquamarine">
