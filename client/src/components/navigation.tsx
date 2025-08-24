@@ -298,7 +298,6 @@ export default function Navigation() {
                     {/* Column 2: Investment Ceylon Gems */}
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Investment Ceylon Gems</h3>
-                      <p className="text-sm text-navy mb-4 italic">Exclusive, High Value Ceylon Gemstones</p>
                       <div className="space-y-3">
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-alexandrite-investment">
                           <img 
