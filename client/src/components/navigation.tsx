@@ -18,7 +18,7 @@ import ceylonCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 import ceylonGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 import ceylonMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import ceylonPeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
-import ceylonTopazImage from "@assets/ceylon_topaz_menu_1755998956099.webp";
+import ceylonTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 import ceylonChrysoberylImage from "@assets/ceylon_chrysoberyl_menu (1)_1755999360387.webp";
 
 export default function Navigation() {
