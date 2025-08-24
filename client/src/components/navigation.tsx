@@ -44,6 +44,7 @@ import pinkGemstoneJewelryImage from "@assets/Elegant Pink Gemstone Jewelry Set_
 import purpleGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_16_54 PM_1756057632861.png";
 import yellowGemstoneJewelryImage from "@assets/Yellow Gemstone Jewelry Collection_1756057942744.png";
 import brownGemstoneJewelryImage from "@assets/Elegant Brown Gemstone Jewelry Collection_1756058099891.png";
+import rubyJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_31_18 PM_1756058491958.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -715,7 +716,11 @@ export default function Navigation() {
                       <div className="space-y-3">
                         <p className="text-sm font-medium text-navy mb-2">Group A</p>
                         <a href="#ruby-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ruby-jewelry">
-                          <div className="w-6 h-6 bg-ruby rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <img 
+                            src={rubyJewelryImage} 
+                            alt="Ruby Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ruby Jewelry</span>
                         </a>
                         <a href="#sapphire-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-sapphire-jewelry">
