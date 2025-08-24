@@ -18,6 +18,7 @@ import ceylonCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 import ceylonGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 import ceylonMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import ceylonPeridotImage from "@assets/ceylon_peridot_menu_1755998863293.webp";
+import ceylonTopazImage from "@assets/ceylon_topaz_menu_1755998956099.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -404,8 +405,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Peridot</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-topaz">
-                          <div className="w-6 h-6 bg-blue-500 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-topaz">
+                          <img 
+                            src={ceylonTopazImage} 
+                            alt="Ceylon Topaz" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Topaz</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-iolite">
