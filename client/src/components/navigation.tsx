@@ -25,6 +25,7 @@ import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
 import ceylonKornerupineImage from "@assets/ceylon_kornerupine_menu_resized_1756000267995.webp";
 import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_1756001500787.webp";
 import ceylonScapoliteImage from "@assets/ceylon_scapolite_menu_1756001363832.webp";
+import ringsImage from "@assets/IMG_8753_1756050526831.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -515,7 +516,11 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Type</h3>
                       <div className="space-y-3">
                         <a href="#jewelry-rings" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-rings">
-                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">💍</div>
+                          <img 
+                            src={ringsImage} 
+                            alt="Rings" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Rings</span>
                         </a>
                         <a href="#jewelry-earrings" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-earrings">
@@ -704,7 +709,10 @@ export default function Navigation() {
               <p className="px-4 py-2 text-charcoal font-semibold">Jewelry</p>
               <div className="pl-4 space-y-1">
                 <p className="px-4 py-1 text-xs text-navy font-medium">By Type</p>
-                <a href="#jewelry-rings" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-rings">💍 Rings</a>
+                <a href="#jewelry-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-rings">
+                  <img src={ringsImage} alt="Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Rings</span>
+                </a>
                 <a href="#jewelry-earrings" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-earrings">👂 Earrings</a>
                 <a href="#jewelry-pendants" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-pendants">📿 Pendants</a>
                 <a href="#jewelry-bracelets" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-bracelets">🔗 Bracelets</a>
