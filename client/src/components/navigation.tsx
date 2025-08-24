@@ -14,6 +14,7 @@ import ceylonSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1
 import ceylonTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
 import ceylonAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
 import ceylonAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
+import ceylonCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -368,8 +369,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Aquamarine</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-citrine">
-                          <div className="w-6 h-6 bg-yellow-500 rounded-full shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-citrine">
+                          <img 
+                            src={ceylonCitrineImage} 
+                            alt="Ceylon Citrine" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Citrine</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-garnet">
