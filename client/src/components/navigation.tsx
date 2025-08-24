@@ -40,7 +40,7 @@ import silverBraceletImage from "@assets/ChatGPT Image Aug 24, 2025, 10_56_20 PM
 import redGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_03_04 PM_1756056801273.png";
 import greenGemstoneJewelryImage from "@assets/Elegant Green Gemstone Jewelry Set_1756057044228.png";
 import blueGemstoneJewelryImage from "@assets/Blue Sapphire Jewelry Set_1756057332906.png";
-import pinkGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_13_47 PM_1756057447484.png";
+import pinkGemstoneJewelryImage from "@assets/Elegant Pink Gemstone Jewelry Set_1756058285935.png";
 import purpleGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_16_54 PM_1756057632861.png";
 import yellowGemstoneJewelryImage from "@assets/Yellow Gemstone Jewelry Collection_1756057942744.png";
 import brownGemstoneJewelryImage from "@assets/Elegant Brown Gemstone Jewelry Collection_1756058099891.png";
