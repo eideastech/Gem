@@ -30,6 +30,7 @@ export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isGemsDropdownOpen, setIsGemsDropdownOpen] = useState(false);
   const [isCeylonGemsDropdownOpen, setIsCeylonGemsDropdownOpen] = useState(false);
+  const [isJewelryDropdownOpen, setIsJewelryDropdownOpen] = useState(false);
 
   return (
     <nav className="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
@@ -492,7 +493,173 @@ export default function Navigation() {
                 </div>
               </div>
             </div>
-            <a href="#jewelry" className="text-charcoal hover:text-gold font-medium transition-colors duration-200" data-testid="nav-jewelry">Jewelry</a>
+            <div 
+              className="relative group"
+              onMouseEnter={() => setIsJewelryDropdownOpen(true)}
+              onMouseLeave={() => setIsJewelryDropdownOpen(false)}
+            >
+              <button 
+                className="text-charcoal hover:text-gold font-medium transition-colors duration-200 flex items-center"
+                data-testid="nav-jewelry"
+              >
+                Jewelry <ChevronDown className="ml-1 h-4 w-4" />
+              </button>
+              
+              {/* Jewelry Mega Menu */}
+              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isJewelryDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+                <div className="p-8">
+                  <div className="grid grid-cols-1 md:grid-cols-5 gap-8">
+                    
+                    {/* Column 1: Jewelry by Type */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Type</h3>
+                      <div className="space-y-3">
+                        <a href="#jewelry-rings" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-rings">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">💍</div>
+                          <span>Rings</span>
+                        </a>
+                        <a href="#jewelry-earrings" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-earrings">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">👂</div>
+                          <span>Earrings</span>
+                        </a>
+                        <a href="#jewelry-pendants" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-pendants">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">📿</div>
+                          <span>Pendants</span>
+                        </a>
+                        <a href="#jewelry-bracelets" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-bracelets">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🔗</div>
+                          <span>Bracelets</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 2: Golden Jewelry */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Golden Jewelry</h3>
+                      <div className="space-y-3">
+                        <a href="#golden-rings" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-golden-rings">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <span>Golden Rings</span>
+                        </a>
+                        <a href="#golden-earrings" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-golden-earrings">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <span>Golden Earrings</span>
+                        </a>
+                        <a href="#golden-pendant" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-golden-pendant">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <span>Golden Pendant</span>
+                        </a>
+                        <a href="#golden-bracelet" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-golden-bracelet">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <span>Golden Bracelet</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 3: Silver Jewelry */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Silver Jewelry</h3>
+                      <div className="space-y-3">
+                        <a href="#silver-rings" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-silver-rings">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">⚪</div>
+                          <span>Silver Rings</span>
+                        </a>
+                        <a href="#silver-earrings" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-silver-earrings">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">⚪</div>
+                          <span>Silver Earrings</span>
+                        </a>
+                        <a href="#silver-pendant" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-silver-pendant">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">⚪</div>
+                          <span>Silver Pendant</span>
+                        </a>
+                        <a href="#silver-bracelet" className="flex items-center space-x-3 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-silver-bracelet">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">⚪</div>
+                          <span>Silver Bracelet</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 4: Jewelry by Color */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Color</h3>
+                      <div className="space-y-3">
+                        <a href="#red-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-red-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🔴</div>
+                          <span>Red Gemstone Jewelry</span>
+                        </a>
+                        <a href="#green-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-green-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟢</div>
+                          <span>Green Gemstone Jewelry</span>
+                        </a>
+                        <a href="#blue-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-blue-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🔵</div>
+                          <span>Blue Gemstone Jewelry</span>
+                        </a>
+                        <a href="#pink-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-pink-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🩷</div>
+                          <span>Pink Gemstone Jewelry</span>
+                        </a>
+                        <a href="#purple-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-purple-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟣</div>
+                          <span>Purple Gemstone Jewelry</span>
+                        </a>
+                        <a href="#yellow-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-yellow-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <span>Yellow Gemstone Jewelry</span>
+                        </a>
+                        <a href="#brown-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-yellow-800 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-brown-jewelry">
+                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟤</div>
+                          <span>Brown Gemstone Jewelry</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    {/* Column 5: Jewelry by Gemstone */}
+                    <div>
+                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Gemstone</h3>
+                      <div className="space-y-3">
+                        <p className="text-sm font-medium text-navy mb-2">Group A</p>
+                        <a href="#ruby-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-ruby hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ruby-jewelry">
+                          <div className="w-6 h-6 bg-ruby rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Ruby Jewelry</span>
+                        </a>
+                        <a href="#sapphire-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-sapphire-jewelry">
+                          <div className="w-6 h-6 bg-sapphire rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Sapphire Jewelry</span>
+                        </a>
+                        <a href="#tanzanite-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-tanzanite-jewelry">
+                          <div className="w-6 h-6 bg-blue-700 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Tanzanite Jewelry</span>
+                        </a>
+                        <a href="#garnet-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-red-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-garnet-jewelry">
+                          <div className="w-6 h-6 bg-red-700 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Garnet Jewelry</span>
+                        </a>
+                        
+                        <p className="text-sm font-medium text-navy mb-2 mt-4">Group B</p>
+                        <a href="#emerald-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-emerald-jewelry">
+                          <div className="w-6 h-6 bg-emerald rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Emerald Jewelry</span>
+                        </a>
+                        <a href="#tsavorite-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-tsavorite-jewelry">
+                          <div className="w-6 h-6 bg-green-600 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Tsavorite Jewelry</span>
+                        </a>
+                        <a href="#chrome-diopside-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-chrome-diopside-jewelry">
+                          <div className="w-6 h-6 bg-green-700 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Chrome Diopside Jewelry</span>
+                        </a>
+                        <a href="#peridot-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-500 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-peridot-jewelry">
+                          <div className="w-6 h-6 bg-green-500 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <span>Peridot Jewelry</span>
+                        </a>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
             <a href="#investment" className="text-charcoal hover:text-emerald font-medium transition-colors duration-200" data-testid="nav-investment">Investment</a>
             <a href="#about" className="text-charcoal hover:text-ruby font-medium transition-colors duration-200" data-testid="nav-about">About</a>
             <a href="#contact" className="bg-gold hover:bg-gold-dark text-white px-6 py-2 rounded-full font-medium transition-all duration-200 transform hover:scale-105" data-testid="nav-contact">Contact</a>
@@ -533,7 +700,39 @@ export default function Navigation() {
                 <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ceylon-rare">Rare Ceylon Gems</a>
               </div>
             </div>
-            <a href="#jewelry" className="block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-jewelry">Jewelry</a>
+            <div className="border-b border-gray-100 pb-2 mb-2">
+              <p className="px-4 py-2 text-charcoal font-semibold">Jewelry</p>
+              <div className="pl-4 space-y-1">
+                <p className="px-4 py-1 text-xs text-navy font-medium">By Type</p>
+                <a href="#jewelry-rings" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-rings">💍 Rings</a>
+                <a href="#jewelry-earrings" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-earrings">👂 Earrings</a>
+                <a href="#jewelry-pendants" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-pendants">📿 Pendants</a>
+                <a href="#jewelry-bracelets" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-bracelets">🔗 Bracelets</a>
+                
+                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">Golden Jewelry</p>
+                <a href="#golden-rings" className="block px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-rings">🟡 Golden Rings</a>
+                <a href="#golden-earrings" className="block px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-earrings">🟡 Golden Earrings</a>
+                <a href="#golden-pendant" className="block px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-pendant">🟡 Golden Pendant</a>
+                <a href="#golden-bracelet" className="block px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-bracelet">🟡 Golden Bracelet</a>
+                
+                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">Silver Jewelry</p>
+                <a href="#silver-rings" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-rings">⚪ Silver Rings</a>
+                <a href="#silver-earrings" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-earrings">⚪ Silver Earrings</a>
+                <a href="#silver-pendant" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-pendant">⚪ Silver Pendant</a>
+                <a href="#silver-bracelet" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-bracelet">⚪ Silver Bracelet</a>
+                
+                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">By Color</p>
+                <a href="#red-gemstone-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-red-600" data-testid="mobile-nav-red-jewelry">🔴 Red Gemstone Jewelry</a>
+                <a href="#green-gemstone-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-green-600" data-testid="mobile-nav-green-jewelry">🟢 Green Gemstone Jewelry</a>
+                <a href="#blue-gemstone-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-blue-600" data-testid="mobile-nav-blue-jewelry">🔵 Blue Gemstone Jewelry</a>
+                <a href="#pink-gemstone-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">🩷 Pink Gemstone Jewelry</a>
+                
+                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">By Gemstone</p>
+                <a href="#ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</a>
+                <a href="#sapphire-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-sapphire-jewelry">Sapphire Jewelry</a>
+                <a href="#emerald-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-emerald-jewelry">Emerald Jewelry</a>
+              </div>
+            </div>
             <a href="#investment" className="block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-investment">Investment</a>
             <a href="#about" className="block px-4 py-2 text-charcoal hover:text-ruby" data-testid="mobile-nav-about">About</a>
             <a href="#contact" className="block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-contact">Contact</a>
