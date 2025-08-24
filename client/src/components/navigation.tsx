@@ -360,8 +360,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Amethyst</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-500 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-aquamarine">
-                          <div className="w-6 h-6 bg-blue-400 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-ceylon-aquamarine-popular">
+                          <img 
+                            src={ceylonAquamarineImage} 
+                            alt="Ceylon Aquamarine" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Aquamarine</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-ceylon-citrine">
