@@ -39,6 +39,7 @@ import silverPendantImage from "@assets/Elegant Blue Sapphire and Diamond Neckla
 import silverBraceletImage from "@assets/ChatGPT Image Aug 24, 2025, 10_56_20 PM_1756056401282.png";
 import redGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_03_04 PM_1756056801273.png";
 import greenGemstoneJewelryImage from "@assets/Elegant Green Gemstone Jewelry Set_1756057044228.png";
+import blueGemstoneJewelryImage from "@assets/Blue Sapphire Jewelry Set_1756057332906.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -662,7 +663,11 @@ export default function Navigation() {
                           <span>Green Gemstone Jewelry</span>
                         </a>
                         <a href="#blue-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-blue-jewelry">
-                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🔵</div>
+                          <img 
+                            src={blueGemstoneJewelryImage} 
+                            alt="Blue Gemstone Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Blue Gemstone Jewelry</span>
                         </a>
                         <a href="#pink-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-pink-jewelry">
@@ -836,7 +841,10 @@ export default function Navigation() {
                   <img src={greenGemstoneJewelryImage} alt="Green Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Green Gemstone Jewelry</span>
                 </a>
-                <a href="#blue-gemstone-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-blue-600" data-testid="mobile-nav-blue-jewelry">🔵 Blue Gemstone Jewelry</a>
+                <a href="#blue-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-blue-600" data-testid="mobile-nav-blue-jewelry">
+                  <img src={blueGemstoneJewelryImage} alt="Blue Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Blue Gemstone Jewelry</span>
+                </a>
                 <a href="#pink-gemstone-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">🩷 Pink Gemstone Jewelry</a>
                 
                 <p className="px-4 py-1 text-xs text-navy font-medium mt-2">By Gemstone</p>
