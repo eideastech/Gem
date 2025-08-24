@@ -32,6 +32,7 @@ import braceletsImage from "@assets/Sapphire and Diamond Tennis Bracelet_1756052
 import goldenRingsImage from "@assets/ChatGPT Image Aug 24, 2025, 09_48_28 PM_1756052342884.png";
 import goldenEarringsImage from "@assets/ChatGPT Image Aug 24, 2025, 09_52_33 PM_1756052568710.png";
 import goldenPendantImage from "@assets/Golden Heart with Diamond Halo_1756055230282.png";
+import goldenBraceletImage from "@assets/ChatGPT Image Aug 24, 2025, 10_42_16 PM_1756055546127.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -585,7 +586,11 @@ export default function Navigation() {
                           <span>Golden Pendant</span>
                         </a>
                         <a href="#golden-bracelet" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-golden-bracelet">
-                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <img 
+                            src={goldenBraceletImage} 
+                            alt="Golden Bracelet" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Golden Bracelet</span>
                         </a>
                       </div>
@@ -769,7 +774,10 @@ export default function Navigation() {
                   <img src={goldenPendantImage} alt="Golden Pendant" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Pendant</span>
                 </a>
-                <a href="#golden-bracelet" className="block px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-bracelet">🟡 Golden Bracelet</a>
+                <a href="#golden-bracelet" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-bracelet">
+                  <img src={goldenBraceletImage} alt="Golden Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Golden Bracelet</span>
+                </a>
                 
                 <p className="px-4 py-1 text-xs text-navy font-medium mt-2">Silver Jewelry</p>
                 <a href="#silver-rings" className="block px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-rings">⚪ Silver Rings</a>
