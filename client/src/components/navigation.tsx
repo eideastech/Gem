@@ -27,6 +27,7 @@ import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_17560015
 import ceylonScapoliteImage from "@assets/ceylon_scapolite_menu_1756001363832.webp";
 import ringsImage from "@assets/IMG_8753_1756050526831.webp";
 import earringsImage from "@assets/ChatGPT Image Aug 24, 2025, 09_34_22 PM_1756051471705.png";
+import pendantsImage from "@assets/Royal Blue Sparkle Pendant_1756051806792.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -533,7 +534,11 @@ export default function Navigation() {
                           <span>Earrings</span>
                         </a>
                         <a href="#jewelry-pendants" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-pendants">
-                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">📿</div>
+                          <img 
+                            src={pendantsImage} 
+                            alt="Pendants" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Pendants</span>
                         </a>
                         <a href="#jewelry-bracelets" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-bracelets">
@@ -722,7 +727,10 @@ export default function Navigation() {
                   <img src={earringsImage} alt="Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Earrings</span>
                 </a>
-                <a href="#jewelry-pendants" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-pendants">📿 Pendants</a>
+                <a href="#jewelry-pendants" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-pendants">
+                  <img src={pendantsImage} alt="Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Pendants</span>
+                </a>
                 <a href="#jewelry-bracelets" className="block px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-bracelets">🔗 Bracelets</a>
                 
                 <p className="px-4 py-1 text-xs text-navy font-medium mt-2">Golden Jewelry</p>
