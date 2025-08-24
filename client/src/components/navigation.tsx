@@ -23,7 +23,7 @@ import ceylonChrysoberylImage from "@assets/ceylon_chrysoberyl_menu_final_175599
 import ceylonSapphirineImage from "@assets/ceylon_sapphirine_menu_1755999695511.webp";
 import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
 import ceylonKornerupineImage from "@assets/ceylon_kornerupine_menu_resized_1756000267995.webp";
-import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu (1)_1756000191322.webp";
+import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_1756001500787.webp";
 import ceylonScapoliteImage from "@assets/ceylon_scapolite_menu_1756001363832.webp";
 
 export default function Navigation() {
