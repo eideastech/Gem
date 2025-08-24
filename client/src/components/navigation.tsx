@@ -42,6 +42,7 @@ import greenGemstoneJewelryImage from "@assets/Elegant Green Gemstone Jewelry Se
 import blueGemstoneJewelryImage from "@assets/Blue Sapphire Jewelry Set_1756057332906.png";
 import pinkGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_13_47 PM_1756057447484.png";
 import purpleGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_16_54 PM_1756057632861.png";
+import yellowGemstoneJewelryImage from "@assets/Yellow Gemstone Jewelry Collection_1756057942744.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -689,7 +690,11 @@ export default function Navigation() {
                           <span>Purple Gemstone Jewelry</span>
                         </a>
                         <a href="#yellow-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-yellow-jewelry">
-                          <div className="w-8 h-8 flex items-center justify-center text-xl group-hover:scale-110 transition-transform duration-200">🟡</div>
+                          <img 
+                            src={yellowGemstoneJewelryImage} 
+                            alt="Yellow Gemstone Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Yellow Gemstone Jewelry</span>
                         </a>
                         <a href="#brown-gemstone-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-yellow-800 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-brown-jewelry">
