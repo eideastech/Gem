@@ -17,7 +17,7 @@ import ceylonAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 
 import ceylonCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 import ceylonGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 import ceylonMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
-import ceylonPeridotImage from "@assets/ceylon_peridot_menu_1755998863293.webp";
+import ceylonPeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 import ceylonTopazImage from "@assets/ceylon_topaz_menu_1755998956099.webp";
 
 export default function Navigation() {
