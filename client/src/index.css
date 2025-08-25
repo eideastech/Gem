@@ -469,6 +469,47 @@
   .scrollbar-hide::-webkit-scrollbar {
     display: none;
   }
+  
+  /* Gem Highlight Header Section */
+  .gem-highlight-header {
+    padding: 40px 20px 20px;
+    background-color: #ffffff;
+    text-align: center;
+    font-family: 'Outfit', sans-serif;
+    border-bottom: 1px solid #eee;
+  }
+
+  .gem-highlight-header .gem-name {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+    letter-spacing: 0.5px;
+  }
+
+  .gem-highlight-header .gem-description {
+    font-size: 18px;
+    font-weight: 400;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.5;
+  }
+
+  /* Mobile responsive adjustments for gem header */
+  @media (max-width: 768px) {
+    .gem-highlight-header {
+      padding: 30px 15px 15px;
+    }
+
+    .gem-highlight-header .gem-name {
+      font-size: 24px;
+    }
+
+    .gem-highlight-header .gem-description {
+      font-size: 16px;
+    }
+  }
 }
 
 @layer utilities {

@@ -38,6 +38,16 @@ export default function CeylonBlueSapphire() {
         </div>
       </div>
 
+      {/* Gem Highlight Header Section */}
+      <section className="gem-highlight-header">
+        <div className="container">
+          <h1 className="gem-name">Ceylon Blue Sapphire – Natural</h1>
+          <p className="gem-description">
+            Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+          </p>
+        </div>
+      </section>
+
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* More Gems Section */}
         <div className="mb-12">
@@ -120,14 +130,6 @@ export default function CeylonBlueSapphire() {
 
           {/* Section 2: Product Info + Details */}
           <div className="space-y-6">
-            <div>
-              <h1 className="gem-title text-3xl font-bold text-gray-900 mb-2">
-                Ceylon Blue Sapphire - Natural
-              </h1>
-              <p className="text-lg text-gray-600 mb-4">
-                Premium quality natural Ceylon Blue Sapphire from Sri Lanka
-              </p>
-            </div>
 
             {/* Section 3: Details Table */}
             <div className="bg-gray-50 rounded-lg p-4">
