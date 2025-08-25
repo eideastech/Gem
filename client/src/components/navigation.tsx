@@ -49,6 +49,7 @@ import sapphireJewelryImage from "@assets/Sapphire Elegance with Diamond Halo_17
 import tanzaniteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756090114959.png";
 import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_1756090474173.png";
 import emeraldJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_27_20 AM_1756090650527.png";
+import tsavoriteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756091063355.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -762,7 +763,11 @@ export default function Navigation() {
                           <span>Emerald Jewelry</span>
                         </a>
                         <a href="#tsavorite-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-tsavorite-jewelry">
-                          <div className="w-6 h-6 bg-green-600 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <img 
+                            src={tsavoriteJewelryImage} 
+                            alt="Tsavorite Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Tsavorite Jewelry</span>
                         </a>
                         <a href="#chrome-diopside-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-chrome-diopside-jewelry">
