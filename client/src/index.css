@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -37,9 +37,9 @@
   --sidebar-accent-foreground: hsl(203.8863, 88.2845%, 53.1373%);
   --sidebar-border: hsl(205.0000, 25.0000%, 90.5882%);
   --sidebar-ring: hsl(202.8169, 89.1213%, 53.1373%);
-  --font-sans: Inter, sans-serif;
-  --font-serif: 'Playfair Display', serif;
-  --font-mono: Menlo, monospace;
+  --font-sans: 'Open Sans', 'Montserrat', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  --font-serif: 'Montserrat', 'Open Sans', serif;
+  --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
   --radius: 1.3rem;
   
   /* Ceylon Crown Jewels Custom Colors */
@@ -85,6 +85,60 @@
     @apply font-sans antialiased;
     background-color: var(--pearl);
     color: var(--charcoal);
+    font-size: 16px;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+  }
+  
+  /* SOSNA-style navigation and menu typography */
+  nav, .navigation {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 1.5;
+  }
+  
+  /* Menu items styling to match SOSNA */
+  .menu-item, nav a, .dropdown-menu a {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 1.5;
+    transition: all 0.2s ease;
+  }
+  
+  /* Headings to match SOSNA's clean style */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: 0.015em;
+    line-height: 1.4;
+  }
+  
+  h1 { font-size: 32px; }
+  h2 { font-size: 24px; }
+  h3 { font-size: 20px; }
+  h4 { font-size: 18px; }
+  h5 { font-size: 16px; }
+  h6 { font-size: 14px; }
+  
+  /* Content text styling */
+  p, .content-text {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.6;
+  }
+  
+  /* Button and link styling */
+  button, .btn {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.025em;
   }
 }
 
@@ -107,6 +161,69 @@
   
   .slide-indicator.active {
     @apply bg-white bg-opacity-100;
+  }
+  
+  /* SOSNA-style navigation components */
+  .navigation-dropdown {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 1.5;
+  }
+  
+  .navigation-dropdown h3 {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.015em;
+    line-height: 1.4;
+  }
+  
+  .navigation-dropdown p {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.5;
+  }
+  
+  .navigation-dropdown a {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 1.5;
+    transition: all 0.2s ease;
+  }
+  
+  .navigation-dropdown a:hover {
+    text-decoration: none;
+    opacity: 0.8;
+  }
+  
+  /* Mobile navigation styling */
+  .mobile-nav {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    line-height: 1.5;
+  }
+  
+  .mobile-nav a {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.025em;
+    transition: all 0.2s ease;
+  }
+  
+  /* Brand title styling */
+  .brand-title {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    letter-spacing: 0.02em;
   }
 }
 

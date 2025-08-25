@@ -65,7 +65,7 @@ export default function Navigation() {
           {/* Logo */}
           <div className="flex items-center">
             <Link href="/" className="no-underline">
-              <h1 className="text-2xl font-serif font-bold text-charcoal">
+              <h1 className="text-2xl brand-title text-charcoal">
                 Ceylon Crown <span className="text-gold">Jewels</span>
               </h1>
             </Link>
@@ -79,19 +79,19 @@ export default function Navigation() {
               onMouseLeave={() => setIsGemsDropdownOpen(false)}
             >
               <button 
-                className="text-charcoal hover:text-sapphire font-medium transition-colors duration-200 flex items-center"
+                className="menu-item text-charcoal hover:text-sapphire transition-colors duration-200 flex items-center"
                 data-testid="nav-gemstones"
               >
                 Gemstones <ChevronDown className="ml-1 h-4 w-4" />
               </button>
               {/* Mega Menu */}
-              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isGemsDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isGemsDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
                 <div className="p-8">
                   <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
                     
                     {/* Column 1: Selected Gems */}
                     <div>
-                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Selected Gems</h3>
+                      <h3 className="navigation-dropdown text-charcoal mb-4 border-b border-gray-100 pb-2">Selected Gems</h3>
                       <div className="space-y-3">
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-selected-sapphires">
                           <div className="w-6 h-6 bg-blue-600 rounded-full shadow-sm"></div>
@@ -118,8 +118,8 @@ export default function Navigation() {
 
                     {/* Column 2: Investment Gems */}
                     <div>
-                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Investment Gems</h3>
-                      <p className="text-sm text-navy mb-4 italic">Exclusive, High Value Gemstones</p>
+                      <h3 className="navigation-dropdown text-charcoal mb-4 border-b border-gray-100 pb-2">Investment Gems</h3>
+                      <p className="navigation-dropdown text-navy mb-4 italic">Exclusive, High Value Gemstones</p>
                       <div className="space-y-3">
                         <a href="#ceylon-gems" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors" data-testid="nav-alexandrite">
                           <div className="w-6 h-6 bg-gradient-to-r from-green-500 to-purple-500 rounded-sm shadow-sm"></div>
@@ -525,20 +525,20 @@ export default function Navigation() {
               onMouseLeave={() => setIsJewelryDropdownOpen(false)}
             >
               <button 
-                className="text-charcoal hover:text-gold font-medium transition-colors duration-200 flex items-center"
+                className="menu-item text-charcoal hover:text-gold transition-colors duration-200 flex items-center"
                 data-testid="nav-jewelry"
               >
                 Jewelry <ChevronDown className="ml-1 h-4 w-4" />
               </button>
               
               {/* Jewelry Mega Menu */}
-              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isJewelryDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isJewelryDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
                 <div className="p-8">
                   <div className="grid grid-cols-1 md:grid-cols-5 gap-8">
                     
                     {/* Column 1: Jewelry by Type */}
                     <div>
-                      <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Type</h3>
+                      <h3 className="navigation-dropdown text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Type</h3>
                       <div className="space-y-3">
                         <a href="#jewelry-rings" className="flex items-center space-x-3 text-charcoal hover:text-gold hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-rings">
                           <img 
@@ -790,15 +790,15 @@ export default function Navigation() {
                 </div>
               </div>
             </div>
-            <a href="#investment" className="text-charcoal hover:text-emerald font-medium transition-colors duration-200" data-testid="nav-investment">Investment</a>
-            <a href="#about" className="text-charcoal hover:text-ruby font-medium transition-colors duration-200" data-testid="nav-about">About</a>
-            <a href="#contact" className="bg-gold hover:bg-gold-dark text-white px-6 py-2 rounded-full font-medium transition-all duration-200 transform hover:scale-105" data-testid="nav-contact">Contact</a>
+            <a href="#investment" className="menu-item text-charcoal hover:text-emerald transition-colors duration-200" data-testid="nav-investment">Investment</a>
+            <a href="#about" className="menu-item text-charcoal hover:text-ruby transition-colors duration-200" data-testid="nav-about">About</a>
+            <a href="#contact" className="bg-gold hover:bg-gold-dark text-white px-6 py-2 rounded-full menu-item transition-all duration-200 transform hover:scale-105" data-testid="nav-contact">Contact</a>
           </div>
           
           {/* Mobile menu button */}
           <div className="md:hidden">
             <button 
-              className="text-charcoal hover:text-gold"
+              className="menu-item text-charcoal hover:text-gold"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               data-testid="mobile-menu-toggle"
             >
@@ -810,10 +810,10 @@ export default function Navigation() {
       
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className="md:hidden bg-white border-t border-gray-100">
+        <div className="mobile-nav md:hidden bg-white border-t border-gray-100">
           <div className="px-4 py-2 space-y-1">
             <div className="border-b border-gray-100 pb-2 mb-2">
-              <p className="px-4 py-2 text-charcoal font-semibold">Gemstones</p>
+              <p className="mobile-nav px-4 py-2 text-charcoal">Gemstones</p>
               <div className="pl-4 space-y-1">
                 <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-selected-gems">Selected Gems</a>
                 <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-investment-gems">Investment Gems</a>
@@ -822,7 +822,7 @@ export default function Navigation() {
               </div>
             </div>
             <div className="border-b border-gray-100 pb-2 mb-2">
-              <p className="px-4 py-2 text-charcoal font-semibold">Ceylon Gems</p>
+              <p className="mobile-nav px-4 py-2 text-charcoal">Ceylon Gems</p>
               <div className="pl-4 space-y-1">
                 <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-ceylon-selected">Selected Ceylon Gems</a>
                 <a href="#ceylon-gems" className="block px-4 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-ceylon-investment">Investment Ceylon Gems</a>
@@ -831,9 +831,9 @@ export default function Navigation() {
               </div>
             </div>
             <div className="border-b border-gray-100 pb-2 mb-2">
-              <p className="px-4 py-2 text-charcoal font-semibold">Jewelry</p>
+              <p className="mobile-nav px-4 py-2 text-charcoal">Jewelry</p>
               <div className="pl-4 space-y-1">
-                <p className="px-4 py-1 text-xs text-navy font-medium">By Type</p>
+                <p className="mobile-nav px-4 py-1 text-navy">By Type</p>
                 <a href="#jewelry-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-rings">
                   <img src={ringsImage} alt="Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Rings</span>
@@ -851,7 +851,7 @@ export default function Navigation() {
                   <span>Bracelets</span>
                 </a>
                 
-                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">Golden Jewelry</p>
+                <p className="mobile-nav px-4 py-1 text-navy mt-2">Golden Jewelry</p>
                 <a href="#golden-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-rings">
                   <img src={goldenRingsImage} alt="Golden Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Rings</span>
@@ -869,7 +869,7 @@ export default function Navigation() {
                   <span>Golden Bracelet</span>
                 </a>
                 
-                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">Silver Jewelry</p>
+                <p className="mobile-nav px-4 py-1 text-navy mt-2">Silver Jewelry</p>
                 <a href="#silver-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-rings">
                   <img src={silverRingsImage} alt="Silver Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Rings</span>
@@ -887,7 +887,7 @@ export default function Navigation() {
                   <span>Silver Bracelet</span>
                 </a>
                 
-                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">By Color</p>
+                <p className="mobile-nav px-4 py-1 text-navy mt-2">By Color</p>
                 <a href="#red-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-red-600" data-testid="mobile-nav-red-jewelry">
                   <img src={redGemstoneJewelryImage} alt="Red Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Red Gemstone Jewelry</span>
@@ -905,15 +905,15 @@ export default function Navigation() {
                   <span>Pink Gemstone Jewelry</span>
                 </a>
                 
-                <p className="px-4 py-1 text-xs text-navy font-medium mt-2">By Gemstone</p>
+                <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
                 <a href="#ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</a>
                 <a href="#sapphire-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-sapphire-jewelry">Sapphire Jewelry</a>
                 <a href="#emerald-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-emerald-jewelry">Emerald Jewelry</a>
               </div>
             </div>
-            <a href="#investment" className="block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-investment">Investment</a>
-            <a href="#about" className="block px-4 py-2 text-charcoal hover:text-ruby" data-testid="mobile-nav-about">About</a>
-            <a href="#contact" className="block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-contact">Contact</a>
+            <a href="#investment" className="mobile-nav block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-investment">Investment</a>
+            <a href="#about" className="mobile-nav block px-4 py-2 text-charcoal hover:text-ruby" data-testid="mobile-nav-about">About</a>
+            <a href="#contact" className="mobile-nav block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-contact">Contact</a>
           </div>
         </div>
       )}
