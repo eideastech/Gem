@@ -49,32 +49,11 @@ export default function CeylonBlueSapphire() {
         {/* Title & Gem Description Section */}
         <div className="py-8 border-b border-gray-100">
           <h1 className="sosna-collection-title text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Ceylon Blue Sapphire – Natural
+            Ceylon Blue Sapphire
           </h1>
           <h2 className="sosna-collection-subtitle text-xl font-semibold text-gray-800 mb-6">
-            Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+            The Gem of Wisdom and Royalty
           </h2>
-        </div>
-
-        {/* About Ceylon Blue Sapphire Section */}
-        <div className="py-8 border-b border-gray-100">
-          <div className="sosna-description text-gray-700 leading-relaxed space-y-4">
-            <p>
-              Ceylon Blue Sapphires are prized for their <strong>vivid royal blue color</strong> and excellent clarity. 
-              Found in the gem-rich lands of Sri Lanka, these natural sapphires are globally known for their 
-              unique brilliance and durability.
-            </p>
-            <p>
-              The gems are typically cut into <strong>oval or cushion shapes</strong> to maximize brilliance and value. 
-              The cutting process involves precision faceting to enhance the gem's color, reduce inclusions, 
-              and bring out its natural luster.
-            </p>
-            <p>
-              Most stones are <strong>unheated or minimally treated</strong> to preserve their natural beauty. 
-              Sapphires from Sri Lanka are considered superior due to their saturated color and 
-              exceptional crystal structure.
-            </p>
-          </div>
         </div>
 
         {/* Filter & Sort Section */}
