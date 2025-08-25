@@ -42,13 +42,112 @@ export default function CeylonBlueSapphire() {
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
             
             {/* Left Column - Image (40%) */}
-            <div className="lg:col-span-2">
+            <div className="lg:col-span-2 space-y-8">
               <div className="sticky top-8">
                 <img 
                   src={ceylonSapphireImage} 
                   alt="Ceylon Blue Sapphire Natural Gemstone"
                   className="w-full h-64 md:h-80 lg:h-96 object-cover rounded-lg shadow-lg"
                 />
+              </div>
+
+              {/* Types of Ceylon Sapphires Slider */}
+              <div className="mt-8">
+                <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-6">
+                  Types of Ceylon Blue Sapphires
+                </h3>
+                
+                <div className="relative">
+                  <div className="overflow-x-auto scrollbar-hide">
+                    <div className="flex space-x-4 pb-4" style={{ width: 'max-content' }}>
+                      
+                      {/* Royal Blue Sapphire Card */}
+                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Royal Blue Sapphire"
+                          className="w-full h-32 object-cover rounded-t-lg"
+                        />
+                        <div className="p-4">
+                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                            Royal Blue Sapphire
+                          </h4>
+                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
+                            Deep vivid blue tone with rich saturation.<br />
+                            Sourced from high-grade mines in Ratnapura.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Cornflower Blue Sapphire Card */}
+                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Cornflower Blue Sapphire"
+                          className="w-full h-32 object-cover rounded-t-lg"
+                        />
+                        <div className="p-4">
+                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                            Cornflower Blue Sapphire
+                          </h4>
+                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
+                            Soft, velvety mid-tone blue.<br />
+                            Highly prized for engagement rings.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Peacock Blue Sapphire Card */}
+                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Peacock Blue Sapphire"
+                          className="w-full h-32 object-cover rounded-t-lg"
+                        />
+                        <div className="p-4">
+                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                            Peacock Blue Sapphire
+                          </h4>
+                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
+                            A mix of bluish-green brilliance.<br />
+                            Popular for exotic designer collections.
+                          </p>
+                        </div>
+                      </div>
+
+                      {/* Light Blue Sapphire Card */}
+                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Light Blue Sapphire"
+                          className="w-full h-32 object-cover rounded-t-lg"
+                        />
+                        <div className="p-4">
+                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                            Light Blue Sapphire
+                          </h4>
+                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
+                            Gentle sky-blue hue.<br />
+                            Elegant and ideal for everyday wear.
+                          </p>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                  
+                  {/* Optional scroll indicators */}
+                  <div className="absolute top-1/2 -left-3 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
+                    <svg className="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                    </svg>
+                  </div>
+                  <div className="absolute top-1/2 -right-3 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
+                    <svg className="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                    </svg>
+                  </div>
+                </div>
               </div>
             </div>
 
