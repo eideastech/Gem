@@ -1,0 +1,48 @@
+📍 Revamp the layout for the "Ceylon Blue Sapphire" product/gem page.
+
+1. 🔷 Top Section (Image + Description)
+
+   - **Left Side**: Main product image (Ceylon Blue Sapphire)
+     - Align top-left, standard width (~50% of desktop view)
+   - **Right Side**: Description block
+     - Heading: "Ceylon Blue Sapphire – Natural"
+     - Subheading: "Premium quality natural Ceylon Blue Sapphire from Sri Lanka"
+     - Paragraph description:
+
+       > Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship. 
+       >
+       > Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East. 
+       >
+       > Their timeless elegance and spiritual significance have made them symbols of wisdom, virtue, and divine favor.
+       >
+       > **Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.**
+
+   - 🖋 Use the same font and size as [sosnagems.com/collections/sapphire](https://sosnagems.com/collections/sapphire)
+   - Ensure balanced spacing between image and text, with responsive layout for desktop/tablet/mobile.
+
+---
+
+2. 💎 Below Description: "Types of Ceylon Blue Sapphires" Slider Section
+
+   - Title: **"Types of Ceylon Blue Sapphires"**
+   - Horizontal image slider below the paragraph
+   - Each **card** includes:
+     - Image (White background, consistent size)
+     - Name (Bold)
+     - Optional 1-line description
+
+   - Example items:
+     1. **Royal Blue Sapphire**  
+        Deep, vivid blue tone. Most prestigious variety.
+     2. **Cornflower Blue Sapphire**  
+        Soft and velvety blue. Highly desired in Europe.
+     3. **Peacock Blue Sapphire**  
+        Bluish-green undertone. Exotic and rare.
+     4. **Sky Blue Sapphire**  
+        Light and airy shade. Elegant and calming.
+
+   - 💡 Styling Notes:
+     - Match SosnaGems website style
+     - Font consistency, hover shadow, touch-friendly slider
+     - Fully responsive (mobile swipe + desktop arrow nav)
+

@@ -37,12 +37,12 @@ export default function CeylonBlueSapphire() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* 2-Column Header Section */}
+        {/* Top Section - Image + Description */}
         <div className="py-12">
-          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
             
-            {/* Left Column - Image (40%) */}
-            <div className="lg:col-span-2 space-y-8">
+            {/* Left Side - Main Product Image (~50% width) */}
+            <div className="lg:col-span-1">
               <div className="sticky top-8">
                 <img 
                   src={ceylonSapphireImage} 
@@ -50,140 +50,37 @@ export default function CeylonBlueSapphire() {
                   className="w-full h-64 md:h-80 lg:h-96 object-cover rounded-lg shadow-lg"
                 />
               </div>
-
-              {/* Types of Ceylon Sapphires Slider */}
-              <div className="mt-8">
-                <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-6">
-                  Types of Ceylon Sapphires
-                </h3>
-                
-                <div className="relative">
-                  <div className="overflow-x-auto scrollbar-hide">
-                    <div className="flex space-x-4 pb-4" style={{ width: 'max-content' }}>
-                      
-                      {/* Royal Blue Sapphire Card */}
-                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <div className="p-4 text-center">
-                          <img 
-                            src={ceylonSapphireImage}
-                            alt="Royal Blue Sapphire"
-                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
-                          />
-                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
-                            Royal Blue Sapphire
-                          </h4>
-                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Intense deep blue tone with strong saturation.<br />
-                            Ideal for luxury high-end jewelry.
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Cornflower Blue Sapphire Card */}
-                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <div className="p-4 text-center">
-                          <img 
-                            src={ceylonSapphireImage}
-                            alt="Cornflower Blue Sapphire"
-                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
-                          />
-                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
-                            Cornflower Blue Sapphire
-                          </h4>
-                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Velvety mid-blue shade admired globally.<br />
-                            Popular for engagement rings.
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Peacock Blue Sapphire Card */}
-                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <div className="p-4 text-center">
-                          <img 
-                            src={ceylonSapphireImage}
-                            alt="Peacock Blue Sapphire"
-                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
-                          />
-                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
-                            Peacock Blue Sapphire
-                          </h4>
-                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Rare bluish-green hues with unique brilliance.<br />
-                            Found in select Ceylon mines.
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Sky Blue Sapphire Card */}
-                      <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <div className="p-4 text-center">
-                          <img 
-                            src={ceylonSapphireImage}
-                            alt="Sky Blue Sapphire"
-                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
-                          />
-                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
-                            Sky Blue Sapphire
-                          </h4>
-                          <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Light and calming tone.<br />
-                            Often used in modern minimalist designs.
-                          </p>
-                        </div>
-                      </div>
-
-                    </div>
-                  </div>
-                  
-                  {/* Navigation arrows */}
-                  <div className="absolute top-1/2 -left-3 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
-                    <svg className="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-                    </svg>
-                  </div>
-                  <div className="absolute top-1/2 -right-3 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
-                    <svg className="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                    </svg>
-                  </div>
-                </div>
-              </div>
             </div>
 
-            {/* Right Column - Content (60%) */}
-            <div className="lg:col-span-3 space-y-8">
+            {/* Right Side - Description Block */}
+            <div className="lg:col-span-1 space-y-6">
               
-              {/* Title & Subtitle */}
+              {/* Heading & Subheading */}
               <div>
-                <h1 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+                <h1 className="sosna-collection-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
                   Ceylon Blue Sapphire – Natural
                 </h1>
-                <h2 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+                <h2 className="sosna-collection-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
                   Premium quality natural Ceylon Blue Sapphire from Sri Lanka
                 </h2>
               </div>
 
-              {/* Detailed Description */}
-              <div className="sosna-education-content space-y-6">
+              {/* Paragraph Description */}
+              <div className="sosna-description space-y-4">
                 <p className="text-gray-700 leading-relaxed">
-                  Ceylon Blue Sapphires are among the finest sapphires in the world, renowned for their brilliant clarity and deep royal to cornflower blue hues. Mined from the gem-rich soils of <strong>Sri Lanka</strong> (formerly Ceylon), these natural sapphires are prized for their high transparency, excellent hardness, and ethical sourcing.
+                  Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
                 </p>
                 
                 <p className="text-gray-700 leading-relaxed">
-                  The <strong>blue sapphire grading and color spectrum</strong> ranges from intense Royal Blue and velvety Cornflower Blue to the unique Peacock Blue varieties. Each stone exhibits exceptional brilliance and saturation that has made Ceylon sapphires the standard of excellence in the gemstone world.
+                  Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
                 </p>
                 
                 <p className="text-gray-700 leading-relaxed">
-                  These precious stones are extensively <strong>used in fine jewelry</strong>, from luxury engagement rings and wedding bands to statement necklaces and royal tiaras. Their durability and timeless appeal make them perfect for heirloom pieces.
+                  Their timeless elegance and spiritual significance have made them symbols of wisdom, virtue, and divine favor.
                 </p>
                 
                 <p className="text-gray-700 leading-relaxed">
-                  Ceylon Blue Sapphires enjoy tremendous <strong>popularity in international markets</strong>, particularly in the UK, Europe, and Middle East, where they are highly sought after by collectors, jewelers, and auction houses for their rarity and investment value.
-                </p>
-                
-                <p className="text-gray-700 leading-relaxed">
-                  Sri Lanka maintains strict standards for <strong>ethical sourcing and cutting techniques</strong>, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+                  <strong>Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.</strong>
                 </p>
               </div>
 
@@ -194,6 +91,111 @@ export default function CeylonBlueSapphire() {
                 </button>
               </div>
 
+            </div>
+          </div>
+        </div>
+
+        {/* Types of Ceylon Blue Sapphires Slider Section */}
+        <div className="py-8 border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 className="sosna-collection-title text-2xl md:text-3xl font-bold text-gray-900 mb-8 text-center">
+              Types of Ceylon Blue Sapphires
+            </h3>
+            
+            <div className="relative">
+              <div className="overflow-x-auto scrollbar-hide">
+                <div className="flex space-x-6 pb-4" style={{ width: 'max-content' }}>
+                  
+                  {/* Royal Blue Sapphire Card */}
+                  <div className="flex-shrink-0 w-72 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                    <div className="p-6 text-center">
+                      <div className="bg-gray-50 rounded-lg p-4 mb-4">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Royal Blue Sapphire"
+                          className="w-full h-36 object-cover rounded-lg mx-auto"
+                        />
+                      </div>
+                      <h4 className="sosna-collection-subtitle text-lg font-bold text-gray-900 mb-2">
+                        Royal Blue Sapphire
+                      </h4>
+                      <p className="sosna-description text-sm text-gray-600 leading-relaxed">
+                        Deep, vivid blue tone. Most prestigious variety.
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Cornflower Blue Sapphire Card */}
+                  <div className="flex-shrink-0 w-72 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                    <div className="p-6 text-center">
+                      <div className="bg-gray-50 rounded-lg p-4 mb-4">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Cornflower Blue Sapphire"
+                          className="w-full h-36 object-cover rounded-lg mx-auto"
+                        />
+                      </div>
+                      <h4 className="sosna-collection-subtitle text-lg font-bold text-gray-900 mb-2">
+                        Cornflower Blue Sapphire
+                      </h4>
+                      <p className="sosna-description text-sm text-gray-600 leading-relaxed">
+                        Soft and velvety blue. Highly desired in Europe.
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Peacock Blue Sapphire Card */}
+                  <div className="flex-shrink-0 w-72 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                    <div className="p-6 text-center">
+                      <div className="bg-gray-50 rounded-lg p-4 mb-4">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Peacock Blue Sapphire"
+                          className="w-full h-36 object-cover rounded-lg mx-auto"
+                        />
+                      </div>
+                      <h4 className="sosna-collection-subtitle text-lg font-bold text-gray-900 mb-2">
+                        Peacock Blue Sapphire
+                      </h4>
+                      <p className="sosna-description text-sm text-gray-600 leading-relaxed">
+                        Bluish-green undertone. Exotic and rare.
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Sky Blue Sapphire Card */}
+                  <div className="flex-shrink-0 w-72 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                    <div className="p-6 text-center">
+                      <div className="bg-gray-50 rounded-lg p-4 mb-4">
+                        <img 
+                          src={ceylonSapphireImage}
+                          alt="Sky Blue Sapphire"
+                          className="w-full h-36 object-cover rounded-lg mx-auto"
+                        />
+                      </div>
+                      <h4 className="sosna-collection-subtitle text-lg font-bold text-gray-900 mb-2">
+                        Sky Blue Sapphire
+                      </h4>
+                      <p className="sosna-description text-sm text-gray-600 leading-relaxed">
+                        Light and airy shade. Elegant and calming.
+                      </p>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+              
+              {/* Navigation arrows */}
+              <div className="absolute top-1/2 -left-4 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
+                <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                </svg>
+              </div>
+              <div className="absolute top-1/2 -right-4 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
+                <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                </svg>
+              </div>
             </div>
           </div>
         </div>
