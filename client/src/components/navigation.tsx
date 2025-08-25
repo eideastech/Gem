@@ -53,6 +53,7 @@ import tsavoriteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 
 import chromeDiopsideJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 10_10_35 AM_1756096847945.png";
 import ceylonIoliteImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
 import ceylonDiopsideImage from "@assets/ChatGPT Image Aug 25, 2025, 11_45_55 AM_1756102588132.png";
+import ceylonKyaniteImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -518,8 +519,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Diopside</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors" data-testid="nav-ceylon-kyanite">
-                          <div className="w-6 h-6 bg-blue-700 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kyanite">
+                          <img 
+                            src={ceylonKyaniteImage} 
+                            alt="Ceylon Kyanite" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Kyanite</span>
                         </a>
                       </div>
