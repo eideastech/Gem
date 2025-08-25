@@ -1,0 +1,103 @@
+Luminous nexus  
+
+Create a gemstone product detail page for a specific gemstone (e.g., Ceylon Blue Sapphire) that follows the look and field layout of the attached GemBash sample.
+
+📌 Page Requirements
+
+Font & Style
+
+Use the same font family and size from: https://sosnagems.com/pages/education-1
+
+Font: Outfit, sans-serif or detect actual font used
+
+Maintain clean, luxury feel (adjust line height, padding, etc.)
+
+📄 Structure of the Page (Ceylon Blue Sapphire)
+🖼️ Section 1: Hero Image + Gallery
+<div class="gem-hero">
+  <div class="main-image">
+    <img src="path-to-blue-sapphire-main.jpg" alt="Ceylon Blue Sapphire">
+  </div>
+  <div class="thumbnail-gallery">
+    <img src="thumb1.jpg">
+    <img src="thumb2.jpg">
+    <img src="thumb3.jpg">
+  </div>
+</div>
+
+
+
+📦 Section 3: Details Table
+<table class="gem-details">
+  <tr><td>Product ID</td><td>PTL00091</td></tr>
+  <tr><td>Carat Weight</td><td>1.55ct</td></tr>
+  <tr><td>Type</td><td>Natural Sapphire</td></tr>
+  <tr><td>Color</td><td>Vivid Blue</td></tr>
+  <tr><td>Shape</td><td>Round</td></tr>
+  <tr><td>Cut</td><td>Faceted</td></tr>
+  <tr><td>Clarity</td><td>Loop Clean</td></tr>
+  <tr><td>Origin</td><td>Sri Lanka</td></tr>
+  <tr><td>Size</td><td>6.57mm x 6.57mm x 3.7mm</td></tr>
+  <tr><td>Birthstone Month</td><td>September</td></tr>
+</table>
+
+🔐 Section 4: Certification & Return Info
+<div class="cert-return">
+  <p><strong>Certificate:</strong> GLA50229 CGL GQB</p>
+  <p><strong>Return Policy:</strong> 14 days easy return with certificate and invoice.</p>
+</div>
+
+🎨 Styling Notes
+.gem-hero {
+  display: flex;
+  gap: 20px;
+}
+
+.main-image img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.thumbnail-gallery img {
+  width: 80px;
+  margin: 5px;
+  border: 1px solid #ccc;
+}
+
+.gem-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  font-family: inherit;
+}
+
+
+
+.gem-details td {
+  padding: 6px 12px;
+  font-size: 16px;
+}
+
+.btn-buy {
+  background-color: #0072c6;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+}
+
+🧑‍💻 Additional Instructions
+
+Use same layout and padding on mobile view (max-width: 768px)
+
+Remove extra spaces between menu items when viewed via mobile
+
+Set responsive breakpoints for:
+
+Image resizing
+
+Table stacking (mobile)
+
+Maintain consistent spacing (like on GemBash)
+
+Add More Gems section below with 4-5 gem cards horizontally scrollable on mobile.
