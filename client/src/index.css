@@ -219,6 +219,55 @@
     transition: all 0.2s ease;
   }
   
+  /* Compact dropdown spacing styles */
+  .navigation-dropdown .space-y-1 > * + * {
+    margin-top: 0.25rem !important;
+  }
+  
+  .navigation-dropdown a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .navigation-dropdown img {
+    width: 48px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+  
+  /* Mobile navigation compact spacing */
+  .mobile-nav .space-y-1 > * + * {
+    margin-top: 0.25rem !important;
+  }
+  
+  .mobile-nav a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+  }
+  
+  .mobile-nav img {
+    width: 32px;
+    height: 24px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+  
+  /* Dropdown container spacing */
+  .navigation-dropdown .grid {
+    gap: 1.5rem;
+  }
+  
+  .navigation-dropdown h3 {
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+  }
+  
   /* Brand title styling */
   .brand-title {
     font-family: var(--font-sans);
