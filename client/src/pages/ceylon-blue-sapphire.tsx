@@ -39,6 +39,57 @@ export default function CeylonBlueSapphire() {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {/* More Gems Section */}
+        <div className="mb-12">
+          <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">More Gems</h3>
+          
+          {/* Mobile: Horizontally Scrollable */}
+          <div className="lg:hidden">
+            <div className="flex space-x-4 overflow-x-auto pb-4 scrollbar-hide">
+              {relatedGems.map((gem) => (
+                <div 
+                  key={gem.id} 
+                  className="flex-shrink-0 w-48 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm"
+                >
+                  <div className="aspect-square bg-gray-50 p-4">
+                    <img 
+                      src={gem.image} 
+                      alt={gem.name}
+                      className="w-full h-full object-contain"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <h4 className="font-medium text-gray-900 text-sm mb-2">{gem.name}</h4>
+                    <p className="text-sm text-blue-600 font-medium">{gem.price}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Desktop: Grid Layout */}
+          <div className="hidden lg:grid lg:grid-cols-5 gap-4">
+            {relatedGems.map((gem) => (
+              <div 
+                key={gem.id} 
+                className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div className="aspect-square bg-gray-50 p-4">
+                  <img 
+                    src={gem.image} 
+                    alt={gem.name}
+                    className="w-full h-full object-contain"
+                  />
+                </div>
+                <div className="p-4">
+                  <h4 className="font-medium text-gray-900 text-sm mb-2">{gem.name}</h4>
+                  <p className="text-sm text-blue-600 font-medium">{gem.price}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
           
           {/* Section 1: Hero Image + Gallery */}
@@ -145,57 +196,6 @@ export default function CeylonBlueSapphire() {
                 <span className="text-gray-700"> 14 days easy return with certificate and invoice.</span>
               </p>
             </div>
-          </div>
-        </div>
-
-        {/* More Gems Section */}
-        <div className="mt-16">
-          <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">More Gems</h3>
-          
-          {/* Mobile: Horizontally Scrollable */}
-          <div className="lg:hidden">
-            <div className="flex space-x-4 overflow-x-auto pb-4 scrollbar-hide">
-              {relatedGems.map((gem) => (
-                <div 
-                  key={gem.id} 
-                  className="flex-shrink-0 w-48 bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm"
-                >
-                  <div className="aspect-square bg-gray-50 p-4">
-                    <img 
-                      src={gem.image} 
-                      alt={gem.name}
-                      className="w-full h-full object-contain"
-                    />
-                  </div>
-                  <div className="p-4">
-                    <h4 className="font-medium text-gray-900 text-sm mb-2">{gem.name}</h4>
-                    <p className="text-sm text-blue-600 font-medium">{gem.price}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Desktop: Grid Layout */}
-          <div className="hidden lg:grid lg:grid-cols-5 gap-4">
-            {relatedGems.map((gem) => (
-              <div 
-                key={gem.id} 
-                className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow"
-              >
-                <div className="aspect-square bg-gray-50 p-4">
-                  <img 
-                    src={gem.image} 
-                    alt={gem.name}
-                    className="w-full h-full object-contain"
-                  />
-                </div>
-                <div className="p-4">
-                  <h4 className="font-medium text-gray-900 text-sm mb-2">{gem.name}</h4>
-                  <p className="text-sm text-blue-600 font-medium">{gem.price}</p>
-                </div>
-              </div>
-            ))}
           </div>
         </div>
       </div>
