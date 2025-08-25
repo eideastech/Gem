@@ -1,0 +1,73 @@
+Build a responsive gemstone product view page for “Ceylon Blue Sapphire – Natural” using the same font and font size as:
+📌 https://sosnagems.com/pages/education-1
+
+🎯 Page Layout & Style
+📌 1. Top Section – Title & Gem Description
+
+Place this section at the top of the page, before the image grid.
+
+Title: Ceylon Blue Sapphire – Natural
+
+Subheading: Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+
+Design Style:
+
+Use the same font and font size as https://sosnagems.com/pages/education-1
+
+Add padding, make bold, and ensure good readability
+
+Align left, no excessive spacing
+
+📘 2. About Ceylon Blue Sapphire (Gem Details Section)
+
+Move this to appear just under the Title section, like the Alexandrite page description. Use a boxed layout or left-align paragraph.
+
+Suggested Content:
+
+Ceylon Blue Sapphires are prized for their vivid royal blue color and excellent clarity. Found in the gem-rich lands of Sri Lanka, these natural sapphires are globally known for their unique brilliance and durability.
+
+The gems are typically cut into oval or cushion shapes to maximize brilliance and value. The cutting process involves precision faceting to enhance the gem’s color, reduce inclusions, and bring out its natural luster.
+
+Most stones are unheated or minimally treated to preserve their natural beauty. Sapphires from Sri Lanka are considered superior due to their saturated color and exceptional crystal structure.
+
+🖼️ 3. Image Grid
+
+Keep the Alexandrite-style image grid layout, but replace with Ceylon Blue Sapphire images.
+
+Thumbnail hover effect (like GemBash layout)
+
+Each item should show:
+
+Title (e.g., “Ceylon Blue Sapphire – 2.05 ct”)
+
+Price tag OR “Ask for Price”
+
+Inquiry button or contact
+
+💻 4. Responsive Layout Instructions
+
+Ensure:
+
+✅ Mobile and desktop responsive view
+
+✅ Font and spacing match main site (sosnagems.com)
+
+❌ No large gaps between menu items in mobile view
+
+✅ When a menu item like “Ceylon Blue Sapphire” is selected from the main menu, it should redirect to this newly designed page
+
+✅ Additional Features
+
+Remove unwanted gaps between menu items on both mobile and desktop views
+
+Use consistent layout as seen in https://sosnagems.com/pages/education-1 and the last GemBash example
+
+Add Filter and Sort by bar like the Alexandrite page
+
+Optional: Add certificate/download badge, shipping, and return policy if needed later
+
+Would you like me to now prepare:
+
+A sample HTML layout with CSS style for Replit or developer?
+
+Detailed gemstone table (like carat, shape, origin, etc.) for Ceylon Blue Sapphire?

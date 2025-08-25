@@ -510,6 +510,51 @@
       font-size: 16px;
     }
   }
+  
+  /* SOSNA Collection Page Styling */
+  .sosna-collection-title {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-align: left;
+  }
+  
+  .sosna-collection-subtitle {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+    text-align: left;
+  }
+  
+  .sosna-description {
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0.01em;
+    max-width: none;
+  }
+  
+  .sosna-description strong {
+    font-weight: 600;
+  }
+  
+  /* Mobile responsive adjustments */
+  @media (max-width: 768px) {
+    .sosna-collection-title {
+      font-size: 28px;
+    }
+    
+    .sosna-collection-subtitle {
+      font-size: 18px;
+    }
+    
+    .sosna-description {
+      font-size: 15px;
+    }
+  }
 }
 
 @layer utilities {
