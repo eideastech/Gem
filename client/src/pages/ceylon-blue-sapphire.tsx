@@ -37,24 +37,88 @@ export default function CeylonBlueSapphire() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Hero Image */}
-        <div className="py-8">
-          <img 
-            src={ceylonSapphireImage} 
-            alt="Ceylon Blue Sapphire Natural Gemstone"
-            className="w-full h-64 md:h-80 lg:h-96 object-cover rounded-lg"
-          />
+        {/* 2-Column Header Section */}
+        <div className="py-12">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12">
+            
+            {/* Left Column - Image (40%) */}
+            <div className="lg:col-span-2">
+              <div className="sticky top-8">
+                <img 
+                  src={ceylonSapphireImage} 
+                  alt="Ceylon Blue Sapphire Natural Gemstone"
+                  className="w-full h-64 md:h-80 lg:h-96 object-cover rounded-lg shadow-lg"
+                />
+              </div>
+            </div>
+
+            {/* Right Column - Content (60%) */}
+            <div className="lg:col-span-3 space-y-8">
+              
+              {/* Title & Subtitle */}
+              <div>
+                <h1 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+                  Ceylon Blue Sapphire – Natural
+                </h1>
+                <h2 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+                  Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+                </h2>
+              </div>
+
+              {/* Description */}
+              <div className="sosna-education-content">
+                <p className="text-gray-700 leading-relaxed mb-6">
+                  Ceylon Blue Sapphires are among the finest sapphires in the world, renowned for their brilliant clarity and deep royal to cornflower blue hues. Mined from the gem-rich soils of Sri Lanka (formerly Ceylon), these natural sapphires are prized for their high transparency, excellent hardness, and ethical sourcing.
+                </p>
+              </div>
+
+              {/* Sri Lankan Market Insights */}
+              <div className="sosna-education-content">
+                <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
+                  Sri Lankan Market Insights
+                </h3>
+                <p className="text-gray-700 leading-relaxed mb-6">
+                  Sri Lanka is globally recognized for producing untreated sapphires of exceptional quality. Ceylon Sapphires are a preferred choice in the luxury jewelry and auction markets due to their rarity, craftsmanship potential, and vibrant optical properties.
+                </p>
+              </div>
+
+              {/* Types of Ceylon Blue Sapphires */}
+              <div className="sosna-education-content">
+                <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
+                  Types of Ceylon Blue Sapphires
+                </h3>
+                <div className="space-y-3">
+                  <div>
+                    <strong className="text-gray-900">• Royal Blue:</strong>
+                    <span className="text-gray-700 ml-2">Deep vivid blue with strong saturation.</span>
+                  </div>
+                  <div>
+                    <strong className="text-gray-900">• Cornflower Blue:</strong>
+                    <span className="text-gray-700 ml-2">Medium-light blue with velvety glow.</span>
+                  </div>
+                  <div>
+                    <strong className="text-gray-900">• Peacock Blue:</strong>
+                    <span className="text-gray-700 ml-2">A unique mix of greenish-blue tones.</span>
+                  </div>
+                  <div>
+                    <strong className="text-gray-900">• Light Blue Sapphires:</strong>
+                    <span className="text-gray-700 ml-2">Softer tones, often chosen for modern minimalist designs.</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Button */}
+              <div className="pt-6">
+                <button className="sosna-button bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg">
+                  Explore Available Ceylon Sapphires
+                </button>
+              </div>
+
+            </div>
+          </div>
         </div>
 
-        {/* Title & Gem Description Section */}
-        <div className="py-8 border-b border-gray-100">
-          <h1 className="sosna-collection-title text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Ceylon Blue Sapphire
-          </h1>
-          <h2 className="sosna-collection-subtitle text-xl font-semibold text-gray-800 mb-6">
-            The Gem of Wisdom and Royalty
-          </h2>
-        </div>
+        <div className="border-b border-gray-100"></div>
 
         {/* Filter & Sort Section */}
         <div className="py-6 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 border-b border-gray-100">
