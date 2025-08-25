@@ -47,6 +47,7 @@ import brownGemstoneJewelryImage from "@assets/Elegant Brown Gemstone Jewelry Co
 import rubyJewelryImage from "@assets/Radiant Ruby and Diamond Elegance_1756082470018.png";
 import sapphireJewelryImage from "@assets/Sapphire Elegance with Diamond Halo_1756089768812.png";
 import tanzaniteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756090114959.png";
+import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_1756090474173.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -742,7 +743,11 @@ export default function Navigation() {
                           <span>Tanzanite Jewelry</span>
                         </a>
                         <a href="#garnet-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-red-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-garnet-jewelry">
-                          <div className="w-6 h-6 bg-red-700 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <img 
+                            src={garnetJewelryImage} 
+                            alt="Garnet Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Garnet Jewelry</span>
                         </a>
                         
