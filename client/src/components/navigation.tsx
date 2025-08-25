@@ -54,6 +54,7 @@ import chromeDiopsideJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 10_1
 import ceylonIoliteImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
 import ceylonDiopsideImage from "@assets/ChatGPT Image Aug 25, 2025, 11_45_55 AM_1756102588132.png";
 import ceylonKyaniteImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
+import peridotJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 11_56_45 AM_1756103308502.webp";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -795,7 +796,11 @@ export default function Navigation() {
                           <span>Chrome Diopside Jewelry</span>
                         </a>
                         <a href="#peridot-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-green-500 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-peridot-jewelry">
-                          <div className="w-6 h-6 bg-green-500 rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <img 
+                            src={peridotJewelryImage} 
+                            alt="Peridot Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Peridot Jewelry</span>
                         </a>
                       </div>
