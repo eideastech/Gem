@@ -1,0 +1,52 @@
+📍 Update the layout for the **Ceylon Blue Sapphire** page using SosnaGems website font and font sizes.
+
+1. **Image & Description Layout (Top Section)**
+   - Move the **main gemstone image** to the **left side (top-left corner)**.
+   - On the **right side**, align:
+     - **Heading**: "Ceylon Blue Sapphire – Natural"
+     - **Subheading**: "Premium quality natural Ceylon Blue Sapphire from Sri Lanka"
+     - **Detailed description**:
+       - Cover the origin (Sri Lanka)
+       - Blue sapphire grading and color spectrum (e.g., Royal Blue, Cornflower Blue, Peacock Blue)
+       - Uses in fine jewelry
+       - Popularity in international markets (UK, Europe, Middle East)
+       - Ethical sourcing and cutting techniques in Sri Lanka
+   - Ensure proper spacing and alignment between the image and text.
+   - Font and spacing must match https://sosnagems.com/pages/education-1
+
+2. **Below Description Section: "Types of Ceylon Sapphires"**
+   - Title: **"Types of Ceylon Sapphires"**
+   - Under this title, add a **horizontal slider** (carousel style) that includes the following:
+     - Each **card** includes:
+       - Image of gemstone (landscape, consistent size)
+       - **Gem Name** (e.g., Royal Blue Sapphire, Cornflower Blue Sapphire, etc.)
+       - **2-line description** of each type below the image
+
+   - Example Items:
+
+     a) **Royal Blue Sapphire**  
+     Intense deep blue tone with strong saturation.  
+     Ideal for luxury high-end jewelry.
+
+     b) **Cornflower Blue Sapphire**  
+     Velvety mid-blue shade admired globally.  
+     Popular for engagement rings.
+
+     c) **Peacock Blue Sapphire**  
+     Rare bluish-green hues with unique brilliance.  
+     Found in select Ceylon mines.
+
+     d) **Sky Blue Sapphire**  
+     Light and calming tone.  
+     Often used in modern minimalist designs.
+
+3. **Styling Instructions**:
+   - Match the font style, padding, and font size from the Sosna Gems education page.
+   - Each gemstone card in the slider should have:
+     - White background with subtle shadow
+     - Centered image
+     - Bold gem name, regular text for description
+     - Padding between image and text
+   - Slider should be fully **responsive**:
+     - **Desktop**: Scrollable with arrows
+     - **Mobile**: Swipe-enabled with smooth transitions

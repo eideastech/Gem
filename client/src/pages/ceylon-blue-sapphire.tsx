@@ -54,7 +54,7 @@ export default function CeylonBlueSapphire() {
               {/* Types of Ceylon Sapphires Slider */}
               <div className="mt-8">
                 <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-6">
-                  Types of Ceylon Blue Sapphires
+                  Types of Ceylon Sapphires
                 </h3>
                 
                 <div className="relative">
@@ -63,72 +63,72 @@ export default function CeylonBlueSapphire() {
                       
                       {/* Royal Blue Sapphire Card */}
                       <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <img 
-                          src={ceylonSapphireImage}
-                          alt="Royal Blue Sapphire"
-                          className="w-full h-32 object-cover rounded-t-lg"
-                        />
-                        <div className="p-4">
-                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                        <div className="p-4 text-center">
+                          <img 
+                            src={ceylonSapphireImage}
+                            alt="Royal Blue Sapphire"
+                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
+                          />
+                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
                             Royal Blue Sapphire
                           </h4>
                           <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Deep vivid blue tone with rich saturation.<br />
-                            Sourced from high-grade mines in Ratnapura.
+                            Intense deep blue tone with strong saturation.<br />
+                            Ideal for luxury high-end jewelry.
                           </p>
                         </div>
                       </div>
 
                       {/* Cornflower Blue Sapphire Card */}
                       <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <img 
-                          src={ceylonSapphireImage}
-                          alt="Cornflower Blue Sapphire"
-                          className="w-full h-32 object-cover rounded-t-lg"
-                        />
-                        <div className="p-4">
-                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                        <div className="p-4 text-center">
+                          <img 
+                            src={ceylonSapphireImage}
+                            alt="Cornflower Blue Sapphire"
+                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
+                          />
+                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
                             Cornflower Blue Sapphire
                           </h4>
                           <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Soft, velvety mid-tone blue.<br />
-                            Highly prized for engagement rings.
+                            Velvety mid-blue shade admired globally.<br />
+                            Popular for engagement rings.
                           </p>
                         </div>
                       </div>
 
                       {/* Peacock Blue Sapphire Card */}
                       <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <img 
-                          src={ceylonSapphireImage}
-                          alt="Peacock Blue Sapphire"
-                          className="w-full h-32 object-cover rounded-t-lg"
-                        />
-                        <div className="p-4">
-                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
+                        <div className="p-4 text-center">
+                          <img 
+                            src={ceylonSapphireImage}
+                            alt="Peacock Blue Sapphire"
+                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
+                          />
+                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
                             Peacock Blue Sapphire
                           </h4>
                           <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            A mix of bluish-green brilliance.<br />
-                            Popular for exotic designer collections.
+                            Rare bluish-green hues with unique brilliance.<br />
+                            Found in select Ceylon mines.
                           </p>
                         </div>
                       </div>
 
-                      {/* Light Blue Sapphire Card */}
+                      {/* Sky Blue Sapphire Card */}
                       <div className="flex-shrink-0 w-64 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
-                        <img 
-                          src={ceylonSapphireImage}
-                          alt="Light Blue Sapphire"
-                          className="w-full h-32 object-cover rounded-t-lg"
-                        />
-                        <div className="p-4">
-                          <h4 className="sosna-education-content font-semibold text-gray-900 mb-2">
-                            Light Blue Sapphire
+                        <div className="p-4 text-center">
+                          <img 
+                            src={ceylonSapphireImage}
+                            alt="Sky Blue Sapphire"
+                            className="w-full h-32 object-cover rounded-lg mb-3 mx-auto"
+                          />
+                          <h4 className="sosna-education-content font-bold text-gray-900 mb-2">
+                            Sky Blue Sapphire
                           </h4>
                           <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                            Gentle sky-blue hue.<br />
-                            Elegant and ideal for everyday wear.
+                            Light and calming tone.<br />
+                            Often used in modern minimalist designs.
                           </p>
                         </div>
                       </div>
@@ -136,7 +136,7 @@ export default function CeylonBlueSapphire() {
                     </div>
                   </div>
                   
-                  {/* Optional scroll indicators */}
+                  {/* Navigation arrows */}
                   <div className="absolute top-1/2 -left-3 transform -translate-y-1/2 bg-white rounded-full shadow-lg p-2 opacity-75 hover:opacity-100 cursor-pointer hidden md:block">
                     <svg className="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -164,46 +164,27 @@ export default function CeylonBlueSapphire() {
                 </h2>
               </div>
 
-              {/* Description */}
-              <div className="sosna-education-content">
-                <p className="text-gray-700 leading-relaxed mb-6">
-                  Ceylon Blue Sapphires are among the finest sapphires in the world, renowned for their brilliant clarity and deep royal to cornflower blue hues. Mined from the gem-rich soils of Sri Lanka (formerly Ceylon), these natural sapphires are prized for their high transparency, excellent hardness, and ethical sourcing.
+              {/* Detailed Description */}
+              <div className="sosna-education-content space-y-6">
+                <p className="text-gray-700 leading-relaxed">
+                  Ceylon Blue Sapphires are among the finest sapphires in the world, renowned for their brilliant clarity and deep royal to cornflower blue hues. Mined from the gem-rich soils of <strong>Sri Lanka</strong> (formerly Ceylon), these natural sapphires are prized for their high transparency, excellent hardness, and ethical sourcing.
                 </p>
-              </div>
-
-              {/* Sri Lankan Market Insights */}
-              <div className="sosna-education-content">
-                <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
-                  Sri Lankan Market Insights
-                </h3>
-                <p className="text-gray-700 leading-relaxed mb-6">
-                  Sri Lanka is globally recognized for producing untreated sapphires of exceptional quality. Ceylon Sapphires are a preferred choice in the luxury jewelry and auction markets due to their rarity, craftsmanship potential, and vibrant optical properties.
+                
+                <p className="text-gray-700 leading-relaxed">
+                  The <strong>blue sapphire grading and color spectrum</strong> ranges from intense Royal Blue and velvety Cornflower Blue to the unique Peacock Blue varieties. Each stone exhibits exceptional brilliance and saturation that has made Ceylon sapphires the standard of excellence in the gemstone world.
                 </p>
-              </div>
-
-              {/* Types of Ceylon Blue Sapphires */}
-              <div className="sosna-education-content">
-                <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
-                  Types of Ceylon Blue Sapphires
-                </h3>
-                <div className="space-y-3">
-                  <div>
-                    <strong className="text-gray-900">• Royal Blue:</strong>
-                    <span className="text-gray-700 ml-2">Deep vivid blue with strong saturation.</span>
-                  </div>
-                  <div>
-                    <strong className="text-gray-900">• Cornflower Blue:</strong>
-                    <span className="text-gray-700 ml-2">Medium-light blue with velvety glow.</span>
-                  </div>
-                  <div>
-                    <strong className="text-gray-900">• Peacock Blue:</strong>
-                    <span className="text-gray-700 ml-2">A unique mix of greenish-blue tones.</span>
-                  </div>
-                  <div>
-                    <strong className="text-gray-900">• Light Blue Sapphires:</strong>
-                    <span className="text-gray-700 ml-2">Softer tones, often chosen for modern minimalist designs.</span>
-                  </div>
-                </div>
+                
+                <p className="text-gray-700 leading-relaxed">
+                  These precious stones are extensively <strong>used in fine jewelry</strong>, from luxury engagement rings and wedding bands to statement necklaces and royal tiaras. Their durability and timeless appeal make them perfect for heirloom pieces.
+                </p>
+                
+                <p className="text-gray-700 leading-relaxed">
+                  Ceylon Blue Sapphires enjoy tremendous <strong>popularity in international markets</strong>, particularly in the UK, Europe, and Middle East, where they are highly sought after by collectors, jewelers, and auction houses for their rarity and investment value.
+                </p>
+                
+                <p className="text-gray-700 leading-relaxed">
+                  Sri Lanka maintains strict standards for <strong>ethical sourcing and cutting techniques</strong>, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+                </p>
               </div>
 
               {/* Button */}
