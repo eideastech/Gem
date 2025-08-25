@@ -48,6 +48,7 @@ import rubyJewelryImage from "@assets/Radiant Ruby and Diamond Elegance_17560824
 import sapphireJewelryImage from "@assets/Sapphire Elegance with Diamond Halo_1756089768812.png";
 import tanzaniteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756090114959.png";
 import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_1756090474173.png";
+import emeraldJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_27_20 AM_1756090650527.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -753,7 +754,11 @@ export default function Navigation() {
                         
                         <p className="text-sm font-medium text-navy mb-2 mt-4">Group B</p>
                         <a href="#emerald-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-emerald hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-emerald-jewelry">
-                          <div className="w-6 h-6 bg-emerald rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <img 
+                            src={emeraldJewelryImage} 
+                            alt="Emerald Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Emerald Jewelry</span>
                         </a>
                         <a href="#tsavorite-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-tsavorite-jewelry">
