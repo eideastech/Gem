@@ -51,6 +51,7 @@ import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_
 import emeraldJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_27_20 AM_1756090650527.png";
 import tsavoriteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756091063355.png";
 import chromeDiopsideJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 10_10_35 AM_1756096847945.png";
+import ceylonIoliteImage from "@assets/ChatGPT Image Aug 25, 2025, 10_33_02 AM_1756098197075.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -445,8 +446,12 @@ export default function Navigation() {
                           />
                           <span>Ceylon Topaz</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors" data-testid="nav-ceylon-iolite">
-                          <div className="w-6 h-6 bg-purple-600 rounded-sm shadow-sm"></div>
+                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-iolite">
+                          <img 
+                            src={ceylonIoliteImage} 
+                            alt="Ceylon Iolite" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Ceylon Iolite</span>
                         </a>
                       </div>
