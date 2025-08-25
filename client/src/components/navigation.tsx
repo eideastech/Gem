@@ -51,7 +51,7 @@ import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_
 import emeraldJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_27_20 AM_1756090650527.png";
 import tsavoriteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756091063355.png";
 import chromeDiopsideJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 10_10_35 AM_1756096847945.png";
-import ceylonIoliteImage from "@assets/ChatGPT Image Aug 25, 2025, 10_33_02 AM_1756098197075.png";
+import ceylonIoliteImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
