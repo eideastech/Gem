@@ -44,7 +44,7 @@ import pinkGemstoneJewelryImage from "@assets/Elegant Pink Gemstone Jewelry Set_
 import purpleGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_16_54 PM_1756057632861.png";
 import yellowGemstoneJewelryImage from "@assets/Yellow Gemstone Jewelry Collection_1756057942744.png";
 import brownGemstoneJewelryImage from "@assets/Elegant Brown Gemstone Jewelry Collection_1756058099891.png";
-import rubyJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_31_18 PM_1756058491958.png";
+import rubyJewelryImage from "@assets/Radiant Ruby and Diamond Elegance_1756082470018.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
