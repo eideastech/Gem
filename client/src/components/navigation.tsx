@@ -45,6 +45,7 @@ import purpleGemstoneJewelryImage from "@assets/ChatGPT Image Aug 24, 2025, 11_1
 import yellowGemstoneJewelryImage from "@assets/Yellow Gemstone Jewelry Collection_1756057942744.png";
 import brownGemstoneJewelryImage from "@assets/Elegant Brown Gemstone Jewelry Collection_1756058099891.png";
 import rubyJewelryImage from "@assets/Radiant Ruby and Diamond Elegance_1756082470018.png";
+import sapphireJewelryImage from "@assets/Sapphire Elegance with Diamond Halo_1756089768812.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -724,7 +725,11 @@ export default function Navigation() {
                           <span>Ruby Jewelry</span>
                         </a>
                         <a href="#sapphire-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-sapphire-jewelry">
-                          <div className="w-6 h-6 bg-sapphire rounded-full shadow-sm group-hover:scale-110 transition-transform duration-200"></div>
+                          <img 
+                            src={sapphireJewelryImage} 
+                            alt="Sapphire Jewelry" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
                           <span>Sapphire Jewelry</span>
                         </a>
                         <a href="#tanzanite-jewelry" className="flex items-center space-x-3 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md p-2 transition-colors group" data-testid="nav-tanzanite-jewelry">
