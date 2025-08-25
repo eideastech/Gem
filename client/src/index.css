@@ -37,8 +37,8 @@
   --sidebar-accent-foreground: hsl(203.8863, 88.2845%, 53.1373%);
   --sidebar-border: hsl(205.0000, 25.0000%, 90.5882%);
   --sidebar-ring: hsl(202.8169, 89.1213%, 53.1373%);
-  --font-sans: 'Open Sans', 'Montserrat', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
-  --font-serif: 'Montserrat', 'Open Sans', serif;
+  --font-sans: 'Inter', 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  --font-serif: 'Inter', 'Montserrat', 'Open Sans', serif;
   --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
   --radius: 1.3rem;
   
@@ -272,6 +272,64 @@
   .brand-title {
     font-family: var(--font-sans);
     font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  
+  /* SOSNA-style typography classes */
+  .sosna-heading {
+    font-family: var(--font-sans);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  
+  .sosna-subtitle {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+  }
+  
+  .sosna-body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+  }
+  
+  .sosna-section-title {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+  
+  .sosna-card-title {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+  }
+  
+  .sosna-detail-title {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0.01em;
+  }
+  
+  .sosna-price {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+  }
+  
+  .sosna-button {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 500;
     letter-spacing: 0.02em;
   }
 }

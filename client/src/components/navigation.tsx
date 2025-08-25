@@ -259,7 +259,7 @@ export default function Navigation() {
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Selected Ceylon Gems</h3>
                       <div className="space-y-1">
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-sapphires">
+                        <a href="/ceylon-blue-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-sapphires">
                           <img 
                             src={ceylonSapphireImage} 
                             alt="Ceylon Blue Sapphire" 

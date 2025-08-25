@@ -5,11 +5,13 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
+import CeylonBlueSapphire from "@/pages/ceylon-blue-sapphire";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home}/>
+      <Route path="/ceylon-blue-sapphire" component={CeylonBlueSapphire}/>
       <Route component={NotFound} />
     </Switch>
   );
