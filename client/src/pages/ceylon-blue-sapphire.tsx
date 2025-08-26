@@ -56,16 +56,13 @@ export default function CeylonBlueSapphire() {
               />
               <div className="space-y-4">
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+                  The island nation of Sri Lanka, historically known as Ceylon, has been the world's premier source of fine sapphires for over 2,500 years. Located in the Indian Ocean, this tropical paradise sits atop some of the richest gemstone deposits on Earth, yielding sapphires of unparalleled beauty and exceptional quality.
                 </p>
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
+                  Ceylon Blue Sapphires possess a unique crystalline structure that creates their distinctive brilliance and fire. Unlike sapphires from other regions, Ceylon stones exhibit exceptional transparency and a remarkable ability to reflect light, making them highly sought after by collectors and jewelry connoisseurs worldwide.
                 </p>
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
-                </p>
-                <p className="text-gray-700 leading-relaxed text-justify">
-                  Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+                  The mining process in Sri Lanka follows ancient techniques passed down through generations, combined with modern sustainable practices. Local miners carefully extract these precious gems from alluvial deposits, ensuring minimal environmental impact while preserving the natural ecosystem of the gem-bearing regions.
                 </p>
               </div>
             </div>
@@ -80,16 +77,16 @@ export default function CeylonBlueSapphire() {
               </h4>
               <div className="sosna-education-content space-y-4">
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+                  Each Ceylon Blue Sapphire undergoes meticulous evaluation by certified gemologists who assess color saturation, clarity, cut precision, and carat weight. Only stones meeting the highest standards receive certification, ensuring authenticity and investment-grade quality for discerning collectors.
                 </p>
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
+                  The cutting and polishing of Ceylon sapphires requires exceptional skill and precision. Master craftsmen in Sri Lanka employ traditional techniques refined over centuries, carefully orienting each stone to maximize its natural beauty and optical properties, creating gems that exhibit superior brilliance and scintillation.
                 </p>
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
+                  European markets particularly value Ceylon Blue Sapphires for their rarity and provenance. These gems have adorned royal collections and prestigious jewelry houses across the continent, representing not only exceptional beauty but also a sound investment opportunity with strong historical appreciation in value.
                 </p>
                 <p className="text-gray-700 leading-relaxed text-justify">
-                  Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+                  The natural formation process of Ceylon sapphires occurs deep within the Earth's crust over millions of years, creating their distinctive blue coloration through trace elements of titanium and iron. This geological heritage makes each stone truly unique, with no two sapphires sharing identical characteristics.
                 </p>
               </div>
             </div>
