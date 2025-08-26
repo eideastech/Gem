@@ -271,8 +271,8 @@ export default function CeylonBlueSapphire() {
                 {viewMode === "grid" ? (
                   // Grid View - Marketplace Tile Layout
                   <>
-                    {/* Large Image Section */}
-                    <div className="relative aspect-square bg-gradient-to-br from-gray-50 to-gray-100 p-6">
+                    {/* Compact Image Section */}
+                    <div className="relative aspect-square bg-gradient-to-br from-gray-50 to-gray-100 p-3">
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
@@ -282,39 +282,31 @@ export default function CeylonBlueSapphire() {
                       <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-5 transition-opacity duration-300 rounded-t-xl"></div>
                     </div>
                     
-                    {/* Content Section */}
-                    <div className="p-5">
+                    {/* Compact Content Section */}
+                    <div className="p-3">
                       {/* Price - Highlighted with background */}
-                      <div className="mb-3">
-                        <span className="inline-block bg-blue-600 text-white font-bold px-3 py-1 rounded-lg text-lg">
+                      <div className="mb-2">
+                        <span className="inline-block bg-blue-600 text-white font-bold px-2 py-1 rounded text-sm">
                           {sapphire.price}
                         </span>
                       </div>
                       
                       {/* Gem Details */}
-                      <div className="space-y-2 mb-4">
-                        <h3 className="font-semibold text-gray-900 text-sm leading-tight group-hover:text-blue-600 transition-colors">
+                      <div className="space-y-1 mb-3">
+                        <h3 className="font-medium text-gray-900 text-xs leading-tight group-hover:text-blue-600 transition-colors">
                           Ceylon Blue Sapphire
                         </h3>
-                        <div className="space-y-1 text-xs text-gray-600">
+                        <div className="text-xs text-gray-600">
                           <div className="flex justify-between">
-                            <span className="font-medium">Weight:</span>
                             <span>{sapphire.carat} ct</span>
-                          </div>
-                          <div className="flex justify-between">
-                            <span className="font-medium">Cut:</span>
                             <span>Oval</span>
-                          </div>
-                          <div className="flex justify-between">
-                            <span className="font-medium">Origin:</span>
-                            <span>Ceylon</span>
                           </div>
                         </div>
                       </div>
                       
                       {/* Action Button */}
                       <button 
-                        className="w-full bg-gray-100 hover:bg-blue-600 text-gray-700 hover:text-white font-medium py-2 px-4 rounded-lg transition-all duration-300 text-sm group-hover:shadow-md"
+                        className="w-full bg-gray-100 hover:bg-blue-600 text-gray-700 hover:text-white font-medium py-1.5 px-3 rounded text-xs transition-all duration-300"
                         data-testid={`inquire-${sapphire.id}`}
                       >
                         View Details
