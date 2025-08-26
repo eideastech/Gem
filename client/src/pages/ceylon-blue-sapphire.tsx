@@ -37,79 +37,56 @@ export default function CeylonBlueSapphire() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        {/* Two-Column Layout - Image & Description */}
-        <div className="py-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
-            
-            {/* Left Column - Main Image (50% width) */}
-            <div className="lg:col-span-1">
-              <img 
-                src={ceylonSapphireImage} 
-                alt="Ceylon Blue Sapphire Natural Gemstone"
-                className="w-full h-64 md:h-80 lg:h-96 object-cover rounded-lg shadow-lg"
-              />
+        <div className="image-text-container py-8">
+          <div className="image-section">
+            <img 
+              src={ceylonSapphireImage} 
+              alt="Ceylon Blue Sapphire"
+              style={{ maxWidth: '400px', display: 'block', marginBottom: 0 }}
+              className="rounded-lg shadow-lg"
+            />
+          </div>
+          <div className="description-section">
+            <h2 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+              Ceylon Blue Sapphire – Natural
+            </h2>
+            <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+              Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+            </h4>
+            <div className="sosna-education-content space-y-6">
+              <p className="text-gray-700 leading-relaxed">
+                Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+              </p>
             </div>
 
-            {/* Right Column - Description */}
-            <div className="lg:col-span-1 flex flex-col justify-start">
-              
-              {/* Heading & Subheading */}
-              <div className="mb-6">
-                <h1 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
-                  Ceylon Blue Sapphire – Natural
-                </h1>
-                <h2 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700">
-                  Premium quality natural Ceylon Blue Sapphire from Sri Lanka
-                </h2>
-              </div>
-
-              {/* Body Text */}
-              <div className="sosna-education-content space-y-6">
-                <p className="text-gray-700 leading-relaxed">
-                  Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
-                </p>
-                
-                <p className="text-gray-700 leading-relaxed">
-                  Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
-                </p>
-                
-                <p className="text-gray-700 leading-relaxed">
-                  Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
-                </p>
-              </div>
-
-              {/* Button */}
-              <div className="pt-8">
-                <button className="sosna-button bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg">
-                  Explore Available Ceylon Sapphires
-                </button>
-              </div>
-
+            {/* Button */}
+            <div className="pt-8">
+              <button className="sosna-button bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors duration-200 shadow-md hover:shadow-lg">
+                Explore Available Ceylon Sapphires
+              </button>
             </div>
           </div>
         </div>
 
-        {/* Full-Width Description Box - Aligned with Right Column */}
-        <div className="py-6">
+        {/* Description Below Image (replaces white space) */}
+        <div className="full-width-description" style={{ marginTop: '20px' }}>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12">
-              {/* Empty Left Space to Align with Image */}
-              <div className="lg:col-span-1 hidden lg:block"></div>
-              
-              {/* Full Description Box Aligned with Right Column */}
-              <div className="lg:col-span-1">
-                <div className="sosna-education-content space-y-4">
-                  <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
-                    About Ceylon Blue Sapphires
-                  </h3>
-                  <p className="text-gray-700 leading-relaxed">
-                    Ceylon Blue Sapphires stand out for their exceptional clarity and light reflection. The stones are typically cut into shapes like cushion, round, or oval to enhance their natural brilliance. The cutting process is meticulous, ensuring minimum wastage while preserving depth and color.
-                  </p>
-                  <p className="text-gray-700 leading-relaxed">
-                    Sri Lankan lapidaries are known globally for their mastery in gem cutting and polishing, resulting in sapphires that meet international jewelry standards. The country's gem industry operates with ethical mining and transparent sourcing protocols, making Ceylon Blue Sapphires a trusted choice worldwide.
-                  </p>
-                </div>
-              </div>
+            <div className="sosna-education-content space-y-4">
+              <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
+                About Ceylon Blue Sapphires
+              </h3>
+              <p className="text-gray-700 leading-relaxed">
+                Ceylon Blue Sapphires stand out for their exceptional clarity and light reflection. The stones are typically cut into shapes like cushion, round, or oval to enhance their natural brilliance. The cutting process is meticulous, ensuring minimum wastage while preserving depth and color.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                Sri Lankan lapidaries are known globally for their mastery in gem cutting and polishing, resulting in sapphires that meet international jewelry standards. The country's gem industry operates with ethical mining and transparent sourcing protocols, making Ceylon Blue Sapphires a trusted choice worldwide.
+              </p>
             </div>
           </div>
         </div>
