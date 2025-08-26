@@ -624,6 +624,40 @@
   .scrollbar-hide::-webkit-scrollbar {
     display: none;  /* Safari and Chrome */
   }
+
+  /* Container for image and description */
+  .image-text-container {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 0; /* Remove default bottom margin */
+    padding-bottom: 0; /* Remove any padding below */
+  }
+
+  /* Image section */
+  .image-section {
+    max-width: 400px;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  /* Remove white space below image */
+  .image-section img {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Text section (Right) */
+  .description-section {
+    margin-left: 40px;
+    flex: 1;
+  }
+
+  /* Full-width bottom description */
+  .full-width-description {
+    padding-top: 10px;
+    margin-top: 0;
+  }
   
   .text-navy {
     color: var(--navy);
