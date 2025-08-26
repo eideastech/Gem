@@ -1,0 +1,37 @@
+Top Layout (Side-by-Side Image + Description)
+Image (Left Side)	Description (Right Side)
+
+	#### Ceylon Blue Sapphire – Natural
+Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+
+Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
+
+Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
+
+Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+✅ Below the Image – Add Another Description Block (No white space)
+
+About Blue Sapphire
+Blue Sapphires from Sri Lanka, also known as Ceylon Sapphires, are among the most sought-after gemstones in the world. Their intense, deep-blue hues and remarkable clarity distinguish them from sapphires mined elsewhere. These gemstones are often cut into oval, cushion, or round shapes to enhance brilliance.
+The cutting process is delicate and requires high precision to preserve carat weight while maximizing light reflection. The result is a gemstone that sparkles with depth and elegance.
+
+✅ Slider Section – Sapphire Types (Add Below the Description)
+Sapphire Varieties (Horizontal Slider)
+Image	Name	Description (2 lines)
+🖼️	Royal Blue	Deep, vivid blue with velvet tones, highest demand.
+🖼️	Cornflower Blue	Medium-light blue with soft, silky luster.
+🖼️	Peacock Blue	Slight greenish tint with rich saturation.
+🖼️	Midnight Blue	Very dark blue, nearly black in some lighting.
+
+➡️ Make this slider scrollable on both desktop and mobile.
+
+⚙️ Technical CSS Notes (For your Dev/Designer)
+
+Remove fixed height on image containers.
+
+Eliminate top & bottom padding (whitespace) under the image section.
+
+Ensure all descriptions are left-aligned, same font as education page
+.
+
+Ensure mobile responsiveness with image stacking above text.
