@@ -3,6 +3,7 @@ import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
+import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
@@ -110,7 +111,7 @@ export default function CeylonBlueSapphire() {
 
               <div className="text-center">
                 <img 
-                  src={padparadschaSapphireImage}
+                  src={pinkSapphireImage}
                   alt="Pink Sapphire"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
