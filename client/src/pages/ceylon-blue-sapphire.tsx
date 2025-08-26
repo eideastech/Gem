@@ -101,12 +101,9 @@ export default function CeylonBlueSapphire() {
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
-                  <h4 className="sosna-education-content text-lg font-bold text-gray-900 mb-2">
-                    Royal Blue
+                  <h4 className="sosna-education-content text-lg font-bold text-gray-900">
+                    Royal Blue Sapphire
                   </h4>
-                  <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                    Deepest blue, prized for richness and elegance.
-                  </p>
                 </div>
               </div>
 
@@ -120,12 +117,9 @@ export default function CeylonBlueSapphire() {
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
-                  <h4 className="sosna-education-content text-lg font-bold text-gray-900 mb-2">
-                    Cornflower Blue
+                  <h4 className="sosna-education-content text-lg font-bold text-gray-900">
+                    Cornflower Blue Sapphire
                   </h4>
-                  <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                    Medium-light tone with silky luster.
-                  </p>
                 </div>
               </div>
 
@@ -139,12 +133,9 @@ export default function CeylonBlueSapphire() {
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
-                  <h4 className="sosna-education-content text-lg font-bold text-gray-900 mb-2">
-                    Peacock Blue
+                  <h4 className="sosna-education-content text-lg font-bold text-gray-900">
+                    Peacock Blue Sapphire
                   </h4>
-                  <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                    Hints of green within brilliant blue.
-                  </p>
                 </div>
               </div>
 
@@ -158,12 +149,9 @@ export default function CeylonBlueSapphire() {
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
-                  <h4 className="sosna-education-content text-lg font-bold text-gray-900 mb-2">
-                    Light Blue
+                  <h4 className="sosna-education-content text-lg font-bold text-gray-900">
+                    Light Blue Sapphire
                   </h4>
-                  <p className="sosna-education-content text-sm text-gray-600 leading-relaxed">
-                    Soft and clear, perfect for minimalist jewelry.
-                  </p>
                 </div>
               </div>
 
