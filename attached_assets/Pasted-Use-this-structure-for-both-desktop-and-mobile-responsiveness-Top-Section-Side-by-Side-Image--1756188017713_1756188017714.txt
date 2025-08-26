@@ -1,0 +1,31 @@
+Use this structure for both desktop and mobile responsiveness)
+
+🧭 Top Section (Side-by-Side Image + Description)
+📷 Left (Image)	📝 Right (Heading + Description)
+Image: Ceylon Blue Sapphire	#### Ceylon Blue Sapphire – Natural
+Premium quality natural Ceylon Blue Sapphire from Sri Lanka
+
+Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
+
+Known for their mesmerizing shades—ranging from velvety Royal Blue to soft Cornflower and radiant Peacock Blue—Ceylon Blue Sapphires are prized in luxury jewelry markets across Europe and the Middle East.
+
+Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+🧾 Directly Under the Image (Full-Width Description Box, aligned with the Right)
+
+About Ceylon Blue Sapphires
+Ceylon Blue Sapphires stand out for their exceptional clarity and light reflection. The stones are typically cut into shapes like cushion, round, or oval to enhance their natural brilliance. The cutting process is meticulous, ensuring minimum wastage while preserving depth and color.
+Sri Lankan lapidaries are known globally for their mastery in gem cutting and polishing, resulting in sapphires that meet international jewelry standards. The country’s gem industry operates with ethical mining and transparent sourcing protocols, making Ceylon Blue Sapphires a trusted choice worldwide.
+
+📌 Design Tip: Keep font style/size same as SOSNAGems Education Page
+
+💎 Optional Below Section (Slider OR Grid – Sapphire Types)
+
+If you choose to keep this, place it below all descriptions, like this:
+
+Image	Name	Description (2 lines max)
+🖼️	Royal Blue	Deepest blue, prized for richness and elegance.
+🖼️	Cornflower Blue	Medium-light tone with silky luster.
+🖼️	Peacock Blue	Hints of green within brilliant blue.
+🖼️	Light Blue	Soft and clear, perfect for minimalist jewelry.
+
+➡️ Make it scrollable OR in a 2-row grid on desktop, single-column on mobile.
