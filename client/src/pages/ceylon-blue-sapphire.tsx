@@ -85,12 +85,12 @@ export default function CeylonBlueSapphire() {
         </div>
 
         {/* Sapphire Types Section */}
-        <div className="py-8 border-t border-gray-100">
+        <div className="py-0 border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             {/* Section Header */}
-            <div className="text-center mb-8">
-              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900">
+            <div className="text-center mb-0 pt-4">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-4">
                 Sapphire by Color
               </h2>
             </div>
