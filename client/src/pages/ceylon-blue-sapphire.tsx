@@ -96,68 +96,100 @@ export default function CeylonBlueSapphire() {
             </div>
             
             {/* 2-Row Grid on Desktop, Single Column on Mobile */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
               
-              {/* Royal Blue Card */}
+              {/* Blue Sapphire Card */}
               <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
                 <div className="p-6 text-left">
                   <div className="bg-gray-50 rounded-lg p-4 mb-4">
                     <img 
                       src={ceylonSapphireImage}
-                      alt="Royal Blue Sapphire"
+                      alt="Blue Sapphire"
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
                   <h4 className="sosna-education-content text-lg font-bold text-gray-900">
-                    Royal Blue Sapphire
+                    Blue Sapphire
                   </h4>
                 </div>
               </div>
 
-              {/* Cornflower Blue Card */}
+              {/* Pink Sapphire Card */}
               <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
                 <div className="p-6 text-left">
                   <div className="bg-gray-50 rounded-lg p-4 mb-4">
                     <img 
                       src={ceylonSapphireImage}
-                      alt="Cornflower Blue Sapphire"
+                      alt="Natural Pink Sapphire"
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
                   <h4 className="sosna-education-content text-lg font-bold text-gray-900">
-                    Cornflower Blue Sapphire
+                    Pink Sapphire
                   </h4>
                 </div>
               </div>
 
-              {/* Peacock Blue Card */}
+              {/* Padparadscha Sapphire Card */}
               <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
                 <div className="p-6 text-left">
                   <div className="bg-gray-50 rounded-lg p-4 mb-4">
                     <img 
                       src={ceylonSapphireImage}
-                      alt="Peacock Blue Sapphire"
+                      alt="Natural Padparadscha Sapphire"
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
                   <h4 className="sosna-education-content text-lg font-bold text-gray-900">
-                    Peacock Blue Sapphire
+                    Padparadscha Sapphire
                   </h4>
                 </div>
               </div>
 
-              {/* Light Blue Card */}
+              {/* Yellow Sapphire Card */}
               <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
                 <div className="p-6 text-left">
                   <div className="bg-gray-50 rounded-lg p-4 mb-4">
                     <img 
                       src={ceylonSapphireImage}
-                      alt="Light Blue Sapphire"
+                      alt="Natural Yellow Sapphire"
                       className="w-full h-32 object-cover rounded-lg mx-auto"
                     />
                   </div>
                   <h4 className="sosna-education-content text-lg font-bold text-gray-900">
-                    Light Blue Sapphire
+                    Yellow Sapphire
+                  </h4>
+                </div>
+              </div>
+
+              {/* Green Sapphire Card */}
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                <div className="p-6 text-left">
+                  <div className="bg-gray-50 rounded-lg p-4 mb-4">
+                    <img 
+                      src={ceylonSapphireImage}
+                      alt="Natural Green Sapphire"
+                      className="w-full h-32 object-cover rounded-lg mx-auto"
+                    />
+                  </div>
+                  <h4 className="sosna-education-content text-lg font-bold text-gray-900">
+                    Green Sapphire
+                  </h4>
+                </div>
+              </div>
+
+              {/* Color Mix Sapphire Card */}
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
+                <div className="p-6 text-left">
+                  <div className="bg-gray-50 rounded-lg p-4 mb-4">
+                    <img 
+                      src={ceylonSapphireImage}
+                      alt="Color Mix Sapphire"
+                      className="w-full h-32 object-cover rounded-lg mx-auto"
+                    />
+                  </div>
+                  <h4 className="sosna-education-content text-lg font-bold text-gray-900">
+                    Color Mix Sapphire
                   </h4>
                 </div>
               </div>
