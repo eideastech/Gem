@@ -74,17 +74,10 @@ export default function CeylonBlueSapphire() {
             </div>
           </div>
 
-          {/* Additional Description Below - No White Space */}
+          {/* New Engaging Description Below - No White Space */}
           <section className="blue-sapphire-description" style={{ padding: '20px', backgroundColor: '#ffffff', fontFamily: "'Montserrat', sans-serif", marginTop: '0' }}>
-            <h2 style={{ fontSize: '24px', marginBottom: '10px' }}>About Ceylon Blue Sapphires</h2>
             <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
-              Ceylon Blue Sapphires are celebrated worldwide for their vivid royal blue hue, exceptional clarity, and radiant brilliance. These gems are mined ethically from the rich soils of Sri Lanka, a country with a legendary gem history dating back over 2,500 years.
-            </p>
-            <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
-              The cutting process, performed by master lapidaries, brings out the best light reflection in each stone. Popular cuts include cushion, oval, and round, which maximize color depth and sparkle.
-            </p>
-            <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
-              Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+              Discover the timeless elegance of Ceylon Sapphires — renowned for their vivid hues, exceptional clarity, and rare origin from the heart of Sri Lanka. Treasured for centuries, these exquisite gems symbolize luxury, sophistication, and everlasting beauty, making them the perfect choice for fine jewelry collectors worldwide.
             </p>
           </section>
         </div>
