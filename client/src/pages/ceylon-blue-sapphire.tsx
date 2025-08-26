@@ -37,17 +37,17 @@ export default function CeylonBlueSapphire() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="py-8">
+        <div className="py-4">
           {/* Top Section: Image Left, Description Right */}
-          <div className="flex flex-col lg:flex-row gap-8 items-start">
+          <div className="flex flex-col lg:flex-row gap-6 items-start">
             {/* Left Column: Image and Button */}
             <div className="lg:w-1/2">
               <img 
                 src={ceylonSapphireImage} 
                 alt="Ceylon Blue Sapphire"
-                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
+                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '10px' }}
               />
-              <div className="text-left space-y-4">
+              <div className="text-left space-y-2">
                 <p className="text-gray-700 leading-relaxed">
                   Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
                 </p>
@@ -68,7 +68,7 @@ export default function CeylonBlueSapphire() {
               <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
                 Premium quality natural Ceylon Blue Sapphire from Sri Lanka
               </h4>
-              <div className="sosna-education-content space-y-6">
+              <div className="sosna-education-content space-y-4">
                 <p className="text-gray-700 leading-relaxed">
                   Ceylon Blue Sapphires are celebrated globally for their vibrant hue, clarity, and brilliance. Sourced from the heart of Sri Lanka, these gems represent the pinnacle of natural beauty and craftsmanship.
                 </p>
@@ -89,14 +89,14 @@ export default function CeylonBlueSapphire() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             {/* Section Header */}
-            <div className="text-center mb-0 pt-4">
-              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+            <div className="text-center mb-0 pt-2">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
                 Sapphire by Color
               </h2>
             </div>
             
             {/* 2-Row Grid on Desktop, Single Column on Mobile */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
               
               {/* Royal Blue Card */}
               <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-200">
