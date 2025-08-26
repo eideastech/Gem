@@ -74,15 +74,15 @@ export default function CeylonBlueSapphire() {
         </div>
 
         {/* New Description Below Image */}
-        <div className="sapphire-description" style={{ maxWidth: '800px', margin: '0 auto', padding: '0 1rem' }}>
+        <div className="blue-sapphire-extra-description" style={{ maxWidth: '800px', margin: '0 auto', padding: '0 1rem' }}>
           <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
             About Ceylon Blue Sapphires
           </h3>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Ceylon Blue Sapphires are globally admired for their vivid color, high clarity, and exceptional brilliance. Typically cut into cushion, oval, or round shapes, each sapphire undergoes a meticulous process to enhance its natural beauty while preserving its weight and depth.
+            Ceylon Blue Sapphires are highly valued for their intense color, exceptional clarity, and radiant brilliance. Expertly cut into popular shapes like cushion, round, and oval, these gemstones are polished to maximize light reflection and elegance.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            Sri Lanka, historically known as Ceylon, is renowned for producing some of the world's finest sapphires. Ethical mining practices and expert craftsmanship make these gemstones a preferred choice in the global luxury jewelry market.
+            Sourced from Sri Lanka — historically known as Ceylon — these sapphires reflect centuries of skilled craftsmanship and ethical mining practices. They are renowned worldwide in fine jewelry markets for both beauty and authenticity.
           </p>
         </div>
 
