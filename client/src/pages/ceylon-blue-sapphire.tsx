@@ -82,12 +82,6 @@ export default function CeylonBlueSapphire() {
             </div>
           </div>
 
-          {/* New Engaging Description Below - No White Space */}
-          <section className="blue-sapphire-description" style={{ padding: '20px', backgroundColor: '#ffffff', fontFamily: "'Montserrat', sans-serif", marginTop: '0' }}>
-            <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
-              Discover the timeless elegance of Ceylon Sapphires — renowned for their vivid hues, exceptional clarity, and rare origin from the heart of Sri Lanka. Treasured for centuries, these exquisite gems symbolize luxury, sophistication, and everlasting beauty, making them the perfect choice for fine jewelry collectors worldwide.
-            </p>
-          </section>
         </div>
 
         {/* Sapphire Types Section */}
