@@ -89,6 +89,25 @@ export default function CeylonBlueSapphire() {
           </div>
         </div>
 
+        {/* Full-Width Description Block */}
+        <div className="py-6">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="sosna-education-content space-y-6">
+              <p className="text-gray-700 leading-relaxed text-justify">
+                Ceylon Blue Sapphires are among the most coveted gemstones globally, renowned for their vibrant range of blues, unmatched clarity, and superior brilliance. These sapphires are mined from the ancient lands of Sri Lanka—formerly known as Ceylon—where gemstone traditions span over 2,000 years.
+              </p>
+              
+              <p className="text-gray-700 leading-relaxed text-justify">
+                These gems come in various blue tones, including Royal Blue, Cornflower Blue, and Peacock Blue. Each color carries its own appeal and symbolism, offering options for both everyday elegance and high-end luxury.
+              </p>
+              
+              <p className="text-gray-700 leading-relaxed text-justify">
+                Sri Lanka maintains strict ethical mining standards and cutting practices. Each Ceylon Blue Sapphire is shaped with precision by master artisans who uphold the legacy of gemstone craftsmanship, ensuring authenticity, natural luster, and cultural pride in every stone.
+              </p>
+            </div>
+          </div>
+        </div>
+
         {/* Types of Ceylon Blue Sapphires Slider Section */}
         <div className="py-8 border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
