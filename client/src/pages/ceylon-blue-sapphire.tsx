@@ -95,14 +95,63 @@ export default function CeylonBlueSapphire() {
               </h2>
             </div>
             
-            {/* Single Line List */}
-            <div className="flex flex-wrap justify-center gap-8">
-              <h4 className="sosna-education-content text-lg font-bold text-gray-900">Blue Sapphire</h4>
-              <h4 className="sosna-education-content text-lg font-bold text-gray-900">Pink Sapphire</h4>
-              <h4 className="sosna-education-content text-lg font-bold text-gray-900">Padparadscha Sapphire</h4>
-              <h4 className="sosna-education-content text-lg font-bold text-gray-900">Yellow Sapphire</h4>
-              <h4 className="sosna-education-content text-lg font-bold text-gray-900">Green Sapphire</h4>
-              <h4 className="sosna-education-content text-lg font-bold text-gray-900">Color Mix Sapphire</h4>
+            {/* Single Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
+              
+              <div className="text-center">
+                <img 
+                  src={ceylonSapphireImage}
+                  alt="Blue Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Blue Sapphire</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={ceylonSapphireImage}
+                  alt="Pink Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Pink Sapphire</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={ceylonSapphireImage}
+                  alt="Padparadscha Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Padparadscha Sapphire</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={ceylonSapphireImage}
+                  alt="Yellow Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Yellow Sapphire</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={ceylonSapphireImage}
+                  alt="Green Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Green Sapphire</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={ceylonSapphireImage}
+                  alt="Color Mix Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Color Mix Sapphire</h4>
+              </div>
+
             </div>
           </div>
         </div>
