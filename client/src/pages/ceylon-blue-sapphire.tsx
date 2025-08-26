@@ -6,6 +6,7 @@ import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
 import newPadparadschaSapphireImage from "@assets/pad sppier_1756208632079.webp";
 import yellowSapphireImage from "@assets/ChatGPT Image Aug 26, 2025, 05_17_31 PM_1756208975034.webp";
+import greenSapphireImage from "@assets/ChatGPT Image Aug 26, 2025, 05_21_37 PM_1756209136604.webp";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
@@ -140,7 +141,7 @@ export default function CeylonBlueSapphire() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonSapphireImage}
+                  src={greenSapphireImage}
                   alt="Green Sapphire"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
