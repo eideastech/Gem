@@ -73,18 +73,19 @@ export default function CeylonBlueSapphire() {
           </div>
         </div>
 
-        {/* New Description Below Image */}
-        <div className="blue-sapphire-extra-description" style={{ maxWidth: '800px', margin: '0 auto', padding: '0 1rem' }}>
-          <h3 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-4">
-            About Ceylon Blue Sapphires
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Ceylon Blue Sapphires are highly valued for their intense color, exceptional clarity, and radiant brilliance. Expertly cut into popular shapes like cushion, round, and oval, these gemstones are polished to maximize light reflection and elegance.
+        {/* Description Below Main Image: Ceylon Blue Sapphire */}
+        <section className="blue-sapphire-description" style={{ padding: '20px', backgroundColor: '#ffffff', fontFamily: "'Montserrat', sans-serif" }}>
+          <h2 style={{ fontSize: '24px', marginBottom: '10px' }}>About Ceylon Blue Sapphires</h2>
+          <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
+            Ceylon Blue Sapphires are celebrated worldwide for their vivid royal blue hue, exceptional clarity, and radiant brilliance. These gems are mined ethically from the rich soils of Sri Lanka, a country with a legendary gem history dating back over 2,500 years.
           </p>
-          <p className="text-gray-700 leading-relaxed">
-            Sourced from Sri Lanka — historically known as Ceylon — these sapphires reflect centuries of skilled craftsmanship and ethical mining practices. They are renowned worldwide in fine jewelry markets for both beauty and authenticity.
+          <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
+            The cutting process, performed by master lapidaries, brings out the best light reflection in each stone. Popular cuts include cushion, oval, and round, which maximize color depth and sparkle.
           </p>
-        </div>
+          <p style={{ fontSize: '16px', lineHeight: '1.7' }}>
+            Sri Lanka maintains strict standards for ethical sourcing and cutting techniques, ensuring that each gemstone is responsibly mined and expertly cut by skilled artisans who have perfected their craft over generations, preserving both the natural beauty and cultural heritage.
+          </p>
+        </section>
 
         {/* Sapphire Types Section */}
         <div className="py-8 border-t border-gray-100">
