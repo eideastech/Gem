@@ -4,6 +4,7 @@ import { useState } from "react";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
+import newPadparadschaSapphireImage from "@assets/pad sppier_1756208632079.webp";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
@@ -120,7 +121,7 @@ export default function CeylonBlueSapphire() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonSapphireImage}
+                  src={newPadparadschaSapphireImage}
                   alt="Padparadscha Sapphire"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
