@@ -21,6 +21,7 @@ import ceylonSapphire312 from "@assets/1_1756264596817.jpg";
 import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
 import ceylonSapphire423 from "@assets/25_1756264666907.jpg";
 import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
+import ceylonPinkSapphire567 from "@assets/20276cd7-a5ed-4148-a456-ef11508a07be_1756293012208.webp";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
@@ -29,7 +30,7 @@ const ceylonSapphires = [
   { id: 3, name: "Ceylon Blue Sapphire - 1.87 cts", carat: "1.87", image: ceylonSapphire187, price: "$19,936.57" },
   { id: 4, name: "Ceylon Blue Sapphire - 4.23 cts", carat: "4.23", image: ceylonSapphire423, price: "$18,886.92" },
   { id: 5, name: "Ceylon Pink Sapphire - 2.98 cts", carat: "2.98", image: ceylonPinkSapphire, price: "Ask for Price" },
-  { id: 6, name: "Ceylon Blue Sapphire - 5.67 ct", carat: "5.67", image: ceylonSapphireImage, price: "Ask for Price" },
+  { id: 6, name: "Ceylon Pink Sapphire - 5.67 cts", carat: "5.67", image: ceylonPinkSapphire567, price: "Ask for Price" },
   { id: 7, name: "Ceylon Blue Sapphire - 1.55 ct", carat: "1.55", image: ceylonSapphireImage, price: "Ask for Price" },
   { id: 8, name: "Ceylon Blue Sapphire - 3.45 ct", carat: "3.45", image: ceylonSapphireImage, price: "Ask for Price" },
 ];
