@@ -338,24 +338,23 @@ export default function CeylonBlueSapphire() {
             {ceylonSapphires.map((sapphire) => (
               <div 
                 key={sapphire.id} 
-                className={`bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-all duration-300 group ${viewMode === "list" ? "flex" : ""}`}
+                className={`gem-tile ${viewMode === "list" ? "flex" : ""}`}
                 data-testid={`gem-card-${sapphire.id}`}
               >
                 {viewMode === "grid" ? (
-                  // Grid View - Full Image Display Layout
+                  // Grid View - Large Image Display Layout
                   <>
-                    {/* Full View Image Section */}
-                    <div className="bg-gray-50 p-3 flex items-center justify-center" style={{aspectRatio: '1 / 1.1', height: '280px'}}>
+                    {/* Large Image Section */}
+                    <div className="gem-tile-image-container">
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
-                        className="max-w-full max-h-full object-contain"
-                        style={{objectFit: 'contain', width: '100%', height: '100%'}}
+                        className="gem-tile-image"
                       />
                     </div>
                     
                     {/* Typography Below Image */}
-                    <div className="p-4">
+                    <div className="p-3">
                       {/* Gem Title */}
                       <h3 className="font-semibold text-gray-900 text-sm mb-2 leading-tight">
                         Ceylon Blue Sapphire - {sapphire.carat} cts
@@ -392,14 +391,13 @@ export default function CeylonBlueSapphire() {
                     </div>
                   </>
                 ) : (
-                  // List View - Horizontal Layout with Full Image
+                  // List View - Horizontal Layout with Large Image
                   <>
-                    <div className="w-40 flex-shrink-0 bg-gray-50 p-2 flex items-center justify-center" style={{aspectRatio: '1', minWidth: '160px', height: '160px'}}>
+                    <div className="gem-tile-image-container-list">
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
-                        className="max-w-full max-h-full object-contain"
-                        style={{objectFit: 'contain', width: '100%', height: '100%'}}
+                        className="gem-tile-image-list"
                       />
                     </div>
                     <div className="p-4 flex-1 flex flex-col justify-between">
