@@ -355,7 +355,7 @@ export default function CeylonBlueSapphire() {
                     </div>
                     
                     {/* Typography Below Image */}
-                    <div className="p-3">
+                    <div className="p-2">
                       {/* Gem Title */}
                       <h3 className="font-semibold text-gray-900 text-sm mb-2 leading-tight">
                         Ceylon Blue Sapphire - {sapphire.carat} cts
