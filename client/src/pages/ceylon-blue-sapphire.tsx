@@ -345,12 +345,12 @@ export default function CeylonBlueSapphire() {
                   // Grid View - Full Image Display Layout
                   <>
                     {/* Full View Image Section */}
-                    <div className="bg-gray-50 p-6 flex items-center justify-center" style={{aspectRatio: '1 / 1.1'}}>
+                    <div className="bg-gray-50 p-3 flex items-center justify-center" style={{aspectRatio: '1 / 1.1', height: '280px'}}>
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
-                        className="w-full h-auto object-contain max-h-full"
-                        style={{objectFit: 'contain'}}
+                        className="max-w-full max-h-full object-contain"
+                        style={{objectFit: 'contain', width: '100%', height: '100%'}}
                       />
                     </div>
                     
@@ -394,12 +394,12 @@ export default function CeylonBlueSapphire() {
                 ) : (
                   // List View - Horizontal Layout with Full Image
                   <>
-                    <div className="w-40 flex-shrink-0 bg-gray-50 p-4 flex items-center justify-center" style={{aspectRatio: '1', minWidth: '160px'}}>
+                    <div className="w-40 flex-shrink-0 bg-gray-50 p-2 flex items-center justify-center" style={{aspectRatio: '1', minWidth: '160px', height: '160px'}}>
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
-                        className="w-full h-auto object-contain max-h-full"
-                        style={{objectFit: 'contain'}}
+                        className="max-w-full max-h-full object-contain"
+                        style={{objectFit: 'contain', width: '100%', height: '100%'}}
                       />
                     </div>
                     <div className="p-4 flex-1 flex flex-col justify-between">
