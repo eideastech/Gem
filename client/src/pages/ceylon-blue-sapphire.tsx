@@ -175,7 +175,7 @@ export default function CeylonBlueSapphire() {
         </div>
 
         {/* Featured Sapphire Gallery Section */}
-        <div className="py-12 bg-gray-50 border-t border-gray-100">
+        <div className="py-12 bg-white border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             {/* Section Header */}
