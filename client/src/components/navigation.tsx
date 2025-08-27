@@ -265,9 +265,9 @@ export default function Navigation() {
                             alt="Ceylon Blue Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
-                          <span>Ceylon Blue Sapphires</span>
+                          <span>Ceylon Blue Sapphire</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-rubies">
+                        <a href="/ceylon-ruby" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-rubies">
                           <img 
                             src={ceylonRubyImage} 
                             alt="Ceylon Ruby" 
@@ -275,13 +275,13 @@ export default function Navigation() {
                           />
                           <span>Ceylon Ruby</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-emeralds">
+                        <a href="/ceylon-emerald" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-emeralds">
                           <img 
                             src={ceylonEmeraldImage} 
                             alt="Ceylon Emerald" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
-                          <span>Ceylon Emeralds</span>
+                          <span>Ceylon Emerald</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
                           <img 
