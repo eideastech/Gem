@@ -8,6 +8,15 @@ Ceylon Crown Jewels is a luxury gemstone and jewelry e-commerce platform special
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes
+
+Extended Ceylon gem pages from 7 to 12 total pages, all following consistent ceylon-blue-sapphire layout:
+- Created 5 additional gem pages: Ceylon Star Ruby, Ceylon Spinel, Ceylon Tourmaline, Ceylon Amethyst, Ceylon Aquamarine
+- Applied identical layout structure across all Ceylon gem pages: image left, content right, About section, gem collection grid
+- Updated navigation dropdown to include all 12 Ceylon gem pages with proper routing
+- Updated App.tsx routing to include all 12 Ceylon gemstone pages
+- Integrated multi-language translations throughout navigation menus and page components
+
 ## System Architecture
 
 ### Frontend Architecture
