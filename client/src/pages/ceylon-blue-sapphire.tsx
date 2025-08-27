@@ -10,6 +10,13 @@ import greenSapphireImage from "@assets/ChatGPT Image Aug 26, 2025, 05_21_37 PM_
 import colorMixSapphireImage from "@assets/ILA5476_171_1756209297628.webp";
 import royalBlueSapphireImage from "@assets/royal-blue-1_1756209370562.webp";
 
+// Featured Sapphire Gallery Images
+import royalBlueTileImage from "@assets/1_1756258759695.jpg";
+import cornflowerBlueTileImage from "@assets/2_1756258759696.jpg";
+import peacockSapphireTileImage from "@assets/7_1756258808062.jpg";
+import tealSapphireTileImage from "@assets/15_1756258808062.jpg";
+import deepBlueTileImage from "@assets/25_1756258808062.jpg";
+
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
   { id: 1, name: "Ceylon Blue Sapphire - 2.05 ct", carat: "2.05", image: ceylonSapphireImage, price: "Ask for Price" },
@@ -161,6 +168,102 @@ export default function CeylonBlueSapphire() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Color Mix Sapphire</h4>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        {/* Featured Sapphire Gallery Section */}
+        <div className="py-12 bg-gray-50 border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-8">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Featured Ceylon Blue Sapphires
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Discover our exquisite collection of premium Ceylon Blue Sapphires, each showcasing unique characteristics and exceptional beauty
+              </p>
+            </div>
+            
+            {/* Responsive Tile Grid */}
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+              
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
+                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
+                  <img 
+                    src={royalBlueTileImage}
+                    alt="Royal Blue Sapphire"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
+                    Royal Blue Sapphire
+                  </h3>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
+                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
+                  <img 
+                    src={cornflowerBlueTileImage}
+                    alt="Cornflower Blue Sapphire"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
+                    Cornflower Blue
+                  </h3>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
+                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
+                  <img 
+                    src={peacockSapphireTileImage}
+                    alt="Peacock Sapphire"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
+                    Peacock Sapphire
+                  </h3>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
+                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
+                  <img 
+                    src={tealSapphireTileImage}
+                    alt="Teal Blue Sapphire"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
+                    Teal Blue Sapphire
+                  </h3>
+                </div>
+              </div>
+
+              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
+                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
+                  <img 
+                    src={deepBlueTileImage}
+                    alt="Deep Blue Sapphire"
+                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                  />
+                </div>
+                <div className="p-4">
+                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
+                    Deep Blue Sapphire
+                  </h3>
+                </div>
               </div>
 
             </div>
