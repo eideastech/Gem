@@ -188,82 +188,52 @@ export default function CeylonBlueSapphire() {
               </p>
             </div>
             
-            {/* Single Line Tile Layout */}
+            {/* Simple Line with Images */}
             <div className="flex flex-wrap justify-center gap-6">
               
-              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
-                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
-                  <img 
-                    src={royalBlueTileImage}
-                    alt="Royal Blue Sapphire"
-                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
-                    Royal Blue Sapphire
-                  </h3>
-                </div>
+              <div className="text-center">
+                <img 
+                  src={royalBlueTileImage}
+                  alt="Royal Blue Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Royal Blue Sapphire</h4>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
-                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
-                  <img 
-                    src={cornflowerBlueTileImage}
-                    alt="Cornflower Blue Sapphire"
-                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
-                    Cornflower Blue
-                  </h3>
-                </div>
+              <div className="text-center">
+                <img 
+                  src={cornflowerBlueTileImage}
+                  alt="Cornflower Blue"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Cornflower Blue</h4>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
-                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
-                  <img 
-                    src={peacockSapphireTileImage}
-                    alt="Peacock Sapphire"
-                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
-                    Peacock Sapphire
-                  </h3>
-                </div>
+              <div className="text-center">
+                <img 
+                  src={peacockSapphireTileImage}
+                  alt="Peacock Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Peacock Sapphire</h4>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
-                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
-                  <img 
-                    src={tealSapphireTileImage}
-                    alt="Teal Blue Sapphire"
-                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
-                    Teal Blue Sapphire
-                  </h3>
-                </div>
+              <div className="text-center">
+                <img 
+                  src={tealSapphireTileImage}
+                  alt="Teal Blue Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Teal Blue Sapphire</h4>
               </div>
 
-              <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
-                <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
-                  <img 
-                    src={deepBlueTileImage}
-                    alt="Deep Blue Sapphire"
-                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="text-center font-semibold text-gray-900 text-sm leading-tight">
-                    Deep Blue Sapphire
-                  </h3>
-                </div>
+              <div className="text-center">
+                <img 
+                  src={deepBlueTileImage}
+                  alt="Deep Blue Sapphire"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Deep Blue Sapphire</h4>
               </div>
 
             </div>
