@@ -342,35 +342,36 @@ export default function CeylonBlueSapphire() {
                 data-testid={`gem-card-${sapphire.id}`}
               >
                 {viewMode === "grid" ? (
-                  // Grid View - Clean Modern Layout
+                  // Grid View - Full Image Display Layout
                   <>
-                    {/* Full-Size Image Section */}
-                    <div className="aspect-square bg-white p-4">
+                    {/* Full View Image Section */}
+                    <div className="bg-gray-50 p-6 flex items-center justify-center" style={{aspectRatio: '1 / 1.1'}}>
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
-                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                        className="w-full h-auto object-contain max-h-full"
+                        style={{objectFit: 'contain'}}
                       />
                     </div>
                     
-                    {/* Content Section */}
-                    <div className="p-3">
-                      {/* Gem Name */}
-                      <h3 className="font-semibold text-gray-900 text-sm mb-1 leading-tight">
+                    {/* Typography Below Image */}
+                    <div className="p-4">
+                      {/* Gem Title */}
+                      <h3 className="font-semibold text-gray-900 text-sm mb-2 leading-tight">
                         Ceylon Blue Sapphire - {sapphire.carat} cts
                       </h3>
                       
-                      {/* Gem Details */}
-                      <div className="space-y-0 mb-3 text-xs text-gray-600">
-                        <div>Unheated Ceylon</div>
-                        <div>11.90 x 9.70 x 5.00 mm</div>
-                      </div>
-                      
                       {/* Price */}
-                      <div className="mb-3">
+                      <div className="mb-2">
                         <span className="text-lg font-bold text-gray-900">
                           ${(Math.random() * 20000 + 5000).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2})}
                         </span>
+                      </div>
+                      
+                      {/* Size & Origin */}
+                      <div className="space-y-1 mb-3 text-xs text-gray-600">
+                        <div>11.90 x 9.70 x 5.00 mm</div>
+                        <div>Unheated Ceylon</div>
                       </div>
                       
                       {/* Button Bar */}
@@ -391,28 +392,29 @@ export default function CeylonBlueSapphire() {
                     </div>
                   </>
                 ) : (
-                  // List View - Horizontal Layout
+                  // List View - Horizontal Layout with Full Image
                   <>
-                    <div className="w-32 flex-shrink-0 aspect-square bg-white p-3">
+                    <div className="w-40 flex-shrink-0 bg-gray-50 p-4 flex items-center justify-center" style={{aspectRatio: '1', minWidth: '160px'}}>
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
-                        className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                        className="w-full h-auto object-contain max-h-full"
+                        style={{objectFit: 'contain'}}
                       />
                     </div>
                     <div className="p-4 flex-1 flex flex-col justify-between">
                       <div>
-                        <h3 className="font-semibold text-gray-900 text-base mb-1">
+                        <h3 className="font-semibold text-gray-900 text-base mb-2">
                           Ceylon Blue Sapphire - {sapphire.carat} cts
                         </h3>
-                        <div className="space-y-0 mb-2 text-sm text-gray-600">
-                          <div>Unheated Ceylon</div>
-                          <div>11.90 x 9.70 x 5.00 mm</div>
-                        </div>
-                        <div className="mb-3">
+                        <div className="mb-2">
                           <span className="text-xl font-bold text-gray-900">
                             ${(Math.random() * 20000 + 5000).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2})}
                           </span>
+                        </div>
+                        <div className="space-y-1 mb-3 text-sm text-gray-600">
+                          <div>11.90 x 9.70 x 5.00 mm</div>
+                          <div>Unheated Ceylon</div>
                         </div>
                       </div>
                       <div className="flex gap-2">
