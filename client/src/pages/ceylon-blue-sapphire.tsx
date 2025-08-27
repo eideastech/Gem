@@ -243,49 +243,94 @@ export default function CeylonBlueSapphire() {
         <div className="border-b border-gray-100"></div>
 
         {/* Filter & Sort Section */}
-        <div className="py-6 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 border-b border-gray-100">
-          <button 
-            onClick={() => setShowFilters(!showFilters)}
-            className="flex items-center gap-2 bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-lg transition-colors"
-            data-testid="filter-toggle"
-          >
-            <Filter className="h-4 w-4" />
-            <span className="font-medium">Filter & Sort</span>
-          </button>
+        <div className="py-6 border-b border-gray-100">
+          {/* Filter & Sort Header */}
+          <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 mb-4">
+            <button 
+              onClick={() => setShowFilters(!showFilters)}
+              className="flex items-center gap-2 bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-lg transition-colors"
+              data-testid="filter-toggle"
+            >
+              <Filter className="h-4 w-4" />
+              <span className="font-medium">Filter & Sort</span>
+            </button>
 
-          <div className="flex items-center gap-4">
-            <div className="flex items-center gap-2">
-              <label className="text-sm font-medium text-gray-700">Sort by</label>
-              <div className="relative">
-                <select 
-                  value={sortBy}
-                  onChange={(e) => setSortBy(e.target.value)}
-                  className="appearance-none bg-white border border-gray-300 rounded-md px-3 py-2 pr-8 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            <div className="flex items-center gap-4">
+              <div className="flex items-center gap-2">
+                <label className="text-sm font-medium text-gray-700">Sort by</label>
+                <div className="relative">
+                  <select 
+                    value={sortBy}
+                    onChange={(e) => setSortBy(e.target.value)}
+                    className="appearance-none bg-white border border-gray-300 rounded-md px-3 py-2 pr-8 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  >
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price, low to high</option>
+                    <option value="price-high">Price, high to low</option>
+                    <option value="carat-low">Carat, low to high</option>
+                    <option value="carat-high">Carat, high to low</option>
+                  </select>
+                  <ChevronDown className="absolute right-2 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400 pointer-events-none" />
+                </div>
+              </div>
+
+              <div className="flex items-center gap-1 border border-gray-300 rounded-md">
+                <button
+                  onClick={() => setViewMode("list")}
+                  className={`p-2 ${viewMode === "list" ? "bg-blue-500 text-white" : "text-gray-600 hover:text-gray-900"}`}
+                  data-testid="view-list"
                 >
-                  <option value="featured">Featured</option>
-                  <option value="price-low">Price, low to high</option>
-                  <option value="price-high">Price, high to low</option>
-                  <option value="carat-low">Carat, low to high</option>
-                  <option value="carat-high">Carat, high to low</option>
-                </select>
-                <ChevronDown className="absolute right-2 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400 pointer-events-none" />
+                  <List className="h-4 w-4" />
+                </button>
+                <button
+                  onClick={() => setViewMode("grid")}
+                  className={`p-2 ${viewMode === "grid" ? "bg-blue-500 text-white" : "text-gray-600 hover:text-gray-900"}`}
+                  data-testid="view-grid"
+                >
+                  <Grid className="h-4 w-4" />
+                </button>
               </div>
             </div>
+          </div>
 
-            <div className="flex items-center gap-1 border border-gray-300 rounded-md">
-              <button
-                onClick={() => setViewMode("list")}
-                className={`p-2 ${viewMode === "list" ? "bg-blue-500 text-white" : "text-gray-600 hover:text-gray-900"}`}
-                data-testid="view-list"
-              >
-                <List className="h-4 w-4" />
+          {/* Quick Filter Tiles */}
+          <div className="bg-gradient-to-r from-blue-600 to-purple-700 rounded-lg p-4 shadow-lg">
+            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-2">
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20">
+                All Gems
               </button>
-              <button
-                onClick={() => setViewMode("grid")}
-                className={`p-2 ${viewMode === "grid" ? "bg-blue-500 text-white" : "text-gray-600 hover:text-gray-900"}`}
-                data-testid="view-grid"
-              >
-                <Grid className="h-4 w-4" />
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20">
+                Under 2ct
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20">
+                2-3ct
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20">
+                3-5ct
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20">
+                5ct+
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20">
+                Premium
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20 hidden sm:block">
+                Unheated
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20 hidden sm:block">
+                Royal Blue
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20 hidden md:block">
+                Cornflower
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20 hidden md:block">
+                Investment
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20 hidden md:block">
+                Certified
+              </button>
+              <button className="bg-white bg-opacity-20 hover:bg-opacity-30 text-white text-xs font-medium py-2 px-3 rounded-md transition-all duration-200 hover:shadow-md hover:scale-105 backdrop-blur-sm border border-white border-opacity-20 hidden md:block">
+                New Arrival
               </button>
             </div>
           </div>
