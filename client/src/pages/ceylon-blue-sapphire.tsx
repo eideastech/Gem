@@ -188,8 +188,8 @@ export default function CeylonBlueSapphire() {
               </p>
             </div>
             
-            {/* Responsive Tile Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+            {/* Single Line Tile Layout */}
+            <div className="flex flex-wrap justify-center gap-6">
               
               <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden group cursor-pointer">
                 <div className="aspect-square p-4 bg-gradient-to-br from-gray-50 to-white">
