@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
@@ -40,6 +41,7 @@ const ceylonSapphires = [
 ];
 
 export default function CeylonBlueSapphire() {
+  const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
@@ -380,7 +382,7 @@ export default function CeylonBlueSapphire() {
                       {/* Size & Origin */}
                       <div className="space-y-1 mb-3 text-xs text-gray-600">
                         <div>11.90 x 9.70 x 5.00 mm</div>
-                        <div>Unheated Ceylon</div>
+                        <div>{t('common.unheated')} Ceylon</div>
                       </div>
                       
                       {/* Button Bar */}
@@ -389,13 +391,13 @@ export default function CeylonBlueSapphire() {
                           className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-md text-xs"
                           data-testid={`buy-now-${sapphire.id}`}
                         >
-                          Buy Now
+                          {t('common.buyNow')}
                         </button>
                         <button 
                           className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-sm text-xs border border-gray-300"
                           data-testid={`add-cart-${sapphire.id}`}
                         >
-                          Add to Cart
+                          {t('common.addToCart')}
                         </button>
                       </div>
                     </div>
@@ -422,7 +424,7 @@ export default function CeylonBlueSapphire() {
                         </div>
                         <div className="space-y-1 mb-3 text-sm text-gray-600">
                           <div>11.90 x 9.70 x 5.00 mm</div>
-                          <div>Unheated Ceylon</div>
+                          <div>{t('common.unheated')} Ceylon</div>
                         </div>
                       </div>
                       <div className="flex gap-2">
@@ -430,13 +432,13 @@ export default function CeylonBlueSapphire() {
                           className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-md text-sm"
                           data-testid={`buy-now-${sapphire.id}`}
                         >
-                          Buy Now
+                          {t('common.buyNow')}
                         </button>
                         <button 
                           className="flex-1 bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-sm text-sm border border-gray-300"
                           data-testid={`add-cart-${sapphire.id}`}
                         >
-                          Add to Cart
+                          {t('common.addToCart')}
                         </button>
                       </div>
                     </div>
@@ -450,7 +452,7 @@ export default function CeylonBlueSapphire() {
         {/* Load More Button */}
         <div className="text-center py-8">
           <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-6 py-3 rounded-lg transition-colors">
-            Load More
+            {t('common.loadMore')}
           </button>
         </div>
       </div>

@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "gemstones": "Edelsteine",
+    "ceylonGems": "Ceylon Edelsteine",
+    "jewelry": "Schmuck",
+    "investment": "Investition",
+    "contact": "Kontakt",
+    "ceylonBlueSapphire": "Ceylon Blauer Saphir",
+    "ceylonRuby": "Ceylon Rubin",
+    "ceylonEmerald": "Ceylon Smaragd",
+    "selectedGems": "Ausgewählte Edelsteine",
+    "investmentGems": "Investment Edelsteine",
+    "popularGems": "Beliebte Edelsteine",
+    "rareGems": "Seltene & Sammler Edelsteine"
+  },
+  "hero": {
+    "title": "Authentische Ceylon Edelsteine",
+    "subtitle": "Premium Sri Lanka Edelsteine für europäische Sammler",
+    "description": "Entdecken Sie die legendäre Insel der Edelsteine mit unserer exklusiven Kollektion von Ceylon Saphiren, Rubinen und seltenen Edelsteinen. Jeder Stein ist zertifiziert und ethisch aus Sri Lankas uralten edelsteinführenden Schichten gewonnen.",
+    "cta": "Kollektion Erkunden",
+    "shopNow": "Jetzt Kaufen"
+  },
+  "gems": {
+    "ceylonBlueSapphire": {
+      "title": "Ceylon Blauer Saphir – Natürlich",
+      "subtitle": "Premium Qualität natürlicher Ceylon Blauer Saphir aus Sri Lanka",
+      "description1": "Die Inselnation Sri Lanka, historisch als Ceylon bekannt, ist seit über 2.500 Jahren die weltweit führende Quelle für feine Saphire. Im Indischen Ozean gelegen, sitzt dieses tropische Paradies auf einigen der reichsten Edelsteinvorkommen der Erde und bringt Saphire von unvergleichlicher Schönheit und außergewöhnlicher Qualität hervor.",
+      "description2": "Ceylon Blaue Saphire besitzen eine einzigartige Kristallstruktur, die ihre charakteristische Brillanz und ihr Feuer erzeugt. Im Gegensatz zu Saphiren aus anderen Regionen zeigen Ceylon Steine außergewöhnliche Transparenz und eine bemerkenswerte Fähigkeit, Licht zu reflektieren, was sie bei Sammlern und Schmuckkennern weltweit sehr begehrt macht.",
+      "description3": "Der Abbau in Sri Lanka folgt uralten Techniken, die über Generationen weitergegeben wurden, kombiniert mit modernen nachhaltigen Praktiken. Lokale Bergleute extrahieren diese wertvollen Edelsteine sorgfältig aus alluvialen Ablagerungen und gewährleisten minimale Umweltauswirkungen bei gleichzeitiger Erhaltung des natürlichen Ökosystems der edelsteinführenden Regionen.",
+      "description4": "Jeder Ceylon Blaue Saphir wird von zertifizierten Gemmologen sorgfältig bewertet, die Farbsättigung, Klarheit, Schliffpräzision und Karatgewicht beurteilen. Nur Steine, die den höchsten Standards entsprechen, erhalten eine Zertifizierung und gewährleisten Authentizität und Investment-Grade-Qualität für anspruchsvolle Sammler.",
+      "description5": "Das Schleifen und Polieren von Ceylon Saphiren erfordert außergewöhnliche Geschicklichkeit und Präzision. Meisterhandwerker in Sri Lanka verwenden traditionelle Techniken, die über Jahrhunderte verfeinert wurden, und orientieren jeden Stein sorgfältig, um seine natürliche Schönheit und optischen Eigenschaften zu maximieren und Edelsteine zu schaffen, die überlegene Brillanz und Szintillation zeigen.",
+      "description6": "Europäische Märkte schätzen Ceylon Blaue Saphire besonders für ihre Seltenheit und Herkunft. Diese Edelsteine haben königliche Sammlungen und renommierte Schmuckhäuser auf dem ganzen Kontinent geschmückt und repräsentieren nicht nur außergewöhnliche Schönheit, sondern auch eine solide Investitionsmöglichkeit mit starker historischer Wertsteigerung.",
+      "description7": "Der natürliche Bildungsprozess von Ceylon Saphiren erfolgt tief in der Erdkruste über Millionen von Jahren und erzeugt ihre charakteristische blaue Färbung durch Spurenelemente von Titan und Eisen. Dieses geologische Erbe macht jeden Stein wirklich einzigartig, da keine zwei Saphire identische Eigenschaften teilen."
+    },
+    "ceylonRuby": {
+      "title": "Ceylon Rubin – Natürlich",
+      "subtitle": "Premium Qualität natürlicher Ceylon Rubin aus Sri Lanka",
+      "description1": "Ceylon Rubine aus Sri Lanka repräsentieren den Gipfel der roten Korund-Exzellenz, bekannt für ihre lebendigen karmesinroten Farbtöne und außergewöhnliche Klarheit. Diese wertvollen Edelsteine wurden seit Jahrtausenden geschätzt und entstammen den gleichen legendären Lagerstätten, die die weltweit besten Saphire hervorbringen.",
+      "description2": "Die tiefe rote Färbung von Ceylon Rubinen resultiert aus Spurenmengen von Chrom innerhalb der Korund-Kristallstruktur. Dieser natürliche Prozess, der über Millionen von Jahren tief in der Erdkruste stattfindet, erzeugt das charakteristische Feuer und die Brillanz, die Ceylon Rubine von Steinen aus anderen Regionen unterscheidet.",
+      "description3": "Ceylon Rubine rangieren 9 auf der Mohs-Härteskala, was sie außergewöhnlich langlebig und perfekt für feinen Schmuck macht, der für Generationen geschätzt werden kann. Ihre bemerkenswerte Zähigkeit, kombiniert mit ihrer atemberaubenden Schönheit, hat sie zu Symbolen der Leidenschaft, des Schutzes und des Wohlstands in der Geschichte gemacht."
+    },
+    "ceylonEmerald": {
+      "title": "Ceylon Smaragd – Natürlich",
+      "subtitle": "Premium Qualität natürlicher Ceylon Smaragd aus Sri Lanka",
+      "description1": "Ceylon Smaragde aus Sri Lanka repräsentieren eine seltene und exquisite Beryll-Varietät, die sich durch ihre lebendigen grünen Farbtöne und außergewöhnliche Klarheit auszeichnet. Während Sri Lanka weltberühmt für seine Saphire ist, produzieren die Smaragdvorkommen der Insel Steine von bemerkenswerter Qualität, die mit den besten Exemplaren aus Kolumbien und Sambia konkurrieren.",
+      "description2": "Die charakteristische grüne Färbung von Ceylon Smaragden resultiert aus Spurenmengen von Chrom und Vanadium innerhalb der Beryll-Kristallstruktur. Diese einzigartige geologische Kombination, die über Millionen von Jahren in Sri Lankas metamorphen Umgebungen gebildet wurde, erzeugt Smaragde mit außergewöhnlicher Transparenz und glänzender Brillanz.",
+      "description3": "Ceylon Smaragde sind hoch geschätzt für ihre relative Freiheit von Einschlüssen im Vergleich zu Smaragden anderer Herkunft. Diese Klarheit, kombiniert mit ihrer lebendigen grünen Farbe und exzellenten Schliffqualität, macht sie besonders begehrt für feine Schmuckanwendungen und Investment-Sammlungen."
+    }
+  },
+  "common": {
+    "buyNow": "Jetzt Kaufen",
+    "addToCart": "In Warenkorb",
+    "askForPrice": "Preis Anfragen",
+    "loadMore": "Mehr Laden",
+    "viewAll": "Alle Ansehen",
+    "shopAll": "Alle Kaufen",
+    "learnMore": "Mehr Erfahren",
+    "contactUs": "Kontaktieren Sie Uns",
+    "getQuote": "Angebot Einholen",
+    "natural": "Natürlich",
+    "unheated": "Unbehandelt",
+    "certified": "Zertifiziert",
+    "ethicalSourcing": "Ethische Beschaffung"
+  },
+  "investment": {
+    "title": "Investment Edelsteine",
+    "subtitle": "Ceylon Saphir, Rubin & Padparadscha",
+    "description": "Investment-Edelsteine bieten eine einzigartige Möglichkeit, Vermögen zu bewahren, zu erhalten und im Laufe der Zeit stetig an Wert zu gewinnen. Zu den begehrtesten Investment-Steinen gehören Ceylon Saphir, Rubin und Padparadscha – alle geschätzt für ihre Schönheit, Seltenheit und dauerhaften Wert von der legendären Insel der Edelsteine.",
+    "cta": "Investment Edelsteine Kaufen"
+  },
+  "footer": {
+    "companyName": "Ceylon Crown Jewels",
+    "description": "Authentische sri-lankische Edelsteine und Luxusschmuck für anspruchsvolle europäische Sammler. Von der legendären Insel der Edelsteine zu Ihrer Sammlung.",
+    "gemstones": "Edelsteine",
+    "services": "Dienstleistungen",
+    "copyright": "© 2024 Ceylon Crown Jewels. Alle Rechte vorbehalten."
+  }
+}

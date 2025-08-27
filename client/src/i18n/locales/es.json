@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "gemstones": "Gemas",
+    "ceylonGems": "Gemas de Ceilán",
+    "jewelry": "Joyería",
+    "investment": "Inversión",
+    "contact": "Contacto",
+    "ceylonBlueSapphire": "Zafiro Azul de Ceilán",
+    "ceylonRuby": "Rubí de Ceilán",
+    "ceylonEmerald": "Esmeralda de Ceilán",
+    "selectedGems": "Gemas Seleccionadas",
+    "investmentGems": "Gemas de Inversión",
+    "popularGems": "Gemas Populares",
+    "rareGems": "Gemas Raras y de Colección"
+  },
+  "hero": {
+    "title": "Gemas Auténticas de Ceilán",
+    "subtitle": "Gemas premium de Sri Lanka para coleccionistas europeos",
+    "description": "Descubra la legendaria Isla de las Gemas con nuestra colección exclusiva de zafiros de Ceilán, rubíes y gemas raras. Cada piedra está certificada y obtenida éticamente de las antiguas gravas portadoras de gemas de Sri Lanka.",
+    "cta": "Explorar Colección",
+    "shopNow": "Comprar Ahora"
+  },
+  "gems": {
+    "ceylonBlueSapphire": {
+      "title": "Zafiro Azul de Ceilán – Natural",
+      "subtitle": "Zafiro Azul de Ceilán natural de calidad premium de Sri Lanka",
+      "description1": "La nación insular de Sri Lanka, históricamente conocida como Ceilán, ha sido la fuente mundial principal de zafiros finos durante más de 2,500 años. Ubicada en el Océano Índico, este paraíso tropical se asienta sobre algunos de los depósitos de gemas más ricos de la Tierra, produciendo zafiros de belleza incomparable y calidad excepcional.",
+      "description2": "Los Zafiros Azules de Ceilán poseen una estructura cristalina única que crea su brillo y fuego distintivos. A diferencia de los zafiros de otras regiones, las piedras de Ceilán exhiben una transparencia excepcional y una capacidad notable para reflejar la luz, haciéndolos muy buscados por coleccionistas y conocedores de joyería en todo el mundo.",
+      "description3": "El proceso de minería en Sri Lanka sigue técnicas antiguas transmitidas a través de generaciones, combinadas con prácticas sostenibles modernas. Los mineros locales extraen cuidadosamente estas gemas preciosas de depósitos aluviales, asegurando un impacto ambiental mínimo mientras preservan el ecosistema natural de las regiones portadoras de gemas.",
+      "description4": "Cada Zafiro Azul de Ceilán es sometido a una evaluación meticulosa por gemólogos certificados que evalúan la saturación de color, claridad, precisión del corte y peso en quilates. Solo las piedras que cumplen con los estándares más altos reciben certificación, asegurando autenticidad y calidad de grado de inversión para coleccionistas exigentes.",
+      "description5": "El tallado y pulido de zafiros de Ceilán requiere habilidad y precisión excepcionales. Los maestros artesanos en Sri Lanka emplean técnicas tradicionales refinadas a lo largo de siglos, orientando cuidadosamente cada piedra para maximizar su belleza natural y propiedades ópticas, creando gemas que exhiben brillo y centelleo superiores.",
+      "description6": "Los mercados europeos valoran particularmente los Zafiros Azules de Ceilán por su rareza y procedencia. Estas gemas han adornado colecciones reales y casas de joyería prestigiosas a través del continente, representando no solo belleza excepcional sino también una oportunidad de inversión sólida con fuerte apreciación histórica en valor.",
+      "description7": "El proceso de formación natural de los zafiros de Ceilán ocurre profundamente dentro de la corteza terrestre durante millones de años, creando su coloración azul distintiva a través de elementos traza de titanio y hierro. Esta herencia geológica hace que cada piedra sea verdaderamente única, sin dos zafiros compartiendo características idénticas."
+    },
+    "ceylonRuby": {
+      "title": "Rubí de Ceilán – Natural",
+      "subtitle": "Rubí de Ceilán natural de calidad premium de Sri Lanka",
+      "description1": "Los Rubíes de Ceilán de Sri Lanka representan el pináculo de la excelencia del corindón rojo, reconocidos por sus tonos carmesí vibrantes y claridad excepcional. Estas gemas preciosas han sido atesoradas durante milenios, emergiendo de los mismos depósitos legendarios que producen los mejores zafiros del mundo.",
+      "description2": "La coloración roja profunda de los Rubíes de Ceilán resulta de trazas de cromo dentro de la estructura cristalina del corindón. Este proceso natural, ocurriendo durante millones de años profundamente en la corteza terrestre, crea el fuego distintivo y brillo que distingue a los Rubíes de Ceilán de las piedras encontradas en otras regiones.",
+      "description3": "Los Rubíes de Ceilán clasifican 9 en la escala de dureza de Mohs, haciéndolos excepcionalmente duraderos y perfectos para joyería fina que puede ser atesorada por generaciones. Su tenacidad notable, combinada con su belleza impresionante, los ha convertido en símbolos de pasión, protección y prosperidad a través de la historia."
+    },
+    "ceylonEmerald": {
+      "title": "Esmeralda de Ceilán – Natural",
+      "subtitle": "Esmeralda de Ceilán natural de calidad premium de Sri Lanka",
+      "description1": "Las Esmeraldas de Ceilán de Sri Lanka representan una variedad rara y exquisita de berilo, distinguida por sus tonos verdes vibrantes y claridad excepcional. Mientras Sri Lanka es mundialmente renombrado por sus zafiros, los depósitos de esmeralda de la isla producen piedras de calidad notable que rivalizan con los mejores especímenes de Colombia y Zambia.",
+      "description2": "La coloración verde distintiva de las Esmeraldas de Ceilán resulta de trazas de cromo y vanadio dentro de la estructura cristalina del berilo. Esta combinación geológica única, formada durante millones de años en los ambientes metamórficos de Sri Lanka, crea esmeraldas con transparencia excepcional y brillo lustroso.",
+      "description3": "Las Esmeraldas de Ceilán son altamente valoradas por su libertad relativa de inclusiones comparadas con esmeraldas de otros orígenes. Esta claridad, combinada con su color verde vívido y excelente calidad de corte, las hace particularmente buscadas para aplicaciones de joyería fina y colecciones de inversión."
+    }
+  },
+  "common": {
+    "buyNow": "Comprar Ahora",
+    "addToCart": "Añadir al Carrito",
+    "askForPrice": "Preguntar Precio",
+    "loadMore": "Cargar Más",
+    "viewAll": "Ver Todo",
+    "shopAll": "Comprar Todo",
+    "learnMore": "Saber Más",
+    "contactUs": "Contáctanos",
+    "getQuote": "Obtener Cotización",
+    "natural": "Natural",
+    "unheated": "Sin Calentar",
+    "certified": "Certificado",
+    "ethicalSourcing": "Abastecimiento Ético"
+  },
+  "investment": {
+    "title": "Gemas de Inversión",
+    "subtitle": "Zafiro de Ceilán, Rubí y Padparadscha",
+    "description": "Las gemas de inversión ofrecen una forma única de preservar la riqueza, mantener y aumentar constantemente el valor a lo largo del tiempo. Entre las piedras de inversión más buscadas están el zafiro de Ceilán, rubí y padparadscha – todos valorados por su belleza, rareza y valor duradero de la legendaria Isla de las Gemas.",
+    "cta": "Comprar Gemas de Inversión"
+  },
+  "footer": {
+    "companyName": "Ceylon Crown Jewels",
+    "description": "Gemas auténticas de Sri Lanka y joyería de lujo para coleccionistas europeos exigentes. De la legendaria Isla de las Gemas a su colección.",
+    "gemstones": "Gemas",
+    "services": "Servicios",
+    "copyright": "© 2024 Ceylon Crown Jewels. Todos los derechos reservados."
+  }
+}

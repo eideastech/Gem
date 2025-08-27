@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "gemstones": "Pierres Précieuses",
+    "ceylonGems": "Gemmes de Ceylan",
+    "jewelry": "Bijoux",
+    "investment": "Investissement",
+    "contact": "Contact",
+    "ceylonBlueSapphire": "Saphir Bleu de Ceylan",
+    "ceylonRuby": "Rubis de Ceylan",
+    "ceylonEmerald": "Émeraude de Ceylan",
+    "selectedGems": "Gemmes Sélectionnées",
+    "investmentGems": "Gemmes d'Investissement",
+    "popularGems": "Gemmes Populaires",
+    "rareGems": "Gemmes Rares & de Collection"
+  },
+  "hero": {
+    "title": "Pierres Précieuses Authentiques de Ceylan",
+    "subtitle": "Gemmes premium du Sri Lanka pour les collectionneurs européens",
+    "description": "Découvrez la légendaire Île aux Gemmes avec notre collection exclusive de saphirs de Ceylan, rubis et pierres précieuses rares. Chaque pierre est certifiée et obtenue de manière éthique des graviers anciens du Sri Lanka porteurs de gemmes.",
+    "cta": "Explorer la Collection",
+    "shopNow": "Acheter Maintenant"
+  },
+  "gems": {
+    "ceylonBlueSapphire": {
+      "title": "Saphir Bleu de Ceylan – Naturel",
+      "subtitle": "Saphir Bleu de Ceylan naturel de qualité premium du Sri Lanka",
+      "description1": "La nation insulaire du Sri Lanka, historiquement connue sous le nom de Ceylan, a été la source mondiale de premier plan de saphirs fins pendant plus de 2 500 ans. Située dans l'océan Indien, ce paradis tropical repose sur certains des gisements de pierres précieuses les plus riches de la Terre, produisant des saphirs d'une beauté incomparable et d'une qualité exceptionnelle.",
+      "description2": "Les Saphirs Bleus de Ceylan possèdent une structure cristalline unique qui crée leur brillance et leur feu distinctifs. Contrairement aux saphirs d'autres régions, les pierres de Ceylan présentent une transparence exceptionnelle et une capacité remarquable à réfléchir la lumière, les rendant très recherchées par les collectionneurs et les connaisseurs de bijoux du monde entier.",
+      "description3": "Le processus d'extraction au Sri Lanka suit des techniques anciennes transmises de génération en génération, combinées avec des pratiques durables modernes. Les mineurs locaux extraient soigneusement ces gemmes précieuses des dépôts alluviaux, assurant un impact environnemental minimal tout en préservant l'écosystème naturel des régions porteuses de gemmes.",
+      "description4": "Chaque Saphir Bleu de Ceylan subit une évaluation méticuleuse par des gemmologues certifiés qui évaluent la saturation de couleur, la clarté, la précision de la taille et le poids en carats. Seules les pierres répondant aux normes les plus élevées reçoivent une certification, garantissant l'authenticité et la qualité d'investissement pour les collectionneurs exigeants.",
+      "description5": "La taille et le polissage des saphirs de Ceylan nécessitent une compétence et une précision exceptionnelles. Les maîtres artisans du Sri Lanka emploient des techniques traditionnelles raffinées au cours des siècles, orientant soigneusement chaque pierre pour maximiser sa beauté naturelle et ses propriétés optiques, créant des gemmes qui présentent une brillance et une scintillation supérieures.",
+      "description6": "Les marchés européens apprécient particulièrement les Saphirs Bleus de Ceylan pour leur rareté et leur provenance. Ces gemmes ont orné les collections royales et les maisons de joaillerie prestigieuses à travers le continent, représentant non seulement une beauté exceptionnelle mais aussi une opportunité d'investissement solide avec une appréciation historique forte de la valeur.",
+      "description7": "Le processus de formation naturelle des saphirs de Ceylan se produit profondément dans la croûte terrestre sur des millions d'années, créant leur coloration bleue distinctive grâce aux éléments traces de titane et de fer. Cet héritage géologique rend chaque pierre vraiment unique, aucun deux saphirs ne partageant des caractéristiques identiques."
+    },
+    "ceylonRuby": {
+      "title": "Rubis de Ceylan – Naturel",
+      "subtitle": "Rubis de Ceylan naturel de qualité premium du Sri Lanka",
+      "description1": "Les Rubis de Ceylan du Sri Lanka représentent le summum de l'excellence du corindon rouge, réputés pour leurs teintes cramoisies vibrantes et leur clarté exceptionnelle. Ces gemmes précieuses ont été chéries pendant des millénaires, émergeant des mêmes gisements légendaires qui produisent les plus beaux saphirs du monde.",
+      "description2": "La coloration rouge profonde des Rubis de Ceylan résulte de traces de chrome dans la structure cristalline du corindon. Ce processus naturel, se produisant sur des millions d'années profondément dans la croûte terrestre, crée le feu distinctif et la brillance qui distinguent les Rubis de Ceylan des pierres trouvées dans d'autres régions.",
+      "description3": "Les Rubis de Ceylan se classent 9 sur l'échelle de dureté de Mohs, les rendant exceptionnellement durables et parfaits pour la joaillerie fine qui peut être chérie pendant des générations. Leur ténacité remarquable, combinée à leur beauté époustouflante, en a fait des symboles de passion, de protection et de prospérité à travers l'histoire."
+    },
+    "ceylonEmerald": {
+      "title": "Émeraude de Ceylan – Naturelle",
+      "subtitle": "Émeraude de Ceylan naturelle de qualité premium du Sri Lanka",
+      "description1": "Les Émeraudes de Ceylan du Sri Lanka représentent une variété rare et exquise de béryl, distinguée par leurs teintes vertes vibrantes et leur clarté exceptionnelle. Bien que le Sri Lanka soit mondialement réputé pour ses saphirs, les gisements d'émeraude de l'île produisent des pierres de qualité remarquable qui rivalisent avec les plus beaux spécimens de Colombie et de Zambie.",
+      "description2": "La coloration verte distinctive des Émeraudes de Ceylan résulte de traces de chrome et de vanadium dans la structure cristalline du béryl. Cette combinaison géologique unique, formée sur des millions d'années dans les environnements métamorphiques du Sri Lanka, crée des émeraudes avec une transparence exceptionnelle et une brillance lustré.",
+      "description3": "Les Émeraudes de Ceylan sont très prisées pour leur liberté relative d'inclusions par rapport aux émeraudes d'autres origines. Cette clarté, combinée à leur couleur verte vive et leur excellente qualité de taille, les rend particulièrement recherchées pour les applications de joaillerie fine et les collections d'investissement."
+    }
+  },
+  "common": {
+    "buyNow": "Acheter Maintenant",
+    "addToCart": "Ajouter au Panier",
+    "askForPrice": "Demander le Prix",
+    "loadMore": "Charger Plus",
+    "viewAll": "Voir Tout",
+    "shopAll": "Tout Acheter",
+    "learnMore": "En Savoir Plus",
+    "contactUs": "Nous Contacter",
+    "getQuote": "Obtenir un Devis",
+    "natural": "Naturel",
+    "unheated": "Non Chauffé",
+    "certified": "Certifié",
+    "ethicalSourcing": "Approvisionnement Éthique"
+  },
+  "investment": {
+    "title": "Pierres Précieuses d'Investissement",
+    "subtitle": "Saphir de Ceylan, Rubis & Padparadscha",
+    "description": "Les pierres précieuses d'investissement offrent un moyen unique de préserver la richesse, de maintenir et d'augmenter régulièrement la valeur au fil du temps. Parmi les pierres d'investissement les plus recherchées se trouvent le saphir de Ceylan, le rubis et le padparadscha – tous prisés pour leur beauté, leur rareté et leur valeur durable de la légendaire Île aux Gemmes.",
+    "cta": "Acheter des Pierres d'Investissement"
+  },
+  "footer": {
+    "companyName": "Ceylon Crown Jewels",
+    "description": "Pierres précieuses authentiques du Sri Lanka et bijoux de luxe pour les collectionneurs européens exigeants. De la légendaire Île aux Gemmes à votre collection.",
+    "gemstones": "Pierres Précieuses",
+    "services": "Services",
+    "copyright": "© 2024 Ceylon Crown Jewels. Tous droits réservés."
+  }
+}

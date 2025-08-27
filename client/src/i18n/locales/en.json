@@ -1,0 +1,79 @@
+{
+  "nav": {
+    "home": "Home",
+    "gemstones": "Gemstones",
+    "ceylonGems": "Ceylon Gems",
+    "jewelry": "Jewelry",
+    "investment": "Investment",
+    "contact": "Contact",
+    "ceylonBlueSapphire": "Ceylon Blue Sapphire",
+    "ceylonRuby": "Ceylon Ruby",
+    "ceylonEmerald": "Ceylon Emerald",
+    "selectedGems": "Selected Gems",
+    "investmentGems": "Investment Gems",
+    "popularGems": "Popular Gems",
+    "rareGems": "Rare & Collector's Gems"
+  },
+  "hero": {
+    "title": "Authentic Ceylon Gemstones",
+    "subtitle": "Premium Sri Lankan gems for European collectors",
+    "description": "Discover the legendary Island of Gems with our exclusive collection of Ceylon sapphires, rubies, and rare gemstones. Each stone is certified and ethically sourced from Sri Lanka's ancient gem-bearing gravels.",
+    "cta": "Explore Collection",
+    "shopNow": "Shop Now"
+  },
+  "gems": {
+    "ceylonBlueSapphire": {
+      "title": "Ceylon Blue Sapphire – Natural",
+      "subtitle": "Premium quality natural Ceylon Blue Sapphire from Sri Lanka",
+      "description1": "The island nation of Sri Lanka, historically known as Ceylon, has been the world's premier source of fine sapphires for over 2,500 years. Located in the Indian Ocean, this tropical paradise sits atop some of the richest gemstone deposits on Earth, yielding sapphires of unparalleled beauty and exceptional quality.",
+      "description2": "Ceylon Blue Sapphires possess a unique crystalline structure that creates their distinctive brilliance and fire. Unlike sapphires from other regions, Ceylon stones exhibit exceptional transparency and a remarkable ability to reflect light, making them highly sought after by collectors and jewelry connoisseurs worldwide.",
+      "description3": "The mining process in Sri Lanka follows ancient techniques passed down through generations, combined with modern sustainable practices. Local miners carefully extract these precious gems from alluvial deposits, ensuring minimal environmental impact while preserving the natural ecosystem of the gem-bearing regions.",
+      "description4": "Each Ceylon Blue Sapphire undergoes meticulous evaluation by certified gemologists who assess color saturation, clarity, cut precision, and carat weight. Only stones meeting the highest standards receive certification, ensuring authenticity and investment-grade quality for discerning collectors.",
+      "description5": "The cutting and polishing of Ceylon sapphires requires exceptional skill and precision. Master craftsmen in Sri Lanka employ traditional techniques refined over centuries, carefully orienting each stone to maximize its natural beauty and optical properties, creating gems that exhibit superior brilliance and scintillation.",
+      "description6": "European markets particularly value Ceylon Blue Sapphires for their rarity and provenance. These gems have adorned royal collections and prestigious jewelry houses across the continent, representing not only exceptional beauty but also a sound investment opportunity with strong historical appreciation in value.",
+      "description7": "The natural formation process of Ceylon sapphires occurs deep within the Earth's crust over millions of years, creating their distinctive blue coloration through trace elements of titanium and iron. This geological heritage makes each stone truly unique, with no two sapphires sharing identical characteristics."
+    },
+    "ceylonRuby": {
+      "title": "Ceylon Ruby – Natural",
+      "subtitle": "Premium quality natural Ceylon Ruby from Sri Lanka",
+      "description1": "Ceylon Rubies from Sri Lanka represent the pinnacle of red corundum excellence, renowned for their vibrant crimson hues and exceptional clarity. These precious gems have been treasured for millennia, emerging from the same legendary deposits that produce the world's finest sapphires.",
+      "description2": "The deep red coloration of Ceylon Rubies results from trace amounts of chromium within the corundum crystal structure. This natural process, occurring over millions of years deep within the Earth's crust, creates the distinctive fire and brilliance that sets Ceylon Rubies apart from stones found in other regions.",
+      "description3": "Ceylon Rubies rank 9 on the Mohs scale of hardness, making them exceptionally durable and perfect for fine jewelry that can be treasured for generations. Their remarkable toughness, combined with their stunning beauty, has made them symbols of passion, protection, and prosperity throughout history."
+    },
+    "ceylonEmerald": {
+      "title": "Ceylon Emerald – Natural",
+      "subtitle": "Premium quality natural Ceylon Emerald from Sri Lanka",
+      "description1": "Ceylon Emeralds from Sri Lanka represent a rare and exquisite variety of beryl, distinguished by their vibrant green hues and exceptional clarity. While Sri Lanka is world-renowned for its sapphires, the island's emerald deposits produce stones of remarkable quality that rival the finest specimens from Colombia and Zambia.",
+      "description2": "The distinctive green coloration of Ceylon Emeralds results from trace amounts of chromium and vanadium within the beryl crystal structure. This unique geological combination, formed over millions of years in Sri Lanka's metamorphic environments, creates emeralds with exceptional transparency and lustrous brilliance.",
+      "description3": "Ceylon Emeralds are highly prized for their relative freedom from inclusions compared to emeralds from other origins. This clarity, combined with their vivid green color and excellent cut quality, makes them particularly sought after for fine jewelry applications and investment collections."
+    }
+  },
+  "common": {
+    "buyNow": "Buy Now",
+    "addToCart": "Add to Cart",
+    "askForPrice": "Ask for Price",
+    "loadMore": "Load More",
+    "viewAll": "View All",
+    "shopAll": "Shop All",
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "getQuote": "Get Quote",
+    "natural": "Natural",
+    "unheated": "Unheated",
+    "certified": "Certified",
+    "ethicalSourcing": "Ethical Sourcing"
+  },
+  "investment": {
+    "title": "Investment Gemstones",
+    "subtitle": "Ceylon Sapphire, Ruby & Padparadscha",
+    "description": "Investment gemstones offer a unique way to preserve wealth, maintaining and steadily increasing in value over time. Among the most sought-after investment stones are Ceylon sapphire, ruby, and padparadscha – all prized for their beauty, rarity, and lasting worth from the legendary Island of Gems.",
+    "cta": "Shop Investment Gemstones"
+  },
+  "footer": {
+    "companyName": "Ceylon Crown Jewels",
+    "description": "Authentic Sri Lankan gemstones and luxury jewelry for discerning European collectors. From the legendary Island of Gems to your collection.",
+    "gemstones": "Gemstones",
+    "services": "Services",
+    "copyright": "© 2024 Ceylon Crown Jewels. All rights reserved."
+  }
+}

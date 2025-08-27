@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import { ChevronDown, Menu, X } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import LanguageSwitcher from "./language-switcher";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
@@ -57,6 +59,7 @@ import ceylonKyaniteImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr 
 import peridotJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 11_56_45 AM_1756103308502.webp";
 
 export default function Navigation() {
+  const { t } = useTranslation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isGemsDropdownOpen, setIsGemsDropdownOpen] = useState(false);
   const [isCeylonGemsDropdownOpen, setIsCeylonGemsDropdownOpen] = useState(false);
@@ -77,6 +80,7 @@ export default function Navigation() {
           
           {/* Main Navigation */}
           <div className="hidden md:flex items-center space-x-8">
+            <LanguageSwitcher />
             <div 
               className="relative group"
               onMouseEnter={() => setIsGemsDropdownOpen(true)}
@@ -86,7 +90,7 @@ export default function Navigation() {
                 className="menu-item text-charcoal hover:text-sapphire transition-colors duration-200 flex items-center"
                 data-testid="nav-gemstones"
               >
-                Gemstones <ChevronDown className="ml-1 h-4 w-4" />
+                {t('nav.gemstones')} <ChevronDown className="ml-1 h-4 w-4" />
               </button>
               {/* Mega Menu */}
               <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isGemsDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
@@ -247,7 +251,7 @@ export default function Navigation() {
                 className="text-charcoal hover:text-emerald font-medium transition-colors duration-200 flex items-center"
                 data-testid="nav-ceylon-gems"
               >
-                Ceylon Gems <ChevronDown className="ml-1 h-4 w-4" />
+                {t('nav.ceylonGems')} <ChevronDown className="ml-1 h-4 w-4" />
               </button>
               
               {/* Ceylon Gems Mega Menu */}
@@ -265,7 +269,7 @@ export default function Navigation() {
                             alt="Ceylon Blue Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
-                          <span>Ceylon Blue Sapphire</span>
+                          <span>{t('nav.ceylonBlueSapphire')}</span>
                         </a>
                         <a href="/ceylon-ruby" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-rubies">
                           <img 
@@ -273,7 +277,7 @@ export default function Navigation() {
                             alt="Ceylon Ruby" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
-                          <span>Ceylon Ruby</span>
+                          <span>{t('nav.ceylonRuby')}</span>
                         </a>
                         <a href="/ceylon-emerald" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-emeralds">
                           <img 
@@ -281,7 +285,7 @@ export default function Navigation() {
                             alt="Ceylon Emerald" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
-                          <span>Ceylon Emerald</span>
+                          <span>{t('nav.ceylonEmerald')}</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
                           <img 
