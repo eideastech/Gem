@@ -19,7 +19,7 @@ import deepBlueTileImage from "@assets/25_1756258808062.jpg";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
-  { id: 1, name: "Ceylon Blue Sapphire - 2.05 ct", carat: "2.05", image: ceylonSapphireImage, price: "Ask for Price" },
+  { id: 1, name: "Ceylon Blue Sapphire - 2.05 cts", carat: "2.05", image: "/attached_assets/2_1756262879295.jpg", price: "$11,813.36" },
   { id: 2, name: "Ceylon Blue Sapphire - 3.12 ct", carat: "3.12", image: ceylonSapphireImage, price: "Ask for Price" },
   { id: 3, name: "Ceylon Blue Sapphire - 1.87 ct", carat: "1.87", image: ceylonSapphireImage, price: "Ask for Price" },
   { id: 4, name: "Ceylon Blue Sapphire - 4.23 ct", carat: "4.23", image: ceylonSapphireImage, price: "Ask for Price" },
