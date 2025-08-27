@@ -7,10 +7,10 @@ import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_175580106103
 import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
-import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 import ceylonAlexandriteImage from "@assets/ceylon_alexandrite_equal_1755968020895.webp";
 import ceylonCatsEyeImage from "@assets/ChatGPT Image Aug 23, 2025, 10_30_09 PM_1755968418371.png";
-import ceylonStarSapphireImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
+import ceylonStarSapphireImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
+import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 import ceylonStarRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 import ceylonSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
 import ceylonTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
@@ -287,7 +287,7 @@ export default function Navigation() {
                           />
                           <span>{t('nav.ceylonEmerald')}</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
+                        <a href="/padparadscha-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
                           <img 
                             src={padparadschaImage} 
                             alt="Padparadscha Sapphire" 
@@ -295,13 +295,29 @@ export default function Navigation() {
                           />
                           <span>Padparadscha Sapphire</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-alexandrite">
+                        <a href="/ceylon-alexandrite" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-alexandrite">
                           <img 
                             src={ceylonAlexandriteImage} 
                             alt="Ceylon Alexandrite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Alexandrite</span>
+                        </a>
+                        <a href="/ceylon-cats-eye" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-cats-eye">
+                          <img 
+                            src={ceylonCatsEyeImage} 
+                            alt="Ceylon Cat's Eye" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
+                          <span>Ceylon Cat's Eye</span>
+                        </a>
+                        <a href="/ceylon-star-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-sapphire">
+                          <img 
+                            src={ceylonStarSapphireImage} 
+                            alt="Ceylon Star Sapphire" 
+                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
+                          />
+                          <span>Ceylon Star Sapphire</span>
                         </a>
                         <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-green-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-cats-eye">
                           <img 
