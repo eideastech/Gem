@@ -25,6 +25,7 @@ import ceylonPinkSapphire567 from "@assets/20276cd7-a5ed-4148-a456-ef11508a07be_
 import ceylonSapphire155 from "@assets/ChatGPT Image Aug 27, 2025, 04_49_23 PM_1756293635633.webp";
 import newCeylonBlueSapphire567 from "@assets/ChatGPT Image Aug 27, 2025, 06_58_18 PM_1756301351594.webp";
 import ceylonBlueSapphire298 from "@assets/ChatGPT Image Aug 27, 2025, 07_04_16 PM_1756301713869.webp";
+import ceylonBlueSapphire345 from "@assets/ChatGPT Image Aug 27, 2025, 07_09_27 PM_1756302031275.webp";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
@@ -35,7 +36,7 @@ const ceylonSapphires = [
   { id: 5, name: "Ceylon Blue Sapphire - 2.98 cts", carat: "2.98", image: ceylonBlueSapphire298, price: "Ask for Price" },
   { id: 6, name: "Ceylon Blue Sapphire - 5.67 cts", carat: "5.67", image: newCeylonBlueSapphire567, price: "Ask for Price" },
   { id: 7, name: "Ceylon Blue Sapphire - 1.55 cts", carat: "1.55", image: ceylonSapphire155, price: "$24,164.16" },
-  { id: 8, name: "Ceylon Blue Sapphire - 3.45 ct", carat: "3.45", image: ceylonSapphireImage, price: "Ask for Price" },
+  { id: 8, name: "Ceylon Blue Sapphire - 3.45 cts", carat: "3.45", image: ceylonBlueSapphire345, price: "Ask for Price" },
 ];
 
 export default function CeylonBlueSapphire() {
