@@ -27,6 +27,7 @@ import mozambiqueRubyImage from "@assets/Elegant Faceted Mozambican Ruby_1756365
 import mozambiqueRubyImage2 from "@assets/ChatGPT Image Aug 28, 2025, 01_38_13 PM_1756368538684.webp";
 import pigeonsBloodRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 01_45_59 PM_1756368991425.webp";
 import starRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 01_53_58 PM (1)_1756369716418.webp";
+import starRubyImage2 from "@assets/ChatGPT Image Aug 28, 2025, 02_03_35 PM_1756370045339.webp";
 
 // Sample Ceylon Ruby variants
 const ceylonRubies = [
@@ -167,6 +168,15 @@ export default function CeylonRuby() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Star Ruby</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={starRubyImage2}
+                  alt="Star Ruby Faceted"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Star Ruby Faceted</h4>
               </div>
 
             </div>
