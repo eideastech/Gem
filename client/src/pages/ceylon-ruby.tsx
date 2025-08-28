@@ -124,42 +124,6 @@ export default function CeylonRuby() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonSapphireImage}
-                  alt="Pigeon Blood Ruby"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Pigeon Blood</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={pinkSapphireImage}
-                  alt="Deep Red Ruby"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Deep Red</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={newPadparadschaSapphireImage}
-                  alt="Crimson Ruby"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Crimson</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={yellowSapphireImage}
-                  alt="Cherry Red Ruby"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Cherry Red</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
                   src={greenSapphireImage}
                   alt="Pinkish Red Ruby"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
