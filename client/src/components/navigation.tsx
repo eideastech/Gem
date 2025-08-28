@@ -453,7 +453,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Aquamarine</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-citrine">
+                        <a href="/ceylon-citrine" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-citrine">
                           <img 
                             src={ceylonCitrineImage} 
                             alt="Ceylon Citrine" 
@@ -461,7 +461,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Citrine</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-garnet">
+                        <a href="/ceylon-garnet" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-garnet">
                           <img 
                             src={ceylonGarnetImage} 
                             alt="Ceylon Garnet" 
@@ -469,7 +469,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Garnet</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-gray-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-moonstone">
+                        <a href="/ceylon-moonstone" className="flex items-center space-x-2 text-charcoal hover:text-gray-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-moonstone">
                           <img 
                             src={ceylonMoonstoneImage} 
                             alt="Ceylon Moonstone" 
@@ -477,7 +477,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Moonstone</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-peridot">
+                        <a href="/ceylon-peridot" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-peridot">
                           <img 
                             src={ceylonPeridotImage} 
                             alt="Ceylon Peridot" 
@@ -485,7 +485,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Peridot</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-topaz">
+                        <a href="/ceylon-topaz" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-topaz">
                           <img 
                             src={ceylonTopazImage} 
                             alt="Ceylon Topaz" 
@@ -493,7 +493,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Topaz</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-iolite">
+                        <a href="/ceylon-iolite" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-iolite">
                           <img 
                             src={ceylonIoliteImage} 
                             alt="Ceylon Iolite" 

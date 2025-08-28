@@ -19,6 +19,12 @@ import CeylonSpinel from "@/pages/ceylon-spinel";
 import CeylonTourmaline from "@/pages/ceylon-tourmaline";
 import CeylonAmethyst from "@/pages/ceylon-amethyst";
 import CeylonAquamarine from "@/pages/ceylon-aquamarine";
+import CeylonCitrine from "@/pages/ceylon-citrine";
+import CeylonGarnet from "@/pages/ceylon-garnet";
+import CeylonMoonstone from "@/pages/ceylon-moonstone";
+import CeylonPeridot from "@/pages/ceylon-peridot";
+import CeylonTopaz from "@/pages/ceylon-topaz";
+import CeylonIolite from "@/pages/ceylon-iolite";
 
 function Router() {
   return (
@@ -36,6 +42,12 @@ function Router() {
       <Route path="/ceylon-tourmaline" component={CeylonTourmaline}/>
       <Route path="/ceylon-amethyst" component={CeylonAmethyst}/>
       <Route path="/ceylon-aquamarine" component={CeylonAquamarine}/>
+      <Route path="/ceylon-citrine" component={CeylonCitrine}/>
+      <Route path="/ceylon-garnet" component={CeylonGarnet}/>
+      <Route path="/ceylon-moonstone" component={CeylonMoonstone}/>
+      <Route path="/ceylon-peridot" component={CeylonPeridot}/>
+      <Route path="/ceylon-topaz" component={CeylonTopaz}/>
+      <Route path="/ceylon-iolite" component={CeylonIolite}/>
       <Route component={NotFound} />
     </Switch>
   );
