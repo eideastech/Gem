@@ -21,6 +21,7 @@ import ceylonSapphire312 from "@assets/1_1756264596817.jpg";
 import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
 import ceylonSapphire423 from "@assets/25_1756264666907.jpg";
 import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
+import newCeylonRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 12_30_06 PM_1756364489658.webp";
 
 // Sample Ceylon Ruby variants
 const ceylonRubies = [
@@ -60,7 +61,7 @@ export default function CeylonRuby() {
             {/* Left Column: Image and Description */}
             <div className="lg:w-1/2">
               <img 
-                src={royalBlueSapphireImage} 
+                src={newCeylonRubyImage} 
                 alt="Ceylon Ruby"
                 style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
