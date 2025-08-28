@@ -508,7 +508,7 @@ export default function Navigation() {
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Rare & Collector's Ceylon Gems</h3>
                       <div className="space-y-1">
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-chrysoberyl">
+                        <a href="/ceylon-chrysoberyl" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-chrysoberyl">
                           <img 
                             src={ceylonChrysoberylImage} 
                             alt="Ceylon Chrysoberyl" 
@@ -516,7 +516,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Chrysoberyl</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sapphirine">
+                        <a href="/ceylon-sapphirine" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sapphirine">
                           <img 
                             src={ceylonSapphirineImage} 
                             alt="Ceylon Sapphirine" 
@@ -524,7 +524,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Sapphirine</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-yellow-500 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-scapolite">
+                        <a href="/ceylon-scapolite" className="flex items-center space-x-2 text-charcoal hover:text-yellow-500 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-scapolite">
                           <img 
                             src={ceylonScapoliteImage} 
                             alt="Ceylon Scapolite" 
@@ -532,7 +532,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Scapolite</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-zircon">
+                        <a href="/ceylon-zircon" className="flex items-center space-x-2 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-zircon">
                           <img 
                             src={ceylonZirconImage} 
                             alt="Ceylon Zircon" 
@@ -540,7 +540,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Zircon</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kornerupine">
+                        <a href="/ceylon-kornerupine" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kornerupine">
                           <img 
                             src={ceylonKornerupineImage} 
                             alt="Ceylon Kornerupine" 
@@ -548,7 +548,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Kornerupine</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sinhalite">
+                        <a href="/ceylon-sinhalite" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sinhalite">
                           <img 
                             src={ceylonSinhaliteImage} 
                             alt="Ceylon Sinhalite" 
@@ -556,7 +556,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Sinhalite</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-diopside">
+                        <a href="/ceylon-diopside" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-diopside">
                           <img 
                             src={ceylonDiopsideImage} 
                             alt="Ceylon Diopside" 
@@ -564,7 +564,7 @@ export default function Navigation() {
                           />
                           <span>Ceylon Diopside</span>
                         </a>
-                        <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kyanite">
+                        <a href="/ceylon-kyanite" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kyanite">
                           <img 
                             src={ceylonKyaniteImage} 
                             alt="Ceylon Kyanite" 

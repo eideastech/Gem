@@ -25,6 +25,14 @@ import CeylonMoonstone from "@/pages/ceylon-moonstone";
 import CeylonPeridot from "@/pages/ceylon-peridot";
 import CeylonTopaz from "@/pages/ceylon-topaz";
 import CeylonIolite from "@/pages/ceylon-iolite";
+import CeylonChrysoberyl from "@/pages/ceylon-chrysoberyl";
+import CeylonSapphirine from "@/pages/ceylon-sapphirine";
+import CeylonScapolite from "@/pages/ceylon-scapolite";
+import CeylonZircon from "@/pages/ceylon-zircon";
+import CeylonKornerupine from "@/pages/ceylon-kornerupine";
+import CeylonSinhalite from "@/pages/ceylon-sinhalite";
+import CeylonDiopside from "@/pages/ceylon-diopside";
+import CeylonKyanite from "@/pages/ceylon-kyanite";
 
 function Router() {
   return (
@@ -48,6 +56,14 @@ function Router() {
       <Route path="/ceylon-peridot" component={CeylonPeridot}/>
       <Route path="/ceylon-topaz" component={CeylonTopaz}/>
       <Route path="/ceylon-iolite" component={CeylonIolite}/>
+      <Route path="/ceylon-chrysoberyl" component={CeylonChrysoberyl}/>
+      <Route path="/ceylon-sapphirine" component={CeylonSapphirine}/>
+      <Route path="/ceylon-scapolite" component={CeylonScapolite}/>
+      <Route path="/ceylon-zircon" component={CeylonZircon}/>
+      <Route path="/ceylon-kornerupine" component={CeylonKornerupine}/>
+      <Route path="/ceylon-sinhalite" component={CeylonSinhalite}/>
+      <Route path="/ceylon-diopside" component={CeylonDiopside}/>
+      <Route path="/ceylon-kyanite" component={CeylonKyanite}/>
       <Route component={NotFound} />
     </Switch>
   );
