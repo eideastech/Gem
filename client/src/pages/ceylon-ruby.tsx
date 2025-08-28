@@ -24,6 +24,7 @@ import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
 import newCeylonRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 12_30_06 PM_1756364489658.webp";
 import burmeseRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 12_48_58 PM_1756365577435.webp";
 import mozambiqueRubyImage from "@assets/Elegant Faceted Mozambican Ruby_1756365832194.webp";
+import mozambiqueRubyImage2 from "@assets/ChatGPT Image Aug 28, 2025, 01_38_13 PM_1756368538684.webp";
 
 // Sample Ceylon Ruby variants
 const ceylonRubies = [
@@ -182,6 +183,15 @@ export default function CeylonRuby() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Mozambique Ruby</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={mozambiqueRubyImage2}
+                  alt="Mozambique Ruby Pink"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Mozambique Ruby Pink</h4>
               </div>
 
             </div>
