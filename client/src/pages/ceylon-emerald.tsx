@@ -21,6 +21,7 @@ import ceylonSapphire312 from "@assets/1_1756264596817.jpg";
 import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
 import ceylonSapphire423 from "@assets/25_1756264666907.jpg";
 import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
+import newCeylonEmeraldImage from "@assets/4.00-teal-sapphire_sku_4392-4_1756372175462.webp";
 
 // Sample Ceylon Emerald variants
 const ceylonEmeralds = [
@@ -60,7 +61,7 @@ export default function CeylonEmerald() {
             {/* Left Column: Image and Description */}
             <div className="lg:w-1/2">
               <img 
-                src={royalBlueSapphireImage} 
+                src={newCeylonEmeraldImage} 
                 alt="Ceylon Emerald"
                 style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
