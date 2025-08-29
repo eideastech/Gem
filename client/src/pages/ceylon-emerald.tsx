@@ -22,6 +22,7 @@ import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
 import ceylonSapphire423 from "@assets/25_1756264666907.jpg";
 import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
 import newCeylonEmeraldImage from "@assets/4.00-teal-sapphire_sku_4392-4_1756372175462.webp";
+import trapicheEmeraldImage from "@assets/Trapiche-Emerald_1756441851766.webp";
 
 // Sample Ceylon Emerald variants
 const ceylonEmeralds = [
@@ -162,6 +163,15 @@ export default function CeylonEmerald() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Bluish Green</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={trapicheEmeraldImage}
+                  alt="Trapiche Emerald"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Trapiche Emerald</h4>
               </div>
 
             </div>
