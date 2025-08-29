@@ -123,51 +123,6 @@ export default function CeylonEmerald() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonSapphireImage}
-                  alt="Deep Green Emerald"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Deep Green</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={pinkSapphireImage}
-                  alt="Forest Green Emerald"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Forest Green</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={newPadparadschaSapphireImage}
-                  alt="Mint Green Emerald"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Mint Green</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={yellowSapphireImage}
-                  alt="Yellowish Green Emerald"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Yellowish Green</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={greenSapphireImage}
-                  alt="Bluish Green Emerald"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Bluish Green</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
                   src={trapicheEmeraldImage}
                   alt="Trapiche Emerald"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
