@@ -24,6 +24,7 @@ import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
 import newCeylonEmeraldImage from "@assets/4.00-teal-sapphire_sku_4392-4_1756372175462.webp";
 import trapicheEmeraldImage from "@assets/Trapiche-Emerald_1756441851766.webp";
 import catsEyeEmeraldImage from "@assets/v4gxqvz4jls5voqwcojm_1756446971679.webp";
+import starEmeraldImage from "@assets/Gemini_Generated_Image_qezcjeqezcjeqezc_1756465015706.png";
 
 // Sample Ceylon Emerald variants
 const ceylonEmeralds = [
@@ -137,6 +138,15 @@ export default function CeylonEmerald() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Cat's Eye Emerald</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={starEmeraldImage}
+                  alt="Star Emerald"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Star Emerald</h4>
               </div>
 
             </div>
