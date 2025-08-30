@@ -10,7 +10,7 @@ import premiumAlexandriteImage from "@assets/Gemini_Generated_Image_gxqwppgxqwpp
 import collectorsAlexandriteImage from "@assets/Gemini_Generated_Image_4l5iwx4l5iwx4l5i_1756570583303.webp";
 
 // Featured Alexandrite Gallery Images
-import rareAlexandriteImage from "@assets/Gemini_Generated_Image_3plq0q3plq0q3plq_1756570966457.webp";
+import rareAlexandriteImage from "@assets/Gemini_Generated_Image_5kuyz75kuyz75kuy_1756571165536.webp";
 const naturalAlexandriteImage = alexandriteImage;
 const classicAlexandriteImage = alexandriteImage;
 
