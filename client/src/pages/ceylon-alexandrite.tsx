@@ -9,8 +9,8 @@ import transitionAlexandriteImage from "@assets/Gemini_Generated_Image_eret42ere
 import premiumAlexandriteImage from "@assets/Gemini_Generated_Image_gxqwppgxqwppgxqw_1756570215753.webp";
 import collectorsAlexandriteImage from "@assets/Gemini_Generated_Image_4l5iwx4l5iwx4l5i_1756570583303.webp";
 
-// Featured Alexandrite Gallery Images (using main image for now)
-const rareAlexandriteImage = alexandriteImage;
+// Featured Alexandrite Gallery Images
+import rareAlexandriteImage from "@assets/Gemini_Generated_Image_3plq0q3plq0q3plq_1756570966457.webp";
 const naturalAlexandriteImage = alexandriteImage;
 const classicAlexandriteImage = alexandriteImage;
 
