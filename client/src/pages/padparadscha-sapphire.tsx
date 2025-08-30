@@ -123,33 +123,6 @@ export default function PadparadschaSapphire() {
               
               <div className="text-center">
                 <img 
-                  src={padparadschaSapphireImage}
-                  alt="Peach Pink Padparadscha"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Peach Pink</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={newPadparadschaSapphireImage}
-                  alt="Orangish Pink Padparadscha"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Orangish Pink</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={pinkSapphireImage}
-                  alt="Light Padparadscha"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Light Padparadscha</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
                   src={lotusTonePadparadschaImage}
                   alt="Lotus Tone"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
