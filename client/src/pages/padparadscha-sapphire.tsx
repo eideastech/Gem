@@ -11,6 +11,7 @@ import lotusTonePadparadschaImage from "@assets/Gemini_Generated_Image_hvyp6dhvy
 import sunriseTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_16_53 PM_1756565258217.webp";
 import sunsetTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_19_29 PM_1756565412263.webp";
 import salmonBalancedTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_22_00 PM_1756565562106.webp";
+import premiumPadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_27_19 PM_1756565873860.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
@@ -180,7 +181,7 @@ export default function PadparadschaSapphire() {
               
               <div className="text-center">
                 <img 
-                  src={royalBlueTileImage}
+                  src={premiumPadparadschaImage}
                   alt="Premium Padparadscha"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
