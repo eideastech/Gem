@@ -12,6 +12,7 @@ import sunriseTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08
 import sunsetTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_19_29 PM_1756565412263.webp";
 import salmonBalancedTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_22_00 PM_1756565562106.webp";
 import premiumPadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_27_19 PM_1756565873860.webp";
+import sunsetPadparadschaGalleryImage from "@assets/Vibrant Pink-Orange Sapphire Gemstone_1756565990784.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
@@ -190,7 +191,7 @@ export default function PadparadschaSapphire() {
 
               <div className="text-center">
                 <img 
-                  src={cornflowerBlueTileImage}
+                  src={sunsetPadparadschaGalleryImage}
                   alt="Sunset Padparadscha"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
