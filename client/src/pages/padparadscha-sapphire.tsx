@@ -10,6 +10,7 @@ import colorMixSapphireImage from "@assets/ILA5476_171_1756209297628.webp";
 import lotusTonePadparadschaImage from "@assets/Gemini_Generated_Image_hvyp6dhvyp6dhvyp_1756564592599.webp";
 import sunriseTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_16_53 PM_1756565258217.webp";
 import sunsetTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_19_29 PM_1756565412263.webp";
+import salmonBalancedTonePadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_22_00 PM_1756565562106.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
@@ -172,6 +173,15 @@ export default function PadparadschaSapphire() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Sunset Tone</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={salmonBalancedTonePadparadschaImage}
+                  alt="Salmon / Balanced Tone"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Salmon / Balanced Tone</h4>
               </div>
 
             </div>
