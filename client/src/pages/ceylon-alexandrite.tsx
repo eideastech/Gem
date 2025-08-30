@@ -7,9 +7,9 @@ import daylightAlexandriteImage from "@assets/Gemini_Generated_Image_2z1auq2z1au
 import incandescentAlexandriteImage from "@assets/Gemini_Generated_Image_4vgzst4vgzst4vgz_1756569467484.webp";
 import transitionAlexandriteImage from "@assets/Gemini_Generated_Image_eret42eret42eret_1756569687253.webp";
 import premiumAlexandriteImage from "@assets/Gemini_Generated_Image_f02lu3f02lu3f02l_1756569933853.webp";
+import collectorsAlexandriteImage from "@assets/Gemini_Generated_Image_gxqwppgxqwppgxqw_1756570155167.webp";
 
 // Featured Alexandrite Gallery Images (using main image for now)
-const collectorsAlexandriteImage = alexandriteImage;
 const rareAlexandriteImage = alexandriteImage;
 const naturalAlexandriteImage = alexandriteImage;
 const classicAlexandriteImage = alexandriteImage;
