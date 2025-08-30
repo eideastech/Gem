@@ -3,9 +3,9 @@ import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import alexandriteImage from "@assets/ceylon_alexandrite_equal_1755968020895.webp";
+import daylightAlexandriteImage from "@assets/Gemini_Generated_Image_2z1auq2z1auq2z1a (1)_1756569349250.webp";
 
-// Sample Alexandrite images for different views (using main alexandrite image for now)
-const daylightAlexandriteImage = alexandriteImage;
+// Sample Alexandrite images for different views
 const incandescentAlexandriteImage = alexandriteImage;
 const transitionAlexandriteImage = alexandriteImage;
 
