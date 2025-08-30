@@ -11,7 +11,7 @@ import collectorsAlexandriteImage from "@assets/Gemini_Generated_Image_4l5iwx4l5
 
 // Featured Alexandrite Gallery Images
 import rareAlexandriteImage from "@assets/Gemini_Generated_Image_5kuyz75kuyz75kuy_1756571165536.webp";
-const naturalAlexandriteImage = alexandriteImage;
+import naturalAlexandriteImage from "@assets/Gemini_Generated_Image_ttlib1ttlib1ttli_1756571310577.webp";
 const classicAlexandriteImage = alexandriteImage;
 
 // Sample Ceylon Alexandrite variants
