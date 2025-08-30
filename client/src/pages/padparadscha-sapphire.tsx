@@ -7,6 +7,7 @@ import newPadparadschaSapphireImage from "@assets/pad sppier_1756208632079.webp"
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
 import yellowSapphireImage from "@assets/ChatGPT Image Aug 26, 2025, 05_17_31 PM_1756208975034.webp";
 import colorMixSapphireImage from "@assets/ILA5476_171_1756209297628.webp";
+import lotusTonePadparadschaImage from "@assets/Gemini_Generated_Image_hvyp6dhvyp6dhvyp_1756564592599.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
@@ -142,6 +143,15 @@ export default function PadparadschaSapphire() {
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Light Padparadscha</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={lotusTonePadparadschaImage}
+                  alt="Lotus Tone"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Lotus Tone</h4>
               </div>
 
             </div>
