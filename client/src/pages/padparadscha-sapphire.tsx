@@ -18,7 +18,7 @@ import peachyPadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_33_2
 import collectorPadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_36_46 PM_1756566461197.webp";
 import padparadscha185ctsImage from "@assets/Gemini_Generated_Image_7glxmu7glxmu7glx_1756566785971.webp";
 import padparadscha247ctsImage from "@assets/Gemini_Generated_Image_2ubgtm2ubgtm2ubg_1756567227478.webp";
-import padparadscha162ctsImage from "@assets/Gemini_Generated_Image_pgsvampgsvampgsv_1756567816353.webp";
+import padparadscha162ctsImage from "@assets/Gemini_Generated_Image_ec05p5ec05p5ec05_1756568094603.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
