@@ -17,6 +17,7 @@ import lotusPadparadschaGalleryImage from "@assets/ChatGPT Image Aug 30, 2025, 0
 import peachyPadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_33_21 PM_1756566250727.webp";
 import collectorPadparadschaImage from "@assets/ChatGPT Image Aug 30, 2025, 08_36_46 PM_1756566461197.webp";
 import padparadscha185ctsImage from "@assets/Gemini_Generated_Image_7glxmu7glxmu7glx_1756566785971.webp";
+import padparadscha247ctsImage from "@assets/Gemini_Generated_Image_2ubgtm2ubgtm2ubg_1756567227478.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
@@ -33,7 +34,7 @@ import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
 // Sample Padparadscha Sapphire variants
 const padparadschaSapphires = [
   { id: 1, name: "Padparadscha Sapphire - 1.85 cts", carat: "1.85", image: padparadscha185ctsImage, price: "$18,450.50" },
-  { id: 2, name: "Padparadscha Sapphire - 2.47 cts", carat: "2.47", image: ceylonSapphire312, price: "$32,890.25" },
+  { id: 2, name: "Padparadscha Sapphire - 2.47 cts", carat: "2.47", image: padparadscha247ctsImage, price: "$32,890.25" },
   { id: 3, name: "Padparadscha Sapphire - 1.62 cts", carat: "1.62", image: ceylonSapphire187, price: "$26,750.80" },
   { id: 4, name: "Padparadscha Sapphire - 3.18 cts", carat: "3.18", image: ceylonSapphire423, price: "$45,290.40" },
   { id: 5, name: "Padparadscha Sapphire - 2.95 cts", carat: "2.95", image: ceylonPinkSapphire, price: "Ask for Price" },
