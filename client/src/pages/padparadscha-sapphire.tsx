@@ -112,59 +112,6 @@ export default function PadparadschaSapphire() {
 
         </div>
 
-        {/* Padparadscha Types Section */}
-        <div className="py-0 border-t border-gray-100">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            {/* Section Header */}
-            <div className="text-center mb-0 pt-2">
-              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
-                Padparadscha by Tone
-              </h2>
-            </div>
-            
-            {/* Single Line with Images */}
-            <div className="flex flex-wrap justify-center gap-6">
-              
-              <div className="text-center">
-                <img 
-                  src={lotusTonePadparadschaImage}
-                  alt="Lotus Tone"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Lotus Tone</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={sunriseTonePadparadschaImage}
-                  alt="Sunrise Tone"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Sunrise Tone</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={sunsetTonePadparadschaImage}
-                  alt="Sunset Tone"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Sunset Tone</h4>
-              </div>
-
-              <div className="text-center">
-                <img 
-                  src={salmonBalancedTonePadparadschaImage}
-                  alt="Salmon / Balanced Tone"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
-                />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Salmon / Balanced Tone</h4>
-              </div>
-
-            </div>
-          </div>
-        </div>
 
         {/* Featured Padparadscha Gallery Section */}
         <div className="py-12 bg-white border-t border-gray-100">
