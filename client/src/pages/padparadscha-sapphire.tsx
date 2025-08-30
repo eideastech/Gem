@@ -21,6 +21,7 @@ import padparadscha247ctsImage from "@assets/Gemini_Generated_Image_2ubgtm2ubgtm
 import padparadscha162ctsImage from "@assets/Gemini_Generated_Image_ec05p5ec05p5ec05_1756568094603.webp";
 import padparadscha318ctsImage from "@assets/Gemini_Generated_Image_agwm8gagwm8gagwm_1756568324908.webp";
 import padparadscha295ctsImage from "@assets/Gemini_Generated_Image_4rc8zy4rc8zy4rc8_1756568508473.webp";
+import padparadscha402ctsImage from "@assets/Gemini_Generated_Image_2z1auq2z1auq2z1a_1756568702492.webp";
 
 // Featured Padparadscha Gallery Images
 import royalBlueTileImage from "@assets/1_1756258759695.jpg";
@@ -41,7 +42,7 @@ const padparadschaSapphires = [
   { id: 3, name: "Padparadscha Sapphire - 1.62 cts", carat: "1.62", image: padparadscha162ctsImage, price: "$26,750.80" },
   { id: 4, name: "Padparadscha Sapphire - 3.18 cts", carat: "3.18", image: padparadscha318ctsImage, price: "$45,290.40" },
   { id: 5, name: "Padparadscha Sapphire - 2.95 cts", carat: "2.95", image: padparadscha295ctsImage, price: "Ask for Price" },
-  { id: 6, name: "Padparadscha Sapphire - 4.02 cts", carat: "4.02", image: royalBlueTileImage, price: "Ask for Price" },
+  { id: 6, name: "Padparadscha Sapphire - 4.02 cts", carat: "4.02", image: padparadscha402ctsImage, price: "Ask for Price" },
 ];
 
 export default function PadparadschaSapphire() {
