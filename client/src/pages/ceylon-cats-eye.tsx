@@ -2,8 +2,24 @@ import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/navigation";
-import catsEyeImage from "@assets/ChatGPT Image Aug 23, 2025, 10_30_09 PM_1755968418371.png";
+import catsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+
+// Cat's Eye Hue Variations for Slider
+import goldenGreenCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+import honeyYellowCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+import brownishGreenCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+
+// Sample Ceylon Cat's Eye variants
+const ceylonCatsEyes = [
+  { id: 1, name: "Ceylon Cat's Eye - 3.15 cts", carat: "3.15", image: catsEyeImage, price: "$8,950.00" },
+  { id: 2, name: "Ceylon Cat's Eye - 2.84 cts", carat: "2.84", image: catsEyeImage, price: "$7,200.00" },
+  { id: 3, name: "Ceylon Cat's Eye - 5.12 cts", carat: "5.12", image: catsEyeImage, price: "$15,400.00" },
+  { id: 4, name: "Ceylon Cat's Eye - 1.97 cts", carat: "1.97", image: catsEyeImage, price: "$4,850.00" },
+  { id: 5, name: "Ceylon Cat's Eye - 4.23 cts", carat: "4.23", image: catsEyeImage, price: "Ask for Price" },
+  { id: 6, name: "Ceylon Cat's Eye - 6.78 cts", carat: "6.78", image: catsEyeImage, price: "Ask for Price" },
+  { id: 7, name: "Ceylon Cat's Eye - 2.45 cts", carat: "2.45", image: catsEyeImage, price: "$6,200.00" },
+  { id: 8, name: "Ceylon Cat's Eye - 3.89 cts", carat: "3.89", image: catsEyeImage, price: "Ask for Price" },
+];
 
 export default function CeylonCatsEye() {
   const { t } = useTranslation();
@@ -13,173 +29,380 @@ export default function CeylonCatsEye() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Navigation />
-      
       {/* Breadcrumb Navigation */}
-      <nav className="bg-gray-50 px-4 py-3 text-sm text-gray-600">
-        <div className="max-w-7xl mx-auto">
-          <Link href="/" className="hover:text-blue-600">Home</Link> / 
-          <Link href="#" className="hover:text-blue-600"> Ceylon Gems</Link> / 
-          <span className="text-gray-900">Ceylon Cat's Eye</span>
+      <div className="bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+          <nav className="flex items-center space-x-2 text-sm text-gray-600">
+            <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
+            <span className="text-gray-400">›</span>
+            <span className="hover:text-blue-600 transition-colors cursor-pointer">Ceylon Gemstones</span>
+            <span className="text-gray-400">›</span>
+            <span className="text-gray-900 font-medium">Ceylon Cat's Eye</span>
+          </nav>
         </div>
-      </nav>
+      </div>
 
-      <div className="max-w-7xl mx-auto px-4 py-8">
-        {/* Main Content Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
-          {/* Left Column - Image */}
-          <div className="space-y-6">
-            <div className="bg-white rounded-lg overflow-hidden shadow-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div className="py-4">
+          {/* Top Section: Image Left, Description Right */}
+          <div className="flex flex-col lg:flex-row gap-6 items-start">
+            {/* Left Column: Image and Description */}
+            <div className="lg:w-1/2">
               <img 
                 src={catsEyeImage} 
-                alt="Ceylon Cat's Eye Natural"
-                className="w-full h-auto object-contain"
-                data-testid="cats-eye-hero-image"
+                alt="Ceylon Cat's Eye"
+                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
+              <div className="space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Mined in the gem-rich central and southern provinces of Sri Lanka, these Cat's Eye gems are cut with precision to enhance their striking visual effect. Expert Sri Lankan lapidaries ensure the chatoyancy is sharp, well-centered, and vivid—qualities that define premium Ceylon Cat's Eye stones.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Their high durability and distinct glow make them ideal for rings and amulets. Sri Lanka upholds ethical mining practices and gemstone certification, ensuring authenticity and trust in every stone.
+                </p>
+              </div>
             </div>
-          </div>
 
-          {/* Right Column - Content */}
-          <div className="space-y-6">
-            <div>
-              <h1 className="text-4xl font-bold text-gray-900 mb-2" data-testid="cats-eye-title">
-                Ceylon Cat's Eye – Natural
-              </h1>
-              <p className="text-xl text-gray-600 mb-6" data-testid="cats-eye-subtitle">
+            {/* Right Column: Title and Description */}
+            <div className="lg:w-1/2">
+              <h2 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+                Ceylon Cat's Eye – The Mysterious Glow
+              </h2>
+              <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
                 Premium quality natural Ceylon Cat's Eye from Sri Lanka
-              </p>
-            </div>
-
-            <div className="prose prose-lg text-gray-700 space-y-4">
-              <p>
-                Ceylon Cat's Eye chrysoberyl represents one of the most mesmerizing optical phenomena in the gemstone world. This extraordinary gem displays a sharp, bright line of light that moves across the stone's surface, resembling the slit eye of a cat when properly cut and illuminated.
-              </p>
-              
-              <p>
-                Sri Lanka is the primary source of the world's finest cat's eye chrysoberyl, with specimens displaying exceptional clarity and a sharp, well-defined chatoyant band. The island's ancient alluvial deposits have yielded cat's eye stones that have adorned royal collections for centuries.
-              </p>
-              
-              <p>
-                The chatoyancy effect in Ceylon cat's eye is created by parallel inclusions of fine rutile needles within the chrysoberyl crystal structure. When cut en cabochon, these inclusions reflect light to create the distinctive moving band that gives the stone its mystical appearance.
-              </p>
-              
-              <p>
-                Ceylon Cat's Eye chrysoberyl ranks 8.5 on the Mohs hardness scale, making it highly durable and perfect for jewelry applications. The most prized specimens display a sharp, bright chatoyant band against a honey-colored or golden-brown background.
-              </p>
-              
-              <p>
-                The cutting of cat's eye chrysoberyl requires exceptional skill and experience. The gem must be oriented precisely to maximize the chatoyant effect, with the cabochon cut executed to perfect proportions to achieve the sharpest possible eye.
-              </p>
-              
-              <p>
-                European collectors particularly value Ceylon cat's eye for its rarity and mystical beauty. These stones have been associated with good fortune and protection throughout history, making them highly sought after for both their aesthetic appeal and cultural significance.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* About Section */}
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8" data-testid="about-cats-eye-title">
-            About Ceylon Cat's Eye
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-900">Cutting Process</h3>
-              <p className="text-gray-700">
-                Cat's eye stones must be cut en cabochon with precise orientation parallel to the rutile inclusions to maximize the chatoyant effect. The dome height and proportions are crucial for optimal light reflection.
-              </p>
-              
-              <h3 className="text-xl font-semibold text-gray-900">Gemstone Type</h3>
-              <p className="text-gray-700">
-                Ceylon Cat's Eye is a variety of chrysoberyl containing parallel rutile needle inclusions that create the chatoyancy effect. It ranks 8.5 on the Mohs hardness scale.
-              </p>
-            </div>
-            
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-900">Popular Shapes</h3>
-              <p className="text-gray-700">
-                Oval cabochons are the traditional and most popular cut for cat's eye stones, though round cabochons are also prized. The cabochon cut is essential to display the chatoyant effect.
-              </p>
-              
-              <h3 className="text-xl font-semibold text-gray-900">Ethical Mining</h3>
-              <p className="text-gray-700">
-                Our Ceylon cat's eye stones are ethically sourced from traditional mining operations in Sri Lanka, supporting local communities and ensuring sustainable extraction practices.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Gem Collection Section */}
-        <section>
-          <div className="flex justify-between items-center mb-8">
-            <h2 className="text-3xl font-bold text-gray-900" data-testid="collection-title">
-              Ceylon Cat's Eye Collection
-            </h2>
-            
-            <div className="flex items-center space-x-4">
-              <select 
-                value={sortBy} 
-                onChange={(e) => setSortBy(e.target.value)}
-                className="border border-gray-300 rounded-md px-3 py-2 text-sm"
-                data-testid="sort-select"
-              >
-                <option value="featured">Featured</option>
-                <option value="price-low">Price: Low to High</option>
-                <option value="price-high">Price: High to Low</option>
-                <option value="carat">Carat Weight</option>
-              </select>
-              
-              <div className="flex border border-gray-300 rounded-md overflow-hidden">
-                <button 
-                  onClick={() => setViewMode("grid")}
-                  className={`p-2 ${viewMode === "grid" ? "bg-blue-600 text-white" : "bg-white text-gray-600"}`}
-                  data-testid="view-grid"
-                >
-                  <Grid className="h-4 w-4" />
-                </button>
-                <button 
-                  onClick={() => setViewMode("list")}
-                  className={`p-2 ${viewMode === "list" ? "bg-blue-600 text-white" : "bg-white text-gray-600"}`}
-                  data-testid="view-list"
-                >
-                  <List className="h-4 w-4" />
-                </button>
+              </h4>
+              <div className="sosna-education-content space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Cat's Eye, also known as Chrysoberyl Cat's Eye, is revered for its unique 'chatoyancy'—a silky band of light that glides across the surface of the stone. This mesmerizing visual effect, resembling a feline's eye in low light, makes it one of the most sought-after gemstones for collectors and spiritual enthusiasts alike.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka's Cat's Eye stones are considered among the finest in the world due to their clarity, golden-green tone, and perfect centering of the eye. It is believed to bring protection, good fortune, and ward off negative energies.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  The chatoyancy effect in Ceylon Cat's Eye is created by parallel inclusions of fine rutile needles within the chrysoberyl crystal structure. When cut en cabochon, these inclusions reflect light to create the distinctive moving band that gives the stone its mystical appearance.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  European collectors particularly value Ceylon Cat's Eye for its rarity and mystical beauty. These stones have been associated with good fortune and protection throughout history, making them highly sought after for both their aesthetic appeal and cultural significance.
+                </p>
               </div>
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Cat's Eye {item}</span>
+        </div>
+
+        {/* Cat's Eye Hues Section */}
+        <div className="py-0 border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-0 pt-2">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Cat's Eye by Hue
+              </h2>
+            </div>
+            
+            {/* Single Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
+              
+              <div className="text-center">
+                <img 
+                  src={goldenGreenCatsEyeImage}
+                  alt="Golden Green Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Golden Green</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={honeyYellowCatsEyeImage}
+                  alt="Honey Yellow Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Honey Yellow</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={brownishGreenCatsEyeImage}
+                  alt="Brownish Green Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Brownish Green</h4>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        {/* Featured Cat's Eye Gallery Section */}
+        <div className="py-12 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-8">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Featured Ceylon Cat's Eyes
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Discover our exquisite collection of premium Ceylon Cat's Eyes, each showcasing exceptional chatoyancy and mystical beauty
+              </p>
+            </div>
+            
+            {/* Simple Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
+              
+              <div className="text-center">
+                <img 
+                  src={catsEyeImage}
+                  alt="Premium Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Premium Cat's Eye</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={catsEyeImage}
+                  alt="Collectors Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Collectors Cat's Eye</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={catsEyeImage}
+                  alt="Rare Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Rare Cat's Eye</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={catsEyeImage}
+                  alt="Natural Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Natural Cat's Eye</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={catsEyeImage}
+                  alt="Classic Cat's Eye"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Classic Cat's Eye</h4>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <div className="border-b border-gray-100"></div>
+
+        {/* Filter & Sort Section */}
+        <div className="py-6 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 border-b border-gray-100">
+          <button 
+            onClick={() => setShowFilters(!showFilters)}
+            className="flex items-center gap-2 bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded-lg transition-colors"
+            data-testid="filter-toggle"
+          >
+            <Filter className="h-4 w-4" />
+            <span className="font-medium">Filter & Sort</span>
+          </button>
+
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2">
+              <label className="text-sm font-medium text-gray-700">Sort by</label>
+              <div className="relative">
+                <select 
+                  value={sortBy}
+                  onChange={(e) => setSortBy(e.target.value)}
+                  className="appearance-none bg-white border border-gray-300 rounded-md px-3 py-2 pr-8 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                >
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price, low to high</option>
+                  <option value="price-high">Price, high to low</option>
+                  <option value="carat-low">Carat, low to high</option>
+                  <option value="carat-high">Carat, high to low</option>
+                </select>
+                <ChevronDown className="absolute right-2 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400 pointer-events-none" />
+              </div>
+            </div>
+
+            <div className="flex items-center gap-1 border border-gray-300 rounded-md">
+              <button
+                onClick={() => setViewMode("list")}
+                className={`p-2 ${viewMode === "list" ? "bg-blue-500 text-white" : "text-gray-600 hover:text-gray-900"}`}
+                data-testid="view-list"
+              >
+                <List className="h-4 w-4" />
+              </button>
+              <button
+                onClick={() => setViewMode("grid")}
+                className={`p-2 ${viewMode === "grid" ? "bg-blue-500 text-white" : "text-gray-600 hover:text-gray-900"}`}
+                data-testid="view-grid"
+              >
+                <Grid className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Filter Panel (Collapsible) */}
+        {showFilters && (
+          <div className="py-6 bg-gray-50 rounded-lg my-4 p-4">
+            <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
+              <div>
+                <h4 className="font-medium text-gray-900 mb-2">Carat Weight</h4>
+                <div className="space-y-1 text-sm">
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />1.0 - 2.0 ct</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />2.0 - 3.0 ct</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />3.0 - 5.0 ct</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />5.0+ ct</label>
                 </div>
-                <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Cat's Eye - {(Math.random() * 5 + 2).toFixed(2)} cts</h3>
-                  <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
-                  <div className="flex justify-between items-center">
-                    <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 15000 + 8000).toLocaleString()}
-                    </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
-                      {t('common.buyNow')}
-                    </button>
-                  </div>
+              </div>
+              <div>
+                <h4 className="font-medium text-gray-900 mb-2">Shape</h4>
+                <div className="space-y-1 text-sm">
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Oval Cabochon</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Round Cabochon</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Cushion Cabochon</label>
                 </div>
+              </div>
+              <div>
+                <h4 className="font-medium text-gray-900 mb-2">Chatoyancy</h4>
+                <div className="space-y-1 text-sm">
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Sharp Eye</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Well-Centered</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Vivid Band</label>
+                </div>
+              </div>
+              <div>
+                <h4 className="font-medium text-gray-900 mb-2">Color</h4>
+                <div className="space-y-1 text-sm">
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Golden Green</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Honey Yellow</label>
+                  <label className="flex items-center"><input type="checkbox" className="mr-2" />Brownish Green</label>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Product Grid - Modern Gem Tiles */}
+        <div className="py-6">
+          <div className={`grid ${viewMode === "grid" ? "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" : "grid-cols-1"} gap-4`}>
+            {ceylonCatsEyes.map((catsEye) => (
+              <div 
+                key={catsEye.id} 
+                className={`gem-tile ${viewMode === "list" ? "flex" : ""}`}
+                data-testid={`gem-card-${catsEye.id}`}
+              >
+                {viewMode === "grid" ? (
+                  // Grid View - Large Image Display Layout
+                  <>
+                    {/* Large Image Section */}
+                    <div className="gem-tile-image-container">
+                      <img 
+                        src={catsEye.image} 
+                        alt={catsEye.name}
+                        className="gem-tile-image"
+                      />
+                    </div>
+                    
+                    {/* Typography Below Image */}
+                    <div className="p-2">
+                      {/* Gem Title */}
+                      <h3 className="font-semibold text-gray-900 text-sm mb-2 leading-tight">
+                        Ceylon Cat's Eye - {catsEye.carat} cts
+                      </h3>
+                      
+                      {/* Price */}
+                      <div className="mb-2">
+                        <span className="text-lg font-bold text-gray-900">
+                          {catsEye.price}
+                        </span>
+                      </div>
+                      
+                      {/* Size & Origin */}
+                      <div className="space-y-1 mb-3 text-xs text-gray-600">
+                        <div>11.90 x 9.70 x 5.00 mm</div>
+                        <div>{t('common.natural')} Ceylon</div>
+                      </div>
+                      
+                      {/* Button Bar */}
+                      <div className="space-y-2">
+                        <button 
+                          className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-md text-xs"
+                          data-testid={`buy-now-${catsEye.id}`}
+                        >
+                          {t('common.buyNow')}
+                        </button>
+                        <button 
+                          className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-sm text-xs border border-gray-300"
+                          data-testid={`add-cart-${catsEye.id}`}
+                        >
+                          {t('common.addToCart')}
+                        </button>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  // List View - Horizontal Layout with Large Image
+                  <>
+                    <div className="gem-tile-image-container-list">
+                      <img 
+                        src={catsEye.image} 
+                        alt={catsEye.name}
+                        className="gem-tile-image-list"
+                      />
+                    </div>
+                    <div className="p-4 flex-1 flex flex-col justify-between">
+                      <div>
+                        <h3 className="font-semibold text-gray-900 text-base mb-2">
+                          Ceylon Cat's Eye - {catsEye.carat} cts
+                        </h3>
+                        <div className="mb-2">
+                          <span className="text-xl font-bold text-gray-900">
+                            {catsEye.price}
+                          </span>
+                        </div>
+                        <div className="space-y-1 mb-3 text-sm text-gray-600">
+                          <div>11.90 x 9.70 x 5.00 mm</div>
+                          <div>{t('common.natural')} Ceylon</div>
+                        </div>
+                      </div>
+                      <div className="flex gap-2">
+                        <button 
+                          className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-md text-sm"
+                          data-testid={`buy-now-${catsEye.id}`}
+                        >
+                          {t('common.buyNow')}
+                        </button>
+                        <button 
+                          className="flex-1 bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-sm text-sm border border-gray-300"
+                          data-testid={`add-cart-${catsEye.id}`}
+                        >
+                          {t('common.addToCart')}
+                        </button>
+                      </div>
+                    </div>
+                  </>
+                )}
               </div>
             ))}
           </div>
 
           {/* Load More Button */}
-          <div className="text-center py-8">
-            <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-6 py-3 rounded-lg transition-colors">
-              {t('common.loadMore')}
-            </button>
-          </div>
-        </section>
+          <button className="w-full mt-8 bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-3 px-6 rounded-lg transition-colors">
+            {t('common.loadMore')}
+          </button>
+        </div>
       </div>
     </div>
   );

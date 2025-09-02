@@ -1,0 +1,48 @@
+Please update the /ceylon-cats-eye page to match the exact layout, font, structure, and spacing as the /ceylon-blue-sapphire page.
+
+🔧 Implementation Guide:
+🔹 1. Page Path
+/ceylon-cats-eye
+
+🔹 2. Header Section (Top Left Image + Right Description Block)
+
+Image: Use the previously uploaded [Ceylon Cat’s Eye image](uploaded: ceylon_cats_eye.webp)
+
+Title: Ceylon Cat’s Eye – The Mysterious Glow
+
+Right Description Block:
+
+Ceylon Cat’s Eye, also known as Chrysoberyl Cat’s Eye, is revered for its unique ‘chatoyancy’—a silky band of light that glides across the surface of the stone. This mesmerizing visual effect, resembling a feline’s eye in low light, makes it one of the most sought-after gemstones for collectors and spiritual enthusiasts alike.
+
+Sri Lanka’s Cat’s Eye stones are considered among the finest in the world due to their clarity, golden-green tone, and perfect centering of the eye. It is believed to bring protection, good fortune, and ward off negative energies.
+
+🔹 3. Description Below Image
+
+Same styling as /ceylon-blue-sapphire, full-width paragraph:
+
+Mined in the gem-rich central and southern provinces of Sri Lanka, these Cat’s Eye gems are cut with precision to enhance their striking visual effect. Expert Sri Lankan lapidaries ensure the chatoyancy is sharp, well-centered, and vivid—qualities that define premium Ceylon Cat’s Eye stones.
+
+Their high durability and distinct glow make them ideal for rings and amulets. Sri Lanka upholds ethical mining practices and gemstone certification, ensuring authenticity and trust in every stone.
+
+🔹 4. Optional Slider Section (if needed)
+
+Add a small horizontal slider showcasing:
+
+Different hues: Golden Green, Honey Yellow, Brownish Green
+
+Image + Gem Name (center aligned)
+
+Smooth scroll with 4–6 gems per row
+
+🔹 5. Menu Navigation Update
+
+Ensure the gem is listed in the Ceylon Gems dropdown menu:
+
+<li><a href="/ceylon-cats-eye">Ceylon Cat’s Eye</a></li>
+
+🔹 6. Design Consistency
+
+✅ Font
+✅ Section spacing
+✅ Image left + description right
+✅ Mobile responsiveness

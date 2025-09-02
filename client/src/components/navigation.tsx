@@ -8,7 +8,7 @@ import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.we
 import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import ceylonAlexandriteImage from "@assets/ceylon_alexandrite_equal_1755968020895.webp";
-import ceylonCatsEyeImage from "@assets/ChatGPT Image Aug 23, 2025, 10_30_09 PM_1755968418371.png";
+import ceylonCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 import ceylonStarSapphireImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
 import allCeylonCollectionImage from "@assets/images (23)_1755851423647.jpg";
 import ceylonStarRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
