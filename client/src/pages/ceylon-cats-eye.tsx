@@ -10,7 +10,7 @@ import catsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 // Cat's Eye Hue Variations for Slider
 import goldenGreenCatsEyeImage from "@assets/golden_green_ceylon_cats_eye_1756876776917.webp";
-import honeyYellowCatsEyeImage from "@assets/ChatGPT Image Sep 3, 2025, 11_03_58 AM_1756880881029.webp";
+import honeyYellowCatsEyeImage from "@assets/honey-yellow-cats-eye.webp";
 import brownishGreenCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 // Sample Ceylon Cat's Eye variants
