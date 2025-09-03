@@ -1,0 +1,76 @@
+Prompt to Update /ceylon-star-sapphire Page — Same as /ceylon-blue-sapphire Layout
+
+Please update the page /ceylon-star-sapphire using the exact structure, layout, font styles, and visual flow from /ceylon-blue-sapphire.
+
+🔧 Update Prompt:
+🔹 1. Page Path
+/ceylon-star-sapphire
+
+🔹 2. Hero Section (Top Left Image + Right Details)
+
+Image: Use a suitable, elegant Ceylon Star Sapphire image with subtle highlight (not overpowering)
+
+Header Title:
+
+Ceylon Star Sapphire – The Celestial Gemstone
+
+
+Right Description Block:
+
+Ceylon Star Sapphires are famous for their unique optical phenomenon—asterism—a star-like pattern that appears on the surface when exposed to direct light. This effect is caused by needle-like inclusions of rutile, making each gem uniquely captivating.
+
+Sri Lanka is one of the world's leading sources of natural Star Sapphires, offering deep blue, violet, and gray-toned stones with strong, centered stars. These rare gems are prized for their mystical appeal and durability.
+
+🔹 3. Description Below Image
+
+Place this full-width descriptive paragraph below the image (with proper alignment and spacing):
+
+Ceylon Star Sapphires are mined primarily in the Ratnapura region of Sri Lanka. Local lapidaries employ precise cutting methods to retain the asterism and polish the dome-shaped cabochon to perfection. These gems are cherished in high-end jewelry and spiritual applications due to their symbolism of wisdom and divine guidance.
+
+Sri Lanka ensures ethical sourcing and gem certification standards, making Star Sapphires a timeless investment for collectors and gem lovers worldwide.
+
+🔹 4. Optional Slider Section (if space allows)
+
+Add a sliding gallery of:
+
+Different star sapphire hues:
+
+Deep Royal Blue
+
+Silvery Gray
+
+Violet Star
+
+Display as: Image + Gem Name tiles
+
+Use same styling as /ceylon-blue-sapphire
+
+🔹 5. Menu Bar Update
+
+Add this to the Ceylon Gems dropdown:
+
+<li><a href="/ceylon-star-sapphire">Ceylon Star Sapphire</a></li>
+
+🔹 6. Design & Styling Guidelines
+
+Use same font family and font size as /ceylon-blue-sapphire
+
+Ensure desktop and mobile responsiveness
+
+Maintain image on left, text on right layout
+
+Reduce white space under the image
+
+Apply soft highlight effect if needed
+
+✅ Let me know when you're ready to proceed with other gem pages like:
+
+/ceylon-ruby
+
+/ceylon-emerald
+
+/padparadscha-sapphire
+
+/ceylon-alexandrite
+
+etc.
