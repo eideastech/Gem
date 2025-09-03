@@ -207,11 +207,11 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src={catsEyeImage}
-                  alt="Rare Cat's Eye"
+                  src="/images/natural-cats-eye.webp"
+                  alt="Natural Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Rare Cat's Eye</h4>
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Natural Cat's Eye</h4>
               </div>
 
               <div className="text-center">
