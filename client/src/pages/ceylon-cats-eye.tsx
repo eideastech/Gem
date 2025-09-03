@@ -225,7 +225,7 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src={catsEyeImage}
+                  src="/images/classic-cats-eye.webp"
                   alt="Classic Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
