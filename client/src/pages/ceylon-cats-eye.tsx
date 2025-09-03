@@ -141,7 +141,7 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src={honeyYellowCatsEyeImage}
+                  src="/attached_assets/ChatGPT Image Sep 3, 2025, 11_03_58 AM_1756877752176.webp"
                   alt="Honey Yellow Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
