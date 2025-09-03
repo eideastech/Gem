@@ -150,9 +150,13 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src="/images/brownish-green-cats-eye.webp"
+                  src="/images/brownish-green-cats-eye.webp?v=2"
                   alt="Brownish Green Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  onError={(e) => {
+                    console.error('Failed to load brownish green image:', e);
+                    e.currentTarget.style.border = '2px solid red';
+                  }}
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Brownish Green</h4>
               </div>
