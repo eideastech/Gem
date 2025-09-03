@@ -141,7 +141,7 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src="/src/assets/honey-yellow-cats-eye.webp"
+                  src="/images/honey-yellow-cats-eye.webp"
                   alt="Honey Yellow Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -150,7 +150,7 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src="/src/assets/brownish-green-cats-eye.webp"
+                  src="/images/brownish-green-cats-eye.webp"
                   alt="Brownish Green Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
