@@ -2,8 +2,12 @@ import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/navigation";
 import starRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
+
+// Star Ruby Hue Variations for Slider
+import deepRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
+import pinkishRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
+import purplishRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 
 export default function CeylonStarRuby() {
   const { t } = useTranslation();
@@ -13,73 +17,117 @@ export default function CeylonStarRuby() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Navigation />
-      
       {/* Breadcrumb Navigation */}
-      <nav className="bg-gray-50 px-4 py-3 text-sm text-gray-600">
-        <div className="max-w-7xl mx-auto">
-          <Link href="/" className="hover:text-blue-600">Home</Link> / 
-          <Link href="#" className="hover:text-blue-600"> Ceylon Gems</Link> / 
-          <span className="text-gray-900">Ceylon Star Ruby</span>
+      <div className="bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+          <nav className="flex items-center space-x-2 text-sm text-gray-600">
+            <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
+            <span className="text-gray-400">›</span>
+            <span className="hover:text-blue-600 transition-colors cursor-pointer">Ceylon Gemstones</span>
+            <span className="text-gray-400">›</span>
+            <span className="text-gray-900 font-medium">Ceylon Star Ruby</span>
+          </nav>
         </div>
-      </nav>
+      </div>
 
-      <div className="max-w-7xl mx-auto px-4 py-8">
-        {/* Main Content Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
-          {/* Left Column - Image */}
-          <div className="space-y-6">
-            <div className="bg-white rounded-lg overflow-hidden shadow-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div className="py-4">
+          {/* Top Section: Image Left, Description Right */}
+          <div className="flex flex-col lg:flex-row gap-6 items-start">
+            {/* Left Column: Image and Description */}
+            <div className="lg:w-1/2">
               <img 
                 src={starRubyImage} 
-                alt="Ceylon Star Ruby Natural"
-                className="w-full h-auto object-contain"
-                data-testid="star-ruby-hero-image"
+                alt="Ceylon Star Ruby"
+                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
+              <div className="space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Star Rubies are mined from the gem-rich gravels of Sri Lanka, where they form under unique geological conditions. Local artisans employ traditional cutting techniques to preserve the asterism while enhancing the ruby's natural brilliance and fire.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka maintains strict ethical mining standards, ensuring these precious gems are sourced responsibly while supporting local communities and preserving the environment.
+                </p>
+              </div>
+            </div>
+
+            {/* Right Column: Title and Description */}
+            <div className="lg:w-1/2">
+              <h2 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+                Ceylon Star Ruby – The King's Gemstone
+              </h2>
+              <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+                Premium quality natural Ceylon Star Ruby from Sri Lanka
+              </h4>
+              <div className="sosna-education-content space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Star Ruby represents the epitome of ruby magnificence, combining the passionate beauty of ruby with the mystical phenomenon of asterism. This extraordinary gemstone displays a captivating six-rayed star that appears to dance across its crimson surface when viewed under direct light.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka produces some of the world's most exceptional star rubies, renowned for their intense red coloration and sharp, well-defined stars. The island's unique geological conditions create star rubies that rival the finest specimens from any origin, with superior clarity and vibrant color.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  The cutting of star rubies requires extraordinary expertise and precision. Master gem cutters must orient the stone perfectly to maximize both the asterism effect and the ruby's natural color, creating gems that showcase the best of both phenomena.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  European collectors particularly treasure Ceylon star rubies for their rarity and symbolic significance. These gems have been associated with passion, protection, and prosperity throughout history, making them highly coveted for both their beauty and cultural importance.
+                </p>
+              </div>
             </div>
           </div>
 
-          {/* Right Column - Content */}
-          <div className="space-y-6">
-            <div>
-              <h1 className="text-4xl font-bold text-gray-900 mb-2" data-testid="star-ruby-title">
-                Ceylon Star Ruby – Natural
-              </h1>
-              <p className="text-xl text-gray-600 mb-6" data-testid="star-ruby-subtitle">
-                Premium quality natural Ceylon Star Ruby from Sri Lanka
-              </p>
-            </div>
+        </div>
 
-            <div className="prose prose-lg text-gray-700 space-y-4">
-              <p>
-                Ceylon Star Ruby represents the epitome of ruby magnificence, combining the passionate beauty of ruby with the mystical phenomenon of asterism. This extraordinary gemstone displays a captivating six-rayed star that appears to dance across its crimson surface when viewed under direct light.
-              </p>
+
+        {/* Star Ruby Hues Section */}
+        <div className="py-0 border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-0 pt-2">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Star Ruby by Hue
+              </h2>
+            </div>
+            
+            {/* Single Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
               
-              <p>
-                Sri Lanka produces some of the world's most exceptional star rubies, renowned for their intense red coloration and sharp, well-defined stars. The island's unique geological conditions create star rubies that rival the finest specimens from any origin, with superior clarity and vibrant color.
-              </p>
-              
-              <p>
-                The star effect in Ceylon star rubies is created by intersecting needle-like inclusions of rutile within the corundum crystal structure. When properly cut en cabochon, these inclusions reflect light to create the distinctive six-rayed star that moves gracefully across the stone's surface.
-              </p>
-              
-              <p>
-                Ceylon Star Rubies rank 9 on the Mohs hardness scale, ensuring exceptional durability for jewelry applications. The most prized specimens display a sharp, bright star perfectly centered on a rich red background, creating a truly mesmerizing optical display.
-              </p>
-              
-              <p>
-                The cutting of star rubies requires extraordinary expertise and precision. Master gem cutters must orient the stone perfectly to maximize both the asterism effect and the ruby's natural color, creating gems that showcase the best of both phenomena.
-              </p>
-              
-              <p>
-                European collectors particularly treasure Ceylon star rubies for their rarity and symbolic significance. These gems have been associated with passion, protection, and prosperity throughout history, making them highly coveted for both their beauty and cultural importance.
-              </p>
+              <div className="text-center">
+                <img 
+                  src={deepRedStarImage}
+                  alt="Deep Red Star"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Deep Red</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={pinkishRedStarImage}
+                  alt="Pinkish Red Star"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Pinkish Red</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={purplishRedStarImage}
+                  alt="Purplish Red Star"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Purplish Red</h4>
+              </div>
+
             </div>
           </div>
         </div>
 
         {/* About Section */}
-        <section className="mb-16">
+        <section className="mb-16 py-12 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gray-900 mb-8" data-testid="about-star-ruby-title">
             About Ceylon Star Ruby
           </h2>
@@ -109,10 +157,12 @@ export default function CeylonStarRuby() {
               </p>
             </div>
           </div>
+          </div>
         </section>
 
         {/* Gem Collection Section */}
         <section>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900" data-testid="collection-title">
               Ceylon Star Ruby Collection
@@ -178,6 +228,7 @@ export default function CeylonStarRuby() {
             <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-6 py-3 rounded-lg transition-colors">
               {t('common.loadMore')}
             </button>
+          </div>
           </div>
         </section>
       </div>

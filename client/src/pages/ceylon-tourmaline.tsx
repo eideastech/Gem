@@ -2,8 +2,12 @@ import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/navigation";
 import tourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
+
+// Tourmaline Color Variations for Slider
+import greenTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
+import pinkTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
+import watermelonTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
 
 export default function CeylonTourmaline() {
   const { t } = useTranslation();
@@ -13,16 +17,18 @@ export default function CeylonTourmaline() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Navigation />
-      
       {/* Breadcrumb Navigation */}
-      <nav className="bg-gray-50 px-4 py-3 text-sm text-gray-600">
-        <div className="max-w-7xl mx-auto">
-          <Link href="/" className="hover:text-blue-600">Home</Link> / 
-          <Link href="#" className="hover:text-blue-600"> Ceylon Gems</Link> / 
-          <span className="text-gray-900">Ceylon Tourmaline</span>
+      <div className="bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+          <nav className="flex items-center space-x-2 text-sm text-gray-600">
+            <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
+            <span className="text-gray-400">›</span>
+            <span className="hover:text-blue-600 transition-colors cursor-pointer">Ceylon Gemstones</span>
+            <span className="text-gray-400">›</span>
+            <span className="text-gray-900 font-medium">Ceylon Tourmaline</span>
+          </nav>
         </div>
-      </nav>
+      </div>
 
       <div className="max-w-7xl mx-auto px-4 py-8">
         {/* Main Content Layout */}
