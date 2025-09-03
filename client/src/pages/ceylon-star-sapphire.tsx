@@ -2,8 +2,12 @@ import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import Navigation from "@/components/navigation";
-import starSapphireImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
+import starSapphireImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
+
+// Star Sapphire Hue Variations for Slider
+import deepRoyalBlueStarImage from "@assets/ceylon_star_sapphire_equal_1755997652245.webp";
+import silveryGrayStarImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
+import violetStarImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
 
 export default function CeylonStarSapphire() {
   const { t } = useTranslation();
@@ -13,73 +17,117 @@ export default function CeylonStarSapphire() {
 
   return (
     <div className="min-h-screen bg-white">
-      <Navigation />
-      
       {/* Breadcrumb Navigation */}
-      <nav className="bg-gray-50 px-4 py-3 text-sm text-gray-600">
-        <div className="max-w-7xl mx-auto">
-          <Link href="/" className="hover:text-blue-600">Home</Link> / 
-          <Link href="#" className="hover:text-blue-600"> Ceylon Gems</Link> / 
-          <span className="text-gray-900">Ceylon Star Sapphire</span>
+      <div className="bg-gray-50 border-b border-gray-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+          <nav className="flex items-center space-x-2 text-sm text-gray-600">
+            <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
+            <span className="text-gray-400">›</span>
+            <span className="hover:text-blue-600 transition-colors cursor-pointer">Ceylon Gemstones</span>
+            <span className="text-gray-400">›</span>
+            <span className="text-gray-900 font-medium">Ceylon Star Sapphire</span>
+          </nav>
         </div>
-      </nav>
+      </div>
 
-      <div className="max-w-7xl mx-auto px-4 py-8">
-        {/* Main Content Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
-          {/* Left Column - Image */}
-          <div className="space-y-6">
-            <div className="bg-white rounded-lg overflow-hidden shadow-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div className="py-4">
+          {/* Top Section: Image Left, Description Right */}
+          <div className="flex flex-col lg:flex-row gap-6 items-start">
+            {/* Left Column: Image and Description */}
+            <div className="lg:w-1/2">
               <img 
                 src={starSapphireImage} 
-                alt="Ceylon Star Sapphire Natural"
-                className="w-full h-auto object-contain"
-                data-testid="star-sapphire-hero-image"
+                alt="Ceylon Star Sapphire"
+                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
+              <div className="space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Star Sapphires are mined primarily in the Ratnapura region of Sri Lanka. Local lapidaries employ precise cutting methods to retain the asterism and polish the dome-shaped cabochon to perfection. These gems are cherished in high-end jewelry and spiritual applications due to their symbolism of wisdom and divine guidance.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka ensures ethical sourcing and gem certification standards, making Star Sapphires a timeless investment for collectors and gem lovers worldwide.
+                </p>
+              </div>
+            </div>
+
+            {/* Right Column: Title and Description */}
+            <div className="lg:w-1/2">
+              <h2 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+                Ceylon Star Sapphire – The Celestial Gemstone
+              </h2>
+              <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+                Premium quality natural Ceylon Star Sapphire from Sri Lanka
+              </h4>
+              <div className="sosna-education-content space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Star Sapphires are famous for their unique optical phenomenon—asterism—a star-like pattern that appears on the surface when exposed to direct light. This effect is caused by needle-like inclusions of rutile, making each gem uniquely captivating.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka is one of the world's leading sources of natural Star Sapphires, offering deep blue, violet, and gray-toned stones with strong, centered stars. These rare gems are prized for their mystical appeal and durability.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  The cutting of star sapphires requires exceptional skill and experience. The stone must be oriented precisely to maximize the asterism effect, with the cabochon cut executed to perfect proportions to achieve the sharpest and most mobile star.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  European collectors particularly value Ceylon star sapphires for their rarity and mystical beauty. These gems have been treasured throughout history for their supposed protective powers and have adorned the collections of royalty and nobility across the continent.
+                </p>
+              </div>
             </div>
           </div>
 
-          {/* Right Column - Content */}
-          <div className="space-y-6">
-            <div>
-              <h1 className="text-4xl font-bold text-gray-900 mb-2" data-testid="star-sapphire-title">
-                Ceylon Star Sapphire – Natural
-              </h1>
-              <p className="text-xl text-gray-600 mb-6" data-testid="star-sapphire-subtitle">
-                Premium quality natural Ceylon Star Sapphire from Sri Lanka
-              </p>
-            </div>
+        </div>
 
-            <div className="prose prose-lg text-gray-700 space-y-4">
-              <p>
-                Ceylon Star Sapphire represents one of nature's most spectacular optical phenomena, displaying a mesmerizing six-rayed star that appears to float on the stone's surface. This extraordinary asterism effect has captivated gemstone enthusiasts and collectors for millennia.
-              </p>
+
+        {/* Star Sapphire Hues Section */}
+        <div className="py-0 border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-0 pt-2">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Star Sapphire by Hue
+              </h2>
+            </div>
+            
+            {/* Single Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
               
-              <p>
-                Sri Lanka produces some of the world's most exceptional star sapphires, with specimens displaying sharp, well-defined stars against backgrounds of various colors including blue, pink, gray, and the rare golden varieties. The island's unique geological conditions create star sapphires of unmatched quality and beauty.
-              </p>
-              
-              <p>
-                The star effect, known as asterism, is created by intersecting needle-like inclusions of rutile within the corundum crystal structure. When properly cut en cabochon, these inclusions reflect light to create the distinctive six-rayed star that moves across the stone's surface.
-              </p>
-              
-              <p>
-                Ceylon Star Sapphires rank 9 on the Mohs hardness scale, making them highly durable and perfect for jewelry applications. The most prized specimens display a sharp, bright star that is perfectly centered and moves smoothly across the stone when rotated under light.
-              </p>
-              
-              <p>
-                The cutting of star sapphires requires exceptional skill and experience. The stone must be oriented precisely to maximize the asterism effect, with the cabochon cut executed to perfect proportions to achieve the sharpest and most mobile star.
-              </p>
-              
-              <p>
-                European collectors particularly value Ceylon star sapphires for their rarity and mystical beauty. These gems have been treasured throughout history for their supposed protective powers and have adorned the collections of royalty and nobility across the continent.
-              </p>
+              <div className="text-center">
+                <img 
+                  src={deepRoyalBlueStarImage}
+                  alt="Deep Royal Blue Star"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Deep Royal Blue</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={silveryGrayStarImage}
+                  alt="Silvery Gray Star"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Silvery Gray</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={violetStarImage}
+                  alt="Violet Star"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Violet Star</h4>
+              </div>
+
             </div>
           </div>
         </div>
 
         {/* About Section */}
-        <section className="mb-16">
+        <section className="mb-16 py-12 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gray-900 mb-8" data-testid="about-star-sapphire-title">
             About Ceylon Star Sapphire
           </h2>
@@ -109,10 +157,12 @@ export default function CeylonStarSapphire() {
               </p>
             </div>
           </div>
+          </div>
         </section>
 
         {/* Star Varieties Section */}
         <section className="mb-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-gray-900 mb-8">Star Sapphire Varieties</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -137,10 +187,12 @@ export default function CeylonStarSapphire() {
               </p>
             </div>
           </div>
+          </div>
         </section>
 
         {/* Gem Collection Section */}
         <section>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900" data-testid="collection-title">
               Ceylon Star Sapphire Collection
@@ -206,6 +258,7 @@ export default function CeylonStarSapphire() {
             <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-6 py-3 rounded-lg transition-colors">
               {t('common.loadMore')}
             </button>
+          </div>
           </div>
         </section>
       </div>
