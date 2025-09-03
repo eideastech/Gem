@@ -1,7 +1,11 @@
 import { Link } from "wouter";
-import { Filter, Grid, List, ChevronDown } from "lucide-react";
+import { Filter, Grid, List, ChevronDown, Package } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { useQuery } from "@tanstack/react-query";
+import { useInventoryWebSocket } from "@/hooks/use-inventory-websocket";
+import { Badge } from "@/components/ui/badge";
+import type { Gem } from "@shared/schema";
 import catsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 // Cat's Eye Hue Variations for Slider
@@ -26,6 +30,27 @@ export default function CeylonCatsEye() {
   const [sortBy, setSortBy] = useState("featured");
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
+
+  // Real-time inventory connection
+  const { isConnected } = useInventoryWebSocket();
+
+  // Fetch real gem data with inventory
+  const { data: allGems = [], isLoading } = useQuery<Gem[]>({
+    queryKey: ['/api/gems'],
+  });
+
+  // Filter for Cat's Eye gems
+  const catsEyeGems = allGems.filter(gem => 
+    gem.type.toLowerCase().includes('chrysoberyl') || 
+    gem.name.toLowerCase().includes("cat's eye")
+  );
+
+  const getStockStatus = (gem: Gem) => {
+    const availableStock = gem.stockQuantity - gem.reservedQuantity;
+    if (availableStock <= 0) return { label: "Out of Stock", variant: "destructive" as const };
+    if (availableStock <= gem.lowStockThreshold) return { label: "Low Stock", variant: "secondary" as const };
+    return { label: `${availableStock} Available`, variant: "default" as const };
+  };
 
   return (
     <div className="min-h-screen bg-white">
@@ -294,38 +319,66 @@ export default function CeylonCatsEye() {
           </div>
         )}
 
+        {/* Real-time Connection Status */}
+        <div className="py-2 flex justify-end">
+          <div className={`flex items-center space-x-2 text-xs ${isConnected ? 'text-green-600' : 'text-gray-400'}`}>
+            <div className={`w-2 h-2 rounded-full ${isConnected ? 'bg-green-500' : 'bg-gray-400'}`}></div>
+            <span>{isConnected ? 'Real-time stock updates enabled' : 'Stock updates offline'}</span>
+          </div>
+        </div>
+
         {/* Product Grid - Modern Gem Tiles */}
         <div className="py-6">
-          <div className={`grid ${viewMode === "grid" ? "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" : "grid-cols-1"} gap-4`}>
-            {ceylonCatsEyes.map((catsEye) => (
-              <div 
-                key={catsEye.id} 
-                className={`gem-tile ${viewMode === "list" ? "flex" : ""}`}
-                data-testid={`gem-card-${catsEye.id}`}
-              >
+          {isLoading ? (
+            <div className="text-center py-12">
+              <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600 mx-auto"></div>
+              <p className="text-gray-600 mt-2">Loading inventory...</p>
+            </div>
+          ) : (
+            <div className={`grid ${viewMode === "grid" ? "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" : "grid-cols-1"} gap-4`}>
+              {(catsEyeGems.length > 0 ? catsEyeGems : ceylonCatsEyes).map((gem, index) => {
+                // Use real gem data if available, otherwise fall back to sample data
+                const isRealGem = catsEyeGems.length > 0;
+                const displayGem = isRealGem ? gem as Gem : gem as any;
+                const gemId = isRealGem ? displayGem.id : displayGem.id;
+                const stockStatus = isRealGem ? getStockStatus(displayGem) : null;
+                
+                return (
+                  <div 
+                    key={gemId} 
+                    className={`gem-tile ${viewMode === "list" ? "flex" : ""}`}
+                    data-testid={`gem-card-${gemId}`}
+                  >
                 {viewMode === "grid" ? (
                   // Grid View - Large Image Display Layout
                   <>
                     {/* Large Image Section */}
-                    <div className="gem-tile-image-container">
+                    <div className="gem-tile-image-container relative">
                       <img 
-                        src={catsEye.image} 
-                        alt={catsEye.name}
+                        src={isRealGem ? displayGem.imageUrl || catsEyeImage : displayGem.image} 
+                        alt={displayGem.name}
                         className="gem-tile-image"
                       />
+                      {stockStatus && (
+                        <div className="absolute top-2 right-2">
+                          <Badge variant={stockStatus.variant} className="text-xs">
+                            {stockStatus.label}
+                          </Badge>
+                        </div>
+                      )}
                     </div>
                     
                     {/* Typography Below Image */}
                     <div className="p-2">
                       {/* Gem Title */}
                       <h3 className="font-semibold text-gray-900 text-sm mb-2 leading-tight">
-                        Ceylon Cat's Eye - {catsEye.carat} cts
+                        {isRealGem ? displayGem.name : `Ceylon Cat's Eye - ${displayGem.carat} cts`}
                       </h3>
                       
                       {/* Price */}
                       <div className="mb-2">
                         <span className="text-lg font-bold text-gray-900">
-                          {catsEye.price}
+                          {isRealGem && displayGem.price ? `$${parseFloat(displayGem.price).toLocaleString()}` : displayGem.price}
                         </span>
                       </div>
                       
@@ -333,19 +386,35 @@ export default function CeylonCatsEye() {
                       <div className="space-y-1 mb-3 text-xs text-gray-600">
                         <div>11.90 x 9.70 x 5.00 mm</div>
                         <div>{t('common.natural')} Ceylon</div>
+                        {stockStatus && (
+                          <div className="flex items-center space-x-1">
+                            <Package className="h-3 w-3" />
+                            <span>{stockStatus.label}</span>
+                          </div>
+                        )}
                       </div>
                       
                       {/* Button Bar */}
                       <div className="space-y-2">
                         <button 
-                          className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-md text-xs"
-                          data-testid={`buy-now-${catsEye.id}`}
+                          className={`w-full font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-md text-xs ${
+                            stockStatus?.variant === "destructive" 
+                              ? "bg-gray-300 text-gray-500 cursor-not-allowed" 
+                              : "bg-blue-600 hover:bg-blue-700 text-white"
+                          }`}
+                          disabled={stockStatus?.variant === "destructive"}
+                          data-testid={`buy-now-${gemId}`}
                         >
-                          {t('common.buyNow')}
+                          {stockStatus?.variant === "destructive" ? "Out of Stock" : t('common.buyNow')}
                         </button>
                         <button 
-                          className="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-sm text-xs border border-gray-300"
-                          data-testid={`add-cart-${catsEye.id}`}
+                          className={`w-full font-medium py-2 px-3 rounded transition-all duration-200 hover:shadow-sm text-xs border ${
+                            stockStatus?.variant === "destructive"
+                              ? "bg-gray-100 text-gray-500 border-gray-300 cursor-not-allowed"
+                              : "bg-gray-100 hover:bg-gray-200 text-gray-700 border-gray-300"
+                          }`}
+                          disabled={stockStatus?.variant === "destructive"}
+                          data-testid={`add-cart-${gemId}`}
                         >
                           {t('common.addToCart')}
                         </button>
@@ -355,38 +424,61 @@ export default function CeylonCatsEye() {
                 ) : (
                   // List View - Horizontal Layout with Large Image
                   <>
-                    <div className="gem-tile-image-container-list">
+                    <div className="gem-tile-image-container-list relative">
                       <img 
-                        src={catsEye.image} 
-                        alt={catsEye.name}
+                        src={isRealGem ? displayGem.imageUrl || catsEyeImage : displayGem.image} 
+                        alt={displayGem.name}
                         className="gem-tile-image-list"
                       />
+                      {stockStatus && (
+                        <div className="absolute top-2 right-2">
+                          <Badge variant={stockStatus.variant} className="text-xs">
+                            {stockStatus.label}
+                          </Badge>
+                        </div>
+                      )}
                     </div>
                     <div className="p-4 flex-1 flex flex-col justify-between">
                       <div>
                         <h3 className="font-semibold text-gray-900 text-base mb-2">
-                          Ceylon Cat's Eye - {catsEye.carat} cts
+                          {isRealGem ? displayGem.name : `Ceylon Cat's Eye - ${displayGem.carat} cts`}
                         </h3>
                         <div className="mb-2">
                           <span className="text-xl font-bold text-gray-900">
-                            {catsEye.price}
+                            {isRealGem && displayGem.price ? `$${parseFloat(displayGem.price).toLocaleString()}` : displayGem.price}
                           </span>
                         </div>
                         <div className="space-y-1 mb-3 text-sm text-gray-600">
                           <div>11.90 x 9.70 x 5.00 mm</div>
                           <div>{t('common.natural')} Ceylon</div>
+                          {stockStatus && (
+                            <div className="flex items-center space-x-1">
+                              <Package className="h-3 w-3" />
+                              <span>{stockStatus.label}</span>
+                            </div>
+                          )}
                         </div>
                       </div>
                       <div className="flex gap-2">
                         <button 
-                          className="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-md text-sm"
-                          data-testid={`buy-now-${catsEye.id}`}
+                          className={`flex-1 font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-md text-sm ${
+                            stockStatus?.variant === "destructive"
+                              ? "bg-gray-300 text-gray-500 cursor-not-allowed"
+                              : "bg-blue-600 hover:bg-blue-700 text-white"
+                          }`}
+                          disabled={stockStatus?.variant === "destructive"}
+                          data-testid={`buy-now-${gemId}`}
                         >
-                          {t('common.buyNow')}
+                          {stockStatus?.variant === "destructive" ? "Out of Stock" : t('common.buyNow')}
                         </button>
                         <button 
-                          className="flex-1 bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-sm text-sm border border-gray-300"
-                          data-testid={`add-cart-${catsEye.id}`}
+                          className={`flex-1 font-medium py-2 px-4 rounded transition-all duration-200 hover:shadow-sm text-sm border ${
+                            stockStatus?.variant === "destructive"
+                              ? "bg-gray-100 text-gray-500 border-gray-300 cursor-not-allowed"
+                              : "bg-gray-100 hover:bg-gray-200 text-gray-700 border-gray-300"
+                          }`}
+                          disabled={stockStatus?.variant === "destructive"}
+                          data-testid={`add-cart-${gemId}`}
                         >
                           {t('common.addToCart')}
                         </button>
@@ -394,9 +486,11 @@ export default function CeylonCatsEye() {
                     </div>
                   </>
                 )}
-              </div>
-            ))}
-          </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
 
           {/* Load More Button */}
           <button className="w-full mt-8 bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-3 px-6 rounded-lg transition-colors">

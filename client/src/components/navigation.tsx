@@ -76,6 +76,9 @@ export default function Navigation() {
                 Ceylon Crown <span className="text-gold">Jewels</span>
               </h1>
             </Link>
+            <Link href="/admin/inventory" className="ml-4 text-sm text-gray-600 hover:text-blue-600 transition-colors">
+              Admin
+            </Link>
           </div>
           
           {/* Main Navigation */}

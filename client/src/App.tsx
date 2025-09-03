@@ -33,6 +33,7 @@ import CeylonKornerupine from "@/pages/ceylon-kornerupine";
 import CeylonSinhalite from "@/pages/ceylon-sinhalite";
 import CeylonDiopside from "@/pages/ceylon-diopside";
 import CeylonKyanite from "@/pages/ceylon-kyanite";
+import AdminInventory from "@/pages/admin-inventory";
 
 function Router() {
   return (
@@ -64,6 +65,7 @@ function Router() {
       <Route path="/ceylon-sinhalite" component={CeylonSinhalite}/>
       <Route path="/ceylon-diopside" component={CeylonDiopside}/>
       <Route path="/ceylon-kyanite" component={CeylonKyanite}/>
+      <Route path="/admin/inventory" component={AdminInventory}/>
       <Route component={NotFound} />
     </Switch>
   );

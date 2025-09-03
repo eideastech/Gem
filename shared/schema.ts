@@ -24,6 +24,9 @@ export const gems = pgTable("gems", {
   tags: text("tags").array().notNull().default(sql`'{}'`),
   isInvestmentGrade: boolean("is_investment_grade").notNull().default(false),
   isAvailable: boolean("is_available").notNull().default(true),
+  stockQuantity: integer("stock_quantity").notNull().default(0),
+  reservedQuantity: integer("reserved_quantity").notNull().default(0),
+  lowStockThreshold: integer("low_stock_threshold").notNull().default(5),
 });
 
 export const jewelryPieces = pgTable("jewelry_pieces", {
@@ -39,6 +42,9 @@ export const jewelryPieces = pgTable("jewelry_pieces", {
   certifications: text("certifications").array().notNull().default(sql`'{}'`),
   isCustomMade: boolean("is_custom_made").notNull().default(false),
   isAvailable: boolean("is_available").notNull().default(true),
+  stockQuantity: integer("stock_quantity").notNull().default(0),
+  reservedQuantity: integer("reserved_quantity").notNull().default(0),
+  lowStockThreshold: integer("low_stock_threshold").notNull().default(1),
 });
 
 export const consultationRequests = pgTable("consultation_requests", {
@@ -49,8 +55,21 @@ export const consultationRequests = pgTable("consultation_requests", {
   country: text("country").notNull(),
   interest: text("interest").notNull(),
   message: text("message").notNull(),
-  createdAt: text("created_at").notNull().default(sql`datetime('now')`),
+  createdAt: text("created_at").notNull().default(sql`NOW()`),
   status: text("status").notNull().default("pending"), // pending, contacted, completed
+});
+
+export const inventoryHistory = pgTable("inventory_history", {
+  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
+  itemId: text("item_id").notNull(),
+  itemType: text("item_type").notNull(), // gem, jewelry
+  action: text("action").notNull(), // add_stock, remove_stock, reserve, release, sold
+  quantityChange: integer("quantity_change").notNull(),
+  previousQuantity: integer("previous_quantity").notNull(),
+  newQuantity: integer("new_quantity").notNull(),
+  reason: text("reason"),
+  timestamp: text("timestamp").notNull().default(sql`NOW()`),
+  performedBy: text("performed_by"), // user who made the change
 });
 
 export const insertGemSchema = createInsertSchema(gems).omit({
@@ -67,6 +86,11 @@ export const insertConsultationSchema = createInsertSchema(consultationRequests)
   status: true,
 });
 
+export const insertInventoryHistorySchema = createInsertSchema(inventoryHistory).omit({
+  id: true,
+  timestamp: true,
+});
+
 export const insertUserSchema = createInsertSchema(users).omit({
   id: true,
 });
@@ -79,3 +103,5 @@ export type InsertConsultation = z.infer<typeof insertConsultationSchema>;
 export type ConsultationRequest = typeof consultationRequests.$inferSelect;
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
+export type InsertInventoryHistory = z.infer<typeof insertInventoryHistorySchema>;
+export type InventoryHistory = typeof inventoryHistory.$inferSelect;

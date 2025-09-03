@@ -1,4 +1,4 @@
-import { type User, type InsertUser, type Gem, type InsertGem, type JewelryPiece, type InsertJewelry, type ConsultationRequest, type InsertConsultation } from "@shared/schema";
+import { type User, type InsertUser, type Gem, type InsertGem, type JewelryPiece, type InsertJewelry, type ConsultationRequest, type InsertConsultation, type InventoryHistory, type InsertInventoryHistory } from "@shared/schema";
 import { randomUUID } from "crypto";
 
 export interface IStorage {
@@ -10,13 +10,24 @@ export interface IStorage {
   getGemById(id: string): Promise<Gem | undefined>;
   getInvestmentGems(): Promise<Gem[]>;
   createGem(gem: InsertGem): Promise<Gem>;
+  updateGemStock(id: string, stockQuantity: number, reason?: string): Promise<Gem | undefined>;
+  reserveGemStock(id: string, quantity: number): Promise<Gem | undefined>;
+  releaseGemStock(id: string, quantity: number): Promise<Gem | undefined>;
+  getLowStockGems(): Promise<Gem[]>;
   
   getAllJewelry(): Promise<JewelryPiece[]>;
   getJewelryById(id: string): Promise<JewelryPiece | undefined>;
   createJewelry(jewelry: InsertJewelry): Promise<JewelryPiece>;
+  updateJewelryStock(id: string, stockQuantity: number, reason?: string): Promise<JewelryPiece | undefined>;
+  reserveJewelryStock(id: string, quantity: number): Promise<JewelryPiece | undefined>;
+  releaseJewelryStock(id: string, quantity: number): Promise<JewelryPiece | undefined>;
+  getLowStockJewelry(): Promise<JewelryPiece[]>;
   
   createConsultationRequest(request: InsertConsultation): Promise<ConsultationRequest>;
   getAllConsultationRequests(): Promise<ConsultationRequest[]>;
+  
+  createInventoryHistory(history: InsertInventoryHistory): Promise<InventoryHistory>;
+  getInventoryHistory(itemId?: string): Promise<InventoryHistory[]>;
 }
 
 export class MemStorage implements IStorage {
@@ -24,12 +35,14 @@ export class MemStorage implements IStorage {
   private gems: Map<string, Gem>;
   private jewelry: Map<string, JewelryPiece>;
   private consultationRequests: Map<string, ConsultationRequest>;
+  private inventoryHistory: Map<string, InventoryHistory>;
 
   constructor() {
     this.users = new Map();
     this.gems = new Map();
     this.jewelry = new Map();
     this.consultationRequests = new Map();
+    this.inventoryHistory = new Map();
     this.initializeData();
   }
 
@@ -168,7 +181,10 @@ export class MemStorage implements IStorage {
         certifications: gem.certifications || [],
         tags: gem.tags || [],
         isInvestmentGrade: gem.isInvestmentGrade || false,
-        isAvailable: gem.isAvailable !== undefined ? gem.isAvailable : true
+        isAvailable: gem.isAvailable !== undefined ? gem.isAvailable : true,
+        stockQuantity: 25,
+        reservedQuantity: 0,
+        lowStockThreshold: 5
       });
     });
 
@@ -222,7 +238,10 @@ export class MemStorage implements IStorage {
         id,
         certifications: jewelry.certifications || [],
         isCustomMade: jewelry.isCustomMade || false,
-        isAvailable: jewelry.isAvailable !== undefined ? jewelry.isAvailable : true
+        isAvailable: jewelry.isAvailable !== undefined ? jewelry.isAvailable : true,
+        stockQuantity: 10,
+        reservedQuantity: 0,
+        lowStockThreshold: 1
       });
     });
   }
@@ -266,7 +285,10 @@ export class MemStorage implements IStorage {
       certifications: insertGem.certifications || [],
       tags: insertGem.tags || [],
       isInvestmentGrade: insertGem.isInvestmentGrade || false,
-      isAvailable: insertGem.isAvailable !== undefined ? insertGem.isAvailable : true
+      isAvailable: insertGem.isAvailable !== undefined ? insertGem.isAvailable : true,
+      stockQuantity: insertGem.stockQuantity || 0,
+      reservedQuantity: insertGem.reservedQuantity || 0,
+      lowStockThreshold: insertGem.lowStockThreshold || 5
     };
     this.gems.set(id, gem);
     return gem;
@@ -287,7 +309,10 @@ export class MemStorage implements IStorage {
       id,
       certifications: insertJewelry.certifications || [],
       isCustomMade: insertJewelry.isCustomMade || false,
-      isAvailable: insertJewelry.isAvailable !== undefined ? insertJewelry.isAvailable : true
+      isAvailable: insertJewelry.isAvailable !== undefined ? insertJewelry.isAvailable : true,
+      stockQuantity: insertJewelry.stockQuantity || 0,
+      reservedQuantity: insertJewelry.reservedQuantity || 0,
+      lowStockThreshold: insertJewelry.lowStockThreshold || 1
     };
     this.jewelry.set(id, jewelry);
     return jewelry;
@@ -307,6 +332,171 @@ export class MemStorage implements IStorage {
 
   async getAllConsultationRequests(): Promise<ConsultationRequest[]> {
     return Array.from(this.consultationRequests.values());
+  }
+
+  // Inventory Management Methods for Gems
+  async updateGemStock(id: string, stockQuantity: number, reason?: string): Promise<Gem | undefined> {
+    const gem = this.gems.get(id);
+    if (!gem) return undefined;
+
+    const previousQuantity = gem.stockQuantity;
+    const updatedGem = { ...gem, stockQuantity };
+    this.gems.set(id, updatedGem);
+
+    // Log inventory history
+    await this.createInventoryHistory({
+      itemId: id,
+      itemType: "gem",
+      action: stockQuantity > previousQuantity ? "add_stock" : "remove_stock",
+      quantityChange: stockQuantity - previousQuantity,
+      previousQuantity,
+      newQuantity: stockQuantity,
+      reason: reason || "Manual update",
+      performedBy: "system"
+    });
+
+    return updatedGem;
+  }
+
+  async reserveGemStock(id: string, quantity: number): Promise<Gem | undefined> {
+    const gem = this.gems.get(id);
+    if (!gem || gem.stockQuantity - gem.reservedQuantity < quantity) return undefined;
+
+    const updatedGem = { ...gem, reservedQuantity: gem.reservedQuantity + quantity };
+    this.gems.set(id, updatedGem);
+
+    await this.createInventoryHistory({
+      itemId: id,
+      itemType: "gem",
+      action: "reserve",
+      quantityChange: quantity,
+      previousQuantity: gem.reservedQuantity,
+      newQuantity: gem.reservedQuantity + quantity,
+      reason: "Stock reserved for order",
+      performedBy: "system"
+    });
+
+    return updatedGem;
+  }
+
+  async releaseGemStock(id: string, quantity: number): Promise<Gem | undefined> {
+    const gem = this.gems.get(id);
+    if (!gem || gem.reservedQuantity < quantity) return undefined;
+
+    const updatedGem = { ...gem, reservedQuantity: gem.reservedQuantity - quantity };
+    this.gems.set(id, updatedGem);
+
+    await this.createInventoryHistory({
+      itemId: id,
+      itemType: "gem",
+      action: "release",
+      quantityChange: -quantity,
+      previousQuantity: gem.reservedQuantity,
+      newQuantity: gem.reservedQuantity - quantity,
+      reason: "Stock released from order",
+      performedBy: "system"
+    });
+
+    return updatedGem;
+  }
+
+  async getLowStockGems(): Promise<Gem[]> {
+    return Array.from(this.gems.values()).filter(gem => 
+      gem.stockQuantity - gem.reservedQuantity <= gem.lowStockThreshold
+    );
+  }
+
+  // Inventory Management Methods for Jewelry
+  async updateJewelryStock(id: string, stockQuantity: number, reason?: string): Promise<JewelryPiece | undefined> {
+    const jewelry = this.jewelry.get(id);
+    if (!jewelry) return undefined;
+
+    const previousQuantity = jewelry.stockQuantity;
+    const updatedJewelry = { ...jewelry, stockQuantity };
+    this.jewelry.set(id, updatedJewelry);
+
+    await this.createInventoryHistory({
+      itemId: id,
+      itemType: "jewelry",
+      action: stockQuantity > previousQuantity ? "add_stock" : "remove_stock",
+      quantityChange: stockQuantity - previousQuantity,
+      previousQuantity,
+      newQuantity: stockQuantity,
+      reason: reason || "Manual update",
+      performedBy: "system"
+    });
+
+    return updatedJewelry;
+  }
+
+  async reserveJewelryStock(id: string, quantity: number): Promise<JewelryPiece | undefined> {
+    const jewelry = this.jewelry.get(id);
+    if (!jewelry || jewelry.stockQuantity - jewelry.reservedQuantity < quantity) return undefined;
+
+    const updatedJewelry = { ...jewelry, reservedQuantity: jewelry.reservedQuantity + quantity };
+    this.jewelry.set(id, updatedJewelry);
+
+    await this.createInventoryHistory({
+      itemId: id,
+      itemType: "jewelry",
+      action: "reserve",
+      quantityChange: quantity,
+      previousQuantity: jewelry.reservedQuantity,
+      newQuantity: jewelry.reservedQuantity + quantity,
+      reason: "Stock reserved for order",
+      performedBy: "system"
+    });
+
+    return updatedJewelry;
+  }
+
+  async releaseJewelryStock(id: string, quantity: number): Promise<JewelryPiece | undefined> {
+    const jewelry = this.jewelry.get(id);
+    if (!jewelry || jewelry.reservedQuantity < quantity) return undefined;
+
+    const updatedJewelry = { ...jewelry, reservedQuantity: jewelry.reservedQuantity - quantity };
+    this.jewelry.set(id, updatedJewelry);
+
+    await this.createInventoryHistory({
+      itemId: id,
+      itemType: "jewelry",
+      action: "release",
+      quantityChange: -quantity,
+      previousQuantity: jewelry.reservedQuantity,
+      newQuantity: jewelry.reservedQuantity - quantity,
+      reason: "Stock released from order",
+      performedBy: "system"
+    });
+
+    return updatedJewelry;
+  }
+
+  async getLowStockJewelry(): Promise<JewelryPiece[]> {
+    return Array.from(this.jewelry.values()).filter(jewelry => 
+      jewelry.stockQuantity - jewelry.reservedQuantity <= jewelry.lowStockThreshold
+    );
+  }
+
+  // Inventory History Methods
+  async createInventoryHistory(insertHistory: InsertInventoryHistory): Promise<InventoryHistory> {
+    const id = randomUUID();
+    const history: InventoryHistory = {
+      ...insertHistory,
+      id,
+      timestamp: new Date().toISOString(),
+      reason: insertHistory.reason || null,
+      performedBy: insertHistory.performedBy || null
+    };
+    this.inventoryHistory.set(id, history);
+    return history;
+  }
+
+  async getInventoryHistory(itemId?: string): Promise<InventoryHistory[]> {
+    const allHistory = Array.from(this.inventoryHistory.values());
+    if (itemId) {
+      return allHistory.filter(history => history.itemId === itemId);
+    }
+    return allHistory.sort((a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime());
   }
 }
 
