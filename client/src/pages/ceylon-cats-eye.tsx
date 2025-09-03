@@ -10,7 +10,7 @@ import catsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 // Cat's Eye Hue Variations for Slider
 import goldenGreenCatsEyeImage from "@assets/golden_green_ceylon_cats_eye_1756876776917.webp";
-import honeyYellowCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+import honeyYellowCatsEyeImage from "@assets/ChatGPT Image Sep 3, 2025, 11_03_58 AM_1756880881029.webp";
 import brownishGreenCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 // Sample Ceylon Cat's Eye variants
@@ -141,7 +141,7 @@ export default function CeylonCatsEye() {
 
               <div className="text-center">
                 <img 
-                  src="/attached_assets/ChatGPT%20Image%20Sep%203,%202025,%2011_03_58%20AM_1756880881029.webp"
+                  src={honeyYellowCatsEyeImage}
                   alt="Honey Yellow Cat's Eye"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
