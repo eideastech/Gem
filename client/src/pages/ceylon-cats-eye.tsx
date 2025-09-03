@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import catsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
 // Cat's Eye Hue Variations for Slider
-import goldenGreenCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+import goldenGreenCatsEyeImage from "@assets/golden_green_ceylon_cats_eye_1756876776917.webp";
 import honeyYellowCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 import brownishGreenCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
 
