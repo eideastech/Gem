@@ -30,63 +30,105 @@ export default function CeylonAmethyst() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 py-8">
-        {/* Main Content Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
-          {/* Left Column - Image */}
-          <div className="space-y-6">
-            <div className="bg-white rounded-lg overflow-hidden shadow-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div className="py-4">
+          {/* Top Section: Image Left, Description Right */}
+          <div className="flex flex-col lg:flex-row gap-6 items-start">
+            {/* Left Column: Image and Description */}
+            <div className="lg:w-1/2">
               <img 
                 src={amethystImage} 
-                alt="Ceylon Amethyst Natural"
-                className="w-full h-auto object-contain"
-                data-testid="amethyst-hero-image"
+                alt="Ceylon Amethyst"
+                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
+              <div className="space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Amethyst is mined from hydrothermal veins in the volcanic regions of Sri Lanka. Local artisans employ traditional cutting methods to enhance the stone's natural brilliance and preserve its distinctive purple coloration.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka maintains ethical mining standards and environmental protection protocols, ensuring Ceylon Amethyst is sourced responsibly while supporting local communities and preserving the natural landscape.
+                </p>
+              </div>
+            </div>
+
+            {/* Right Column: Title and Description */}
+            <div className="lg:w-1/2">
+              <h2 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+                Ceylon Amethyst – The Royal Purple
+              </h2>
+              <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+                Premium quality natural Ceylon Amethyst from Sri Lanka
+              </h4>
+              <div className="sosna-education-content space-y-4">
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Ceylon Amethyst represents the pinnacle of purple quartz beauty, displaying exceptional clarity and rich violet hues that have captivated civilizations for millennia. This regal gemstone combines spiritual significance with stunning natural beauty, making it one of the most treasured varieties of quartz.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  Sri Lanka produces some of the world's finest amethyst specimens, known for their superior clarity and deep, even coloration. The island's unique geological conditions create amethysts with minimal inclusions and exceptional transparency, setting them apart from specimens found elsewhere.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  The formation of Ceylon amethyst occurs in hydrothermal veins and cavities within volcanic rocks, where silicon dioxide crystallizes in the presence of iron impurities. This natural process creates the distinctive purple coloration that ranges from pale lavender to deep royal purple.
+                </p>
+                <p className="text-gray-700 leading-relaxed text-justify">
+                  European markets particularly value Ceylon amethyst for its exceptional quality and historical significance. These gems have been prized since ancient times for their beauty and supposed metaphysical properties, making them highly sought after by collectors and jewelry enthusiasts.
+                </p>
+              </div>
             </div>
           </div>
 
-          {/* Right Column - Content */}
-          <div className="space-y-6">
-            <div>
-              <h1 className="text-4xl font-bold text-gray-900 mb-2" data-testid="amethyst-title">
-                Ceylon Amethyst – Natural
-              </h1>
-              <p className="text-xl text-gray-600 mb-6" data-testid="amethyst-subtitle">
-                Premium quality natural Ceylon Amethyst from Sri Lanka
-              </p>
-            </div>
+        </div>
 
-            <div className="prose prose-lg text-gray-700 space-y-4">
-              <p>
-                Ceylon Amethyst represents the pinnacle of purple quartz beauty, displaying exceptional clarity and rich violet hues that have captivated civilizations for millennia. This regal gemstone combines spiritual significance with stunning natural beauty, making it one of the most treasured varieties of quartz.
-              </p>
+
+        {/* Amethyst Colors Section */}
+        <div className="py-0 border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-0 pt-2">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Amethyst by Color
+              </h2>
+            </div>
+            
+            {/* Single Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
               
-              <p>
-                Sri Lanka produces some of the world's finest amethyst specimens, known for their superior clarity and deep, even coloration. The island's unique geological conditions create amethysts with minimal inclusions and exceptional transparency, setting them apart from specimens found elsewhere.
-              </p>
-              
-              <p>
-                The formation of Ceylon amethyst occurs in hydrothermal veins and cavities within volcanic rocks, where silicon dioxide crystallizes in the presence of iron impurities. This natural process creates the distinctive purple coloration that ranges from pale lavender to deep royal purple.
-              </p>
-              
-              <p>
-                Ceylon Amethyst ranks 7 on the Mohs hardness scale, providing excellent durability for jewelry applications. The stone's excellent transparency and ability to take a high polish make it perfect for both traditional and contemporary jewelry designs.
-              </p>
-              
-              <p>
-                The cutting of Ceylon amethyst allows for maximum creativity due to the stone's excellent clarity and consistent color distribution. Master cutters can create large, impressive gems that showcase the amethyst's natural beauty and brilliance.
-              </p>
-              
-              <p>
-                European collectors particularly value Ceylon amethyst for its exceptional quality and historical significance. These gems have been associated with royalty and spirituality throughout history, making them highly sought after for both their beauty and symbolic meaning.
-              </p>
+              <div className="text-center">
+                <img 
+                  src={deepPurpleAmethystImage}
+                  alt="Deep Purple Amethyst"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Deep Purple</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={lavenderAmethystImage}
+                  alt="Lavender Amethyst"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Lavender</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={royalPurpleAmethystImage}
+                  alt="Royal Purple Amethyst"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Royal Purple</h4>
+              </div>
+
             </div>
           </div>
         </div>
 
         {/* About Section */}
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8" data-testid="about-amethyst-title">
+        <section className="mb-16 py-12 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-8">
             About Ceylon Amethyst
           </h2>
           
@@ -94,61 +136,35 @@ export default function CeylonAmethyst() {
             <div className="space-y-4">
               <h3 className="text-xl font-semibold text-gray-900">Cutting Process</h3>
               <p className="text-gray-700">
-                Amethyst's excellent clarity and hardness allow for precise faceting in various cuts, from classic emerald cuts to modern designer shapes that maximize brilliance.
+                Ceylon amethyst cutting focuses on maximizing the stone's natural transparency and color depth while preserving its excellent clarity and brilliance.
               </p>
               
               <h3 className="text-xl font-semibold text-gray-900">Gemstone Type</h3>
               <p className="text-gray-700">
-                Ceylon Amethyst is a variety of quartz colored by iron impurities. It ranks 7 on the Mohs hardness scale and exhibits excellent transparency.
+                Ceylon Amethyst is a variety of quartz ranking 7 on the Mohs hardness scale, known for its exceptional clarity and rich purple coloration.
               </p>
             </div>
             
             <div className="space-y-4">
               <h3 className="text-xl font-semibold text-gray-900">Popular Shapes</h3>
               <p className="text-gray-700">
-                Emerald cuts showcase amethyst's clarity, while round and oval cuts maximize brilliance. Large statement pieces are also popular due to the stone's affordability in larger sizes.
+                Round, oval, and emerald cuts are popular for amethyst, designed to maximize the stone's brilliant color and exceptional transparency.
               </p>
               
               <h3 className="text-xl font-semibold text-gray-900">Ethical Mining</h3>
               <p className="text-gray-700">
-                Our Ceylon amethysts are responsibly sourced from traditional mining operations in Sri Lanka, ensuring sustainable practices and fair trade conditions.
+                Our Ceylon amethysts are ethically sourced from responsible mining operations in Sri Lanka, supporting local communities while preserving the environment.
               </p>
             </div>
           </div>
-        </section>
-
-        {/* Amethyst Varieties Section */}
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8">Amethyst Color Grades</h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-gray-50 p-6 rounded-lg">
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Deep Purple</h3>
-              <p className="text-gray-700">
-                The most prized grade featuring rich, deep purple color with excellent saturation and minimal color zoning.
-              </p>
-            </div>
-            
-            <div className="bg-gray-50 p-6 rounded-lg">
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Medium Purple</h3>
-              <p className="text-gray-700">
-                Beautiful medium-toned specimens with good color saturation, offering excellent value and versatility for jewelry.
-              </p>
-            </div>
-            
-            <div className="bg-gray-50 p-6 rounded-lg">
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Light Lavender</h3>
-              <p className="text-gray-700">
-                Delicate pale purple varieties with subtle beauty, perfect for those who prefer understated elegance.
-              </p>
-            </div>
           </div>
         </section>
 
         {/* Gem Collection Section */}
         <section>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center mb-8">
-            <h2 className="text-3xl font-bold text-gray-900" data-testid="collection-title">
+            <h2 className="text-3xl font-bold text-gray-900">
               Ceylon Amethyst Collection
             </h2>
             
@@ -157,7 +173,6 @@ export default function CeylonAmethyst() {
                 value={sortBy} 
                 onChange={(e) => setSortBy(e.target.value)}
                 className="border border-gray-300 rounded-md px-3 py-2 text-sm"
-                data-testid="sort-select"
               >
                 <option value="featured">Featured</option>
                 <option value="price-low">Price: Low to High</option>
@@ -169,14 +184,12 @@ export default function CeylonAmethyst() {
                 <button 
                   onClick={() => setViewMode("grid")}
                   className={`p-2 ${viewMode === "grid" ? "bg-blue-600 text-white" : "bg-white text-gray-600"}`}
-                  data-testid="view-grid"
                 >
                   <Grid className="h-4 w-4" />
                 </button>
                 <button 
                   onClick={() => setViewMode("list")}
                   className={`p-2 ${viewMode === "list" ? "bg-blue-600 text-white" : "bg-white text-gray-600"}`}
-                  data-testid="view-list"
                 >
                   <List className="h-4 w-4" />
                 </button>
@@ -192,11 +205,11 @@ export default function CeylonAmethyst() {
                   <span className="text-gray-500">Amethyst {item}</span>
                 </div>
                 <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Amethyst - {(Math.random() * 15 + 5).toFixed(2)} cts</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Amethyst - {(Math.random() * 4 + 2).toFixed(2)} cts</h3>
                   <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
                   <div className="flex justify-between items-center">
                     <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 3000 + 1500).toLocaleString()}
+                      ${(Math.random() * 2000 + 500).toLocaleString()}
                     </span>
                     <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
                       {t('common.buyNow')}
@@ -212,6 +225,7 @@ export default function CeylonAmethyst() {
             <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-6 py-3 rounded-lg transition-colors">
               {t('common.loadMore')}
             </button>
+          </div>
           </div>
         </section>
       </div>
