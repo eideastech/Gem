@@ -125,6 +125,54 @@ export default function CeylonSpinel() {
           </div>
         </div>
 
+        {/* Featured Spinel Gallery Section */}
+        <div className="py-12 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-8">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Featured Ceylon Spinels
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Discover our exquisite collection of premium Ceylon Spinels, each showcasing unique color characteristics and exceptional beauty
+              </p>
+            </div>
+            
+            {/* Simple Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
+              
+              <div className="text-center">
+                <img 
+                  src={redSpinelImage}
+                  alt="Premium Red Spinel"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Premium Red Spinel</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={pinkSpinelImage}
+                  alt="Classic Pink Spinel"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Classic Pink Spinel</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={blueSpinelImage}
+                  alt="Rare Blue Spinel"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Rare Blue Spinel</h4>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
         {/* About Section */}
         <section className="mb-16 py-12 bg-white border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -125,6 +125,54 @@ export default function CeylonAmethyst() {
           </div>
         </div>
 
+        {/* Featured Amethyst Gallery Section */}
+        <div className="py-12 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="text-center mb-8">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+                Featured Ceylon Amethysts
+              </h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Discover our exquisite collection of premium Ceylon Amethysts, each showcasing unique purple characteristics and exceptional beauty
+              </p>
+            </div>
+            
+            {/* Simple Line with Images */}
+            <div className="flex flex-wrap justify-center gap-6">
+              
+              <div className="text-center">
+                <img 
+                  src={deepPurpleAmethystImage}
+                  alt="Premium Deep Purple Amethyst"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Premium Deep Purple</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={lavenderAmethystImage}
+                  alt="Classic Lavender Amethyst"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Classic Lavender</h4>
+              </div>
+
+              <div className="text-center">
+                <img 
+                  src={royalPurpleAmethystImage}
+                  alt="Rare Royal Purple Amethyst"
+                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                />
+                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Rare Royal Purple</h4>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
         {/* About Section */}
         <section className="mb-16 py-12 bg-white border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
