@@ -34,6 +34,9 @@ export default function CeylonAlexandrite() {
   const [showFilters, setShowFilters] = useState(false);
 
   return (
+    <>
+      <title>Ceylon Alexandrite | Natural Color-Changing Gemstones from Sri Lanka</title>
+      <meta name="description" content="Discover premium Ceylon Alexandrite gemstones with exceptional color-changing properties. Ethically sourced from Sri Lanka, perfect for collectors and investors seeking rare, natural alexandrite gems." />
     <div className="min-h-screen bg-white">
       {/* Breadcrumb Navigation */}
       <div className="bg-gray-50 border-b border-gray-200">
@@ -416,5 +419,6 @@ export default function CeylonAlexandrite() {
         </div>
       </div>
     </div>
+    </>
   );
 }
