@@ -298,14 +298,14 @@ export default function Navigation() {
                           />
                           <span>Padparadscha Sapphire</span>
                         </a>
-                        <a href="/ceylon-alexandrite" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-alexandrite">
+                        <Link href="/ceylon-alexandrite" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-alexandrite">
                           <img 
                             src={ceylonAlexandriteImage} 
                             alt="Ceylon Alexandrite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Alexandrite</span>
-                        </a>
+                        </Link>
                         <a href="/ceylon-cats-eye" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-cats-eye">
                           <img 
                             src={ceylonCatsEyeImage} 
@@ -314,54 +314,54 @@ export default function Navigation() {
                           />
                           <span>Ceylon Cat's Eye</span>
                         </a>
-                        <a href="/ceylon-star-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-sapphire">
+                        <Link href="/ceylon-star-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-sapphire">
                           <img 
                             src={ceylonStarSapphireImage} 
                             alt="Ceylon Star Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Star Sapphire</span>
-                        </a>
-                        <a href="/ceylon-star-ruby" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-ruby">
+                        </Link>
+                        <Link href="/ceylon-star-ruby" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-ruby">
                           <img 
                             src={ceylonStarRubyImage} 
                             alt="Ceylon Star Ruby" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Star Ruby</span>
-                        </a>
-                        <a href="/ceylon-spinel" className="flex items-center space-x-2 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-spinel">
+                        </Link>
+                        <Link href="/ceylon-spinel" className="flex items-center space-x-2 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-spinel">
                           <img 
                             src={ceylonSpinelImage} 
                             alt="Ceylon Spinel" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Spinel</span>
-                        </a>
-                        <a href="/ceylon-tourmaline" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-tourmaline">
+                        </Link>
+                        <Link href="/ceylon-tourmaline" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-tourmaline">
                           <img 
                             src={ceylonTourmalineImage} 
                             alt="Ceylon Tourmaline" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Tourmaline</span>
-                        </a>
-                        <a href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst">
+                        </Link>
+                        <Link href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst">
                           <img 
                             src={ceylonAmethystImage} 
                             alt="Ceylon Amethyst" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Amethyst</span>
-                        </a>
-                        <a href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine">
+                        </Link>
+                        <Link href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine">
                           <img 
                             src={ceylonAquamarineImage} 
                             alt="Ceylon Aquamarine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Aquamarine</span>
-                        </a>
+                        </Link>
                         <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-all-selected">
                           <img 
                             src={allCeylonCollectionImage} 
@@ -409,30 +409,30 @@ export default function Navigation() {
                           />
                           <span>Ceylon Spinel</span>
                         </a>
-                        <a href="/ceylon-tourmaline" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-tourmaline">
+                        <Link href="/ceylon-tourmaline" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-tourmaline">
                           <img 
                             src={ceylonTourmalineImage} 
                             alt="Ceylon Tourmaline" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Tourmaline</span>
-                        </a>
-                        <a href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst">
+                        </Link>
+                        <Link href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst">
                           <img 
                             src={ceylonAmethystImage} 
                             alt="Ceylon Amethyst" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Amethyst</span>
-                        </a>
-                        <a href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine">
+                        </Link>
+                        <Link href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine">
                           <img 
                             src={ceylonAquamarineImage} 
                             alt="Ceylon Aquamarine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Aquamarine</span>
-                        </a>
+                        </Link>
                       </div>
                     </div>
 
@@ -440,22 +440,22 @@ export default function Navigation() {
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Popular Ceylon Gems</h3>
                       <div className="space-y-1">
-                        <a href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst-popular">
+                        <Link href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst-popular">
                           <img 
                             src={ceylonAmethystImage} 
                             alt="Ceylon Amethyst" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Amethyst</span>
-                        </a>
-                        <a href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine-popular">
+                        </Link>
+                        <Link href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine-popular">
                           <img 
                             src={ceylonAquamarineImage} 
                             alt="Ceylon Aquamarine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Aquamarine</span>
-                        </a>
+                        </Link>
                         <a href="/ceylon-citrine" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-citrine">
                           <img 
                             src={ceylonCitrineImage} 
