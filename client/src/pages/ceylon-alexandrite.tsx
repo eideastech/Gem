@@ -3,7 +3,7 @@ import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import alexandriteImage from "@assets/ceylon_alexandrite_equal_1755968020895.webp";
-import daylightAlexandriteImage from "@assets/Gemini_Generated_Image_2z1auq2z1auq2z1a (1)_1756569349250.webp";
+import daylightAlexandriteImage from "@assets/ChatGPT Image Sep 4, 2025, 05_43_27 PM_1756988169122.webp";
 import incandescentAlexandriteImage from "@assets/Gemini_Generated_Image_4vgzst4vgzst4vgz_1756569467484.webp";
 import transitionAlexandriteImage from "@assets/Gemini_Generated_Image_eret42eret42eret_1756569687253.webp";
 import premiumAlexandriteImage from "@assets/Gemini_Generated_Image_am8p2cam8p2cam8p_1756572466360.webp";
