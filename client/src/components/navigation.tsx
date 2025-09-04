@@ -84,6 +84,11 @@ export default function Navigation() {
           {/* Main Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             <LanguageSwitcher />
+            <div 
+              className="relative group"
+              onMouseEnter={() => setIsGemsDropdownOpen(true)}
+              onMouseLeave={() => setIsGemsDropdownOpen(false)}
+            >
               <button 
                 className="menu-item text-charcoal hover:text-sapphire transition-colors duration-200 flex items-center"
                 data-testid="nav-gemstones"
