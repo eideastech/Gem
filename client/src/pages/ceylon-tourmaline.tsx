@@ -11,6 +11,7 @@ import watermelonTourmalineImage from "@assets/Gemini_Generated_Image_9zers39zer
 
 // Featured Gallery Images
 import premiumGreenTourmalineImage from "@assets/Gemini_Generated_Image_nfdxfqnfdxfqnfdx (1)_1757175180365.webp";
+import classicPinkTourmalineImage from "@assets/Gemini_Generated_Image_97f24997f24997f2_1757175355657.webp";
 
 export default function CeylonTourmaline() {
   const { t } = useTranslation();
@@ -156,7 +157,7 @@ export default function CeylonTourmaline() {
 
               <div className="text-center">
                 <img 
-                  src={pinkTourmalineImage}
+                  src={classicPinkTourmalineImage}
                   alt="Classic Pink Tourmaline"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
