@@ -9,6 +9,9 @@ import deepRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_49_48 PM_175
 import pinkishRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_52_20 PM_1757172178564.webp";
 import purplishRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_55_46 PM_1757172398652.webp";
 
+// Featured Star Ruby Gallery Images
+import premiumStarRubyImage from "@assets/ChatGPT Image Sep 6, 2025, 08_59_31 PM_1757172607524.webp";
+
 export default function CeylonStarRuby() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -144,7 +147,7 @@ export default function CeylonStarRuby() {
               
               <div className="text-center">
                 <img 
-                  src={deepRedStarImage}
+                  src={premiumStarRubyImage}
                   alt="Premium Star Ruby"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
