@@ -9,6 +9,9 @@ import greenTourmalineImage from "@assets/Gemini_Generated_Image_xr4b0uxr4b0uxr4
 import pinkTourmalineImage from "@assets/Gemini_Generated_Image_gm1mswgm1mswgm1m_1757174737825.webp";
 import watermelonTourmalineImage from "@assets/Gemini_Generated_Image_9zers39zers39zer_1757174959829.webp";
 
+// Featured Gallery Images
+import premiumGreenTourmalineImage from "@assets/Gemini_Generated_Image_nfdxfqnfdxfqnfdx (1)_1757175180365.webp";
+
 export default function CeylonTourmaline() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -144,7 +147,7 @@ export default function CeylonTourmaline() {
               
               <div className="text-center">
                 <img 
-                  src={greenTourmalineImage}
+                  src={premiumGreenTourmalineImage}
                   alt="Premium Green Tourmaline"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
