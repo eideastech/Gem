@@ -11,6 +11,7 @@ import purplishRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_55_46 PM
 
 // Featured Star Ruby Gallery Images
 import premiumStarRubyImage from "@assets/ChatGPT Image Sep 6, 2025, 08_59_31 PM_1757172607524.webp";
+import classicStarRubyImage from "@assets/ChatGPT Image Sep 6, 2025, 09_02_36 PM_1757172813723.webp";
 
 export default function CeylonStarRuby() {
   const { t } = useTranslation();
@@ -156,7 +157,7 @@ export default function CeylonStarRuby() {
 
               <div className="text-center">
                 <img 
-                  src={pinkishRedStarImage}
+                  src={classicStarRubyImage}
                   alt="Classic Star Ruby"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
