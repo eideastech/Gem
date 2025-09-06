@@ -192,19 +192,19 @@ export default function CeylonTourmaline() {
                 Ceylon tourmaline cutting requires expertise to showcase the stone's pleochroic properties and maximize its natural color variations and brilliance.
               </p>
               
-              <h3 className="text-xl font-semibold text-gray-900">Gemstone Type</h3>
+              <h3 className="text-lg font-semibold text-gray-900">Gemstone Type</h3>
               <p className="text-gray-700">
                 Ceylon Tourmaline is a complex boron silicate mineral ranking 7-7.5 on the Mohs hardness scale, known for its wide color range and piezoelectric properties.
               </p>
             </div>
             
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-900">Popular Shapes</h3>
+            <div className="space-y-2">
+              <h3 className="text-lg font-semibold text-gray-900">Popular Shapes</h3>
               <p className="text-gray-700">
                 Oval, emerald, and pear cuts are popular for tourmaline, designed to highlight the stone's color zoning and pleochroic effects.
               </p>
               
-              <h3 className="text-xl font-semibold text-gray-900">Ethical Mining</h3>
+              <h3 className="text-lg font-semibold text-gray-900">Ethical Mining</h3>
               <p className="text-gray-700">
                 Our Ceylon tourmalines are ethically sourced from sustainable mining operations in Sri Lanka, supporting local communities and environmental conservation.
               </p>
@@ -215,9 +215,9 @@ export default function CeylonTourmaline() {
 
         {/* Gem Collection Section */}
         <section>
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center mb-8">
-            <h2 className="text-3xl font-bold text-gray-900">
+          <div className="max-w-6xl mx-auto px-4">
+          <div className="flex justify-between items-center mb-4">
+            <h2 className="text-xl md:text-2xl font-bold text-gray-900">
               Ceylon Tourmaline Collection
             </h2>
             
@@ -251,20 +251,20 @@ export default function CeylonTourmaline() {
           </div>
 
           {/* Placeholder for gem collection */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
+          <div className="grid grid-cols-4 xl:grid-cols-4 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-3">
+            {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
+              <div key={item} className="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow transition-shadow">
                 <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Tourmaline {item}</span>
+                  <span className="text-xs text-gray-500">Tourmaline {item}</span>
                 </div>
-                <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Tourmaline - {(Math.random() * 3 + 1).toFixed(2)} cts</h3>
-                  <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="p-3">
+                  <h3 className="font-semibold text-gray-900 mb-1 text-sm">Ceylon Tourmaline - {(Math.random() * 3 + 1).toFixed(2)} cts</h3>
+                  <p className="text-xs text-gray-600 mb-2">Natural Ceylon</p>
                   <div className="flex justify-between items-center">
-                    <span className="text-lg font-bold text-gray-900">
+                    <span className="text-sm font-bold text-gray-900">
                       ${(Math.random() * 8000 + 2000).toLocaleString()}
                     </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
+                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-2 py-1 rounded text-xs">
                       {t('common.buyNow')}
                     </button>
                   </div>
@@ -274,8 +274,8 @@ export default function CeylonTourmaline() {
           </div>
 
           {/* Load More Button */}
-          <div className="text-center py-8">
-            <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-6 py-3 rounded-lg transition-colors">
+          <div className="text-center py-4">
+            <button className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium px-4 py-2 rounded-lg transition-colors text-sm">
               {t('common.loadMore')}
             </button>
           </div>
