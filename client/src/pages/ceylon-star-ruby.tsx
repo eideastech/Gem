@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import starRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 
 // Star Ruby Hue Variations for Slider
-import deepRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
+import deepRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_49_48 PM_1757172078237.webp";
 import pinkishRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 import purplishRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 
