@@ -7,7 +7,7 @@ import starSapphireImage from "@assets/ceylon_star_sapphire_equal_1755997508717.
 // Star Sapphire Hue Variations for Slider
 import deepRoyalBlueStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_34_50 PM_1757171164015.webp";
 import silveryGrayStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_41_29 PM_1757171582404.webp";
-import violetStarImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
+import violetStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_44_40 PM_1757171788372.webp";
 
 export default function CeylonStarSapphire() {
   const { t } = useTranslation();
