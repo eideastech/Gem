@@ -6,7 +6,7 @@ import starRubyImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_17559
 
 // Star Ruby Hue Variations for Slider
 import deepRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_49_48 PM_1757172078237.webp";
-import pinkishRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
+import pinkishRedStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_52_20 PM_1757172178564.webp";
 import purplishRedStarImage from "@assets/ChatGPT Image Aug 24, 2025, 06_37_38 AM_1755997670598.png";
 
 export default function CeylonStarRuby() {
