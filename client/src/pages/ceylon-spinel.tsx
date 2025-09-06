@@ -11,6 +11,7 @@ import blueSpinelImage from "@assets/Gemini_Generated_Image_q2oahmq2oahmq2oa_175
 
 // Featured Spinel Gallery Images
 import rareBlueSpinelImage from "@assets/Gemini_Generated_Image_enlz7enlz7enlz7e_1757173997630.webp";
+import classicPinkSpinelImage from "@assets/Gemini_Generated_Image_5bqyba5bqyba5bqy_1757174244017.webp";
 
 export default function CeylonSpinel() {
   const { t } = useTranslation();
@@ -156,7 +157,7 @@ export default function CeylonSpinel() {
 
               <div className="text-center">
                 <img 
-                  src={pinkSpinelImage}
+                  src={classicPinkSpinelImage}
                   alt="Classic Pink Spinel"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
