@@ -79,21 +79,17 @@ export default function CeylonStarSapphire() {
 
         </div>
 
-
         {/* Star Sapphire Hues Section */}
         <div className="py-0 border-t border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
             {/* Section Header */}
             <div className="text-center mb-0 pt-2">
               <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
                 Star Sapphire by Hue
               </h2>
             </div>
-            
             {/* Single Line with Images */}
             <div className="flex flex-wrap justify-center gap-6">
-              
               <div className="text-center">
                 <img 
                   src={deepRoyalBlueStarImage}
@@ -120,7 +116,6 @@ export default function CeylonStarSapphire() {
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Violet Star</h4>
               </div>
-
             </div>
           </div>
         </div>
