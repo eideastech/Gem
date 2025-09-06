@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import tourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
 
 // Tourmaline Color Variations for Slider
-import greenTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
+import greenTourmalineImage from "@assets/Gemini_Generated_Image_xr4b0uxr4b0uxr4b_1757174599190.webp";
 import pinkTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
 import watermelonTourmalineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_42_52 AM_1755997980304.png";
 
