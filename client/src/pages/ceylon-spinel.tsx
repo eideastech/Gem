@@ -6,7 +6,7 @@ import spinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997
 
 // Spinel Color Variations for Slider
 import redSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
-import pinkSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
+import pinkSpinelImage from "@assets/Gemini_Generated_Image_sp45wisp45wisp45_1757173406891.webp";
 import blueSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
 
 export default function CeylonSpinel() {
