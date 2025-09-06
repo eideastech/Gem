@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import starSapphireImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
 
 // Star Sapphire Hue Variations for Slider
-import deepRoyalBlueStarImage from "@assets/ceylon_star_sapphire_equal_1755997652245.webp";
+import deepRoyalBlueStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_34_50 PM_1757171164015.webp";
 import silveryGrayStarImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
 import violetStarImage from "@assets/ceylon_star_sapphire_equal_1755997508717.webp";
 
