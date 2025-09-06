@@ -9,6 +9,9 @@ import redSpinelImage from "@assets/0_1757173648086.webp";
 import pinkSpinelImage from "@assets/Gemini_Generated_Image_sp45wisp45wisp45_1757173406891.webp";
 import blueSpinelImage from "@assets/Gemini_Generated_Image_q2oahmq2oahmq2oa_1757173577917.webp";
 
+// Featured Spinel Gallery Images
+import rareBlueSpinelImage from "@assets/Gemini_Generated_Image_enlz7enlz7enlz7e_1757173997630.webp";
+
 export default function CeylonSpinel() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -162,7 +165,7 @@ export default function CeylonSpinel() {
 
               <div className="text-center">
                 <img 
-                  src={blueSpinelImage}
+                  src={rareBlueSpinelImage}
                   alt="Rare Blue Spinel"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
