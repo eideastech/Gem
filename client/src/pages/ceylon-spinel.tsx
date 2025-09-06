@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import spinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
 
 // Spinel Color Variations for Slider
-import redSpinelImage from "@assets/ChatGPT Image Aug 24, 2025, 06_40_29 AM_1755997869582.png";
+import redSpinelImage from "@assets/0_1757173648086.webp";
 import pinkSpinelImage from "@assets/Gemini_Generated_Image_sp45wisp45wisp45_1757173406891.webp";
 import blueSpinelImage from "@assets/Gemini_Generated_Image_q2oahmq2oahmq2oa_1757173577917.webp";
 
