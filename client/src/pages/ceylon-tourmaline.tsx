@@ -86,44 +86,44 @@ export default function CeylonTourmaline() {
 
 
         {/* Tourmaline Colors Section */}
-        <div className="py-0 border-t border-gray-100">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="py-4 border-t border-gray-100">
+          <div className="max-w-6xl mx-auto px-4">
             
             {/* Section Header */}
-            <div className="text-center mb-0 pt-2">
-              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+            <div className="text-center mb-3">
+              <h2 className="sosna-education-heading text-xl md:text-2xl font-bold text-gray-900 mb-2">
                 Tourmaline by Color
               </h2>
             </div>
             
-            {/* Single Line with Images */}
-            <div className="flex flex-wrap justify-center gap-6">
+            {/* Denser Grid with Images */}
+            <div className="grid grid-cols-3 xl:grid-cols-3 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-3 justify-items-center">
               
               <div className="text-center">
                 <img 
                   src={greenTourmalineImage}
                   alt="Green Tourmaline"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-16 h-16 aspect-square object-cover rounded-lg mb-1 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Green Tourmaline</h4>
+                <h4 className="sosna-education-content text-xs font-bold text-gray-900">Green Tourmaline</h4>
               </div>
 
               <div className="text-center">
                 <img 
                   src={pinkTourmalineImage}
                   alt="Pink Tourmaline"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-16 h-16 aspect-square object-cover rounded-lg mb-1 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Pink Tourmaline</h4>
+                <h4 className="sosna-education-content text-xs font-bold text-gray-900">Pink Tourmaline</h4>
               </div>
 
               <div className="text-center">
                 <img 
                   src={watermelonTourmalineImage}
                   alt="Watermelon Tourmaline"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-16 h-16 aspect-square object-cover rounded-lg mb-1 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Watermelon Tourmaline</h4>
+                <h4 className="sosna-education-content text-xs font-bold text-gray-900">Watermelon Tourmaline</h4>
               </div>
 
             </div>
@@ -131,47 +131,47 @@ export default function CeylonTourmaline() {
         </div>
 
         {/* Featured Tourmaline Gallery Section */}
-        <div className="py-12 bg-white border-t border-gray-100">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="py-6 bg-white border-t border-gray-100">
+          <div className="max-w-6xl mx-auto px-4">
             
             {/* Section Header */}
-            <div className="text-center mb-8">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+            <div className="text-center mb-4">
+              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">
                 Featured Ceylon Tourmalines
               </h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
-                Discover our exquisite collection of premium Ceylon Tourmalines, each showcasing unique color characteristics and exceptional beauty
+              <p className="text-sm text-gray-600 max-w-xl mx-auto">
+                Discover our exquisite collection of premium Ceylon Tourmalines
               </p>
             </div>
             
-            {/* Simple Line with Images */}
-            <div className="flex flex-wrap justify-center gap-6">
+            {/* Denser Grid with Images */}
+            <div className="grid grid-cols-3 xl:grid-cols-3 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-3 justify-items-center">
               
               <div className="text-center">
                 <img 
                   src={premiumGreenTourmalineImage}
                   alt="Premium Green Tourmaline"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-16 h-16 aspect-square object-cover rounded-lg mb-1 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Premium Green Tourmaline</h4>
+                <h4 className="sosna-education-content text-xs font-bold text-gray-900">Premium Green Tourmaline</h4>
               </div>
 
               <div className="text-center">
                 <img 
                   src={classicPinkTourmalineImage}
                   alt="Classic Pink Tourmaline"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-16 h-16 aspect-square object-cover rounded-lg mb-1 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Classic Pink Tourmaline</h4>
+                <h4 className="sosna-education-content text-xs font-bold text-gray-900">Classic Pink Tourmaline</h4>
               </div>
 
               <div className="text-center">
                 <img 
                   src={rareWatermelonTourmalineImage}
                   alt="Rare Watermelon Tourmaline"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-16 h-16 aspect-square object-cover rounded-lg mb-1 mx-auto"
                 />
-                <h4 className="sosna-education-content text-sm font-bold text-gray-900">Rare Watermelon Tourmaline</h4>
+                <h4 className="sosna-education-content text-xs font-bold text-gray-900">Rare Watermelon Tourmaline</h4>
               </div>
 
             </div>
@@ -179,15 +179,15 @@ export default function CeylonTourmaline() {
         </div>
 
         {/* About Section */}
-        <section className="mb-16 py-12 bg-white border-t border-gray-100">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8">
+        <section className="mb-8 py-6 bg-white border-t border-gray-100">
+          <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
             About Ceylon Tourmaline
           </h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div className="space-y-4">
-              <h3 className="text-xl font-semibold text-gray-900">Cutting Process</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="space-y-2">
+              <h3 className="text-lg font-semibold text-gray-900">Cutting Process</h3>
               <p className="text-gray-700">
                 Ceylon tourmaline cutting requires expertise to showcase the stone's pleochroic properties and maximize its natural color variations and brilliance.
               </p>
