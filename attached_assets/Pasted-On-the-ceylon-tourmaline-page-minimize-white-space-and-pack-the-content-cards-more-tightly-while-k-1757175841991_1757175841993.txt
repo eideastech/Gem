@@ -1,0 +1,54 @@
+On the /ceylon-tourmaline page, minimize white space and pack the content/cards more tightly while keeping it responsive and readable.
+
+Make these changes:
+
+Reduce all large paddings/margins/gaps on this page by ~40–60%.
+
+Constrain empty space: lower section top/bottom spacing, tighten headings vs. content.
+
+Use a denser grid for gem cards (3–4 columns on desktop, 2 on tablets, 1 on mobile).
+
+Make cards slightly smaller; keep images consistent (square or 4:5) with object-fit: cover.
+
+Keep typography readable (no text smaller than 14px/0.875rem).
+
+If using Tailwind, update classes like this (examples):
+
+Page container: replace max-w-7xl mx-auto px-8 py-16 → max-w-6xl mx-auto px-4 py-8
+
+Section wrappers: change space-y-12 → space-y-6
+
+Grid: change grid-cols-3 gap-8 → grid-cols-4 gap-3 xl:grid-cols-4 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-3
+
+Card: replace p-6 → p-3; rounded-2xl → rounded-xl; shadow-lg → shadow
+
+Image: add aspect-square object-cover (or aspect-[4/5] object-cover) and ensure parent has overflow-hidden
+
+Headings: mb-8 → mb-4; paragraphs mt-6 → mt-3
+
+If using plain CSS, add/adjust:
+
+.page-tourmaline {
+  max-width: 1120px; margin: 0 auto; padding: 16px 16px 24px;
+}
+.page-tourmaline section { margin-block: 16px; }
+.page-tourmaline h1, .page-tourmaline h2 { margin: 8px 0 12px; }
+.grid-gems {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+}
+@media (max-width: 1200px) {.grid-gems {grid-template-columns: repeat(3, 1fr);}}
+@media (max-width: 900px) {.grid-gems {grid-template-columns: repeat(2, 1fr);}}
+@media (max-width: 560px) {.grid-gems {grid-template-columns: 1fr;}}
+.card { padding: 12px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+.card img {
+  width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px;
+}
+
+
+Acceptance criteria:
+
+Above-the-fold shows more items with less empty space.
+
+Desktop shows 3–4 cards per row; tablet 2; mobile 1.
+
+No clipped text; images are uniform; vertical rhythm is tight but readable.

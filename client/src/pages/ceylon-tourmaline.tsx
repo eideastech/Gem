@@ -24,7 +24,7 @@ export default function CeylonTourmaline() {
     <div className="min-h-screen bg-white">
       {/* Breadcrumb Navigation */}
       <div className="bg-gray-50 border-b border-gray-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+        <div className="max-w-6xl mx-auto px-4 py-2">
           <nav className="flex items-center space-x-2 text-sm text-gray-600">
             <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
             <span className="text-gray-400">›</span>
@@ -35,19 +35,19 @@ export default function CeylonTourmaline() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4">
         
-        <div className="py-4">
+        <div className="py-2">
           {/* Top Section: Image Left, Description Right */}
-          <div className="flex flex-col lg:flex-row gap-6 items-start">
+          <div className="flex flex-col lg:flex-row gap-4 items-start">
             {/* Left Column: Image and Description */}
             <div className="lg:w-1/2">
               <img 
                 src={tourmalineImage} 
                 alt="Ceylon Tourmaline"
-                style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
+                style={{ width: '100%', maxWidth: '400px', borderRadius: '8px', marginBottom: '12px' }}
               />
-              <div className="space-y-4">
+              <div className="space-y-2">
                 <p className="text-gray-700 leading-relaxed text-justify">
                   Ceylon Tourmaline is mined from the pegmatite deposits of Sri Lanka using traditional methods that preserve the stones' natural integrity. Local artisans skillfully cut each stone to showcase its unique color patterns and optical properties.
                 </p>
@@ -59,13 +59,13 @@ export default function CeylonTourmaline() {
 
             {/* Right Column: Title and Description */}
             <div className="lg:w-1/2">
-              <h2 className="sosna-education-title text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-3">
+              <h2 className="sosna-education-title text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900 mb-2">
                 Ceylon Tourmaline – The Rainbow Gemstone
               </h2>
-              <h4 className="sosna-education-subtitle text-lg md:text-xl font-semibold text-gray-700 mb-6">
+              <h4 className="sosna-education-subtitle text-base md:text-lg font-semibold text-gray-700 mb-3">
                 Premium quality natural Ceylon Tourmaline from Sri Lanka
               </h4>
-              <div className="sosna-education-content space-y-4">
+              <div className="sosna-education-content space-y-2">
                 <p className="text-gray-700 leading-relaxed text-justify">
                   Ceylon Tourmaline showcases nature's artistic mastery through an extraordinary spectrum of colors and patterns. This remarkable gemstone family offers collectors an unparalleled variety of hues, from deep forest greens to vibrant pinks, and even the rare watermelon tourmalines with their distinctive color zoning.
                 </p>
