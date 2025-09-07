@@ -9,6 +9,9 @@ import deepPurpleAmethystImage from "@assets/Gemini_Generated_Image_bvprzqbvprzq
 import lavenderAmethystImage from "@assets/Gemini_Generated_Image_6i8myh6i8myh6i8m_1757215493249.webp";
 import royalPurpleAmethystImage from "@assets/Gemini_Generated_Image_u1w9f9u1w9f9u1w9 (2) (3)_1757241715818.webp";
 
+// Featured Gallery Images
+import premiumDeepPurpleAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 04_46_47 PM_1757243876606.webp";
+
 export default function CeylonAmethyst() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -144,7 +147,7 @@ export default function CeylonAmethyst() {
               
               <div className="text-center">
                 <img 
-                  src={deepPurpleAmethystImage}
+                  src={premiumDeepPurpleAmethystImage}
                   alt="Premium Deep Purple Amethyst"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
