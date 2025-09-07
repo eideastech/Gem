@@ -12,6 +12,7 @@ import royalPurpleAmethystImage from "@assets/Gemini_Generated_Image_u1w9f9u1w9f
 // Featured Gallery Images
 import premiumDeepPurpleAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 04_46_47 PM_1757243876606.webp";
 import classicLavenderAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 04_49_10 PM_1757244011792.webp";
+import rareRoyalPurpleAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 04_53_17 PM_1757244257461.webp";
 
 export default function CeylonAmethyst() {
   const { t } = useTranslation();
@@ -166,7 +167,7 @@ export default function CeylonAmethyst() {
 
               <div className="text-center">
                 <img 
-                  src={royalPurpleAmethystImage}
+                  src={rareRoyalPurpleAmethystImage}
                   alt="Rare Royal Purple Amethyst"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
