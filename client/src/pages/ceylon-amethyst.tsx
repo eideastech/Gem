@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import amethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
 
 // Amethyst Color Variations for Slider
-import deepPurpleAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
+import deepPurpleAmethystImage from "@assets/Gemini_Generated_Image_bvprzqbvprzqbvpr_1757215380771.webp";
 import lavenderAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
 import royalPurpleAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
 
