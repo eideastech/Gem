@@ -97,7 +97,7 @@ export default function CeylonTourmaline() {
             </div>
             
             {/* Denser Grid with Images */}
-            <div className="grid grid-cols-3 xl:grid-cols-3 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-3 justify-items-center">
+            <div className="grid grid-cols-3 xl:grid-cols-3 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-1 justify-items-center">
               
               <div className="text-center">
                 <img 
