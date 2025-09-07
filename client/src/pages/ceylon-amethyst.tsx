@@ -6,7 +6,7 @@ import amethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_17559
 
 // Amethyst Color Variations for Slider
 import deepPurpleAmethystImage from "@assets/Gemini_Generated_Image_bvprzqbvprzqbvpr_1757215380771.webp";
-import lavenderAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
+import lavenderAmethystImage from "@assets/Gemini_Generated_Image_6i8myh6i8myh6i8m_1757215493249.webp";
 import royalPurpleAmethystImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_01 AM_1755998145494.png";
 
 export default function CeylonAmethyst() {
