@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import aquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
 
 // Aquamarine Color Variations for Slider
-import lightBlueAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
+import lightBlueAquamarineImage from "@assets/ChatGPT Image Sep 8, 2025, 05_49_34 PM_1757334036886.webp";
 import deepBlueAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
 import blueGreenAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
 
