@@ -12,6 +12,7 @@ import blueGreenAquamarineImage from "@assets/ChatGPT Image Sep 8, 2025, 06_09_5
 // Featured Gallery Images
 import premiumLightBlueAquamarineImage from "@assets/Gemini_Generated_Image_1xr0a01xr0a01xr0_1757337287728.webp";
 import classicDeepBlueAquamarineImage from "@assets/Gemini_Generated_Image_h55pp7h55pp7h55p_1757337418319.webp";
+import rareBlueGreenAquamarineImage from "@assets/Gemini_Generated_Image_7srj0k7srj0k7srj_1757337582816.webp";
 
 export default function CeylonAquamarine() {
   const { t } = useTranslation();
@@ -166,7 +167,7 @@ export default function CeylonAquamarine() {
 
               <div className="text-center">
                 <img 
-                  src={blueGreenAquamarineImage}
+                  src={rareBlueGreenAquamarineImage}
                   alt="Rare Blue-Green Aquamarine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
