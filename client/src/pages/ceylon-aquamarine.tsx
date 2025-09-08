@@ -6,7 +6,7 @@ import aquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_175
 
 // Aquamarine Color Variations for Slider
 import lightBlueAquamarineImage from "@assets/ChatGPT Image Sep 8, 2025, 05_49_34 PM_1757334036886.webp";
-import deepBlueAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
+import deepBlueAquamarineImage from "@assets/Gemini_Generated_Image_i95gtpi95gtpi95g_1757334216454.webp";
 import blueGreenAquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_1755998181218.png";
 
 export default function CeylonAquamarine() {
