@@ -12,7 +12,7 @@ import almandineGarnetImage from "@assets/ChatGPT Image Sep 9, 2025, 01_22_24 PM
 import spessartiteGarnetImage from "@assets/ChatGPT Image Sep 9, 2025, 01_30_31 PM_1757404878577.webp";
 import pyrapeGarnetImage from "@assets/ChatGPT Image Sep 9, 2025, 01_35_18 PM_1757405165094.webp";
 import grossularGarnetImage from "@assets/ChatGPT Image Sep 9, 2025, 01_38_01 PM_1757405460426.webp";
-import rhodoliteGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
+import rhodoliteGarnetImage from "@assets/ChatGPT Image Sep 9, 2025, 05_25_22 PM_1757419002388.webp";
 import hessoniteGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 
 // Featured Garnet Gallery Images (using same for now until specific images are provided)
