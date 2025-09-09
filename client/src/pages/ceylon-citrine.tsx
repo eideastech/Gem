@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import citrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 
 // Citrine Color Variations for Slider - using the main citrine image as placeholder
-import lightYellowCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
+import lightYellowCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_26_10 AM_1757397861133.webp";
 import goldenCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 import deepAmberCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 
