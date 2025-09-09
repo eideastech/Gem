@@ -10,7 +10,7 @@ import goldenCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_41_29 AM_1
 import deepAmberCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_44_58 AM_1757398531690.webp";
 
 // Featured Citrine Gallery Images - using the main citrine image as placeholder
-import premiumGoldenCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
+import premiumGoldenCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_58_16 AM_1757399335058.webp";
 import classicYellowCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 import rareAmberCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 
