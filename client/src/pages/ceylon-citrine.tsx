@@ -11,7 +11,7 @@ import deepAmberCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_44_58 A
 
 // Featured Citrine Gallery Images - using the main citrine image as placeholder
 import premiumGoldenCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_58_16 AM_1757399335058.webp";
-import classicYellowCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
+import classicYellowCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_26_10 AM (1)_1757399598672.webp";
 import rareAmberCitrineImage from "@assets/ceylon_citrine_menu_1755998551472.webp";
 
 // Sample Ceylon Citrine variants
