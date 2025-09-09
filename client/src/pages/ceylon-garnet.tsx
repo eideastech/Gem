@@ -8,7 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 import garnetHeroImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 
 // Placeholder garnet images - using the same image for consistency until specific garnet images are provided
-import almandineGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
+import almandineGarnetImage from "@assets/ChatGPT Image Sep 9, 2025, 01_22_24 PM_1757404416225.webp";
 import spessartiteGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 import pyrapeGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 import grossularGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
