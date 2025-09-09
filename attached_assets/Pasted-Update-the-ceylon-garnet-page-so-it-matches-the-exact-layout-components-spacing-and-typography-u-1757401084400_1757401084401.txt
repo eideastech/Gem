@@ -1,0 +1,118 @@
+Update the /ceylon-garnet page so it matches the exact layout, components, spacing, and typography used on /ceylon-blue-sapphire, and populate it with relevant Ceylon Garnet images.
+
+Do this exactly:
+
+Clone layout & components
+
+Use the same page wrapper, breadcrumb, hero/intro block, grid/card components, and footer from /ceylon-blue-sapphire.
+
+Keep the same responsive breakpoints and card structure.
+
+Content & theme
+
+Change titles/descriptions to Garnet-specific copy (use “Ceylon Garnet”).
+
+Keep body text sizes identical to the sapphire page.
+
+Optional warm palette accents (Tailwind): text-rose-800, bg-rose-50, from-rose-100 to-rose-200. Do not alter global styles.
+
+Images (add related garnet images)
+
+Create/import assets under: /public/images/gems/garnet/
+
+Use the same aspect ratio behavior as sapphire (prefer aspect-square or aspect-[4/5] with object-cover).
+
+Add descriptive alt text.
+
+If assets aren’t there yet, add these placeholders so we can drop files in later:
+
+/public/images/gems/garnet/garnet-hero.jpg
+
+/public/images/gems/garnet/garnet-oval.jpg
+
+/public/images/gems/garnet/garnet-cushion.jpg
+
+/public/images/gems/garnet/garnet-pear.jpg
+
+SEO & route
+
+Keep route at /ceylon-garnet.
+
+Mirror meta tags from sapphire but change title/description/OG image:
+
+<title>Ceylon Garnet | Natural Sri Lankan Garnet Gems</title>
+
+OG image → /images/gems/garnet/garnet-hero.jpg.
+
+Accessibility
+
+Proper heading order (h1 → h2 → h3).
+
+All images include descriptive alt.
+
+Acceptance criteria:
+
+/ceylon-garnet is visually/structurally identical to /ceylon-blue-sapphire (only gem content differs).
+
+Hero + grid of garnet cuts with consistent image sizing.
+
+Same responsiveness, spacing, and card behavior as the sapphire page.
+
+No style leakage to other pages.
+
+Example snippet (adjust to your project paths):
+
+// pages/ceylon-garnet.tsx  (or app/ceylon-garnet/page.tsx)
+import Image from "next/image";
+
+const GARNET_IMAGES = [
+  { src: "/images/gems/garnet/garnet-hero.jpg", alt: "Ceylon garnet gemstone (hero)" },
+  { src: "/images/gems/garnet/garnet-oval.jpg", alt: "Ceylon garnet oval cut" },
+  { src: "/images/gems/garnet/garnet-cushion.jpg", alt: "Ceylon garnet cushion cut" },
+  { src: "/images/gems/garnet/garnet-pear.jpg", alt: "Ceylon garnet pear cut" },
+];
+
+export default function CeylonGarnetPage() {
+  return (
+    <main className="max-w-6xl mx-auto px-4 py-10 space-y-8">
+      {/* Breadcrumb — reuse same component from /ceylon-blue-sapphire */}
+      {/* <Breadcrumb items={[{label:'Home',href:'/'},{label:'Gems',href:'/gems'},{label:'Ceylon Garnet'}]} /> */}
+
+      {/* Hero / Intro — mirror structure of /ceylon-blue-sapphire */}
+      <section className="rounded-2xl overflow-hidden bg-gradient-to-b from-rose-100 to-rose-200 p-6 md:p-10">
+        <h1 className="text-3xl md:text-4xl font-semibold text-rose-900">Ceylon Garnet</h1>
+        <p className="mt-3 max-w-3xl text-rose-900/90">
+          Natural Sri Lankan garnet known for its deep, vivid tones and excellent clarity. Explore hand-selected cuts with verified authenticity.
+        </p>
+        <div className="mt-6 rounded-xl overflow-hidden">
+          <Image
+            src={GARNET_IMAGES[0].src}
+            alt={GARNET_IMAGES[0].alt}
+            width={1600}
+            height={900}
+            className="w-full aspect-[16/9] object-cover"
+            priority
+          />
+        </div>
+      </section>
+
+      {/* Grid — identical layout behavior to /ceylon-blue-sapphire */}
+      <section>
+        <h2 className="text-xl font-semibold mb-4">Featured Cuts</h2>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {GARNET_IMAGES.slice(1).map((img) => (
+            <article key={img.src} className="rounded-xl shadow p-3 bg-white">
+              <div className="aspect-square overflow-hidden rounded-lg">
+                <Image src={img.src} alt={img.alt} width={800} height={800} className="w-full h-full object-cover" />
+              </div>
+              <h3 className="mt-3 font-medium">{img.alt}</h3>
+            </article>
+          ))}
+        </div>
+      </section>
+    </main>
+  );
+}
+
+
+Note: Don’t modify /ceylon-blue-sapphire; only replicate its layout/styles onto /ceylon-garnet with garnet content and images.
