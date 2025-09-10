@@ -10,7 +10,7 @@ import { useToast } from "@/hooks/use-toast";
 import ioliteHeroImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
 
 // Iolite by Cut images (using existing iolite image as placeholder until specific images are uploaded)
-import ioliteOvalImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
+import ioliteOvalImage from "@assets/Vibrant Violet Iolite Gemstone_1757530468424.webp";
 import ioliteCushionImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
 import iolitePearImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
 import ioliteRoundImage from "@assets/ChatGPT Image Aug 25, 2025, 11_09_32 AM_1756100451429.png";
