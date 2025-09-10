@@ -7,7 +7,7 @@ import type { UploadResult } from "@uppy/core";
 import { useToast } from "@/hooks/use-toast";
 import moonstoneHeroImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 // Using available moonstone image for different varieties until specific images are provided
-import moonstoneOvalImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
+import moonstoneOvalImage from "@assets/ChatGPT Image Sep 10, 2025, 02_37_52 PM_1757495336776.webp";
 import moonstoneCabochonImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import moonstoneRoundImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import moonstonePearImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
