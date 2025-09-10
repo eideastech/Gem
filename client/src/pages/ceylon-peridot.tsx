@@ -18,7 +18,7 @@ import premiumPeridotImage from "@assets/ChatGPT Image Sep 10, 2025, 10_25_15 PM
 import classicPeridotImage from "@assets/ChatGPT Image Sep 10, 2025, 10_43_29 PM_1757524481410.webp";
 import rarePeridotImage from "@assets/ChatGPT Image Sep 10, 2025, 10_47_22 PM_1757524719445.webp";
 import exceptionalPeridotImage from "@assets/ChatGPT Image Sep 10, 2025, 10_49_18 PM_1757524806236.webp";
-import vintagePeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
+import vintagePeridotImage from "@assets/ChatGPT Image Sep 10, 2025, 10_52_22 PM_1757525015900.webp";
 
 // Sample Ceylon Peridot variants
 const ceylonPeridots = [
