@@ -18,7 +18,7 @@ import blueMoonstoneImage from "@assets/ChatGPT Image Sep 10, 2025, 03_05_34 PM_
 import peachMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import grayMoonstoneImage from "@assets/ChatGPT Image Sep 10, 2025, 03_34_46 PM_1757498759003.webp";
 import whiteMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
-import rainbowMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
+import rainbowMoonstoneImage from "@assets/ChatGPT Image Sep 10, 2025, 03_37_17 PM_1757498891437.webp";
 
 // Sample Ceylon Moonstone variants
 const ceylonMoonstones = [
