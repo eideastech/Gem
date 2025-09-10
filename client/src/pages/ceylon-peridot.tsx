@@ -7,7 +7,7 @@ import type { UploadResult } from "@uppy/core";
 import { useToast } from "@/hooks/use-toast";
 import peridotHeroImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 // Using available peridot images for different varieties until specific images are provided
-import peridotOvalImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
+import peridotOvalImage from "@assets/12ae4173-bf47-4125-958f-b837ab9d13be_1757522717447.webp";
 import peridotCushionImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 import peridotPearImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 import peridotRoundImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
