@@ -14,7 +14,7 @@ import peridotRoundImage from "@assets/ChatGPT Image Sep 10, 2025, 10_22_35 PM_1
 import peridotEmeraldImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 
 // Featured Peridot Gallery Images (using same until specific gallery images are provided)
-import premiumPeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
+import premiumPeridotImage from "@assets/ChatGPT Image Sep 10, 2025, 10_25_15 PM_1757523382368.webp";
 import classicPeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 import rarePeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 import exceptionalPeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
