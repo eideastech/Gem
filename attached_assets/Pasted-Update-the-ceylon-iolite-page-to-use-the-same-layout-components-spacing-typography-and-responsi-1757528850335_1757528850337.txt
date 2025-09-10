@@ -1,0 +1,65 @@
+Update the /ceylon-iolite page to use the same layout, components, spacing, typography, and responsiveness as /ceylon-blue-sapphire, and populate it with Iolite-related images.
+
+Do this exactly
+
+Clone layout & components
+
+Reuse the same page wrapper, hero/intro, breadcrumb, grid/card components, and footer from /ceylon-blue-sapphire.
+
+Keep identical responsive behavior (desktop 3–4 cols, tablet 2, mobile 1).
+
+Mirror card padding, shadows, border radii, and image aspect rules.
+
+Content & theme (Iolite)
+
+Title: Ceylon Iolite
+
+Intro: Natural Sri Lankan Iolite, loved for its violet-blue pleochroism and crystal clarity. Explore hand-selected cuts with verified origin.
+
+Optional accent palette (Tailwind): text-indigo-900, bg-indigo-50, gradient from-indigo-100 to-indigo-200.
+
+Typography sizes and spacing must match the sapphire page.
+
+Images (add related Iolite images)
+
+Create folder: /public/images/gems/iolite/
+
+Maintain same aspect ratio behavior as the sapphire page (aspect-square or aspect-[4/5] with object-cover).
+
+Add these files (or placeholders if assets aren’t ready yet):
+
+/public/images/gems/iolite/iolite-hero.jpg – hero banner
+
+/public/images/gems/iolite/iolite-oval.jpg – oval cut
+
+/public/images/gems/iolite/iolite-cushion.jpg – cushion cut
+
+/public/images/gems/iolite/iolite-pear.jpg – pear cut
+
+Each image must have descriptive alt text (e.g., “Ceylon iolite oval cut”).
+
+SEO
+
+<title>Ceylon Iolite | Natural Sri Lankan Iolite Gems</title>
+
+<meta name="description" content="Explore authentic Sri Lankan Iolite with violet-blue brilliance and exceptional clarity—curated cuts, verified origin.">
+
+Open Graph image → /images/gems/iolite/iolite-hero.jpg.
+
+Accessibility
+
+Proper heading order (h1 → h2 → h3).
+
+Meaningful alt text for all images.
+
+No layout shift on image load (set width/height or aspect classes as on sapphire).
+
+Acceptance criteria
+
+/ceylon-iolite is visually/structurally identical to /ceylon-blue-sapphire (only content & palette differ).
+
+Hero section + grid of Iolite cuts render with uniform image sizing.
+
+Fully responsive with the same breakpoints and spacing as the sapphire page.
+
+No CSS leaks to other routes.
