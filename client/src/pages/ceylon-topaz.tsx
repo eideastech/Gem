@@ -18,7 +18,7 @@ import topazEmeraldImage from "@assets/ChatGPT Image Sep 10, 2025, 11_16_35 PM_1
 
 // Featured Topaz Gallery Images (using existing topaz image as placeholder until specific images are uploaded)
 import imperialTopazImage from "@assets/ChatGPT Image Sep 10, 2025, 11_21_18 PM_1757526724912.webp";
-import goldenTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
+import goldenTopazImage from "@assets/2021_10_04_14_38_39_master_768x768_1757527265015.webp";
 import blueTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 import whiteTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 import mysticTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
