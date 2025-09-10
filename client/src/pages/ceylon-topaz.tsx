@@ -12,7 +12,7 @@ import topazHeroImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp
 // Topaz by Cut images (using existing topaz image as placeholder until specific images are uploaded)
 import topazOvalImage from "@assets/ChatGPT Image Sep 10, 2025, 11_05_04 PM_1757525772509.webp";
 import topazCushionImage from "@assets/ChatGPT Image Sep 10, 2025, 11_09_07 PM_1757526010737.webp";
-import topazPearImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
+import topazPearImage from "@assets/ChatGPT Image Sep 10, 2025, 11_11_28 PM_1757526137107.webp";
 import topazRoundImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 import topazEmeraldImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 
