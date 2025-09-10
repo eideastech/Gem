@@ -10,7 +10,7 @@ import { useToast } from "@/hooks/use-toast";
 import topazHeroImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 
 // Topaz by Cut images (using existing topaz image as placeholder until specific images are uploaded)
-import topazOvalImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
+import topazOvalImage from "@assets/ChatGPT Image Sep 10, 2025, 11_05_04 PM_1757525772509.webp";
 import topazCushionImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 import topazPearImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
 import topazRoundImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
