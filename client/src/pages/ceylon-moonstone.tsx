@@ -14,7 +14,7 @@ import moonstonePearImage from "@assets/ChatGPT Image Sep 10, 2025, 02_43_52 PM_
 import moonstoneCushionImage from "@assets/ChatGPT Image Sep 10, 2025, 02_47_45 PM_1757495964900.webp";
 
 // Featured Moonstone Gallery Images (using same until specific gallery images are provided)
-import blueMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
+import blueMoonstoneImage from "@assets/ChatGPT Image Sep 10, 2025, 03_05_34 PM_1757497035949.webp";
 import peachMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import grayMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import whiteMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
