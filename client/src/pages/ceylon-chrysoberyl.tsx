@@ -10,7 +10,7 @@ import { useToast } from "@/hooks/use-toast";
 import chrysoberylHeroImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
 
 // Chrysoberyl by Cut images (using existing chrysoberyl image as placeholder until specific images are uploaded)
-import chrysoberylOvalImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
+import chrysoberylOvalImage from "@assets/ChatGPT Image Sep 12, 2025, 12_05_53 PM_1757658990924.webp";
 import chrysoberylCatsEyeImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
 import chrysoberylCushionImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
 import chrysoberylRoundImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
