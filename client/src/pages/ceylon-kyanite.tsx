@@ -8,6 +8,7 @@ import { useToast } from "@/hooks/use-toast";
 
 // Kyanite images - using existing kyanite image for hero and placeholders for others
 import ceylonKyaniteImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
+import kyaniteOvalCutImage from "@assets/ChatGPT Image Sep 15, 2025, 02_25_20 PMOval Cut_1757926597331.webp";
 
 // Sample Ceylon Kyanite variants
 const ceylonKyanites = [
@@ -210,7 +211,7 @@ export default function CeylonKyanite() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonKyaniteImage}
+                  src={kyaniteOvalCutImage}
                   alt="Oval Cut Kyanite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
