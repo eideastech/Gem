@@ -213,7 +213,7 @@ export default function CeylonKyanite() {
                 <img 
                   src={kyaniteOvalCutImage}
                   alt="Oval Cut Kyanite"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-24 h-24 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Oval Cut</h4>
               </div>
