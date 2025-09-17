@@ -13,6 +13,7 @@ import kyaniteCushionCutImage from "@assets/ChatGPT Image Sep 15, 2025, 02_33_14
 import kyanitePearCutImage from "@assets/ChatGPT Image Sep 15, 2025, 02_56_03 PM_1757929973114.webp";
 import kyaniteRoundCutImage from "@assets/Brilliant Blue Gemstone Display_1757930333350.webp";
 import kyaniteEmeraldCutImage from "@assets/ChatGPT Image Sep 15, 2025, 03_29_39 PM (1)_1757931550937.webp";
+import kyaniteSapphireBlueImage from "@assets/0cfbcfde-5431-42b5-a64e-5ab7d2ba7809_1758127331883.webp";
 
 // Sample Ceylon Kyanite variants
 const ceylonKyanites = [
@@ -281,9 +282,9 @@ export default function CeylonKyanite() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonKyaniteImage}
+                  src={kyaniteSapphireBlueImage}
                   alt="Sapphire-Blue Kyanite"
-                  className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
+                  className="w-24 h-24 object-cover rounded-lg mb-2 mx-auto"
                 />
                 <h4 className="sosna-education-content text-sm font-bold text-gray-900">Sapphire-Blue</h4>
               </div>
