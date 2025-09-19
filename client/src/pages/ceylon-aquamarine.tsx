@@ -6,7 +6,7 @@ import aquamarineImage from "@assets/ChatGPT Image Aug 24, 2025, 06_45_59 AM_175
 
 // Aquamarine Color Variations for Slider
 import lightBlueAquamarineImage from "@assets/ChatGPT Image Sep 8, 2025, 11_53_18 PM_1757355863441.webp";
-import deepBlueAquamarineImage from "@assets/Deepblude125_1757336392001.webp";
+import deepBlueAquamarineImage from "@assets/ChatGPT Image Sep 17, 2025, 10_20_59 PM_1758127915161.webp";
 import blueGreenAquamarineImage from "@assets/ChatGPT Image Sep 8, 2025, 06_09_59 PM_1757335244224.webp";
 
 // Featured Gallery Images
