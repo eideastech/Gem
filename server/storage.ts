@@ -58,7 +58,7 @@ export class MemStorage implements IStorage {
         color: "Cornflower Blue",
         description: "Legendary Ceylon blue sapphires displaying the famous cornflower blue color with exceptional clarity and brilliance.",
         price: "3500.00",
-        imageUrl: "/src/assets/1.jpg",
+        imageUrl: "/attached_assets/0cfbcfde-5431-42b5-a64e-5ab7d2ba7809 (1)_1758127596723.webp",
         certifications: ["GIA", "SSEF"],
         tags: ["Natural", "Certified", "Investment Grade"],
         isInvestmentGrade: true,
