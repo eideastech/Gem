@@ -246,7 +246,7 @@ export default function CeylonSinhalite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonSinhaliteImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 04_29_47 PM_1758539637874.webp"
                   alt="Emerald Cut Sinhalite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
