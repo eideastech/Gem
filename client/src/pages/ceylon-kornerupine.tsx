@@ -11,7 +11,7 @@ import ceylonKornerupineImage from "@assets/ceylon_kornerupine_menu_resized_1756
 
 // Sample Ceylon Kornerupine variants
 const ceylonKornerupines = [
-  { id: 1, name: "Ceylon Green Kornerupine - 1.85 cts", carat: "1.85", image: ceylonKornerupineImage, price: "$18,650.00", quality: "Museum Quality" },
+  { id: 1, name: "Ceylon Green Kornerupine - 1.85 cts", carat: "1.85", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 07_58_49 PM_1758551379003.webp", price: "$18,650.00", quality: "Museum Quality" },
   { id: 2, name: "Ceylon Yellowish-Green Kornerupine - 1.42 cts", carat: "1.42", image: ceylonKornerupineImage, price: "$22,890.50", quality: "Museum Quality" },
   { id: 3, name: "Ceylon Brown-Green Kornerupine - 2.15 cts", carat: "2.15", image: ceylonKornerupineImage, price: "$31,750.25", quality: "Investment Grade" },
   { id: 4, name: "Ceylon Pleochroic Kornerupine - 1.67 cts", carat: "1.67", image: ceylonKornerupineImage, price: "$25,480.75", quality: "Museum Quality" },
@@ -219,7 +219,7 @@ export default function CeylonKornerupine() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonKornerupineImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 07_58_49 PM_1758551379003.webp"
                   alt="Cushion Cut Kornerupine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -276,7 +276,7 @@ export default function CeylonKornerupine() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonKornerupineImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 07_58_49 PM_1758551379003.webp"
                   alt="Green Kornerupine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
