@@ -300,7 +300,7 @@ export default function CeylonKyanite() {
 
               <div className="text-center">
                 <img 
-                  src="/attached_assets/ChatGPT Image Sep 19, 2025, 11_52_21 AM_1758263017313.webp"
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 11_16_38 AM_1758520085791.webp"
                   alt="Deep Blue Kyanite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
