@@ -11,7 +11,7 @@ import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_17560015
 
 // Sample Ceylon Sinhalite variants
 const ceylonSinhalites = [
-  { id: 1, name: "Ceylon Brown Sinhalite - 2.45 cts", carat: "2.45", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 04_44_24 PM_1758539693100.webp", price: "$8,750.30", quality: "Museum Quality" },
+  { id: 1, name: "Ceylon Brown Sinhalite - 2.45 cts", carat: "2.45", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 05_56_36 PM_1758544034643.webp", price: "$8,750.30", quality: "Museum Quality" },
   { id: 2, name: "Ceylon Honey-Yellow Sinhalite - 1.87 cts", carat: "1.87", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 04_52_36 PM_1758540191387.webp", price: "$12,650.50", quality: "Investment Grade" },
   { id: 3, name: "Ceylon Greenish Sinhalite - 3.15 cts", carat: "3.15", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 04_55_28 PM_1758540369261.webp", price: "$15,480.75", quality: "Museum Quality" },
   { id: 4, name: "Ceylon Type-Locality Sinhalite - 2.68 cts", carat: "2.68", image: ceylonSinhaliteImage, price: "$11,925.40", quality: "Collector Grade" },
@@ -277,7 +277,7 @@ export default function CeylonSinhalite() {
               
               <div className="text-center">
                 <img 
-                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 04_44_24 PM_1758539693100.webp"
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 05_56_36 PM_1758544034643.webp"
                   alt="Brown Sinhalite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
