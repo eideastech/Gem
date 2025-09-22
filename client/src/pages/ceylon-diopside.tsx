@@ -303,7 +303,7 @@ export default function CeylonDiopside() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonDiopsideImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 02_33_27 PM_1758531862274.webp"
                   alt="Transparent Diopside"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
