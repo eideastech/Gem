@@ -309,7 +309,7 @@ export default function CeylonKyanite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonKyaniteImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 12_02_00 PM_1758522789571.webp"
                   alt="Pleochroic Kyanite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
