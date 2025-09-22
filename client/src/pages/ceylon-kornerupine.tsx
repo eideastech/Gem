@@ -285,7 +285,7 @@ export default function CeylonKornerupine() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonKornerupineImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 09_00_34 PM_1758555082520.webp"
                   alt="Yellowish-Green Kornerupine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
