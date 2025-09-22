@@ -291,7 +291,7 @@ export default function CeylonKyanite() {
 
               <div className="text-center">
                 <img 
-                  src="/attached_assets/0cfbcfde-5431-42b5-a64e-5ab7d2ba7809 (1)_1758127596723.webp"
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 11_10_43 AM_1758519682407.webp"
                   alt="Cornflower Kyanite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
