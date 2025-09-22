@@ -16,7 +16,7 @@ const ceylonSinhalites = [
   { id: 3, name: "Ceylon Greenish Sinhalite - 3.15 cts", carat: "3.15", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 04_55_28 PM_1758540369261.webp", price: "$15,480.75", quality: "Museum Quality" },
   { id: 4, name: "Ceylon Type-Locality Sinhalite - 2.68 cts", carat: "2.68", image: ceylonSinhaliteImage, price: "$11,925.40", quality: "Collector Grade" },
   { id: 5, name: "Ceylon Heritage Sinhalite - 4.23 cts", carat: "4.23", image: ceylonSinhaliteImage, price: "$18,890.90", quality: "Investment Grade" },
-  { id: 6, name: "Ceylon Golden Sinhalite - 1.95 cts", carat: "1.95", image: ceylonSinhaliteImage, price: "$9,650.25", quality: "Collector Grade" },
+  { id: 6, name: "Ceylon Golden Sinhalite - 1.95 cts", carat: "1.95", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 05_30_45 PM_1758542471075.webp", price: "$9,650.25", quality: "Collector Grade" },
   { id: 7, name: "Ceylon Rare Sinhalite - 3.78 cts", carat: "3.78", image: ceylonSinhaliteImage, price: "$16,750.60", quality: "Museum Quality" },
   { id: 8, name: "Ceylon National Sinhalite - 5.12 cts", carat: "5.12", image: ceylonSinhaliteImage, price: "$22,480.85", quality: "Investment Grade" },
 ];
@@ -304,7 +304,7 @@ export default function CeylonSinhalite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonSinhaliteImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 05_30_45 PM_1758542471075.webp"
                   alt="Golden Sinhalite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
