@@ -210,7 +210,7 @@ export default function CeylonDiopside() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonDiopsideImage}
+                  src="/attached_assets/Radiant Green Diopside Gemstone_1758526706288.webp"
                   alt="Oval Cut Diopside"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
