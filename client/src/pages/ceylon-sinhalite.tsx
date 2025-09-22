@@ -11,8 +11,8 @@ import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_17560015
 
 // Sample Ceylon Sinhalite variants
 const ceylonSinhalites = [
-  { id: 1, name: "Ceylon Brown Sinhalite - 2.45 cts", carat: "2.45", image: ceylonSinhaliteImage, price: "$8,750.30", quality: "Museum Quality" },
-  { id: 2, name: "Ceylon Honey-Yellow Sinhalite - 1.87 cts", carat: "1.87", image: ceylonSinhaliteImage, price: "$12,650.50", quality: "Investment Grade" },
+  { id: 1, name: "Ceylon Brown Sinhalite - 2.45 cts", carat: "2.45", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 04_44_24 PM_1758539693100.webp", price: "$8,750.30", quality: "Museum Quality" },
+  { id: 2, name: "Ceylon Honey-Yellow Sinhalite - 1.87 cts", carat: "1.87", image: "/attached_assets/ChatGPT Image Sep 22, 2025, 04_52_36 PM_1758540191387.webp", price: "$12,650.50", quality: "Investment Grade" },
   { id: 3, name: "Ceylon Greenish Sinhalite - 3.15 cts", carat: "3.15", image: ceylonSinhaliteImage, price: "$15,480.75", quality: "Museum Quality" },
   { id: 4, name: "Ceylon Type-Locality Sinhalite - 2.68 cts", carat: "2.68", image: ceylonSinhaliteImage, price: "$11,925.40", quality: "Collector Grade" },
   { id: 5, name: "Ceylon Heritage Sinhalite - 4.23 cts", carat: "4.23", image: ceylonSinhaliteImage, price: "$18,890.90", quality: "Investment Grade" },
@@ -27,6 +27,7 @@ export default function CeylonSinhalite() {
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
   const [uploadedImages, setUploadedImages] = useState<string[]>([]);
+  const [selectedSinhalite, setSelectedSinhalite] = useState(ceylonSinhalites[0]); // Default to first product
   const { toast } = useToast();
 
   // SEO meta tags
@@ -149,7 +150,7 @@ export default function CeylonSinhalite() {
             {/* Left Column: Image and Description */}
             <div className="lg:w-1/2">
               <img 
-                src={ceylonSinhaliteImage} 
+                src={selectedSinhalite.image} 
                 alt="Ceylon Sinhalite"
                 style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
                 data-testid="sinhalite-hero-image"
@@ -276,7 +277,7 @@ export default function CeylonSinhalite() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonSinhaliteImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 04_44_24 PM_1758539693100.webp"
                   alt="Brown Sinhalite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -285,7 +286,7 @@ export default function CeylonSinhalite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonSinhaliteImage}
+                  src="/attached_assets/ChatGPT Image Sep 22, 2025, 04_52_36 PM_1758540191387.webp"
                   alt="Honey-Yellow Sinhalite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -451,7 +452,11 @@ export default function CeylonSinhalite() {
                         <button className="bg-yellow-600 hover:bg-yellow-700 text-white px-3 py-1 rounded text-xs transition-colors" data-testid={`button-inquire-${sinhalite.id}`}>
                           Inquire Now
                         </button>
-                        <button className="border border-yellow-600 text-yellow-600 hover:bg-yellow-50 px-3 py-1 rounded text-xs transition-colors" data-testid={`button-details-${sinhalite.id}`}>
+                        <button 
+                          onClick={() => setSelectedSinhalite(sinhalite)}
+                          className="border border-yellow-600 text-yellow-600 hover:bg-yellow-50 px-3 py-1 rounded text-xs transition-colors" 
+                          data-testid={`button-details-${sinhalite.id}`}
+                        >
                           View Details
                         </button>
                       </div>
