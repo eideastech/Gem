@@ -285,7 +285,7 @@ export default function CeylonZircon() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonZirconImage}
+                  src="/attached_assets/Zircon_colorless_Image Sep 23, 2025, 10_45_10 AM (1)_1758604637442.webp"
                   alt="Colorless Zircon"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
