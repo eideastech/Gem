@@ -237,7 +237,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Scapolite _Golden Yellow Gemstone Facets_1758609915058.webp"
                   alt="Round Cut Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
