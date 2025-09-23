@@ -105,3 +105,29 @@ export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
 export type InsertInventoryHistory = z.infer<typeof insertInventoryHistorySchema>;
 export type InventoryHistory = typeof inventoryHistory.$inferSelect;
+
+// Ring schema for frontend-only rings collection (no database table)
+export const ringSchema = z.object({
+  slug: z.string(),
+  name: z.string(),
+  price: z.number().positive(),
+  currency: z.string().default("LKR"),
+  metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold"
+  primaryGem: z.string(), // e.g., "Blue Sapphire", "Ruby", "Emerald"
+  style: z.string(), // e.g., "Solitaire", "Halo", "Three-Stone", "Vintage"
+  images: z.array(z.string()).min(1), // Array of image URLs
+  thumbnail: z.string(), // Main thumbnail image
+  description: z.string(),
+  sku: z.string().optional(),
+  inStock: z.boolean().default(true),
+  addedAt: z.string(), // ISO date string for "Newest" sorting
+  tags: z.array(z.string()).optional(),
+  details: z.object({
+    gemWeightCt: z.number().optional(),
+    ringSize: z.string().optional(),
+    certificate: z.string().optional(),
+  }).optional(),
+  isFeatured: z.boolean().default(false),
+});
+
+export type Ring = z.infer<typeof ringSchema>;

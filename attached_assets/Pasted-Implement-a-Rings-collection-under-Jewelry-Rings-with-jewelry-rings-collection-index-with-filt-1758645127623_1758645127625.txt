@@ -1,0 +1,277 @@
+Implement a Rings collection under Jewelry → Rings with:
+
+/jewelry/rings (collection index with filters/sort/pagination)
+
+/jewelry/rings/[slug] (individual ring pages)
+
+Reuse our site’s existing product card + layout styles (same as gem pages/collections).
+
+Visual behavior inspired by https://sosnagems.com/collections/rings
+ (grid + filters), without copying their assets or text. Use our own images.
+
+Do exactly this
+
+Routes & files (Next.js /app preferred)
+
+Create:
+
+app/jewelry/rings/page.tsx → collection page
+
+app/jewelry/rings/[slug]/page.tsx → product detail
+
+data/rings.json → seed data
+
+components/shop/ProductCard.tsx
+
+components/shop/RingFilters.tsx
+
+components/shop/Pagination.tsx
+
+(If we use /pages router, mirror paths in /pages and use getStaticProps / getStaticPaths.)
+
+Design system (reuse ours)
+
+Container: max-w-6xl mx-auto px-4 py-10
+
+Grid: grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4
+
+Card: rounded-xl shadow p-3 bg-white hover:shadow-md transition
+
+Images: aspect-square object-cover rounded-lg overflow-hidden
+
+Filters drawer on mobile; left sidebar on desktop.
+
+Filters (client-side)
+
+By Metal (Platinum, White/Yellow/Rose Gold, Silver)
+
+By Gem (Blue Sapphire, Ruby, Emerald, etc.)
+
+By Price (min–max slider or preset buckets)
+
+By Style (Solitaire, Halo, Three-Stone, Vintage)
+
+Sort: Featured, Price (low→high, high→low), Newest
+
+Persist selections in querystring (e.g., ?metal=platinum&gem=sapphire&sort=price_asc).
+
+Images (use our own, organized like this)
+
+Put files under: /public/images/jewelry/rings/<slug>/
+
+For each ring: hero.jpg, plus optional alt-1.jpg, alt-2.jpg, etc.
+
+Uniform ratio: aspect-square for cards, [16/10] for PDP hero (detail page).
+
+SEO
+
+Collection: <title>Fine Rings Collection | Your Brand</title>
+
+PDP: <title>{name} — {primaryGem} Ring | Your Brand</title>
+
+Add og:image to first image in each set.
+
+Data schema (seed)
+
+Create data/rings.json with fields:
+
+[
+  {
+    "slug": "cushion-blue-sapphire-solitaire",
+    "name": "Cushion Blue Sapphire Solitaire Ring",
+    "price": 125000,
+    "currency": "LKR",
+    "primaryGem": "Blue Sapphire",
+    "metal": "18K White Gold",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/rings/cushion-blue-sapphire-solitaire/hero.jpg",
+      "/images/jewelry/rings/cushion-blue-sapphire-solitaire/alt-1.jpg"
+    ],
+    "description": "Hand-selected Ceylon blue sapphire set in 18K white gold.",
+    "details": {
+      "gemWeightCt": 2.15,
+      "ringSize": "US 6",
+      "certificate": "Available on request"
+    },
+    "isFeatured": true,
+    "createdAt": "2025-08-10"
+  }
+]
+
+
+Add 8–16 sample items covering different metals, gems, and price bands.
+
+Collection page (app/jewelry/rings/page.tsx)
+
+Read rings.json, apply filters/sort from querystring, paginate (e.g., 12 per page).
+
+Layout:
+
+Breadcrumb: Home → Jewelry → Rings
+
+Title Rings
+
+Filters Sidebar (RingFilters)
+
+Grid of ProductCard
+
+Pagination component
+
+Product detail (app/jewelry/rings/[slug]/page.tsx)
+
+Large hero image, thumbnails, title, price, add-to-cart (if available), details table, “You may also like” (same gem or style).
+
+Reuse same typography + spacing as gem pages.
+
+Accessibility
+
+alt on all images, focus styles on filter controls, semantic headings.
+
+Acceptance criteria
+
+Menu path Jewelry → Rings opens /jewelry/rings.
+
+Clean grid with filters & sorting similar to the reference link.
+
+Clicking a card opens its /jewelry/rings/[slug] page.
+
+Images load fast and are consistent in aspect ratio.
+
+No external content copied; only our assets & text used.
+
+Example code (key parts)
+
+components/shop/ProductCard.tsx
+
+import Image from "next/image";
+import Link from "next/link";
+
+export default function ProductCard({ item }: { item: any }) {
+  return (
+    <Link
+      href={`/jewelry/rings/${item.slug}`}
+      className="block rounded-xl shadow bg-white hover:shadow-md transition"
+    >
+      <div className="aspect-square overflow-hidden rounded-t-xl">
+        <Image
+          src={item.images[0]}
+          alt={item.name}
+          width={800}
+          height={800}
+          className="w-full h-full object-cover"
+          priority={false}
+        />
+      </div>
+      <div className="p-3">
+        <h3 className="font-medium line-clamp-1">{item.name}</h3>
+        <p className="text-sm text-gray-600 line-clamp-1">{item.metal} · {item.primaryGem}</p>
+        <p className="mt-1 font-semibold">{item.currency} {item.price.toLocaleString()}</p>
+      </div>
+    </Link>
+  );
+}
+
+
+components/shop/RingFilters.tsx (skeleton)
+
+"use client";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useState, useEffect } from "react";
+
+export default function RingFilters() {
+  const router = useRouter();
+  const qs = useSearchParams();
+  const [metal, setMetal] = useState(qs.get("metal") ?? "");
+  const [gem, setGem] = useState(qs.get("gem") ?? "");
+  const [style, setStyle] = useState(qs.get("style") ?? "");
+  const [sort, setSort] = useState(qs.get("sort") ?? "");
+
+  function apply() {
+    const p = new URLSearchParams(qs.toString());
+    metal ? p.set("metal", metal) : p.delete("metal");
+    gem ? p.set("gem", gem) : p.delete("gem");
+    style ? p.set("style", style) : p.delete("style");
+    sort ? p.set("sort", sort) : p.delete("sort");
+    p.delete("page");
+    router.push(`/jewelry/rings?${p.toString()}`);
+  }
+
+  useEffect(() => { /* hydrate from URL if needed */}, []);
+
+  return (
+    <aside className="space-y-4">
+      {/* select inputs … */}
+      <button onClick={apply} className="px-3 py-2 rounded-lg bg-black text-white">Apply filters</button>
+    </aside>
+  );
+}
+
+
+components/shop/Pagination.tsx
+
+import Link from "next/link";
+
+export default function Pagination({ page, pages, qs }: { page: number; pages: number; qs: URLSearchParams; }) {
+  function hrefFor(n: number) {
+    const p = new URLSearchParams(qs.toString());
+    p.set("page", String(n));
+    return `/jewelry/rings?${p.toString()}`;
+  }
+  if (pages <= 1) return null;
+  return (
+    <nav className="flex items-center gap-2 justify-center mt-6">
+      {Array.from({ length: pages }, (_, i) => i + 1).map(n => (
+        <Link
+          key={n}
+          href={hrefFor(n)}
+          className={`px-3 py-1 rounded ${n===page ? "bg-black text-white" : "bg-gray-100"}`}
+        >
+          {n}
+        </Link>
+      ))}
+    </nav>
+  );
+}
+
+
+app/jewelry/rings/page.tsx (outline)
+
+import rings from "@/data/rings.json";
+import ProductCard from "@/components/shop/ProductCard";
+import RingFilters from "@/components/shop/RingFilters";
+import Pagination from "@/components/shop/Pagination";
+
+export default function RingsCollection({ searchParams }: { searchParams: any }) {
+  const pageSize = 12;
+  const { metal, gem, style, sort, page = 1 } = searchParams;
+
+  let items = [...rings];
+  if (metal) items = items.filter(i => i.metal?.toLowerCase().includes(String(metal).toLowerCase()));
+  if (gem) items = items.filter(i => i.primaryGem?.toLowerCase().includes(String(gem).toLowerCase()));
+  if (style) items = items.filter(i => i.style?.toLowerCase().includes(String(style).toLowerCase()));
+  if (sort === "price_asc") items.sort((a,b)=>a.price-b.price);
+  if (sort === "price_desc") items.sort((a,b)=>b.price-a.price);
+  if (sort === "newest") items.sort((a,b)=>new Date(b.createdAt).getTime()-new Date(a.createdAt).getTime());
+
+  const current = Number(page) || 1;
+  const start = (current - 1) * pageSize;
+  const paged = items.slice(start, start + pageSize);
+
+  return (
+    <main className="max-w-6xl mx-auto px-4 py-10">
+      <nav className="text-sm text-gray-500 mb-4">Home / Jewelry / <span className="text-gray-900">Rings</span></nav>
+      <h1 className="text-3xl md:text-4xl font-semibold mb-6">Rings</h1>
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-6">
+        <div className="lg:col-span-1"><RingFilters /></div>
+        <section className="lg:col-span-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {paged.map(item => <ProductCard key={item.slug} item={item} />)}
+          </div>
+          {/* @ts-ignore */}
+          <Pagination page={current} pages={Math.ceil(items.length/pageSize)} qs={new URLSearchParams(searchParams as any)} />
+        </section>
+      </div>
+    </main>
+  );
+}
