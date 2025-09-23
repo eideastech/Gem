@@ -303,7 +303,7 @@ export default function CeylonZircon() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonZirconImage}
+                  src="/attached_assets/GoldenZircon_Image Sep 23, 2025, 10_59_53 AM_1758605479125.webp"
                   alt="Golden Zircon"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
