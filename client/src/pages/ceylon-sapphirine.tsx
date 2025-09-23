@@ -235,7 +235,7 @@ export default function CeylonSapphirine() {
               
               <div className="text-center">
                 <img 
-                  src={sapphirineOvalImage}
+                  src="/attached_assets/Blue Sapphirine Gemstone Close-up_1758637108647.webp"
                   alt="Ceylon Sapphirine Oval Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -253,7 +253,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={sapphirinePearImage}
+                  src="/attached_assets/Blue Teardrop Gemstone Elegance_1758637171714.webp"
                   alt="Ceylon Sapphirine Pear Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -262,7 +262,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={sapphirineRoundImage}
+                  src="/attached_assets/Brilliant Blue Sapphire Close-Up_1758637238472.webp"
                   alt="Ceylon Sapphirine Round Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -271,7 +271,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={sapphirineEmeraldImage}
+                  src="/attached_assets/Deep Blue Sapphire Elegance_1758637303326.webp"
                   alt="Ceylon Sapphirine Emerald Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
