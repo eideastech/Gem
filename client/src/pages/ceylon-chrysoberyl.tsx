@@ -301,7 +301,7 @@ export default function CeylonChrysoberyl() {
               
               <div className="text-center">
                 <img 
-                  src={goldenChrysoBerylImage}
+                  src="/attached_assets/Golden Chrysoberyl Gemstone in Focus_1758642948703.webp"
                   alt="Golden Chrysoberyl"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -310,7 +310,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={catEyeChrysoBerylImage}
+                  src="/attached_assets/Cat's Eye Chrysoberyl Gemstone (1)_1758642962811.webp"
                   alt="Cat's Eye Chrysoberyl"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -319,7 +319,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={alexandriteChrysoBerylImage}
+                  src="/attached_assets/Elegant Cushion-Cut Alexandrite Display_1758643080071.webp"
                   alt="Alexandrite Chrysoberyl"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -328,7 +328,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={greenChrysoBerylImage}
+                  src="/attached_assets/Brilliant Cushion-Cut Peridot Gemstone_1758643344375.webp"
                   alt="Green Chrysoberyl"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -337,7 +337,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={yellowChrysoBerylImage}
+                  src="/attached_assets/Radiant Yellow Gemstone Close-Up_1758643463685.webp"
                   alt="Yellow Chrysoberyl"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
