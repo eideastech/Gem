@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "blue-sapphire-stud-classic",
+    "name": "Classic Blue Sapphire Stud Earrings",
+    "price": 85000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Stud",
+    "images": [
+      "/images/jewelry/earrings/blue-sapphire-stud.png",
+      "/images/jewelry/earrings/blue-sapphire-stud.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/blue-sapphire-stud.png",
+    "description": "Timeless Ceylon blue sapphire stud earrings in 18K white gold with classic four-prong settings, perfect for everyday elegance.",
+    "sku": "BSS-001",
+    "inStock": true,
+    "addedAt": "2025-01-20T10:00:00Z",
+    "tags": ["Ceylon", "Classic", "Daily Wear"],
+    "details": {
+      "gemWeightCt": 1.5,
+      "earringType": "Post",
+      "certificate": "Ceylon Gemological Institute"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "ruby-drop-elegant",
+    "name": "Elegant Ruby Drop Earrings",
+    "price": 125000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Ruby",
+    "style": "Drop",
+    "images": [
+      "/images/jewelry/earrings/ruby-drop.png",
+      "/images/jewelry/earrings/ruby-drop.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/ruby-drop.png",
+    "description": "Stunning oval-cut Ceylon ruby drop earrings with diamond accents in warm 18K yellow gold, perfect for special occasions.",
+    "sku": "RDE-002",
+    "inStock": true,
+    "addedAt": "2025-01-18T14:30:00Z",
+    "tags": ["Ceylon", "Elegant", "Special Occasion"],
+    "details": {
+      "gemWeightCt": 2.2,
+      "earringType": "Lever-back",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "emerald-hoop-modern",
+    "name": "Modern Emerald Hoop Earrings",
+    "price": 95000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Emerald",
+    "style": "Hoop",
+    "images": [
+      "/images/jewelry/earrings/emerald-hoop.png",
+      "/images/jewelry/earrings/emerald-hoop.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/emerald-hoop.png",
+    "description": "Contemporary emerald-cut Ceylon emerald hoop earrings in 18K white gold, featuring a sleek modern design with exceptional clarity.",
+    "sku": "EHM-003",
+    "inStock": true,
+    "addedAt": "2025-01-15T09:15:00Z",
+    "tags": ["Modern", "Ceylon", "Contemporary"],
+    "details": {
+      "gemWeightCt": 1.8,
+      "earringType": "Post",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "pink-sapphire-chandelier-luxury",
+    "name": "Luxury Pink Sapphire Chandelier Earrings",
+    "price": 245000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Pink Sapphire",
+    "style": "Chandelier",
+    "images": [
+      "/images/jewelry/earrings/pink-sapphire-chandelier.png",
+      "/images/jewelry/earrings/pink-sapphire-chandelier.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/pink-sapphire-chandelier.png",
+    "description": "Exquisite multi-tier chandelier earrings featuring round and pear-cut pink sapphires in romantic 18K rose gold setting.",
+    "sku": "PSC-004",
+    "inStock": true,
+    "addedAt": "2025-01-12T16:45:00Z",
+    "tags": ["Luxury", "Statement", "Pink"],
+    "details": {
+      "gemWeightCt": 4.5,
+      "earringType": "Lever-back",
+      "certificate": "Ceylon Gemological Institute"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "white-sapphire-huggie-minimal",
+    "name": "Minimal White Sapphire Huggie Earrings",
+    "price": 65000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "White Sapphire",
+    "style": "Huggie",
+    "images": [
+      "/images/jewelry/earrings/white-sapphire-huggie.png",
+      "/images/jewelry/earrings/white-sapphire-huggie.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/white-sapphire-huggie.png",
+    "description": "Minimalist white sapphire huggie earrings in platinum, featuring brilliant round gems in a sleek, comfortable design.",
+    "sku": "WSH-005",
+    "inStock": true,
+    "addedAt": "2025-01-10T11:20:00Z",
+    "tags": ["Minimal", "Modern", "Daily Wear"],
+    "details": {
+      "gemWeightCt": 1.2,
+      "earringType": "Huggie",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "yellow-sapphire-stud-warm",
+    "name": "Warm Yellow Sapphire Stud Earrings",
+    "price": 75000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Stud",
+    "images": [
+      "/images/jewelry/earrings/yellow-sapphire-stud.png",
+      "/images/jewelry/earrings/yellow-sapphire-stud.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/yellow-sapphire-stud.png",
+    "description": "Radiant cushion-cut Ceylon yellow sapphire studs in matching 18K yellow gold, bringing warmth and sophistication to any look.",
+    "sku": "YSS-006",
+    "inStock": true,
+    "addedAt": "2025-01-08T13:45:00Z",
+    "tags": ["Ceylon", "Warm", "Sophisticated"],
+    "details": {
+      "gemWeightCt": 1.8,
+      "earringType": "Post",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "padparadscha-drop-rare",
+    "name": "Rare Padparadscha Sapphire Drop Earrings",
+    "price": 195000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Padparadscha Sapphire",
+    "style": "Drop",
+    "images": [
+      "/images/jewelry/earrings/padparadscha-drop.png",
+      "/images/jewelry/earrings/padparadscha-drop.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/padparadscha-drop.png",
+    "description": "Exceptional pear-cut padparadscha sapphires with their distinctive pink-orange hue, complemented by diamond accents in rose gold.",
+    "sku": "PSD-007",
+    "inStock": true,
+    "addedAt": "2025-01-05T15:20:00Z",
+    "tags": ["Rare", "Padparadscha", "Ceylon"],
+    "details": {
+      "gemWeightCt": 2.8,
+      "earringType": "Lever-back",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "alexandrite-huggie-color-change",
+    "name": "Color-Changing Alexandrite Huggie Earrings",
+    "price": 135000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Alexandrite",
+    "style": "Huggie",
+    "images": [
+      "/images/jewelry/earrings/alexandrite-huggie.png",
+      "/images/jewelry/earrings/alexandrite-huggie.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/alexandrite-huggie.png",
+    "description": "Remarkable color-changing alexandrite huggie earrings that shift from green to purplish-red, set in 18K white gold.",
+    "sku": "AHC-008",
+    "inStock": true,
+    "addedAt": "2025-01-02T08:30:00Z",
+    "tags": ["Rare", "Color-Change", "Unique"],
+    "details": {
+      "gemWeightCt": 1.6,
+      "earringType": "Huggie",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "garnet-chandelier-vintage",
+    "name": "Vintage Garnet Chandelier Earrings",
+    "price": 85000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Garnet",
+    "style": "Chandelier",
+    "images": [
+      "/images/jewelry/earrings/garnet-chandelier.png",
+      "/images/jewelry/earrings/garnet-chandelier.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/garnet-chandelier.png",
+    "description": "Vintage-inspired chandelier earrings with multiple tiers of deep red garnets in elaborate 18K yellow gold settings.",
+    "sku": "GCV-009",
+    "inStock": true,
+    "addedAt": "2024-12-28T12:15:00Z",
+    "tags": ["Vintage", "Statement", "Classic"],
+    "details": {
+      "gemWeightCt": 3.5,
+      "earringType": "Lever-back",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "aquamarine-drop-serene",
+    "name": "Serene Aquamarine Drop Earrings",
+    "price": 105000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "Aquamarine",
+    "style": "Drop",
+    "images": [
+      "/images/jewelry/earrings/aquamarine-drop.png",
+      "/images/jewelry/earrings/aquamarine-drop.png"
+    ],
+    "thumbnail": "/images/jewelry/earrings/aquamarine-drop.png",
+    "description": "Tranquil emerald-cut Ceylon aquamarine drop earrings with diamond accents in sophisticated platinum settings.",
+    "sku": "ADS-010",
+    "inStock": true,
+    "addedAt": "2024-12-25T10:30:00Z",
+    "tags": ["Serene", "Blue", "Elegant"],
+    "details": {
+      "gemWeightCt": 2.6,
+      "earringType": "Lever-back",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  }
+]
