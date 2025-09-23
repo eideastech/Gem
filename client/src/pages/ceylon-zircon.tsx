@@ -237,7 +237,7 @@ export default function CeylonZircon() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonZirconImage}
+                  src="/attached_assets/Zircon_Roundcut Sep 23, 2025, 10_28_06 AM_1758603625257.webp"
                   alt="Round Cut Zircon"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
