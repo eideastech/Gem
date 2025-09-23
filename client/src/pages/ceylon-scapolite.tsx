@@ -276,7 +276,7 @@ export default function CeylonScapolite() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Golden Scapolite Gemstone Close-Up (1)_1758614486496.webp"
                   alt="Golden Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
