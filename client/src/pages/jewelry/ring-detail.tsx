@@ -1,0 +1,341 @@
+import { useState, useEffect } from "react";
+import { useQuery } from "@tanstack/react-query";
+import { useRoute, Link } from "wouter";
+import type { Ring } from "@shared/schema";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/skeleton";
+import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+
+export default function RingDetailPage() {
+  const [match, params] = useRoute('/jewelry/rings/:slug');
+  const [selectedImageIndex, setSelectedImageIndex] = useState(0);
+  const slug = params?.slug;
+
+  // Fetch rings data
+  const { data: rings = [], isLoading, error } = useQuery<Ring[]>({
+    queryKey: ['/images/jewelry/rings/rings.json'],
+    queryFn: async () => {
+      const response = await fetch('/images/jewelry/rings/rings.json');
+      if (!response.ok) {
+        throw new Error('Failed to fetch rings data');
+      }
+      return response.json();
+    },
+  });
+
+  // Find the specific ring
+  const ring = rings.find(r => r.slug === slug);
+
+  // Update document title when ring is found
+  useEffect(() => {
+    if (ring) {
+      document.title = `${ring.name} | Ceylon Gemstone Collection`;
+    }
+  }, [ring]);
+
+  const formatPrice = (price: number, currency: string) => {
+    return `${currency} ${price.toLocaleString()}`;
+  };
+
+  const getMetalColorClass = (metal: string) => {
+    const metalLower = metal.toLowerCase();
+    if (metalLower.includes('rose') || metalLower.includes('pink')) {
+      return 'text-rose-600 bg-rose-50';
+    } else if (metalLower.includes('yellow')) {
+      return 'text-yellow-600 bg-yellow-50';
+    } else if (metalLower.includes('white') || metalLower.includes('platinum')) {
+      return 'text-gray-600 bg-gray-50';
+    }
+    return 'text-gray-700 bg-gray-50';
+  };
+
+  const getGemColorClass = (gem: string) => {
+    const gemLower = gem.toLowerCase();
+    if (gemLower.includes('blue') || gemLower.includes('sapphire')) {
+      return 'text-blue-600 bg-blue-50';
+    } else if (gemLower.includes('ruby') || gemLower.includes('red')) {
+      return 'text-red-600 bg-red-50';
+    } else if (gemLower.includes('emerald') || gemLower.includes('green')) {
+      return 'text-emerald-600 bg-emerald-50';
+    } else if (gemLower.includes('pink')) {
+      return 'text-pink-600 bg-pink-50';
+    } else if (gemLower.includes('yellow')) {
+      return 'text-yellow-600 bg-yellow-50';
+    } else if (gemLower.includes('alexandrite')) {
+      return 'text-purple-600 bg-purple-50';
+    }
+    return 'text-gray-700 bg-gray-50';
+  };
+
+  if (isLoading) {
+    return (
+      <div className="min-h-screen bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            {/* Image Gallery Skeleton */}
+            <div className="space-y-4">
+              <Skeleton className="aspect-square w-full rounded-xl" />
+              <div className="grid grid-cols-4 gap-2">
+                {Array.from({ length: 4 }).map((_, i) => (
+                  <Skeleton key={i} className="aspect-square rounded-lg" />
+                ))}
+              </div>
+            </div>
+            
+            {/* Content Skeleton */}
+            <div className="space-y-6">
+              <Skeleton className="h-8 w-3/4" />
+              <Skeleton className="h-6 w-1/2" />
+              <Skeleton className="h-12 w-1/3" />
+              <div className="space-y-2">
+                <Skeleton className="h-4 w-full" />
+                <Skeleton className="h-4 w-full" />
+                <Skeleton className="h-4 w-2/3" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (error || !ring) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+        <div className="text-center">
+          <h1 className="text-3xl font-bold text-gray-900 mb-4">Ring Not Found</h1>
+          <p className="text-gray-600 mb-6">
+            {error ? 'Error loading ring details.' : 'The ring you\'re looking for doesn\'t exist.'}
+          </p>
+          <Link href="/jewelry/rings">
+            <Button>
+              <ArrowLeft className="h-4 w-4 mr-2" />
+              Back to Collection
+            </Button>
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen bg-gray-50">
+      {/* Navigation */}
+      <div className="bg-white border-b">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+          <Link href="/jewelry/rings">
+            <Button variant="ghost" className="mb-4" data-testid="back-to-collection">
+              <ArrowLeft className="h-4 w-4 mr-2" />
+              Back to Ring Collection
+            </Button>
+          </Link>
+          
+          {/* Breadcrumb */}
+          <nav className="text-sm text-gray-500" data-testid="breadcrumb">
+            <Link href="/" className="hover:text-gray-700">Home</Link>
+            {' / '}
+            <Link href="/jewelry/rings" className="hover:text-gray-700">Rings</Link>
+            {' / '}
+            <span className="text-gray-900">{ring.name}</span>
+          </nav>
+        </div>
+      </div>
+
+      {/* Main Content */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          {/* Image Gallery */}
+          <div className="space-y-4">
+            {/* Main Image */}
+            <div className="aspect-square overflow-hidden rounded-xl bg-white shadow-lg">
+              <img
+                src={ring.images[selectedImageIndex]}
+                alt={ring.name}
+                className="w-full h-full object-cover"
+                data-testid="ring-main-image"
+              />
+            </div>
+            
+            {/* Thumbnail Images */}
+            {ring.images.length > 1 && (
+              <div className="grid grid-cols-4 gap-2">
+                {ring.images.map((image, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setSelectedImageIndex(index)}
+                    className={`aspect-square overflow-hidden rounded-lg border-2 transition-all ${
+                      selectedImageIndex === index 
+                        ? 'border-blue-500 shadow-md' 
+                        : 'border-gray-200 hover:border-gray-300'
+                    }`}
+                    data-testid={`ring-thumbnail-${index}`}
+                  >
+                    <img
+                      src={image}
+                      alt={`${ring.name} view ${index + 1}`}
+                      className="w-full h-full object-cover"
+                    />
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {/* Product Information */}
+          <div className="space-y-6">
+            {/* Header */}
+            <div>
+              {ring.isFeatured && (
+                <Badge className="mb-2 bg-gradient-to-r from-yellow-400 to-yellow-600">
+                  <Award className="h-3 w-3 mr-1" />
+                  Featured
+                </Badge>
+              )}
+              <h1 className="text-3xl font-bold text-gray-900 mb-2" data-testid="ring-title">
+                {ring.name}
+              </h1>
+              <p className="text-lg text-gray-600" data-testid="ring-sku">
+                {ring.sku && `SKU: ${ring.sku}`}
+              </p>
+            </div>
+
+            {/* Price */}
+            <div className="border-t border-gray-200 pt-6">
+              <p className="text-3xl font-bold text-gray-900" data-testid="ring-price">
+                {formatPrice(ring.price, ring.currency)}
+              </p>
+              {!ring.inStock && (
+                <Badge variant="destructive" className="mt-2">
+                  Out of Stock
+                </Badge>
+              )}
+            </div>
+
+            {/* Key Details */}
+            <div className="grid grid-cols-2 gap-4">
+              <div className={`p-3 rounded-lg ${getMetalColorClass(ring.metal)}`}>
+                <div className="text-sm font-medium">Metal</div>
+                <div className="font-semibold">{ring.metal}</div>
+              </div>
+              <div className={`p-3 rounded-lg ${getGemColorClass(ring.primaryGem)}`}>
+                <div className="text-sm font-medium">Primary Gem</div>
+                <div className="font-semibold">{ring.primaryGem}</div>
+              </div>
+              <div className="p-3 rounded-lg bg-gray-50 text-gray-700">
+                <div className="text-sm font-medium">Style</div>
+                <div className="font-semibold">{ring.style}</div>
+              </div>
+              {ring.details?.gemWeightCt && (
+                <div className="p-3 rounded-lg bg-gray-50 text-gray-700">
+                  <div className="text-sm font-medium">Carat Weight</div>
+                  <div className="font-semibold">{ring.details.gemWeightCt} ct</div>
+                </div>
+              )}
+            </div>
+
+            {/* Description */}
+            <div className="border-t border-gray-200 pt-6">
+              <h3 className="text-lg font-semibold mb-3">Description</h3>
+              <p className="text-gray-600 leading-relaxed" data-testid="ring-description">
+                {ring.description}
+              </p>
+            </div>
+
+            {/* Specifications */}
+            <Card>
+              <CardContent className="p-6">
+                <h3 className="text-lg font-semibold mb-4">Specifications</h3>
+                <div className="space-y-3">
+                  {ring.details?.ringSize && (
+                    <div className="flex justify-between">
+                      <span className="text-gray-600">Ring Size:</span>
+                      <span className="font-medium">{ring.details.ringSize}</span>
+                    </div>
+                  )}
+                  {ring.details?.certificate && (
+                    <div className="flex justify-between items-center">
+                      <span className="text-gray-600">Certificate:</span>
+                      <div className="flex items-center">
+                        <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
+                        <span className="font-medium">{ring.details.certificate}</span>
+                      </div>
+                    </div>
+                  )}
+                  <div className="flex justify-between">
+                    <span className="text-gray-600">In Stock:</span>
+                    <div className="flex items-center">
+                      {ring.inStock ? (
+                        <>
+                          <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
+                          <span className="font-medium text-green-600">Available</span>
+                        </>
+                      ) : (
+                        <span className="font-medium text-red-600">Out of Stock</span>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Tags */}
+            {ring.tags && ring.tags.length > 0 && (
+              <div>
+                <h3 className="text-lg font-semibold mb-3">Features</h3>
+                <div className="flex flex-wrap gap-2">
+                  {ring.tags.map((tag, index) => (
+                    <Badge key={index} variant="secondary">
+                      {tag}
+                    </Badge>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Action Buttons */}
+            <div className="space-y-4 pt-6 border-t border-gray-200">
+              <div className="flex space-x-4">
+                <Button 
+                  size="lg" 
+                  className="flex-1"
+                  disabled={!ring.inStock}
+                  data-testid="add-to-cart-button"
+                >
+                  <ShoppingCart className="h-4 w-4 mr-2" />
+                  {ring.inStock ? 'Add to Cart' : 'Out of Stock'}
+                </Button>
+                <Button variant="outline" size="lg" data-testid="add-to-wishlist-button">
+                  <Heart className="h-4 w-4" />
+                </Button>
+                <Button variant="outline" size="lg" data-testid="share-button">
+                  <Share2 className="h-4 w-4" />
+                </Button>
+              </div>
+              
+              <Button variant="ghost" className="w-full" data-testid="contact-for-info">
+                <Eye className="h-4 w-4 mr-2" />
+                Request More Information
+              </Button>
+            </div>
+
+            {/* Trust Signals */}
+            <div className="bg-blue-50 p-4 rounded-lg">
+              <div className="flex items-center space-x-4 text-sm text-blue-800">
+                <div className="flex items-center">
+                  <Zap className="h-4 w-4 mr-1" />
+                  <span>Authentic Ceylon Gems</span>
+                </div>
+                <div className="flex items-center">
+                  <CheckCircle className="h-4 w-4 mr-1" />
+                  <span>Quality Guaranteed</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
