@@ -235,7 +235,7 @@ export default function CeylonChrysoberyl() {
               
               <div className="text-center">
                 <img 
-                  src={chrysoberylOvalImage}
+                  src="/attached_assets/Greenish-Yellow Chrysoberyl Gemstone Close-Up_1758642385245.webp"
                   alt="Ceylon Chrysoberyl Oval Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -244,7 +244,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={chrysoberylCatsEyeImage}
+                  src="/attached_assets/Cat's Eye Chrysoberyl Gemstone_1758642428560.webp"
                   alt="Ceylon Cat's Eye Chrysoberyl"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -253,7 +253,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={chrysoberylCushionImage}
+                  src="/attached_assets/Cushion-Cut Yellow-Green Gemstone Close-Up_1758642469174.webp"
                   alt="Ceylon Chrysoberyl Cushion Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -262,7 +262,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={chrysoberylRoundImage}
+                  src="/attached_assets/Olive-Green Chrysoberyl Gemstone Close-Up_1758642506347.webp"
                   alt="Ceylon Chrysoberyl Round Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -271,7 +271,7 @@ export default function CeylonChrysoberyl() {
 
               <div className="text-center">
                 <img 
-                  src={chrysoberylEmeraldImage}
+                  src="/attached_assets/Golden Chrysoberyl Gemstone in Focus_1758642541884.webp"
                   alt="Ceylon Chrysoberyl Emerald Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
