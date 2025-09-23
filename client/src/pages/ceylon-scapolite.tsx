@@ -246,7 +246,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Scapolite_Pale Yellow Emerald-Cut Gemstone_1758610128639.webp"
                   alt="Emerald Cut Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
