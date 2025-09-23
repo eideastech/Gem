@@ -301,7 +301,7 @@ export default function CeylonSapphirine() {
               
               <div className="text-center">
                 <img 
-                  src={violetSapphirineImage}
+                  src="/attached_assets/Purple Gemstone with Brilliant Facets_1758639666813.webp"
                   alt="Violet Sapphirine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -310,7 +310,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={blueSapphirineImage}
+                  src="/attached_assets/Faceted Blue Sapphire On White_1758639679672.webp"
                   alt="Blue Sapphirine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -319,7 +319,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={indigoSapphirineImage}
+                  src="/attached_assets/Cushion-Cut Indigo Blue Sapphire (1)_1758639692913.webp"
                   alt="Indigo Sapphirine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -328,7 +328,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={lavenderSapphirineImage}
+                  src="/attached_assets/Lavender Sapphirine Gemstone Close-Up_1758639708875.webp"
                   alt="Lavender Sapphirine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -337,7 +337,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={deepBlueSapphirineImage}
+                  src="/attached_assets/ChatGPT Image Sep 23, 2025, 08_26_44 PM_1758639718148.webp"
                   alt="Deep Blue Sapphirine"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
