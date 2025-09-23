@@ -228,7 +228,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Pale Yellow Pear-Shaped Gemstone_1758609519016.webp"
                   alt="Pear Cut Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
