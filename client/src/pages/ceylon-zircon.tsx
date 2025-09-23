@@ -246,7 +246,7 @@ export default function CeylonZircon() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonZirconImage}
+                  src="/attached_assets/Zircon_EmralCut_Image Sep 23, 2025, 10_31_34 AM_1758603755499.webp"
                   alt="Emerald Cut Zircon"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
