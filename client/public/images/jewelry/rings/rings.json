@@ -8,9 +8,10 @@
     "primaryGem": "Blue Sapphire",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/placeholder.webp"
+      "/images/jewelry/rings/blue-sapphire-solitaire.png",
+      "/images/jewelry/rings/blue-sapphire-solitaire.png"
     ],
-    "thumbnail": "/images/jewelry/rings/placeholder.webp",
+    "thumbnail": "/images/jewelry/rings/blue-sapphire-solitaire.png",
     "description": "Hand-selected Ceylon blue sapphire set in 18K white gold with a classic solitaire setting that showcases the stone's exceptional brilliance.",
     "sku": "CBS-001",
     "inStock": true,
@@ -32,10 +33,10 @@
     "primaryGem": "Ruby",
     "style": "Halo",
     "images": [
-      "/images/jewelry/rings/placeholder.webp",
-      "/images/jewelry/rings/placeholder.webp"
+      "/images/jewelry/rings/ruby-halo-platinum.png",
+      "/images/jewelry/rings/ruby-halo-platinum.png"
     ],
-    "thumbnail": "/images/jewelry/rings/placeholder.webp",
+    "thumbnail": "/images/jewelry/rings/ruby-halo-platinum.png",
     "description": "Stunning Ceylon ruby surrounded by a halo of diamonds, set in pure platinum for maximum durability and brilliance.",
     "sku": "RHP-002",
     "inStock": true,
@@ -57,9 +58,10 @@
     "primaryGem": "Emerald",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/placeholder.webp"
+      "/images/jewelry/rings/emerald-yellow-gold.png",
+      "/images/jewelry/rings/emerald-yellow-gold.png"
     ],
-    "thumbnail": "/images/jewelry/rings/placeholder.webp",
+    "thumbnail": "/images/jewelry/rings/emerald-yellow-gold.png",
     "description": "Classic emerald cut emerald in warm 18K yellow gold, highlighting the gem's natural beauty and vibrant green color.",
     "sku": "ECE-003",
     "inStock": true,

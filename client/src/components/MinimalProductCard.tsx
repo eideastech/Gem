@@ -1,0 +1,90 @@
+import { Link } from "wouter";
+import { useState } from "react";
+import type { Ring } from "@shared/schema";
+
+interface MinimalProductCardProps {
+  ring: Ring;
+}
+
+export default function MinimalProductCard({ ring }: MinimalProductCardProps) {
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  
+  const formatPrice = (price: number, currency: string) => {
+    // Convert LKR to USD for display (approximate conversion)
+    if (currency === "LKR") {
+      const usdPrice = Math.round(price / 300); // Rough conversion rate
+      return `$${usdPrice.toLocaleString()}`;
+    }
+    return `${currency} ${price.toLocaleString()}`;
+  };
+
+  const hasMultipleImages = ring.images && ring.images.length > 1;
+  const displayImage = ring.images && ring.images[currentImageIndex] ? ring.images[currentImageIndex] : ring.thumbnail;
+
+  return (
+    <Link 
+      href={`/jewelry/rings/${ring.slug}`}
+      className="group block"
+      data-testid={`ring-card-${ring.slug}`}
+    >
+      <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
+        {/* Image Container */}
+        <div 
+          className="relative aspect-square overflow-hidden bg-gray-50"
+          onMouseEnter={() => {
+            if (hasMultipleImages) {
+              setCurrentImageIndex(1);
+            }
+          }}
+          onMouseLeave={() => {
+            if (hasMultipleImages) {
+              setCurrentImageIndex(0);
+            }
+          }}
+        >
+          <img 
+            src={displayImage}
+            alt={ring.name}
+            className="w-full h-full object-cover transition-opacity duration-300"
+            data-testid={`ring-image-${ring.slug}`}
+            loading="lazy"
+          />
+          
+          {/* Stock Status - Only show if sold out */}
+          {!ring.inStock && (
+            <div className="absolute top-2 right-2">
+              <span className="bg-gray-800 text-white text-xs font-medium px-2 py-1 rounded">
+                Sold out
+              </span>
+            </div>
+          )}
+        </div>
+        
+        {/* Content */}
+        <div className="p-3">
+          {/* Ring Name */}
+          <h3 
+            className="font-medium text-gray-900 text-sm mb-1 line-clamp-2 group-hover:text-gray-600 transition-colors"
+            data-testid={`ring-name-${ring.slug}`}
+          >
+            {ring.name}
+          </h3>
+          
+          {/* Price */}
+          <p 
+            className="text-lg font-semibold text-gray-900"
+            data-testid={`ring-price-${ring.slug}`}
+          >
+            {formatPrice(ring.price, ring.currency)}
+          </p>
+          
+          {/* Metal and Gem Info - Subtle */}
+          <div className="mt-1 text-xs text-gray-500">
+            {ring.metal} • {ring.primaryGem}
+            {ring.details?.gemWeightCt && ` • ${ring.details.gemWeightCt} ct`}
+          </div>
+        </div>
+      </div>
+    </Link>
+  );
+}

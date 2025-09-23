@@ -2,12 +2,14 @@ import { useState, useEffect, useMemo, Component, ReactNode } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useLocation } from "wouter";
 import type { Ring } from "@shared/schema";
-import ProductCard from "@/components/ProductCard";
-import RingFilters, { type FilterState } from "@/components/RingFilters";
+import MinimalProductCard from "@/components/MinimalProductCard";
+import SidebarFilters, { type FilterState } from "@/components/SidebarFilters";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import RingPagination from "@/components/RingPagination";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
-import { SlidersHorizontal } from "lucide-react";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Filter, Grid, List } from "lucide-react";
 
 // Error Boundary to catch React errors
 class ErrorBoundary extends Component<
@@ -235,47 +237,35 @@ function RingsPageContent() {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <div className="bg-white border-b">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="text-center">
-            <h1 className="text-4xl font-bold text-gray-900 mb-4" data-testid="rings-page-title">
-              Ring Collection
-            </h1>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto" data-testid="rings-page-description">
-              Discover our exquisite collection of handcrafted rings featuring Ceylon's finest gemstones. 
-              Each piece is carefully selected and set in premium metals for lasting beauty.
-            </p>
-          </div>
+    <div className="min-h-screen bg-white">
+      {/* Header with Breadcrumbs */}
+      <div className="bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+          <Breadcrumbs 
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Jewelry", href: "/jewelry" },
+              { label: "Rings" }
+            ]}
+          />
+          <h1 className="text-3xl font-medium text-gray-900 mb-2" data-testid="rings-page-title">
+            Rings
+          </h1>
         </div>
       </div>
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row gap-8">
-          {/* Sidebar - Filters */}
-          <div className="lg:w-80 flex-shrink-0">
-            {!isLoading && (
-              <div className="lg:hidden mb-4">
-                <Button 
-                  onClick={() => setFiltersCollapsed(!filtersCollapsed)}
-                  variant="outline" 
-                  className="w-full"
-                  data-testid="mobile-filter-toggle"
-                >
-                  <SlidersHorizontal className="h-4 w-4 mr-2" />
-                  {filtersCollapsed ? 'Show Filters' : 'Hide Filters'}
-                </Button>
-              </div>
-            )}
-            
+          {/* Desktop Sidebar - Filters */}
+          <div className="hidden lg:block lg:w-64 flex-shrink-0">
             {!isLoading && rings.length > 0 && (
-              <div className={`${filtersCollapsed ? 'hidden lg:block' : 'block'}`}>
-                <RingFilters 
+              <div className="sticky top-4">
+                <SidebarFilters 
                   rings={rings}
                   filters={filters}
                   onFiltersChange={handleFiltersChange}
+                  totalResults={filteredAndSortedRings.length}
                 />
               </div>
             )}
@@ -283,26 +273,62 @@ function RingsPageContent() {
 
           {/* Main Content Area */}
           <div className="flex-1">
-            {/* Results Summary */}
-            {!isLoading && (
-              <div className="mb-6 flex items-center justify-between">
-                <p className="text-gray-600" data-testid="results-count">
-                  {filteredAndSortedRings.length} {filteredAndSortedRings.length === 1 ? 'ring' : 'rings'} found
-                </p>
+            {/* Mobile Filter Button and Top Toolbar */}
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-6 gap-4">
+              {/* Mobile Filter Button */}
+              <div className="lg:hidden">
+                <Sheet>
+                  <SheetTrigger asChild>
+                    <Button variant="outline" className="w-full sm:w-auto" data-testid="mobile-filter-toggle">
+                      <Filter className="h-4 w-4 mr-2" />
+                      Filter & Sort
+                    </Button>
+                  </SheetTrigger>
+                  <SheetContent side="left" className="w-80 p-0">
+                    <div className="p-6">
+                      {!isLoading && rings.length > 0 && (
+                        <SidebarFilters 
+                          rings={rings}
+                          filters={filters}
+                          onFiltersChange={handleFiltersChange}
+                          totalResults={filteredAndSortedRings.length}
+                        />
+                      )}
+                    </div>
+                  </SheetContent>
+                </Sheet>
               </div>
-            )}
+
+              {/* Results Count and Sort */}
+              {!isLoading && (
+                <div className="flex items-center justify-between w-full lg:w-auto">
+                  <p className="text-sm text-gray-600" data-testid="results-count">
+                    Showing {((currentPage - 1) * ITEMS_PER_PAGE) + 1}-{Math.min(currentPage * ITEMS_PER_PAGE, filteredAndSortedRings.length)} of {filteredAndSortedRings.length} {filteredAndSortedRings.length === 1 ? 'product' : 'products'}
+                  </p>
+                  
+                  {/* View Toggle (placeholder for future grid/list view) */}
+                  <div className="hidden sm:flex items-center space-x-2">
+                    <Button variant="ghost" size="sm" className="text-gray-400">
+                      <List className="h-4 w-4" />
+                    </Button>
+                    <Button variant="ghost" size="sm">
+                      <Grid className="h-4 w-4" />
+                    </Button>
+                  </div>
+                </div>
+              )}
+            </div>
 
             {/* Loading State */}
             {isLoading && (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                 {Array.from({ length: ITEMS_PER_PAGE }).map((_, index) => (
-                  <div key={index} className="bg-white rounded-2xl shadow-sm overflow-hidden">
-                    <Skeleton className="h-64 w-full" />
-                    <div className="p-4 space-y-3">
-                      <Skeleton className="h-6 w-3/4" />
-                      <Skeleton className="h-4 w-1/2" />
-                      <Skeleton className="h-4 w-2/3" />
-                      <Skeleton className="h-8 w-1/3" />
+                  <div key={index} className="bg-white border border-gray-200 rounded-lg overflow-hidden">
+                    <Skeleton className="aspect-square w-full" />
+                    <div className="p-3 space-y-2">
+                      <Skeleton className="h-4 w-3/4" />
+                      <Skeleton className="h-5 w-1/2" />
+                      <Skeleton className="h-3 w-2/3" />
                     </div>
                   </div>
                 ))}
@@ -311,9 +337,9 @@ function RingsPageContent() {
 
             {/* Ring Grid */}
             {!isLoading && paginatedRings.length > 0 && (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" data-testid="rings-grid">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" data-testid="rings-grid">
                 {paginatedRings.map((ring) => (
-                  <ProductCard key={ring.slug} ring={ring} />
+                  <MinimalProductCard key={ring.slug} ring={ring} />
                 ))}
               </div>
             )}
@@ -321,7 +347,7 @@ function RingsPageContent() {
             {/* No Results */}
             {!isLoading && filteredAndSortedRings.length === 0 && rings.length > 0 && (
               <div className="text-center py-16" data-testid="no-results">
-                <h3 className="text-xl font-semibold text-gray-900 mb-2">No rings found</h3>
+                <h3 className="text-lg font-medium text-gray-900 mb-2">No products found</h3>
                 <p className="text-gray-600 mb-4">
                   Try adjusting your filters to see more results.
                 </p>
@@ -343,13 +369,15 @@ function RingsPageContent() {
 
             {/* Pagination */}
             {!isLoading && totalPages > 1 && (
-              <RingPagination
-                currentPage={currentPage}
-                totalPages={totalPages}
-                totalItems={filteredAndSortedRings.length}
-                itemsPerPage={ITEMS_PER_PAGE}
-                onPageChange={handlePageChange}
-              />
+              <div className="mt-12">
+                <RingPagination
+                  currentPage={currentPage}
+                  totalPages={totalPages}
+                  totalItems={filteredAndSortedRings.length}
+                  itemsPerPage={ITEMS_PER_PAGE}
+                  onPageChange={handlePageChange}
+                />
+              </div>
             )}
           </div>
         </div>
