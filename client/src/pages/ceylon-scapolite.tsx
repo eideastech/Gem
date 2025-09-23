@@ -285,7 +285,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Violet Cushion-Cut Gemstone Close-Up_1758620084407.webp"
                   alt="Violet Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -294,7 +294,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Golden Honey Scapolite Gemstone Close-up_1758620339144.webp"
                   alt="Honey Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -303,7 +303,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Yellow Scapolite_Image Sep 23, 2025, 03_14_51 PM_1758621454550.webp"
                   alt="Yellow Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
@@ -312,7 +312,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Soft Pink Gemstone Elegance_1758621509256.webp"
                   alt="Pink Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
