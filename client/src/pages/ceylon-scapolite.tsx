@@ -210,7 +210,7 @@ export default function CeylonScapolite() {
               
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Scapolite _ 23, 2025, 11_50_51 AM_1758608532855.webp"
                   alt="Oval Cut Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
