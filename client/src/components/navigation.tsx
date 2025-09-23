@@ -603,14 +603,14 @@ export default function Navigation() {
                     <div>
                       <h3 className="navigation-dropdown text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Type</h3>
                       <div className="space-y-1">
-                        <a href="#jewelry-rings" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-rings">
+                        <Link href="/jewelry/rings" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-rings">
                           <img 
                             src={ringsImage} 
                             alt="Rings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Rings</span>
-                        </a>
+                        </Link>
                         <a href="#jewelry-earrings" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-earrings">
                           <img 
                             src={earringsImage} 
