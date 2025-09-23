@@ -1,0 +1,297 @@
+[
+  {
+    "slug": "cushion-blue-sapphire-solitaire",
+    "name": "Cushion Blue Sapphire Solitaire Ring",
+    "price": 125000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/rings/cushion-blue-sapphire-solitaire/hero.webp",
+      "/images/jewelry/rings/cushion-blue-sapphire-solitaire/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/cushion-blue-sapphire-solitaire/hero.webp",
+    "description": "Hand-selected Ceylon blue sapphire set in 18K white gold with a classic solitaire setting that showcases the stone's exceptional brilliance.",
+    "sku": "CBS-001",
+    "inStock": true,
+    "addedAt": "2025-01-15T10:00:00Z",
+    "tags": ["Ceylon", "Natural", "Certified"],
+    "details": {
+      "gemWeightCt": 2.15,
+      "ringSize": "US 6",
+      "certificate": "Available on request"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "oval-ruby-halo-platinum",
+    "name": "Oval Ruby Halo Ring in Platinum",
+    "price": 185000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "Ruby",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/rings/oval-ruby-halo-platinum/hero.webp",
+      "/images/jewelry/rings/oval-ruby-halo-platinum/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/oval-ruby-halo-platinum/hero.webp",
+    "description": "Stunning Ceylon ruby surrounded by a halo of diamonds, set in pure platinum for maximum durability and brilliance.",
+    "sku": "RHP-002",
+    "inStock": true,
+    "addedAt": "2025-01-10T14:30:00Z",
+    "tags": ["Platinum", "Halo", "Diamonds"],
+    "details": {
+      "gemWeightCt": 1.85,
+      "ringSize": "US 7",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "emerald-cut-emerald-yellow-gold",
+    "name": "Emerald Cut Emerald Ring",
+    "price": 95000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Emerald",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/rings/emerald-cut-emerald-yellow-gold/hero.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/emerald-cut-emerald-yellow-gold/hero.webp",
+    "description": "Classic emerald cut emerald in warm 18K yellow gold, highlighting the gem's natural beauty and vibrant green color.",
+    "sku": "ECE-003",
+    "inStock": true,
+    "addedAt": "2025-01-05T09:15:00Z",
+    "tags": ["Classic", "Natural"],
+    "details": {
+      "gemWeightCt": 1.95,
+      "ringSize": "US 6.5",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "round-pink-sapphire-three-stone",
+    "name": "Round Pink Sapphire Three-Stone Ring",
+    "price": 165000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Pink Sapphire",
+    "style": "Three-Stone",
+    "images": [
+      "/images/jewelry/rings/round-pink-sapphire-three-stone/hero.webp",
+      "/images/jewelry/rings/round-pink-sapphire-three-stone/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/round-pink-sapphire-three-stone/hero.webp",
+    "description": "Romantic pink sapphire center stone flanked by two matching sapphires in luxurious 18K rose gold setting.",
+    "sku": "RPS-004",
+    "inStock": true,
+    "addedAt": "2024-12-28T16:45:00Z",
+    "tags": ["Rose Gold", "Pink", "Romantic"],
+    "details": {
+      "gemWeightCt": 2.45,
+      "ringSize": "US 5.5",
+      "certificate": "Ceylon Gemological Institute"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "vintage-yellow-sapphire-white-gold",
+    "name": "Vintage Yellow Sapphire Ring",
+    "price": 75000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/rings/vintage-yellow-sapphire-white-gold/hero.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/vintage-yellow-sapphire-white-gold/hero.webp",
+    "description": "Art deco inspired vintage setting featuring a brilliant yellow sapphire with intricate milgrain detailing.",
+    "sku": "VYS-005",
+    "inStock": true,
+    "addedAt": "2024-12-20T11:20:00Z",
+    "tags": ["Vintage", "Art Deco", "Unique"],
+    "details": {
+      "gemWeightCt": 1.75,
+      "ringSize": "US 7.5",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "pear-alexandrite-halo-white-gold",
+    "name": "Pear Alexandrite Halo Ring",
+    "price": 225000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Alexandrite",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/rings/pear-alexandrite-halo-white-gold/hero.webp",
+      "/images/jewelry/rings/pear-alexandrite-halo-white-gold/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/pear-alexandrite-halo-white-gold/hero.webp",
+    "description": "Rare color-changing alexandrite in elegant pear shape, surrounded by diamonds in a classic halo setting.",
+    "sku": "PAH-006",
+    "inStock": true,
+    "addedAt": "2024-12-15T08:30:00Z",
+    "tags": ["Rare", "Color-Change", "Luxury"],
+    "details": {
+      "gemWeightCt": 1.65,
+      "ringSize": "US 6",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "round-white-sapphire-platinum",
+    "name": "Round White Sapphire Solitaire",
+    "price": 55000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "White Sapphire",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/rings/round-white-sapphire-platinum/hero.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/round-white-sapphire-platinum/hero.webp",
+    "description": "Brilliant white sapphire alternative to diamond, set in pure platinum for a timeless and elegant look.",
+    "sku": "RWS-007",
+    "inStock": true,
+    "addedAt": "2024-12-10T13:45:00Z",
+    "tags": ["Alternative", "Brilliant", "Timeless"],
+    "details": {
+      "gemWeightCt": 2.05,
+      "ringSize": "US 6.5",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "cushion-padparadscha-rose-gold",
+    "name": "Cushion Padparadscha Sapphire Ring",
+    "price": 195000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Padparadscha Sapphire",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/rings/cushion-padparadscha-rose-gold/hero.webp",
+      "/images/jewelry/rings/cushion-padparadscha-rose-gold/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/cushion-padparadscha-rose-gold/hero.webp",
+    "description": "Rare padparadscha sapphire with its distinctive pink-orange hue, beautifully complemented by rose gold setting.",
+    "sku": "CPS-008",
+    "inStock": true,
+    "addedAt": "2024-12-05T15:20:00Z",
+    "tags": ["Rare", "Padparadscha", "Ceylon"],
+    "details": {
+      "gemWeightCt": 1.95,
+      "ringSize": "US 7",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "oval-garnet-vintage-yellow-gold",
+    "name": "Oval Garnet Vintage Ring",
+    "price": 45000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Garnet",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/rings/oval-garnet-vintage-yellow-gold/hero.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/oval-garnet-vintage-yellow-gold/hero.webp",
+    "description": "Deep red garnet in vintage-inspired setting with intricate scrollwork and milgrain details in yellow gold.",
+    "sku": "OGV-009",
+    "inStock": true,
+    "addedAt": "2024-11-28T10:15:00Z",
+    "tags": ["Vintage", "Scrollwork", "Classic"],
+    "details": {
+      "gemWeightCt": 2.25,
+      "ringSize": "US 6",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "round-blue-zircon-halo-white-gold",
+    "name": "Round Blue Zircon Halo Ring",
+    "price": 85000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Zircon",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/rings/round-blue-zircon-halo-white-gold/hero.webp",
+      "/images/jewelry/rings/round-blue-zircon-halo-white-gold/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/round-blue-zircon-halo-white-gold/hero.webp",
+    "description": "Brilliant blue zircon with exceptional fire and brilliance, enhanced by a sparkling diamond halo.",
+    "sku": "RBZ-010",
+    "inStock": true,
+    "addedAt": "2024-11-20T14:30:00Z",
+    "tags": ["Ceylon", "Brilliant", "Fire"],
+    "details": {
+      "gemWeightCt": 1.85,
+      "ringSize": "US 7.5",
+      "certificate": "Ceylon Gemological Institute"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "emerald-cut-aquamarine-platinum",
+    "name": "Emerald Cut Aquamarine Ring",
+    "price": 65000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "Aquamarine",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/rings/emerald-cut-aquamarine-platinum/hero.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/emerald-cut-aquamarine-platinum/hero.webp",
+    "description": "Serene blue aquamarine in elegant emerald cut, set in platinum for a sophisticated and modern look.",
+    "sku": "ECA-011",
+    "inStock": true,
+    "addedAt": "2024-11-15T09:45:00Z",
+    "tags": ["Modern", "Serene", "Blue"],
+    "details": {
+      "gemWeightCt": 3.15,
+      "ringSize": "US 6.5",
+      "certificate": "Available on request"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "round-spinel-three-stone-rose-gold",
+    "name": "Round Spinel Three-Stone Ring",
+    "price": 115000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Spinel",
+    "style": "Three-Stone",
+    "images": [
+      "/images/jewelry/rings/round-spinel-three-stone-rose-gold/hero.webp",
+      "/images/jewelry/rings/round-spinel-three-stone-rose-gold/alt-1.webp"
+    ],
+    "thumbnail": "/images/jewelry/rings/round-spinel-three-stone-rose-gold/hero.webp",
+    "description": "Vibrant red spinel center stone with two matching side stones in warm rose gold for a balanced design.",
+    "sku": "RST-012",
+    "inStock": true,
+    "addedAt": "2024-11-10T12:20:00Z",
+    "tags": ["Vibrant", "Balanced", "Ceylon"],
+    "details": {
+      "gemWeightCt": 2.35,
+      "ringSize": "US 7",
+      "certificate": "Ceylon Gemological Institute"
+    },
+    "isFeatured": false
+  }
+]
