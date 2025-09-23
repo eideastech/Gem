@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, Component, ReactNode } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useLocation } from "wouter";
 import type { Ring } from "@shared/schema";
@@ -9,9 +9,53 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
 import { SlidersHorizontal } from "lucide-react";
 
+// Error Boundary to catch React errors
+class ErrorBoundary extends Component<
+  { children: ReactNode },
+  { hasError: boolean; error?: Error }
+> {
+  constructor(props: { children: ReactNode }) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError(error: Error) {
+    return { hasError: true, error };
+  }
+
+  componentDidCatch(error: Error, errorInfo: any) {
+    console.error('ErrorBoundary caught an error:', error, errorInfo);
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="container mx-auto px-4 py-8">
+          <div className="bg-red-50 border border-red-200 rounded-lg p-6">
+            <h2 className="text-red-800 text-lg font-semibold mb-2">React Error Caught</h2>
+            <p className="text-red-600 mb-4">Error: {this.state.error?.message}</p>
+            <details className="text-sm text-red-500">
+              <summary className="cursor-pointer">Stack trace</summary>
+              <pre className="mt-2 whitespace-pre-wrap">{this.state.error?.stack}</pre>
+            </details>
+            <Button 
+              onClick={() => window.location.reload()} 
+              className="mt-4"
+            >
+              Reload Page
+            </Button>
+          </div>
+        </div>
+      );
+    }
+
+    return this.props.children;
+  }
+}
+
 const ITEMS_PER_PAGE = 12;
 
-export default function RingsPage() {
+function RingsPageContent() {
   const [location, navigate] = useLocation();
   const [filtersCollapsed, setFiltersCollapsed] = useState(false);
   
@@ -42,19 +86,15 @@ export default function RingsPage() {
     };
   }, [location]);
 
-  // Initialize filters from URL
+  // Initialize filters from URL (with defensive defaults)
   const [filters, setFilters] = useState<FilterState>(() => {
-    const prices = rings.length > 0 ? rings.map(ring => ring.price) : [0, 999999];
-    const minPrice = rings.length > 0 ? Math.min(...prices) : 0;
-    const maxPrice = rings.length > 0 ? Math.max(...prices) : 999999;
-    
     return {
       metal: urlParams.metal,
       primaryGem: urlParams.primaryGem,
       style: urlParams.style,
       priceRange: [
-        urlParams.minPrice || minPrice,
-        urlParams.maxPrice || maxPrice
+        urlParams.minPrice || 0,
+        urlParams.maxPrice || 999999
       ] as [number, number],
       sortBy: urlParams.sortBy,
       inStockOnly: urlParams.inStockOnly,
@@ -230,7 +270,7 @@ export default function RingsPage() {
               </div>
             )}
             
-            {!isLoading && (
+            {!isLoading && rings.length > 0 && (
               <div className={`${filtersCollapsed ? 'hidden lg:block' : 'block'}`}>
                 <RingFilters 
                   rings={rings}
@@ -315,5 +355,13 @@ export default function RingsPage() {
         </div>
       </div>
     </div>
+  );
+}
+
+export default function RingsPage() {
+  return (
+    <ErrorBoundary>
+      <RingsPageContent />
+    </ErrorBoundary>
   );
 }

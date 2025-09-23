@@ -31,16 +31,16 @@ export default function RingFilters({
   onToggleCollapse 
 }: RingFiltersProps) {
   
-  // Extract unique values from rings data
-  const metals = Array.from(new Set(rings.map(ring => ring.metal))).sort();
-  const gems = Array.from(new Set(rings.map(ring => ring.primaryGem))).sort();
-  const styles = Array.from(new Set(rings.map(ring => ring.style))).sort();
+  // Extract unique values from rings data (with defensive checks)
+  const metals = rings.length > 0 ? Array.from(new Set(rings.map(ring => ring.metal))).sort() : [];
+  const gems = rings.length > 0 ? Array.from(new Set(rings.map(ring => ring.primaryGem))).sort() : [];
+  const styles = rings.length > 0 ? Array.from(new Set(rings.map(ring => ring.style))).sort() : [];
   
-  // Calculate price range
-  const prices = rings.map(ring => ring.price);
-  const minPrice = Math.min(...prices);
-  const maxPrice = Math.max(...prices);
-  const priceStep = Math.ceil((maxPrice - minPrice) / 100) * 5; // Round to nearest 5
+  // Calculate price range (with defensive checks)
+  const prices = rings.length > 0 ? rings.map(ring => ring.price) : [0, 999999];
+  const minPrice = prices.length > 0 ? Math.min(...prices) : 0;
+  const maxPrice = prices.length > 0 ? Math.max(...prices) : 999999;
+  const priceStep = maxPrice > minPrice ? Math.ceil((maxPrice - minPrice) / 100) * 5 : 1000; // Round to nearest 5
 
   const updateFilter = (key: keyof FilterState, value: any) => {
     onFiltersChange({
@@ -132,8 +132,8 @@ export default function RingFilters({
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700">Sort By</label>
           <Select 
-            value={filters.sortBy} 
-            onValueChange={(value) => updateFilter('sortBy', value)}
+            value={filters.sortBy || undefined} 
+            onValueChange={(value) => updateFilter('sortBy', value || "newest")}
           >
             <SelectTrigger data-testid="sort-select">
               <SelectValue placeholder="Sort by..." />
@@ -152,16 +152,15 @@ export default function RingFilters({
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700">Metal</label>
           <Select 
-            value={filters.metal} 
-            onValueChange={(value) => updateFilter('metal', value)}
+            value={filters.metal || undefined} 
+            onValueChange={(value) => updateFilter('metal', value || "")}
           >
             <SelectTrigger data-testid="metal-select">
               <SelectValue placeholder="Any metal" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="">Any Metal</SelectItem>
               {metals.map(metal => (
-                <SelectItem key={metal} value={metal}>{metal}</SelectItem>
+                <SelectItem key={metal} value={String(metal)}>{metal}</SelectItem>
               ))}
             </SelectContent>
           </Select>
@@ -171,16 +170,15 @@ export default function RingFilters({
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700">Primary Gemstone</label>
           <Select 
-            value={filters.primaryGem} 
-            onValueChange={(value) => updateFilter('primaryGem', value)}
+            value={filters.primaryGem || undefined} 
+            onValueChange={(value) => updateFilter('primaryGem', value || "")}
           >
             <SelectTrigger data-testid="gem-select">
               <SelectValue placeholder="Any gemstone" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="">Any Gemstone</SelectItem>
               {gems.map(gem => (
-                <SelectItem key={gem} value={gem}>{gem}</SelectItem>
+                <SelectItem key={gem} value={String(gem)}>{gem}</SelectItem>
               ))}
             </SelectContent>
           </Select>
@@ -190,16 +188,15 @@ export default function RingFilters({
         <div className="space-y-2">
           <label className="text-sm font-medium text-gray-700">Style</label>
           <Select 
-            value={filters.style} 
-            onValueChange={(value) => updateFilter('style', value)}
+            value={filters.style || undefined} 
+            onValueChange={(value) => updateFilter('style', value || "")}
           >
             <SelectTrigger data-testid="style-select">
               <SelectValue placeholder="Any style" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="">Any Style</SelectItem>
               {styles.map(style => (
-                <SelectItem key={style} value={style}>{style}</SelectItem>
+                <SelectItem key={style} value={String(style)}>{style}</SelectItem>
               ))}
             </SelectContent>
           </Select>

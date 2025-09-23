@@ -8,10 +8,9 @@
     "primaryGem": "Blue Sapphire",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/cushion-blue-sapphire-solitaire/hero.webp",
-      "/images/jewelry/rings/cushion-blue-sapphire-solitaire/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/cushion-blue-sapphire-solitaire/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Hand-selected Ceylon blue sapphire set in 18K white gold with a classic solitaire setting that showcases the stone's exceptional brilliance.",
     "sku": "CBS-001",
     "inStock": true,
@@ -33,10 +32,10 @@
     "primaryGem": "Ruby",
     "style": "Halo",
     "images": [
-      "/images/jewelry/rings/oval-ruby-halo-platinum/hero.webp",
-      "/images/jewelry/rings/oval-ruby-halo-platinum/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp",
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/oval-ruby-halo-platinum/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Stunning Ceylon ruby surrounded by a halo of diamonds, set in pure platinum for maximum durability and brilliance.",
     "sku": "RHP-002",
     "inStock": true,
@@ -58,9 +57,9 @@
     "primaryGem": "Emerald",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/emerald-cut-emerald-yellow-gold/hero.webp"
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/emerald-cut-emerald-yellow-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Classic emerald cut emerald in warm 18K yellow gold, highlighting the gem's natural beauty and vibrant green color.",
     "sku": "ECE-003",
     "inStock": true,
@@ -82,10 +81,10 @@
     "primaryGem": "Pink Sapphire",
     "style": "Three-Stone",
     "images": [
-      "/images/jewelry/rings/round-pink-sapphire-three-stone/hero.webp",
-      "/images/jewelry/rings/round-pink-sapphire-three-stone/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp",
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/round-pink-sapphire-three-stone/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Romantic pink sapphire center stone flanked by two matching sapphires in luxurious 18K rose gold setting.",
     "sku": "RPS-004",
     "inStock": true,
@@ -107,9 +106,9 @@
     "primaryGem": "Yellow Sapphire",
     "style": "Vintage",
     "images": [
-      "/images/jewelry/rings/vintage-yellow-sapphire-white-gold/hero.webp"
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/vintage-yellow-sapphire-white-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Art deco inspired vintage setting featuring a brilliant yellow sapphire with intricate milgrain detailing.",
     "sku": "VYS-005",
     "inStock": true,
@@ -131,10 +130,10 @@
     "primaryGem": "Alexandrite",
     "style": "Halo",
     "images": [
-      "/images/jewelry/rings/pear-alexandrite-halo-white-gold/hero.webp",
-      "/images/jewelry/rings/pear-alexandrite-halo-white-gold/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp",
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/pear-alexandrite-halo-white-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Rare color-changing alexandrite in elegant pear shape, surrounded by diamonds in a classic halo setting.",
     "sku": "PAH-006",
     "inStock": true,
@@ -156,9 +155,9 @@
     "primaryGem": "White Sapphire",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/round-white-sapphire-platinum/hero.webp"
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/round-white-sapphire-platinum/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Brilliant white sapphire alternative to diamond, set in pure platinum for a timeless and elegant look.",
     "sku": "RWS-007",
     "inStock": true,
@@ -180,10 +179,10 @@
     "primaryGem": "Padparadscha Sapphire",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/cushion-padparadscha-rose-gold/hero.webp",
-      "/images/jewelry/rings/cushion-padparadscha-rose-gold/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp",
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/cushion-padparadscha-rose-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Rare padparadscha sapphire with its distinctive pink-orange hue, beautifully complemented by rose gold setting.",
     "sku": "CPS-008",
     "inStock": true,
@@ -205,9 +204,9 @@
     "primaryGem": "Garnet",
     "style": "Vintage",
     "images": [
-      "/images/jewelry/rings/oval-garnet-vintage-yellow-gold/hero.webp"
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/oval-garnet-vintage-yellow-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Deep red garnet in vintage-inspired setting with intricate scrollwork and milgrain details in yellow gold.",
     "sku": "OGV-009",
     "inStock": true,
@@ -229,10 +228,10 @@
     "primaryGem": "Blue Zircon",
     "style": "Halo",
     "images": [
-      "/images/jewelry/rings/round-blue-zircon-halo-white-gold/hero.webp",
-      "/images/jewelry/rings/round-blue-zircon-halo-white-gold/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp",
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/round-blue-zircon-halo-white-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Brilliant blue zircon with exceptional fire and brilliance, enhanced by a sparkling diamond halo.",
     "sku": "RBZ-010",
     "inStock": true,
@@ -254,9 +253,9 @@
     "primaryGem": "Aquamarine",
     "style": "Solitaire",
     "images": [
-      "/images/jewelry/rings/emerald-cut-aquamarine-platinum/hero.webp"
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/emerald-cut-aquamarine-platinum/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Serene blue aquamarine in elegant emerald cut, set in platinum for a sophisticated and modern look.",
     "sku": "ECA-011",
     "inStock": true,
@@ -278,10 +277,10 @@
     "primaryGem": "Spinel",
     "style": "Three-Stone",
     "images": [
-      "/images/jewelry/rings/round-spinel-three-stone-rose-gold/hero.webp",
-      "/images/jewelry/rings/round-spinel-three-stone-rose-gold/alt-1.webp"
+      "/images/jewelry/rings/placeholder.webp",
+      "/images/jewelry/rings/placeholder.webp"
     ],
-    "thumbnail": "/images/jewelry/rings/round-spinel-three-stone-rose-gold/hero.webp",
+    "thumbnail": "/images/jewelry/rings/placeholder.webp",
     "description": "Vibrant red spinel center stone with two matching side stones in warm rose gold for a balanced design.",
     "sku": "RST-012",
     "inStock": true,
