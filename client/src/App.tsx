@@ -36,6 +36,8 @@ import CeylonKyanite from "@/pages/ceylon-kyanite";
 import AdminInventory from "@/pages/admin-inventory";
 import RingsPage from "@/pages/jewelry/rings";
 import RingDetailPage from "@/pages/jewelry/ring-detail";
+import EarringsPage from "@/pages/jewelry/earrings";
+import EarringDetailPage from "@/pages/jewelry/earring-detail";
 
 function Router() {
   return (
@@ -70,6 +72,8 @@ function Router() {
       <Route path="/admin/inventory" component={AdminInventory}/>
       <Route path="/jewelry/rings" component={RingsPage}/>
       <Route path="/jewelry/rings/:slug" component={RingDetailPage}/>
+      <Route path="/jewelry/earrings" component={EarringsPage}/>
+      <Route path="/jewelry/earrings/:slug" component={EarringDetailPage}/>
       <Route component={NotFound} />
     </Switch>
   );

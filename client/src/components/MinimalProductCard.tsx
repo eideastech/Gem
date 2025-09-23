@@ -1,12 +1,13 @@
 import { Link } from "wouter";
 import { useState } from "react";
-import type { Ring } from "@shared/schema";
+import type { Ring, Earring } from "@shared/schema";
 
 interface MinimalProductCardProps {
-  ring: Ring;
+  ring: Ring | Earring;
+  productType?: 'rings' | 'earrings';
 }
 
-export default function MinimalProductCard({ ring }: MinimalProductCardProps) {
+export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   
   const formatPrice = (price: number, currency: string) => {
@@ -20,12 +21,16 @@ export default function MinimalProductCard({ ring }: MinimalProductCardProps) {
 
   const hasMultipleImages = ring.images && ring.images.length > 1;
   const displayImage = ring.images && ring.images[currentImageIndex] ? ring.images[currentImageIndex] : ring.thumbnail;
+  
+  // Generate appropriate route and test IDs based on product type
+  const baseRoute = `/jewelry/${productType}`;
+  const productPrefix = productType === 'earrings' ? 'earring' : 'ring';
 
   return (
     <Link 
-      href={`/jewelry/rings/${ring.slug}`}
+      href={`${baseRoute}/${ring.slug}`}
       className="group block"
-      data-testid={`ring-card-${ring.slug}`}
+      data-testid={`${productPrefix}-card-${ring.slug}`}
     >
       <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
         {/* Image Container */}
@@ -46,7 +51,7 @@ export default function MinimalProductCard({ ring }: MinimalProductCardProps) {
             src={displayImage}
             alt={ring.name}
             className="w-full h-full object-cover transition-opacity duration-300"
-            data-testid={`ring-image-${ring.slug}`}
+            data-testid={`${productPrefix}-image-${ring.slug}`}
             loading="lazy"
           />
           
@@ -62,10 +67,10 @@ export default function MinimalProductCard({ ring }: MinimalProductCardProps) {
         
         {/* Content */}
         <div className="p-3">
-          {/* Ring Name */}
+          {/* Product Name */}
           <h3 
             className="font-medium text-gray-900 text-sm mb-1 line-clamp-2 group-hover:text-gray-600 transition-colors"
-            data-testid={`ring-name-${ring.slug}`}
+            data-testid={`${productPrefix}-name-${ring.slug}`}
           >
             {ring.name}
           </h3>
