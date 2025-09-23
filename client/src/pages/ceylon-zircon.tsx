@@ -294,7 +294,7 @@ export default function CeylonZircon() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonZirconImage}
+                  src="/attached_assets/ChatGPT Image Sep 23, 2025, 10_48_24 AM_1758604835489.webp"
                   alt="Yellow Zircon"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
