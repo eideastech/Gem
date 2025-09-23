@@ -219,7 +219,7 @@ export default function CeylonScapolite() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonScapoliteImage}
+                  src="/attached_assets/Golden-yellow Cushion Cut Gemstone_1758609228508.webp"
                   alt="Cushion Cut Scapolite"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
