@@ -244,7 +244,7 @@ export default function CeylonSapphirine() {
 
               <div className="text-center">
                 <img 
-                  src={sapphirineCushionImage}
+                  src="/attached_assets/Radiant Cushion-Cut Blue Sapphire (1)_1758637974620.webp"
                   alt="Ceylon Sapphirine Cushion Cut"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
