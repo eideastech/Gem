@@ -312,7 +312,7 @@ export default function CeylonZircon() {
 
               <div className="text-center">
                 <img 
-                  src={ceylonZirconImage}
+                  src="/attached_assets/Brown Zircon_1758605533933.webp"
                   alt="Brown Zircon"
                   className="w-20 h-20 object-cover rounded-lg mb-2 mx-auto"
                 />
