@@ -74,6 +74,13 @@ export default function JewelryPage() {
       image: "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
       description: "Explore silver pendants featuring natural gemstones. From minimal everyday necklaces to eye-catching accents",
       count: "19+ designs"
+    },
+    {
+      name: "Silver Bracelets",
+      href: "/silver-bracelet",
+      image: "/images/jewelry/silver-bracelets/sterling_silver_bracelet_with_sapphire_chain_01a8c0a1.jpg",
+      description: "Elegant silver bracelets with genuine gemstones. Contemporary designs crafted in sterling silver with authentic stones",
+      count: "42+ designs"
     }
   ];
 
