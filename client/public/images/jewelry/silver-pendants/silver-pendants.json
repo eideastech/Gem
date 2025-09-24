@@ -1,0 +1,458 @@
+[
+  {
+    "slug": "sterling-silver-amethyst-oval-pendant",
+    "name": "Sterling Silver Amethyst Oval Pendant",
+    "price": 119,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Amethyst",
+    "style": "Classic",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_amet_6fc7a68e.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
+    "description": "Elegant sterling silver pendant featuring a genuine amethyst gemstone in a classic oval cut. Perfect for everyday elegance with its timeless design and brilliant purple hue.",
+    "inStock": true,
+    "details": {
+      "weight": "3.2g",
+      "dimensions": "18mm x 14mm",
+      "caratWeight": "2.5 ct",
+      "setting": "Prong Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "amethyst", "sterling-silver", "classic", "purple", "oval"]
+  },
+  {
+    "slug": "sterling-silver-amethyst-tear-pendant",
+    "name": "Sterling Silver Amethyst Teardrop Pendant",
+    "price": 132,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Amethyst",
+    "style": "Teardrop",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_amet_6fc7a68e.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_amet_2bae1181.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_amet_6fc7a68e.jpg",
+    "description": "Sophisticated teardrop sterling silver pendant with deep purple amethyst. The graceful shape and brilliant cut create stunning light reflection.",
+    "inStock": true,
+    "details": {
+      "weight": "3.8g",
+      "dimensions": "22mm x 16mm",
+      "caratWeight": "3.2 ct",
+      "setting": "Bezel Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "amethyst", "sterling-silver", "teardrop", "purple", "elegant"]
+  },
+  {
+    "slug": "sterling-silver-amethyst-vintage-pendant",
+    "name": "Sterling Silver Amethyst Vintage Pendant",
+    "price": 145,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Amethyst",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_amet_2bae1181.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_amet_2bae1181.jpg",
+    "description": "Vintage-inspired sterling silver pendant featuring rich amethyst with intricate metalwork details. A statement piece that combines classic elegance with artistic flair.",
+    "inStock": true,
+    "details": {
+      "weight": "4.1g",
+      "dimensions": "25mm x 18mm",
+      "caratWeight": "4.0 ct",
+      "setting": "Vintage Filigree",
+      "chain": "20\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "amethyst", "sterling-silver", "vintage", "purple", "statement"]
+  },
+  {
+    "slug": "sterling-silver-citrine-cushion-pendant",
+    "name": "Sterling Silver Citrine Cushion Pendant",
+    "price": 142,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Citrine",
+    "style": "Modern",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_citr_b6cd8752.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_citr_65e79c22.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_citr_b6cd8752.jpg",
+    "description": "Radiant cushion-cut citrine set in polished sterling silver. The warm golden hue brings sunshine to any outfit with its brilliant sparkle.",
+    "inStock": true,
+    "details": {
+      "weight": "3.5g",
+      "dimensions": "16mm x 16mm",
+      "caratWeight": "3.8 ct",
+      "setting": "Four-Prong Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "citrine", "sterling-silver", "modern", "yellow", "cushion"]
+  },
+  {
+    "slug": "sterling-silver-citrine-emerald-pendant",
+    "name": "Sterling Silver Citrine Emerald Cut Pendant",
+    "price": 189,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Citrine",
+    "style": "Classic",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_citr_65e79c22.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_citr_a1329172.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_citr_65e79c22.jpg",
+    "description": "Sophisticated emerald-cut citrine pendant showcasing the gem's natural clarity and golden brilliance. Perfect for both casual and formal occasions.",
+    "inStock": true,
+    "details": {
+      "weight": "4.2g",
+      "dimensions": "20mm x 15mm",
+      "caratWeight": "5.5 ct",
+      "setting": "Step-Cut Bezel",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "citrine", "sterling-silver", "classic", "yellow", "emerald-cut"]
+  },
+  {
+    "slug": "sterling-silver-citrine-minimalist-pendant",
+    "name": "Sterling Silver Citrine Minimalist Pendant",
+    "price": 65,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Citrine",
+    "style": "Minimalist",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_citr_a1329172.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_citr_b6cd8752.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_citr_a1329172.jpg",
+    "description": "Clean and simple citrine pendant perfect for layering or wearing alone. The minimalist design highlights the natural beauty of the golden gemstone.",
+    "inStock": true,
+    "details": {
+      "weight": "2.1g",
+      "dimensions": "12mm x 8mm",
+      "caratWeight": "1.5 ct",
+      "setting": "Simple Prong",
+      "chain": "16\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "citrine", "sterling-silver", "minimalist", "yellow", "layering"]
+  },
+  {
+    "slug": "sterling-silver-garnet-round-pendant",
+    "name": "Sterling Silver Garnet Round Pendant",
+    "price": 134,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "style": "Classic",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_garn_77d35c95.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_garn_ae3bd2f5.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_garn_77d35c95.jpg",
+    "description": "Classic round garnet pendant with deep red color that captures light beautifully. Set in sterling silver for timeless elegance and durability.",
+    "inStock": true,
+    "details": {
+      "weight": "3.7g",
+      "dimensions": "15mm diameter",
+      "caratWeight": "4.2 ct",
+      "setting": "Six-Prong Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "garnet", "sterling-silver", "classic", "red", "round"]
+  },
+  {
+    "slug": "sterling-silver-garnet-oval-pendant",
+    "name": "Sterling Silver Garnet Oval Pendant",
+    "price": 69,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "style": "Traditional",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_garn_ae3bd2f5.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_garn_2fe9e0db.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_garn_ae3bd2f5.jpg",
+    "description": "Traditional oval garnet pendant featuring rich burgundy tones. An affordable luxury piece perfect for everyday wear or special occasions.",
+    "inStock": true,
+    "details": {
+      "weight": "2.9g",
+      "dimensions": "14mm x 10mm",
+      "caratWeight": "2.8 ct",
+      "setting": "Four-Prong Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "garnet", "sterling-silver", "traditional", "red", "oval"]
+  },
+  {
+    "slug": "sterling-silver-garnet-pear-pendant",
+    "name": "Sterling Silver Garnet Pear Pendant",
+    "price": 158,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "style": "Elegant",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_garn_2fe9e0db.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_garn_77d35c95.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_garn_2fe9e0db.jpg",
+    "description": "Elegant pear-shaped garnet pendant with exceptional clarity and deep red saturation. The graceful silhouette makes it perfect for formal occasions.",
+    "inStock": true,
+    "details": {
+      "weight": "4.3g",
+      "dimensions": "18mm x 12mm",
+      "caratWeight": "5.0 ct",
+      "setting": "V-Prong Setting",
+      "chain": "20\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "garnet", "sterling-silver", "elegant", "red", "pear"]
+  },
+  {
+    "slug": "sterling-silver-peridot-round-pendant",
+    "name": "Sterling Silver Peridot Round Pendant",
+    "price": 125,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Peridot",
+    "style": "Fresh",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_peri_5f3ea904.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_peri_80e918c1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_peri_5f3ea904.jpg",
+    "description": "Vibrant peridot pendant with distinctive olive-green color that symbolizes renewal and growth. Perfect for nature lovers and unique style seekers.",
+    "inStock": true,
+    "details": {
+      "weight": "3.1g",
+      "dimensions": "14mm diameter",
+      "caratWeight": "3.5 ct",
+      "setting": "Bezel Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "peridot", "sterling-silver", "fresh", "green", "round"]
+  },
+  {
+    "slug": "sterling-silver-peridot-cushion-pendant",
+    "name": "Sterling Silver Peridot Cushion Pendant",
+    "price": 168,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Peridot",
+    "style": "Contemporary",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_peri_80e918c1.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_peri_5f3ea904.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_peri_80e918c1.jpg",
+    "description": "Contemporary cushion-cut peridot pendant with brilliant green fire. The modern setting enhances the gem's natural luster and unique character.",
+    "inStock": true,
+    "details": {
+      "weight": "3.8g",
+      "dimensions": "16mm x 14mm",
+      "caratWeight": "4.8 ct",
+      "setting": "Halo Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "peridot", "sterling-silver", "contemporary", "green", "cushion"]
+  },
+  {
+    "slug": "sterling-silver-sapphire-round-pendant",
+    "name": "Sterling Silver Sapphire Round Pendant",
+    "price": 195,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Sapphire",
+    "style": "Royal",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_sapp_c397feb3.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_sapp_6eb2a322.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_sapp_c397feb3.jpg",
+    "description": "Royal blue sapphire pendant with exceptional brilliance and deep color saturation. A treasured gemstone representing wisdom and nobility.",
+    "inStock": true,
+    "details": {
+      "weight": "4.0g",
+      "dimensions": "15mm diameter",
+      "caratWeight": "3.8 ct",
+      "setting": "Crown Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "sapphire", "sterling-silver", "royal", "blue", "round"]
+  },
+  {
+    "slug": "sterling-silver-sapphire-oval-pendant",
+    "name": "Sterling Silver Sapphire Oval Pendant",
+    "price": 225,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Sapphire",
+    "style": "Classic",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_sapp_6eb2a322.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_sapp_4537b889.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_sapp_6eb2a322.jpg",
+    "description": "Classic oval sapphire pendant showcasing the gem's natural beauty and exceptional color. Perfect for special occasions and heirloom collecting.",
+    "inStock": true,
+    "details": {
+      "weight": "4.5g",
+      "dimensions": "18mm x 13mm",
+      "caratWeight": "4.5 ct",
+      "setting": "Gallery Setting",
+      "chain": "20\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "sapphire", "sterling-silver", "classic", "blue", "oval"]
+  },
+  {
+    "slug": "sterling-silver-sapphire-emerald-pendant",
+    "name": "Sterling Silver Sapphire Emerald Cut Pendant",
+    "price": 285,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Sapphire",
+    "style": "Sophisticated",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_sapp_4537b889.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_sapp_c397feb3.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_sapp_4537b889.jpg",
+    "description": "Sophisticated emerald-cut sapphire pendant with step-cut faceting that creates stunning light play. A premium piece for discerning collectors.",
+    "inStock": true,
+    "details": {
+      "weight": "5.2g",
+      "dimensions": "20mm x 15mm",
+      "caratWeight": "6.2 ct",
+      "setting": "Step-Cut Bezel",
+      "chain": "20\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "sapphire", "sterling-silver", "sophisticated", "blue", "emerald-cut"]
+  },
+  {
+    "slug": "sterling-silver-tourmaline-oval-pendant",
+    "name": "Sterling Silver Tourmaline Oval Pendant",
+    "price": 175,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Tourmaline",
+    "style": "Unique",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_tour_ec9128fe.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_tour_35a39877.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_tour_ec9128fe.jpg",
+    "description": "Unique tourmaline pendant with captivating color variations and natural inclusions. Each piece is one-of-a-kind with distinctive beauty.",
+    "inStock": true,
+    "details": {
+      "weight": "3.9g",
+      "dimensions": "16mm x 12mm",
+      "caratWeight": "4.1 ct",
+      "setting": "Protective Bezel",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "tourmaline", "sterling-silver", "unique", "multi-color", "oval"]
+  },
+  {
+    "slug": "sterling-silver-tourmaline-cushion-pendant",
+    "name": "Sterling Silver Tourmaline Cushion Pendant",
+    "price": 210,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Tourmaline",
+    "style": "Artistic",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_tour_35a39877.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_tour_ec9128fe.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_tour_35a39877.jpg",
+    "description": "Artistic cushion-cut tourmaline pendant featuring rich color saturation and exceptional clarity. Perfect for those who appreciate rare gemstones.",
+    "inStock": true,
+    "details": {
+      "weight": "4.4g",
+      "dimensions": "17mm x 15mm",
+      "caratWeight": "5.3 ct",
+      "setting": "Artistic Prong",
+      "chain": "20\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "tourmaline", "sterling-silver", "artistic", "multi-color", "cushion"]
+  },
+  {
+    "slug": "sterling-silver-topaz-round-pendant",
+    "name": "Sterling Silver Blue Topaz Round Pendant",
+    "price": 124,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Topaz",
+    "style": "Brilliant",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_topa_b4193cc7.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_topa_b705c749.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_topa_b4193cc7.jpg",
+    "description": "Brilliant blue topaz pendant with exceptional clarity and sky-blue color. The round cut maximizes the gem's natural sparkle and brilliance.",
+    "inStock": true,
+    "details": {
+      "weight": "3.4g",
+      "dimensions": "14mm diameter",
+      "caratWeight": "3.7 ct",
+      "setting": "Six-Prong Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "topaz", "sterling-silver", "brilliant", "blue", "round"]
+  },
+  {
+    "slug": "sterling-silver-topaz-oval-pendant",
+    "name": "Sterling Silver Swiss Blue Topaz Oval Pendant",
+    "price": 158,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Topaz",
+    "style": "Elegant",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_topa_b705c749.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_topa_e05699d6.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_topa_b705c749.jpg",
+    "description": "Elegant Swiss blue topaz pendant with vibrant color and exceptional transparency. The oval cut showcases the gem's natural beauty perfectly.",
+    "inStock": true,
+    "details": {
+      "weight": "3.9g",
+      "dimensions": "16mm x 12mm",
+      "caratWeight": "4.5 ct",
+      "setting": "Four-Prong Setting",
+      "chain": "18\" Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "topaz", "sterling-silver", "elegant", "blue", "oval"]
+  },
+  {
+    "slug": "sterling-silver-topaz-collection-pendant",
+    "name": "Sterling Silver London Blue Topaz Collection Pendant",
+    "price": 625,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Topaz",
+    "style": "Collector",
+    "images": [
+      "/images/jewelry/silver-pendants/sterling_silver_topa_e05699d6.jpg",
+      "/images/jewelry/silver-pendants/sterling_silver_topa_b4193cc7.jpg"
+    ],
+    "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_topa_e05699d6.jpg",
+    "description": "Exceptional London blue topaz collection pendant featuring premium quality gemstones with deep, saturated color. A museum-quality piece for serious collectors.",
+    "inStock": true,
+    "details": {
+      "weight": "12.5g",
+      "dimensions": "35mm x 25mm",
+      "caratWeight": "23.9 ct total",
+      "setting": "Multi-Stone Gallery",
+      "chain": "22\" Premium Sterling Silver Chain Included"
+    },
+    "tags": ["pendant", "topaz", "sterling-silver", "collector", "blue", "premium"]
+  }
+]
