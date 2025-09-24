@@ -53,6 +53,13 @@ export default function JewelryPage() {
       image: "/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg",
       description: "Luxury golden earrings from refined studs to dramatic drops with genuine gemstones",
       count: "10+ designs"
+    },
+    {
+      name: "Silver Rings",
+      href: "/jewelry/silver-rings",
+      image: "/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg",
+      description: "Sterling silver rings with natural gemstones designed for effortless style with real materials and refined detail",
+      count: "18+ designs"
     }
   ];
 

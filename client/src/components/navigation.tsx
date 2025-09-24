@@ -681,14 +681,14 @@ export default function Navigation() {
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Silver Jewelry</h3>
                       <div className="space-y-1">
-                        <a href="#silver-rings" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-rings">
+                        <Link href="/jewelry/silver-rings" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-rings">
                           <img 
                             src={silverRingsImage} 
                             alt="Silver Rings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Silver Rings</span>
-                        </a>
+                        </Link>
                         <a href="#silver-earrings" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-earrings">
                           <img 
                             src={silverEarringsImage} 
@@ -937,10 +937,10 @@ export default function Navigation() {
                 </a>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">Silver Jewelry</p>
-                <a href="#silver-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-rings">
+                <Link href="/jewelry/silver-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-rings">
                   <img src={silverRingsImage} alt="Silver Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Rings</span>
-                </a>
+                </Link>
                 <a href="#silver-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-earrings">
                   <img src={silverEarringsImage} alt="Silver Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Earrings</span>
