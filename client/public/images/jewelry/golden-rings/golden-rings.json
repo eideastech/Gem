@@ -1,0 +1,252 @@
+[
+  {
+    "slug": "emerald-yellow-gold-ring",
+    "name": "18Kt Yellow Gold 2.50 ct Emerald Ring with Diamonds",
+    "price": 485000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Emerald",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
+      "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
+    "description": "Exquisite 18K yellow gold ring featuring a stunning 2.50 carat emerald surrounded by brilliant diamonds. The warm golden setting perfectly complements the vibrant green emerald for a truly luxurious piece.",
+    "sku": "GR-EM-001",
+    "inStock": true,
+    "addedAt": "2024-01-15T00:00:00Z",
+    "tags": ["emerald", "yellow gold", "diamonds", "luxury"],
+    "details": {
+      "gemWeightCt": 2.5,
+      "ringSize": "US 7",
+      "certificate": "Ceylon Emerald Institute"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "vintage-yellow-sapphire-gold-ring",
+    "name": "14Kt Yellow Gold 3.25 ct Yellow Sapphire Ring",
+    "price": 425000,
+    "currency": "LKR",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png",
+      "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png",
+    "description": "Vintage-inspired yellow gold ring showcasing a brilliant 3.25 carat yellow sapphire. The classic design features intricate golden details that highlight the gemstone's natural radiance.",
+    "sku": "GR-YS-002",
+    "inStock": true,
+    "addedAt": "2024-01-20T00:00:00Z",
+    "tags": ["yellow sapphire", "vintage", "yellow gold", "classic"],
+    "details": {
+      "gemWeightCt": 3.25,
+      "ringSize": "US 6.5",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "padparadscha-sapphire-gold-ring",
+    "name": "18Kt Rose Gold 2.85 ct Padparadscha Sapphire Ring",
+    "price": 685000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Padparadscha Sapphire",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png",
+      "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png",
+    "description": "Rare and magnificent padparadscha sapphire ring set in luxurious 18K rose gold. The peachy-pink Ceylon sapphire is surrounded by a delicate halo of diamonds, creating an exceptionally romantic piece.",
+    "sku": "GR-PS-003",
+    "inStock": true,
+    "addedAt": "2024-01-25T00:00:00Z",
+    "tags": ["padparadscha", "rose gold", "rare", "halo"],
+    "details": {
+      "gemWeightCt": 2.85,
+      "ringSize": "US 7",
+      "certificate": "Ceylon Origin Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "pink-sapphire-vintage-gold-ring",
+    "name": "14Kt Yellow Gold 2.15 ct Pink Sapphire Ring",
+    "price": 365000,
+    "currency": "LKR",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Pink Sapphire",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png",
+      "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png",
+    "description": "Elegant vintage-style ring featuring a beautiful 2.15 carat pink sapphire set in warm 14K yellow gold. The feminine design showcases the gemstone's delicate pink hue with timeless appeal.",
+    "sku": "GR-PKS-004",
+    "inStock": true,
+    "addedAt": "2024-02-01T00:00:00Z",
+    "tags": ["pink sapphire", "vintage", "yellow gold", "feminine"],
+    "details": {
+      "gemWeightCt": 2.15,
+      "ringSize": "US 6",
+      "certificate": "Pink Sapphire Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-halo-gold-ring",
+    "name": "18Kt Yellow Gold 3.10 ct Ruby Ring with Diamond Halo",
+    "price": 565000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Ruby",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
+      "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
+    "description": "Stunning 18K yellow gold ring featuring a magnificent 3.10 carat ruby surrounded by a brilliant diamond halo. The rich golden setting enhances the ruby's passionate red color.",
+    "sku": "GR-RU-005",
+    "inStock": true,
+    "addedAt": "2024-02-05T00:00:00Z",
+    "tags": ["ruby", "halo", "diamonds", "yellow gold"],
+    "details": {
+      "gemWeightCt": 3.1,
+      "ringSize": "US 7.5",
+      "certificate": "Ruby Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "blue-sapphire-gold-three-stone",
+    "name": "14Kt Yellow Gold 2.75 ct Blue Sapphire Three-Stone Ring",
+    "price": 425000,
+    "currency": "LKR",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Three-Stone",
+    "images": [
+      "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png",
+      "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png",
+    "description": "Classic three-stone ring featuring a center blue sapphire flanked by two smaller sapphires, all set in warm 14K yellow gold. Represents past, present, and future in elegant design.",
+    "sku": "GR-BS-006",
+    "inStock": true,
+    "addedAt": "2024-02-10T00:00:00Z",
+    "tags": ["blue sapphire", "three-stone", "yellow gold", "classic"],
+    "details": {
+      "gemWeightCt": 2.75,
+      "ringSize": "US 6.5",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "citrine-gold-cocktail-ring",
+    "name": "18Kt Yellow Gold 4.50 ct Citrine Cocktail Ring",
+    "price": 285000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Citrine",
+    "style": "Cocktail",
+    "images": [
+      "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png",
+      "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png",
+    "description": "Bold cocktail ring featuring a brilliant 4.50 carat citrine set in lustrous 18K yellow gold. The warm golden tones create a perfect harmony between gemstone and setting.",
+    "sku": "GR-CT-007",
+    "inStock": true,
+    "addedAt": "2024-02-15T00:00:00Z",
+    "tags": ["citrine", "cocktail", "yellow gold", "bold"],
+    "details": {
+      "gemWeightCt": 4.5,
+      "ringSize": "US 7",
+      "certificate": "Citrine Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "diamond-solitaire-gold-engagement",
+    "name": "18Kt Yellow Gold 1.25 ct Diamond Solitaire Engagement Ring",
+    "price": 485000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Diamond",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png",
+      "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png",
+    "description": "Timeless diamond solitaire engagement ring featuring a brilliant 1.25 carat diamond in classic 18K yellow gold setting. Perfect for marking life's most precious moments.",
+    "sku": "GR-DM-008",
+    "inStock": true,
+    "addedAt": "2024-02-20T00:00:00Z",
+    "tags": ["diamond", "solitaire", "engagement", "yellow gold"],
+    "details": {
+      "gemWeightCt": 1.25,
+      "ringSize": "US 6",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "tourmaline-gold-vintage-ring",
+    "name": "14Kt Rose Gold 3.85 ct Tourmaline Vintage Ring",
+    "price": 385000,
+    "currency": "LKR",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
+      "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
+    "description": "Exquisite vintage-inspired ring showcasing a vibrant 3.85 carat tourmaline in romantic 14K rose gold. The unique gemstone displays beautiful color variations in an elegant setting.",
+    "sku": "GR-TM-009",
+    "inStock": false,
+    "addedAt": "2024-02-25T00:00:00Z",
+    "tags": ["tourmaline", "vintage", "rose gold", "unique"],
+    "details": {
+      "gemWeightCt": 3.85,
+      "ringSize": "US 7.5",
+      "certificate": "Tourmaline Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "peridot-gold-art-deco-ring",
+    "name": "18Kt Yellow Gold 2.95 ct Peridot Art Deco Ring",
+    "price": 325000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Peridot",
+    "style": "Art Deco",
+    "images": [
+      "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png",
+      "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png"
+    ],
+    "thumbnail": "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png",
+    "description": "Art Deco inspired ring featuring a brilliant 2.95 carat peridot set in lustrous 18K yellow gold. The geometric design celebrates the golden age of jewelry craftsmanship.",
+    "sku": "GR-PR-010",
+    "inStock": true,
+    "addedAt": "2024-03-01T00:00:00Z",
+    "tags": ["peridot", "art deco", "yellow gold", "geometric"],
+    "details": {
+      "gemWeightCt": 2.95,
+      "ringSize": "US 6.5",
+      "certificate": "Peridot Certificate"
+    },
+    "isFeatured": false
+  }
+]
