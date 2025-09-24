@@ -13,15 +13,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
     "description": "Elegant sterling silver pendant featuring a genuine amethyst gemstone in a classic oval cut. Perfect for everyday elegance with its timeless design and brilliant purple hue.",
+    "sku": "SSP-AME-001",
     "inStock": true,
+    "addedAt": "2024-12-01T00:00:00Z",
     "details": {
-      "weight": "3.2g",
-      "dimensions": "18mm x 14mm",
-      "caratWeight": "2.5 ct",
-      "setting": "Prong Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 2.5,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "amethyst", "sterling-silver", "classic", "purple", "oval"]
+    "tags": ["pendant", "amethyst", "sterling-silver", "classic", "purple", "oval"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-amethyst-tear-pendant",
@@ -37,15 +38,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_amet_6fc7a68e.jpg",
     "description": "Sophisticated teardrop sterling silver pendant with deep purple amethyst. The graceful shape and brilliant cut create stunning light reflection.",
+    "sku": "SSP-AME-002",
     "inStock": true,
+    "addedAt": "2024-12-02T00:00:00Z",
     "details": {
-      "weight": "3.8g",
-      "dimensions": "22mm x 16mm",
-      "caratWeight": "3.2 ct",
-      "setting": "Bezel Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 3.2,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "amethyst", "sterling-silver", "teardrop", "purple", "elegant"]
+    "tags": ["pendant", "amethyst", "sterling-silver", "teardrop", "purple", "elegant"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-amethyst-vintage-pendant",
@@ -61,15 +63,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_amet_2bae1181.jpg",
     "description": "Vintage-inspired sterling silver pendant featuring rich amethyst with intricate metalwork details. A statement piece that combines classic elegance with artistic flair.",
+    "sku": "SSP-AME-003",
     "inStock": true,
+    "addedAt": "2024-12-03T00:00:00Z",
     "details": {
-      "weight": "4.1g",
-      "dimensions": "25mm x 18mm",
-      "caratWeight": "4.0 ct",
-      "setting": "Vintage Filigree",
-      "chain": "20\" Sterling Silver Chain Included"
+      "gemWeightCt": 4.0,
+      "chainLength": "20 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "amethyst", "sterling-silver", "vintage", "purple", "statement"]
+    "tags": ["pendant", "amethyst", "sterling-silver", "vintage", "purple", "statement"],
+    "isFeatured": true
   },
   {
     "slug": "sterling-silver-citrine-cushion-pendant",
@@ -85,15 +88,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_citr_b6cd8752.jpg",
     "description": "Radiant cushion-cut citrine set in polished sterling silver. The warm golden hue brings sunshine to any outfit with its brilliant sparkle.",
+    "sku": "SSP-CIT-001",
     "inStock": true,
+    "addedAt": "2024-12-04T00:00:00Z",
     "details": {
-      "weight": "3.5g",
-      "dimensions": "16mm x 16mm",
-      "caratWeight": "3.8 ct",
-      "setting": "Four-Prong Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 3.8,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "citrine", "sterling-silver", "modern", "yellow", "cushion"]
+    "tags": ["pendant", "citrine", "sterling-silver", "modern", "yellow", "cushion"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-citrine-emerald-pendant",
@@ -109,15 +113,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_citr_65e79c22.jpg",
     "description": "Sophisticated emerald-cut citrine pendant showcasing the gem's natural clarity and golden brilliance. Perfect for both casual and formal occasions.",
+    "sku": "SSP-CIT-002",
     "inStock": true,
+    "addedAt": "2024-12-05T00:00:00Z",
     "details": {
-      "weight": "4.2g",
-      "dimensions": "20mm x 15mm",
-      "caratWeight": "5.5 ct",
-      "setting": "Step-Cut Bezel",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 5.5,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "citrine", "sterling-silver", "classic", "yellow", "emerald-cut"]
+    "tags": ["pendant", "citrine", "sterling-silver", "classic", "yellow", "emerald-cut"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-citrine-minimalist-pendant",
@@ -133,15 +138,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_citr_a1329172.jpg",
     "description": "Clean and simple citrine pendant perfect for layering or wearing alone. The minimalist design highlights the natural beauty of the golden gemstone.",
+    "sku": "SSP-CIT-003",
     "inStock": true,
+    "addedAt": "2024-12-06T00:00:00Z",
     "details": {
-      "weight": "2.1g",
-      "dimensions": "12mm x 8mm",
-      "caratWeight": "1.5 ct",
-      "setting": "Simple Prong",
-      "chain": "16\" Sterling Silver Chain Included"
+      "gemWeightCt": 1.5,
+      "chainLength": "16 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "citrine", "sterling-silver", "minimalist", "yellow", "layering"]
+    "tags": ["pendant", "citrine", "sterling-silver", "minimalist", "yellow", "layering"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-garnet-round-pendant",
@@ -157,15 +163,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_garn_77d35c95.jpg",
     "description": "Classic round garnet pendant with deep red color that captures light beautifully. Set in sterling silver for timeless elegance and durability.",
+    "sku": "SSP-GAR-001",
     "inStock": true,
+    "addedAt": "2024-12-07T00:00:00Z",
     "details": {
-      "weight": "3.7g",
-      "dimensions": "15mm diameter",
-      "caratWeight": "4.2 ct",
-      "setting": "Six-Prong Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 4.2,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "garnet", "sterling-silver", "classic", "red", "round"]
+    "tags": ["pendant", "garnet", "sterling-silver", "classic", "red", "round"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-garnet-oval-pendant",
@@ -181,15 +188,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_garn_ae3bd2f5.jpg",
     "description": "Traditional oval garnet pendant featuring rich burgundy tones. An affordable luxury piece perfect for everyday wear or special occasions.",
+    "sku": "SSP-GAR-002",
     "inStock": true,
+    "addedAt": "2024-12-08T00:00:00Z",
     "details": {
-      "weight": "2.9g",
-      "dimensions": "14mm x 10mm",
-      "caratWeight": "2.8 ct",
-      "setting": "Four-Prong Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 2.8,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "garnet", "sterling-silver", "traditional", "red", "oval"]
+    "tags": ["pendant", "garnet", "sterling-silver", "traditional", "red", "oval"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-garnet-pear-pendant",
@@ -205,15 +213,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_garn_2fe9e0db.jpg",
     "description": "Elegant pear-shaped garnet pendant with exceptional clarity and deep red saturation. The graceful silhouette makes it perfect for formal occasions.",
+    "sku": "SSP-GAR-003",
     "inStock": true,
+    "addedAt": "2024-12-09T00:00:00Z",
     "details": {
-      "weight": "4.3g",
-      "dimensions": "18mm x 12mm",
-      "caratWeight": "5.0 ct",
-      "setting": "V-Prong Setting",
-      "chain": "20\" Sterling Silver Chain Included"
+      "gemWeightCt": 5.0,
+      "chainLength": "20 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "garnet", "sterling-silver", "elegant", "red", "pear"]
+    "tags": ["pendant", "garnet", "sterling-silver", "elegant", "red", "pear"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-peridot-round-pendant",
@@ -229,15 +238,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_peri_5f3ea904.jpg",
     "description": "Vibrant peridot pendant with distinctive olive-green color that symbolizes renewal and growth. Perfect for nature lovers and unique style seekers.",
+    "sku": "SSP-PER-001",
     "inStock": true,
+    "addedAt": "2024-12-10T00:00:00Z",
     "details": {
-      "weight": "3.1g",
-      "dimensions": "14mm diameter",
-      "caratWeight": "3.5 ct",
-      "setting": "Bezel Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 3.5,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "peridot", "sterling-silver", "fresh", "green", "round"]
+    "tags": ["pendant", "peridot", "sterling-silver", "fresh", "green", "round"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-peridot-cushion-pendant",
@@ -253,15 +263,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_peri_80e918c1.jpg",
     "description": "Contemporary cushion-cut peridot pendant with brilliant green fire. The modern setting enhances the gem's natural luster and unique character.",
+    "sku": "SSP-PER-002",
     "inStock": true,
+    "addedAt": "2024-12-11T00:00:00Z",
     "details": {
-      "weight": "3.8g",
-      "dimensions": "16mm x 14mm",
-      "caratWeight": "4.8 ct",
-      "setting": "Halo Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 4.8,
+      "chainLength": "18 inches",
+      "certificate": "Gemological Authenticity"
     },
-    "tags": ["pendant", "peridot", "sterling-silver", "contemporary", "green", "cushion"]
+    "tags": ["pendant", "peridot", "sterling-silver", "contemporary", "green", "cushion"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-sapphire-round-pendant",
@@ -277,15 +288,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_sapp_c397feb3.jpg",
     "description": "Royal blue sapphire pendant with exceptional brilliance and deep color saturation. A treasured gemstone representing wisdom and nobility.",
+    "sku": "SSP-SAP-001",
     "inStock": true,
+    "addedAt": "2024-12-12T00:00:00Z",
     "details": {
-      "weight": "4.0g",
-      "dimensions": "15mm diameter",
-      "caratWeight": "3.8 ct",
-      "setting": "Crown Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 3.8,
+      "chainLength": "18 inches",
+      "certificate": "Ceylon Sapphire Certification"
     },
-    "tags": ["pendant", "sapphire", "sterling-silver", "royal", "blue", "round"]
+    "tags": ["pendant", "sapphire", "sterling-silver", "royal", "blue", "round"],
+    "isFeatured": true
   },
   {
     "slug": "sterling-silver-sapphire-oval-pendant",
@@ -301,15 +313,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_sapp_6eb2a322.jpg",
     "description": "Classic oval sapphire pendant showcasing the gem's natural beauty and exceptional color. Perfect for special occasions and heirloom collecting.",
+    "sku": "SSP-SAP-002",
     "inStock": true,
+    "addedAt": "2024-12-13T00:00:00Z",
     "details": {
-      "weight": "4.5g",
-      "dimensions": "18mm x 13mm",
-      "caratWeight": "4.5 ct",
-      "setting": "Gallery Setting",
-      "chain": "20\" Sterling Silver Chain Included"
+      "gemWeightCt": 4.5,
+      "chainLength": "20 inches",
+      "certificate": "Ceylon Sapphire Certification"
     },
-    "tags": ["pendant", "sapphire", "sterling-silver", "classic", "blue", "oval"]
+    "tags": ["pendant", "sapphire", "sterling-silver", "classic", "blue", "oval"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-sapphire-emerald-pendant",
@@ -325,15 +338,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_sapp_4537b889.jpg",
     "description": "Sophisticated emerald-cut sapphire pendant with step-cut faceting that creates stunning light play. A premium piece for discerning collectors.",
+    "sku": "SSP-SAP-003",
     "inStock": true,
+    "addedAt": "2024-12-14T00:00:00Z",
     "details": {
-      "weight": "5.2g",
-      "dimensions": "20mm x 15mm",
-      "caratWeight": "6.2 ct",
-      "setting": "Step-Cut Bezel",
-      "chain": "20\" Sterling Silver Chain Included"
+      "gemWeightCt": 6.2,
+      "chainLength": "20 inches",
+      "certificate": "Ceylon Sapphire Certification"
     },
-    "tags": ["pendant", "sapphire", "sterling-silver", "sophisticated", "blue", "emerald-cut"]
+    "tags": ["pendant", "sapphire", "sterling-silver", "sophisticated", "blue", "emerald-cut"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-tourmaline-oval-pendant",
@@ -349,15 +363,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_tour_ec9128fe.jpg",
     "description": "Unique tourmaline pendant with captivating color variations and natural inclusions. Each piece is one-of-a-kind with distinctive beauty.",
+    "sku": "SSP-TOU-001",
     "inStock": true,
+    "addedAt": "2024-12-15T00:00:00Z",
     "details": {
-      "weight": "3.9g",
-      "dimensions": "16mm x 12mm",
-      "caratWeight": "4.1 ct",
-      "setting": "Protective Bezel",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 4.1,
+      "chainLength": "18 inches",
+      "certificate": "Natural Tourmaline Certification"
     },
-    "tags": ["pendant", "tourmaline", "sterling-silver", "unique", "multi-color", "oval"]
+    "tags": ["pendant", "tourmaline", "sterling-silver", "unique", "multi-color", "oval"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-tourmaline-cushion-pendant",
@@ -373,15 +388,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_tour_35a39877.jpg",
     "description": "Artistic cushion-cut tourmaline pendant featuring rich color saturation and exceptional clarity. Perfect for those who appreciate rare gemstones.",
+    "sku": "SSP-TOU-002",
     "inStock": true,
+    "addedAt": "2024-12-16T00:00:00Z",
     "details": {
-      "weight": "4.4g",
-      "dimensions": "17mm x 15mm",
-      "caratWeight": "5.3 ct",
-      "setting": "Artistic Prong",
-      "chain": "20\" Sterling Silver Chain Included"
+      "gemWeightCt": 5.3,
+      "chainLength": "20 inches",
+      "certificate": "Natural Tourmaline Certification"
     },
-    "tags": ["pendant", "tourmaline", "sterling-silver", "artistic", "multi-color", "cushion"]
+    "tags": ["pendant", "tourmaline", "sterling-silver", "artistic", "multi-color", "cushion"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-topaz-round-pendant",
@@ -397,15 +413,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_topa_b4193cc7.jpg",
     "description": "Brilliant blue topaz pendant with exceptional clarity and sky-blue color. The round cut maximizes the gem's natural sparkle and brilliance.",
+    "sku": "SSP-TOP-001",
     "inStock": true,
+    "addedAt": "2024-12-17T00:00:00Z",
     "details": {
-      "weight": "3.4g",
-      "dimensions": "14mm diameter",
-      "caratWeight": "3.7 ct",
-      "setting": "Six-Prong Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 3.7,
+      "chainLength": "18 inches",
+      "certificate": "Blue Topaz Certification"
     },
-    "tags": ["pendant", "topaz", "sterling-silver", "brilliant", "blue", "round"]
+    "tags": ["pendant", "topaz", "sterling-silver", "brilliant", "blue", "round"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-topaz-oval-pendant",
@@ -421,15 +438,16 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_topa_b705c749.jpg",
     "description": "Elegant Swiss blue topaz pendant with vibrant color and exceptional transparency. The oval cut showcases the gem's natural beauty perfectly.",
+    "sku": "SSP-TOP-002",
     "inStock": true,
+    "addedAt": "2024-12-18T00:00:00Z",
     "details": {
-      "weight": "3.9g",
-      "dimensions": "16mm x 12mm",
-      "caratWeight": "4.5 ct",
-      "setting": "Four-Prong Setting",
-      "chain": "18\" Sterling Silver Chain Included"
+      "gemWeightCt": 4.5,
+      "chainLength": "18 inches",
+      "certificate": "Swiss Blue Topaz Certification"
     },
-    "tags": ["pendant", "topaz", "sterling-silver", "elegant", "blue", "oval"]
+    "tags": ["pendant", "topaz", "sterling-silver", "elegant", "blue", "oval"],
+    "isFeatured": false
   },
   {
     "slug": "sterling-silver-topaz-collection-pendant",
@@ -445,14 +463,15 @@
     ],
     "thumbnail": "/images/jewelry/silver-pendants/sterling_silver_topa_e05699d6.jpg",
     "description": "Exceptional London blue topaz collection pendant featuring premium quality gemstones with deep, saturated color. A museum-quality piece for serious collectors.",
+    "sku": "SSP-TOP-003",
     "inStock": true,
+    "addedAt": "2024-12-19T00:00:00Z",
     "details": {
-      "weight": "12.5g",
-      "dimensions": "35mm x 25mm",
-      "caratWeight": "23.9 ct total",
-      "setting": "Multi-Stone Gallery",
-      "chain": "22\" Premium Sterling Silver Chain Included"
+      "gemWeightCt": 23.9,
+      "chainLength": "22 inches",
+      "certificate": "London Blue Topaz Premium Certification"
     },
-    "tags": ["pendant", "topaz", "sterling-silver", "collector", "blue", "premium"]
+    "tags": ["pendant", "topaz", "sterling-silver", "collector", "blue", "premium"],
+    "isFeatured": true
   }
 ]

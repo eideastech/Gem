@@ -67,6 +67,13 @@ export default function JewelryPage() {
       image: "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg",
       description: "Sterling silver earrings set with vibrant gemstones. Classic studs and modern drops for timeless wearability",
       count: "15+ designs"
+    },
+    {
+      name: "Silver Pendants",
+      href: "/jewelry/silver-pendants",
+      image: "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
+      description: "Explore silver pendants featuring natural gemstones. From minimal everyday necklaces to eye-catching accents",
+      count: "19+ designs"
     }
   ];
 
