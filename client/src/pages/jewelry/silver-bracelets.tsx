@@ -1,6 +1,5 @@
 import { useState, useMemo } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { Helmet } from 'react-helmet-async';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
@@ -8,7 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Grid, List, Filter, ChevronDown } from 'lucide-react';
-import { MinimalProductCard } from '@/components/MinimalProductCard';
+import MinimalProductCard from '@/components/MinimalProductCard';
 
 interface SilverBracelet {
   slug: string;
@@ -297,19 +296,7 @@ export default function SilverBracelets() {
   }
 
   return (
-    <>
-      <Helmet>
-        <title>Silver Bracelets - Authentic Ceylon Gemstone Jewelry | Ceylon Crown Jewels</title>
-        <meta 
-          name="description" 
-          content="Discover our exquisite collection of silver bracelets featuring authentic Ceylon gemstones. Shop sterling silver bracelets with amethyst, citrine, garnet, peridot, sapphire, and topaz." 
-        />
-        <meta property="og:title" content="Silver Bracelets - Ceylon Crown Jewels" />
-        <meta property="og:description" content="Elegant silver bracelets with natural gemstones. Understated, versatile, and designed to complement any look." />
-        <meta property="og:type" content="website" />
-      </Helmet>
-
-      <div className="container mx-auto px-4 py-8">
+    <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">Silver Bracelets</h1>
@@ -446,6 +433,6 @@ export default function SilverBracelets() {
           </div>
         </div>
       </div>
-    </>
+    </div>
   );
 }
