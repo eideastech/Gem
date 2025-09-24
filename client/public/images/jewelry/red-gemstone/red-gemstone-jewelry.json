@@ -1,0 +1,626 @@
+[
+  {
+    "slug": "diamond-ruby-halo-earrings-emerald-cut",
+    "name": "Diamond 0.32 ct & Ruby 0.35 ct Halo Earrings – 18K White Gold, Emerald Cut",
+    "price": 13500,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Ruby",
+    "type": "Earrings",
+    "images": [
+      "/images/jewelry/red-gemstone/diamond_ruby_halo_earrings_1.jpg",
+      "/images/jewelry/red-gemstone/diamond_ruby_halo_earrings_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/diamond_ruby_halo_earrings_1.jpg",
+    "description": "Exquisite 18K white gold halo earrings featuring emerald-cut diamonds (0.32 ct) surrounded by brilliant ruby halos (0.35 ct). A perfect blend of classic elegance and modern sophistication.",
+    "sku": "RGJ-ERR-001",
+    "inStock": true,
+    "addedAt": "2024-01-10T00:00:00Z",
+    "details": {
+      "gemWeightCt": 0.67,
+      "length": "Stud Style",
+      "certificate": "GIA Certified",
+      "purity": "18k"
+    },
+    "tags": ["earrings", "ruby", "diamond", "18k-white-gold", "red", "halo"],
+    "isFeatured": true
+  },
+  {
+    "slug": "ruby-bracelet-rose-gold-8ct-diamonds",
+    "name": "18Kt Rose Gold 8.00 ct Ruby Bracelet with Diamond",
+    "price": 10396,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_rose_gold_bracelet_8ct_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_rose_gold_bracelet_8ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_rose_gold_bracelet_8ct_1.jpg",
+    "description": "Luxurious 18K rose gold bracelet featuring 8.00 carats of brilliant rubies complemented by sparkling diamonds. A statement piece of exceptional beauty and craftsmanship.",
+    "sku": "RGJ-BRC-001",
+    "inStock": true,
+    "addedAt": "2024-01-15T00:00:00Z",
+    "details": {
+      "gemWeightCt": 8.0,
+      "length": "7.5 inches",
+      "certificate": "Ruby Certificate",
+      "purity": "18k"
+    },
+    "tags": ["bracelets", "ruby", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": true
+  },
+  {
+    "slug": "tourmaline-ring-rose-gold-6ct-diamonds",
+    "name": "18kt Rose Gold 6.00 ct Tourmaline Ring with Diamonds",
+    "price": 6029,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_rose_gold_ring_6ct_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_rose_gold_ring_6ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_rose_gold_ring_6ct_1.jpg",
+    "description": "Stunning 18K rose gold ring featuring a magnificent 6.00 carat red tourmaline as the centerpiece, beautifully enhanced with sparkling diamonds.",
+    "sku": "RGJ-RNG-001",
+    "inStock": true,
+    "addedAt": "2024-01-20T00:00:00Z",
+    "details": {
+      "gemWeightCt": 6.0,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Tourmaline Certificate",
+      "purity": "18k"
+    },
+    "tags": ["rings", "tourmaline", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": true
+  },
+  {
+    "slug": "tourmaline-bracelet-rose-gold-15-85ct",
+    "name": "14Kt Rose Gold 15.85 ct Tourmaline Bracelet",
+    "price": 5136,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_rose_gold_bracelet_15ct_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_rose_gold_bracelet_15ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_rose_gold_bracelet_15ct_1.jpg",
+    "description": "Elegant 14K rose gold bracelet showcasing 15.85 carats of vibrant red tourmaline gemstones. Perfect for adding a touch of color and sophistication.",
+    "sku": "RGJ-BRC-002",
+    "inStock": true,
+    "addedAt": "2024-01-25T00:00:00Z",
+    "details": {
+      "gemWeightCt": 15.85,
+      "length": "7 inches",
+      "certificate": "Tourmaline Certificate",
+      "purity": "14k"
+    },
+    "tags": ["bracelets", "tourmaline", "14k-rose-gold", "red"],
+    "isFeatured": false
+  },
+  {
+    "slug": "red-tourmaline-bracelet-rose-gold-5-87ct-diamonds",
+    "name": "18Kt Rose Gold 5.87 ct Red Tourmaline Bracelet with Diamonds 0.64 ct",
+    "price": 4310,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/red_tourmaline_bracelet_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/red_tourmaline_bracelet_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/red_tourmaline_bracelet_diamonds_1.jpg",
+    "description": "Exquisite 18K rose gold bracelet featuring 5.87 carats of red tourmaline beautifully complemented by 0.64 carats of brilliant diamonds.",
+    "sku": "RGJ-BRC-003",
+    "inStock": true,
+    "addedAt": "2024-02-01T00:00:00Z",
+    "details": {
+      "gemWeightCt": 5.87,
+      "length": "7.5 inches",
+      "certificate": "Tourmaline & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["bracelets", "tourmaline", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tourmaline-ring-rose-gold-5-10ct",
+    "name": "18kt Rose Gold & 5.10 ct Tourmaline Ring",
+    "price": 3865,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_5ct_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_5ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_5ct_1.jpg",
+    "description": "Beautiful 18K rose gold ring featuring a stunning 5.10 carat red tourmaline. The rich red color and excellent clarity make this a truly exceptional piece.",
+    "sku": "RGJ-RNG-002",
+    "inStock": true,
+    "addedAt": "2024-02-05T00:00:00Z",
+    "details": {
+      "gemWeightCt": 5.1,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Tourmaline Certificate",
+      "purity": "18k"
+    },
+    "tags": ["rings", "tourmaline", "18k-rose-gold", "red"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-ring-rose-gold-3-55ct-diamond",
+    "name": "14Kt Rose Gold Diamond & 3.55 ct Ruby Ring",
+    "price": 2730,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_ring_rose_gold_3ct_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_ring_rose_gold_3ct_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_ring_rose_gold_3ct_diamonds_1.jpg",
+    "description": "Elegant 14K rose gold ring featuring a magnificent 3.55 carat ruby surrounded by sparkling diamonds. Classic design with timeless appeal.",
+    "sku": "RGJ-RNG-003",
+    "inStock": true,
+    "addedAt": "2024-02-10T00:00:00Z",
+    "details": {
+      "gemWeightCt": 3.55,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "14k"
+    },
+    "tags": ["rings", "ruby", "14k-rose-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "pink-tourmaline-bracelet-rose-gold-5-04ct-diamonds",
+    "name": "18Kt Rose Gold 5.04 ct Pink Tourmaline Bracelet with Diamonds",
+    "price": 2680,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_diamonds_1.jpg",
+    "description": "Sophisticated 18K rose gold bracelet featuring 5.04 carats of pink tourmaline enhanced with brilliant diamonds. Perfect feminine elegance.",
+    "sku": "RGJ-BRC-004",
+    "inStock": true,
+    "addedAt": "2024-02-15T00:00:00Z",
+    "details": {
+      "gemWeightCt": 5.04,
+      "length": "7 inches",
+      "certificate": "Tourmaline & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["bracelets", "tourmaline", "18k-rose-gold", "pink", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-bracelet-rose-gold-1-79ct-diamonds",
+    "name": "18Kt Rose Gold 1.79 ct Ruby Bracelet with Natural Diamonds",
+    "price": 2606,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1ct_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1ct_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1ct_diamonds_1.jpg",
+    "description": "Delicate 18K rose gold bracelet featuring 1.79 carats of natural rubies beautifully accented with natural diamonds. Elegant and refined design.",
+    "sku": "RGJ-BRC-005",
+    "inStock": true,
+    "addedAt": "2024-02-20T00:00:00Z",
+    "details": {
+      "gemWeightCt": 1.79,
+      "length": "7 inches",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["bracelets", "ruby", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-ring-yellow-gold-1-05ct-diamond",
+    "name": "18Kt Yellow Gold Diamond 1.05 ct Ruby Ring",
+    "price": 2495,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Ruby",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_ring_yellow_gold_1ct_diamond_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_ring_yellow_gold_1ct_diamond_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_ring_yellow_gold_1ct_diamond_1.jpg",
+    "description": "Classic 18K yellow gold ring featuring a brilliant 1.05 carat ruby complemented by sparkling diamonds. Timeless design perfect for any occasion.",
+    "sku": "RGJ-RNG-004",
+    "inStock": true,
+    "addedAt": "2024-02-25T00:00:00Z",
+    "details": {
+      "gemWeightCt": 1.05,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["rings", "ruby", "18k-yellow-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-pendant-yellow-gold-4-08ct-diamond",
+    "name": "14K Yellow Gold Natural Diamond 4.08 ct Ruby Pendant",
+    "price": 2480,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Ruby",
+    "type": "Pendants",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_pendant_yellow_gold_4ct_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_pendant_yellow_gold_4ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_pendant_yellow_gold_4ct_1.jpg",
+    "description": "Stunning 14K yellow gold pendant featuring a magnificent 4.08 carat natural ruby enhanced with brilliant diamonds. Perfect statement piece.",
+    "sku": "RGJ-PND-001",
+    "inStock": true,
+    "addedAt": "2024-03-01T00:00:00Z",
+    "details": {
+      "gemWeightCt": 4.08,
+      "length": "Chain not included",
+      "certificate": "Natural Ruby & Diamond Certificate",
+      "purity": "14k"
+    },
+    "tags": ["pendants", "ruby", "14k-yellow-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-ring-rose-gold-1-88ct-diamond-unisex",
+    "name": "14Kt Rose Gold Diamond & 1.88 ct Ruby Ring (Unisex)",
+    "price": 2360,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_ring_unisex_rose_gold_1ct_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_ring_unisex_rose_gold_1ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_ring_unisex_rose_gold_1ct_1.jpg",
+    "description": "Contemporary unisex 14K rose gold ring featuring a 1.88 carat ruby with diamond accents. Bold design suitable for both men and women.",
+    "sku": "RGJ-RNG-005",
+    "inStock": true,
+    "addedAt": "2024-03-05T00:00:00Z",
+    "details": {
+      "gemWeightCt": 1.88,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "14k"
+    },
+    "tags": ["rings", "ruby", "14k-rose-gold", "red", "diamond", "unisex"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-bracelet-rose-gold-1-66ct-diamonds",
+    "name": "18Kt Rose Gold 1.66 ct Ruby Bracelet with Natural Diamonds",
+    "price": 2320,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1_66ct_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1_66ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1_66ct_1.jpg",
+    "description": "Elegant 18K rose gold bracelet featuring 1.66 carats of natural rubies beautifully set with natural diamonds. Sophisticated and versatile design.",
+    "sku": "RGJ-BRC-006",
+    "inStock": true,
+    "addedAt": "2024-03-10T00:00:00Z",
+    "details": {
+      "gemWeightCt": 1.66,
+      "length": "7 inches",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["bracelets", "ruby", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-pendant-white-gold-3-26ct-diamond",
+    "name": "18K White Gold 3.26 ct Ruby Pendant with Natural Diamond",
+    "price": 2190,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Ruby",
+    "type": "Pendants",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_pendant_white_gold_3ct_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_pendant_white_gold_3ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_pendant_white_gold_3ct_1.jpg",
+    "description": "Sophisticated 18K white gold pendant featuring a stunning 3.26 carat ruby complemented by natural diamonds. Modern elegance at its finest.",
+    "sku": "RGJ-PND-002",
+    "inStock": true,
+    "addedAt": "2024-03-15T00:00:00Z",
+    "details": {
+      "gemWeightCt": 3.26,
+      "length": "Chain not included",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["pendants", "ruby", "18k-white-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "pink-tourmaline-bracelet-rose-gold-3-05ct-diamonds",
+    "name": "18Kt Rose Gold 3.05ct Pink Tourmaline Bracelet with Diamonds",
+    "price": 2055,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_3ct_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_3ct_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_3ct_diamonds_1.jpg",
+    "description": "Beautiful 18K rose gold bracelet featuring 3.05 carats of pink tourmaline enhanced with sparkling diamonds. Feminine and sophisticated design.",
+    "sku": "RGJ-BRC-007",
+    "inStock": true,
+    "addedAt": "2024-03-20T00:00:00Z",
+    "details": {
+      "gemWeightCt": 3.05,
+      "length": "7 inches",
+      "certificate": "Tourmaline & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["bracelets", "tourmaline", "18k-rose-gold", "pink", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-ring-rose-gold-2-08ct-diamond-unisex",
+    "name": "14Kt Rose Gold Diamond & 2.08 ct Ruby Ring (Unisex)",
+    "price": 1986,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_ring_unisex_2ct_rose_gold_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_ring_unisex_2ct_rose_gold_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_ring_unisex_2ct_rose_gold_1.jpg",
+    "description": "Bold unisex 14K rose gold ring featuring a 2.08 carat ruby with diamond details. Modern design perfect for contemporary style.",
+    "sku": "RGJ-RNG-006",
+    "inStock": true,
+    "addedAt": "2024-03-25T00:00:00Z",
+    "details": {
+      "gemWeightCt": 2.08,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "14k"
+    },
+    "tags": ["rings", "ruby", "14k-rose-gold", "red", "diamond", "unisex"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-pendants-rose-gold-1-03ct",
+    "name": "18Kt Rose Gold 1.03 ct Ruby Pendants",
+    "price": 1912,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Pendants",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_pendants_rose_gold_1ct_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_pendants_rose_gold_1ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_pendants_rose_gold_1ct_1.jpg",
+    "description": "Elegant set of 18K rose gold ruby pendants featuring 1.03 carats total weight. Perfect for layering or wearing individually.",
+    "sku": "RGJ-PND-003",
+    "inStock": true,
+    "addedAt": "2024-04-01T00:00:00Z",
+    "details": {
+      "gemWeightCt": 1.03,
+      "length": "Chain not included",
+      "certificate": "Ruby Certificate",
+      "purity": "18k"
+    },
+    "tags": ["pendants", "ruby", "18k-rose-gold", "red"],
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-pendant-white-gold-5-30ct-diamond",
+    "name": "18K White Gold 5.30 ct Ruby Pendant with Natural Diamond",
+    "price": 1911,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Ruby",
+    "type": "Pendants",
+    "images": [
+      "/images/jewelry/red-gemstone/ruby_pendant_white_gold_5ct_diamond_1.jpg",
+      "/images/jewelry/red-gemstone/ruby_pendant_white_gold_5ct_diamond_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/ruby_pendant_white_gold_5ct_diamond_1.jpg",
+    "description": "Magnificent 18K white gold pendant featuring a spectacular 5.30 carat ruby enhanced with natural diamonds. Statement piece of exceptional quality.",
+    "sku": "RGJ-PND-004",
+    "inStock": true,
+    "addedAt": "2024-04-05T00:00:00Z",
+    "details": {
+      "gemWeightCt": 5.3,
+      "length": "Chain not included",
+      "certificate": "Ruby & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["pendants", "ruby", "18k-white-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tourmaline-ring-rose-gold-3ct-diamonds",
+    "name": "18kt Rose Gold 3.00 ct Tourmaline Ring with Diamonds",
+    "price": 1825,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_ring_3ct_rose_gold_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_ring_3ct_rose_gold_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_ring_3ct_rose_gold_diamonds_1.jpg",
+    "description": "Stunning 18K rose gold ring featuring a 3.00 carat red tourmaline beautifully accented with sparkling diamonds. Perfect cocktail ring.",
+    "sku": "RGJ-RNG-007",
+    "inStock": true,
+    "addedAt": "2024-04-10T00:00:00Z",
+    "details": {
+      "gemWeightCt": 3.0,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Tourmaline & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["rings", "tourmaline", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tourmaline-ring-rose-gold-1-61ct",
+    "name": "18kt Rose Gold & 1.61 ct Tourmaline Ring",
+    "price": 1785,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_1_61ct_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_1_61ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_1_61ct_1.jpg",
+    "description": "Elegant 18K rose gold ring featuring a beautiful 1.61 carat red tourmaline. Clean design that showcases the natural beauty of the gemstone.",
+    "sku": "RGJ-RNG-008",
+    "inStock": true,
+    "addedAt": "2024-04-15T00:00:00Z",
+    "details": {
+      "gemWeightCt": 1.61,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Tourmaline Certificate",
+      "purity": "18k"
+    },
+    "tags": ["rings", "tourmaline", "18k-rose-gold", "red"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tourmaline-pendant-rose-gold-3-97ct-diamonds",
+    "name": "18K Rose Gold 3.97ct Tourmaline Pendant with Natural Diamonds",
+    "price": 1780,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Pendants",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_pendant_rose_gold_3ct_diamonds_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_pendant_rose_gold_3ct_diamonds_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_pendant_rose_gold_3ct_diamonds_1.jpg",
+    "description": "Beautiful 18K rose gold pendant featuring a 3.97 carat red tourmaline enhanced with natural diamonds. Perfect for special occasions.",
+    "sku": "RGJ-PND-005",
+    "inStock": true,
+    "addedAt": "2024-04-20T00:00:00Z",
+    "details": {
+      "gemWeightCt": 3.97,
+      "length": "Chain not included",
+      "certificate": "Tourmaline & Diamond Certificate",
+      "purity": "18k"
+    },
+    "tags": ["pendants", "tourmaline", "18k-rose-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tourmaline-crown-ring-white-gold-2ct-diamond",
+    "name": "14kt White Gold Diamond 2.00 ct Tourmaline Crown Ring",
+    "price": 1693,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Tourmaline",
+    "type": "Rings",
+    "images": [
+      "/images/jewelry/red-gemstone/tourmaline_crown_ring_white_gold_2ct_1.jpg",
+      "/images/jewelry/red-gemstone/tourmaline_crown_ring_white_gold_2ct_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/tourmaline_crown_ring_white_gold_2ct_1.jpg",
+    "description": "Regal 14K white gold crown ring featuring a 2.00 carat red tourmaline surrounded by diamonds. Fit for royalty with stunning craftsmanship.",
+    "sku": "RGJ-RNG-009",
+    "inStock": true,
+    "addedAt": "2024-04-25T00:00:00Z",
+    "details": {
+      "gemWeightCt": 2.0,
+      "length": "Size 7 (Resizable)",
+      "certificate": "Tourmaline & Diamond Certificate",
+      "purity": "14k"
+    },
+    "tags": ["rings", "tourmaline", "14k-white-gold", "red", "diamond"],
+    "isFeatured": false
+  },
+  {
+    "slug": "garnet-bracelet-silver-tennis-8ct",
+    "name": "Silver 8.50 ct Garnet Tennis Bracelet",
+    "price": 395,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "type": "Bracelets",
+    "images": [
+      "/images/jewelry/red-gemstone/garnet_silver_tennis_bracelet_1.jpg",
+      "/images/jewelry/red-gemstone/garnet_silver_tennis_bracelet_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/garnet_silver_tennis_bracelet_1.jpg",
+    "description": "Classic sterling silver tennis bracelet featuring 8.50 carats of deep red garnets. Affordable luxury with timeless appeal.",
+    "sku": "RGJ-BRC-008",
+    "inStock": true,
+    "addedAt": "2024-05-01T00:00:00Z",
+    "details": {
+      "gemWeightCt": 8.5,
+      "length": "7 inches",
+      "certificate": "Garnet Certificate",
+      "purity": "Sterling"
+    },
+    "tags": ["bracelets", "garnet", "sterling-silver", "red"],
+    "isFeatured": false
+  },
+  {
+    "slug": "garnet-earrings-silver-stud-2ct",
+    "name": "Sterling Silver 2.00 ct Garnet Stud Earrings",
+    "price": 185,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "type": "Earrings",
+    "images": [
+      "/images/jewelry/red-gemstone/garnet_silver_stud_earrings_1.jpg",
+      "/images/jewelry/red-gemstone/garnet_silver_stud_earrings_2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/red-gemstone/garnet_silver_stud_earrings_1.jpg",
+    "description": "Simple yet elegant sterling silver stud earrings featuring 2.00 carats of brilliant red garnets. Perfect for everyday wear.",
+    "sku": "RGJ-ERR-002",
+    "inStock": true,
+    "addedAt": "2024-05-05T00:00:00Z",
+    "details": {
+      "gemWeightCt": 2.0,
+      "length": "Stud Style",
+      "certificate": "Garnet Certificate",
+      "purity": "Sterling"
+    },
+    "tags": ["earrings", "garnet", "sterling-silver", "red"],
+    "isFeatured": false
+  }
+]
