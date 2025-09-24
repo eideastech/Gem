@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "pink-sapphire-diamond-ring-18k-rose-gold",
+    "name": "Pink Sapphire Diamond Ring - 18K Rose Gold",
+    "type": "Ring",
+    "price": 12850,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Pink Sapphire",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_d8bb388b.jpg",
+      "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_f28253ee.jpg"
+    ],
+    "description": "Exquisite Ceylon pink sapphire ring featuring a radiant 3.2 carat center stone surrounded by brilliant cut diamonds in 18K rose gold setting.",
+    "details": {
+      "caratWeight": "3.2 ct",
+      "cut": "Cushion",
+      "metal": "18K Rose Gold",
+      "totalDiamonds": "0.45 ct",
+      "size": "6 (Resizable)"
+    },
+    "tags": ["Ring", "Pink Sapphire", "18K Rose Gold", "Diamond", "Luxury", "$10k-15k", "Featured"]
+  },
+  {
+    "slug": "morganite-diamond-earrings-18k-rose-gold",
+    "name": "Morganite Diamond Earrings - 18K Rose Gold",
+    "type": "Earrings",
+    "price": 8950,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Morganite",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_52e3bde3.jpg",
+      "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_80e7f25f.jpg"
+    ],
+    "description": "Elegant morganite drop earrings with diamond halos, showcasing the soft peachy-pink brilliance of Brazilian morganite in rose gold.",
+    "details": {
+      "caratWeight": "4.8 ct total",
+      "cut": "Pear",
+      "metal": "18K Rose Gold",
+      "totalDiamonds": "0.32 ct",
+      "length": "1.2 inches"
+    },
+    "tags": ["Earrings", "Morganite", "18K Rose Gold", "Diamond", "Drop", "$5k-10k"]
+  },
+  {
+    "slug": "pink-tourmaline-tennis-bracelet-14k-white-gold",
+    "name": "Pink Tourmaline Tennis Bracelet - 14K White Gold",
+    "type": "Bracelet",
+    "price": 6750,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Pink Tourmaline",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a39fb39c.jpg",
+      "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a8aa5e6b.jpg"
+    ],
+    "description": "Stunning pink tourmaline tennis bracelet featuring 18 oval cut stones in graduated sizes, perfectly matched for color and clarity.",
+    "details": {
+      "caratWeight": "12.5 ct total",
+      "cut": "Oval",
+      "metal": "14K White Gold",
+      "stoneCount": "18",
+      "length": "7 inches"
+    },
+    "tags": ["Bracelet", "Pink Tourmaline", "14K White Gold", "Tennis", "$5k-10k", "Best Seller"]
+  },
+  {
+    "slug": "rose-quartz-pendant-with-chain-18k-yellow-gold",
+    "name": "Rose Quartz Pendant with Chain - 18K Yellow Gold",
+    "type": "Pendant",
+    "price": 3850,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Rose Quartz",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__b84a6214.jpg",
+      "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__f298744f.jpg"
+    ],
+    "description": "Serene rose quartz pendant in teardrop shape, suspended from an 18K yellow gold chain. The stone of universal love.",
+    "details": {
+      "caratWeight": "8.2 ct",
+      "cut": "Teardrop",
+      "metal": "18K Yellow Gold",
+      "chainLength": "18 inches",
+      "pendantSize": "15mm x 20mm"
+    },
+    "tags": ["Pendant", "Rose Quartz", "18K Yellow Gold", "Chain", "$3k-5k"]
+  },
+  {
+    "slug": "pink-sapphire-stud-earrings-18k-white-gold",
+    "name": "Pink Sapphire Stud Earrings - 18K White Gold",
+    "type": "Earrings",
+    "price": 7250,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Pink Sapphire",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_a0b5b6ad.jpg",
+      "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_4a53a445.jpg"
+    ],
+    "description": "Classic pink sapphire stud earrings featuring matched pair of round brilliant stones in secure four-prong white gold settings.",
+    "details": {
+      "caratWeight": "2.4 ct total",
+      "cut": "Round Brilliant",
+      "metal": "18K White Gold",
+      "setting": "Four-Prong",
+      "backingType": "Secure Push-Back"
+    },
+    "tags": ["Earrings", "Pink Sapphire", "18K White Gold", "Stud", "$5k-10k"]
+  },
+  {
+    "slug": "morganite-cocktail-ring-14k-rose-gold",
+    "name": "Morganite Cocktail Ring - 14K Rose Gold",
+    "type": "Ring",
+    "price": 5480,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Morganite",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_2b6efaa9.jpg",
+      "/images/jewelry/pink-gemstone/stock/pink_jewelry_collect_ca9a83b8.jpg"
+    ],
+    "description": "Bold morganite cocktail ring featuring an oversized emerald cut stone with diamond accents in warm rose gold setting.",
+    "details": {
+      "caratWeight": "6.8 ct",
+      "cut": "Emerald",
+      "metal": "14K Rose Gold",
+      "totalDiamonds": "0.28 ct",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Morganite", "14K Rose Gold", "Cocktail", "$5k-10k"]
+  },
+  {
+    "slug": "pink-tourmaline-drop-earrings-18k-yellow-gold",
+    "name": "Pink Tourmaline Drop Earrings - 18K Yellow Gold",
+    "type": "Earrings",
+    "price": 4950,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Pink Tourmaline",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_49c2ef0e.jpg",
+      "/images/jewelry/pink-gemstone/stock/pink_jewelry_collect_ce83bbfb.jpg"
+    ],
+    "description": "Graceful pink tourmaline drop earrings with pear-shaped stones suspended from delicate yellow gold settings.",
+    "details": {
+      "caratWeight": "3.6 ct total",
+      "cut": "Pear",
+      "metal": "18K Yellow Gold",
+      "length": "1.5 inches",
+      "setting": "Lever-Back"
+    },
+    "tags": ["Earrings", "Pink Tourmaline", "18K Yellow Gold", "Drop", "$3k-5k"]
+  },
+  {
+    "slug": "rose-quartz-beaded-bracelet-14k-rose-gold",
+    "name": "Rose Quartz Beaded Bracelet - 14K Rose Gold",
+    "type": "Bracelet",
+    "price": 2850,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Rose Quartz",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__eb9d9d11.jpg",
+      "/images/jewelry/pink-gemstone/stock/pink_jewelry_collect_f7c3a34e.jpg"
+    ],
+    "description": "Delicate rose quartz beaded bracelet with polished 6mm beads and 14K rose gold charm and clasp details.",
+    "details": {
+      "caratWeight": "15.2 ct total",
+      "beadSize": "6mm",
+      "metal": "14K Rose Gold",
+      "beadCount": "24",
+      "length": "7.5 inches"
+    },
+    "tags": ["Bracelet", "Rose Quartz", "14K Rose Gold", "Beaded", "$1k-3k"]
+  },
+  {
+    "slug": "pink-sapphire-halo-ring-platinum",
+    "name": "Pink Sapphire Halo Ring - Platinum",
+    "type": "Ring",
+    "price": 15950,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Pink Sapphire",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_8f8b1e21.jpg",
+      "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_2cbc09da.jpg"
+    ],
+    "description": "Magnificent pink sapphire halo ring with a rare 4.1 carat center stone surrounded by brilliant diamonds in platinum setting.",
+    "details": {
+      "caratWeight": "4.1 ct",
+      "cut": "Oval",
+      "metal": "Platinum",
+      "totalDiamonds": "0.55 ct",
+      "size": "6.5 (Resizable)"
+    },
+    "tags": ["Ring", "Pink Sapphire", "Platinum", "Halo", "$15k+", "Featured"]
+  },
+  {
+    "slug": "morganite-pendant-necklace-14k-white-gold",
+    "name": "Morganite Pendant Necklace - 14K White Gold",
+    "type": "Pendant",
+    "price": 4250,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Morganite",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_52e3bde3.jpg"
+    ],
+    "description": "Elegant morganite solitaire pendant featuring a brilliant cushion cut stone on a delicate 14K white gold chain.",
+    "details": {
+      "caratWeight": "3.4 ct",
+      "cut": "Cushion",
+      "metal": "14K White Gold",
+      "chainLength": "16 inches",
+      "pendantSize": "10mm x 10mm"
+    },
+    "tags": ["Pendant", "Morganite", "14K White Gold", "Solitaire", "$3k-5k"]
+  },
+  {
+    "slug": "pink-tourmaline-cluster-ring-18k-rose-gold",
+    "name": "Pink Tourmaline Cluster Ring - 18K Rose Gold",
+    "type": "Ring",
+    "price": 6850,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Pink Tourmaline",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a39fb39c.jpg"
+    ],
+    "description": "Artistic pink tourmaline cluster ring featuring multiple stones in varying sizes creating a beautiful floral design.",
+    "details": {
+      "caratWeight": "4.2 ct total",
+      "cut": "Mixed",
+      "metal": "18K Rose Gold",
+      "stoneCount": "7",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Pink Tourmaline", "18K Rose Gold", "Cluster", "$5k-10k"]
+  },
+  {
+    "slug": "rose-quartz-chandelier-earrings-14k-yellow-gold",
+    "name": "Rose Quartz Chandelier Earrings - 14K Yellow Gold",
+    "type": "Earrings",
+    "price": 3650,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Rose Quartz",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__f298744f.jpg"
+    ],
+    "description": "Dramatic rose quartz chandelier earrings with cascading briolette stones creating elegant movement and light play.",
+    "details": {
+      "caratWeight": "8.6 ct total",
+      "cut": "Briolette",
+      "metal": "14K Yellow Gold",
+      "length": "2.5 inches",
+      "stoneCount": "12 per earring"
+    },
+    "tags": ["Earrings", "Rose Quartz", "14K Yellow Gold", "Chandelier", "$3k-5k"]
+  },
+  {
+    "slug": "pink-sapphire-eternity-band-18k-white-gold",
+    "name": "Pink Sapphire Eternity Band - 18K White Gold",
+    "type": "Ring",
+    "price": 8750,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Pink Sapphire",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_f28253ee.jpg"
+    ],
+    "description": "Sophisticated pink sapphire eternity band featuring continuous round stones in shared-prong white gold setting.",
+    "details": {
+      "caratWeight": "3.8 ct total",
+      "cut": "Round",
+      "metal": "18K White Gold",
+      "stoneCount": "15",
+      "size": "6 (Resizable)"
+    },
+    "tags": ["Ring", "Pink Sapphire", "18K White Gold", "Eternity", "$5k-10k"]
+  },
+  {
+    "slug": "morganite-station-necklace-14k-rose-gold",
+    "name": "Morganite Station Necklace - 14K Rose Gold",
+    "type": "Necklace",
+    "price": 5250,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Morganite",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_80e7f25f.jpg"
+    ],
+    "description": "Refined morganite station necklace with five graduated stones spaced along a delicate rose gold chain.",
+    "details": {
+      "caratWeight": "6.2 ct total",
+      "cut": "Round",
+      "metal": "14K Rose Gold",
+      "chainLength": "20 inches",
+      "stoneCount": "5"
+    },
+    "tags": ["Necklace", "Morganite", "14K Rose Gold", "Station", "$5k-10k"]
+  },
+  {
+    "slug": "pink-tourmaline-bypass-ring-platinum",
+    "name": "Pink Tourmaline Bypass Ring - Platinum",
+    "type": "Ring",
+    "price": 9850,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Pink Tourmaline",
+    "images": [
+      "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a8aa5e6b.jpg"
+    ],
+    "description": "Modern pink tourmaline bypass ring featuring two pear-shaped stones in a contemporary platinum setting with diamond accents.",
+    "details": {
+      "caratWeight": "3.4 ct total",
+      "cut": "Pear",
+      "metal": "Platinum",
+      "totalDiamonds": "0.18 ct",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Pink Tourmaline", "Platinum", "Bypass", "$5k-10k"]
+  }
+]
