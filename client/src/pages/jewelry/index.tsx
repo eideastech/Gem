@@ -60,6 +60,13 @@ export default function JewelryPage() {
       image: "/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg",
       description: "Sterling silver rings with natural gemstones designed for effortless style with real materials and refined detail",
       count: "18+ designs"
+    },
+    {
+      name: "Silver Earrings",
+      href: "/jewelry/silver-earrings",
+      image: "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg",
+      description: "Sterling silver earrings set with vibrant gemstones. Classic studs and modern drops for timeless wearability",
+      count: "15+ designs"
     }
   ];
 

@@ -50,6 +50,8 @@ import GoldenEarringsPage from "@/pages/jewelry/golden-earrings";
 import GoldenEarringDetailPage from "@/pages/jewelry/golden-earring-detail";
 import SilverRingsPage from "@/pages/jewelry/silver-rings";
 import SilverRingDetailPage from "@/pages/jewelry/silver-ring-detail";
+import SilverEarringsPage from "@/pages/jewelry/silver-earrings";
+import SilverEarringDetailPage from "@/pages/jewelry/silver-earring-detail";
 import JewelryPage from "@/pages/jewelry/index";
 
 function Router() {
@@ -100,6 +102,8 @@ function Router() {
       <Route path="/jewelry/golden-earrings/:slug" component={GoldenEarringDetailPage}/>
       <Route path="/jewelry/silver-rings" component={SilverRingsPage}/>
       <Route path="/jewelry/silver-rings/:slug" component={SilverRingDetailPage}/>
+      <Route path="/jewelry/silver-earrings" component={SilverEarringsPage}/>
+      <Route path="/jewelry/silver-earrings/:slug" component={SilverEarringDetailPage}/>
       <Route component={NotFound} />
     </Switch>
   );

@@ -4,7 +4,7 @@ import type { Ring, Earring, Pendant, Bracelet } from "@shared/schema";
 
 interface MinimalProductCardProps {
   ring: Ring | Earring | Pendant | Bracelet;
-  productType?: 'rings' | 'earrings' | 'pendants' | 'bracelets' | 'golden-rings' | 'golden-pendants' | 'golden-earrings' | 'silver-rings';
+  productType?: 'rings' | 'earrings' | 'pendants' | 'bracelets' | 'golden-rings' | 'golden-pendants' | 'golden-earrings' | 'silver-rings' | 'silver-earrings';
 }
 
 export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {
