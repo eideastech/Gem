@@ -64,13 +64,6 @@ function PendantsPageContent() {
   // Fetch pendants data
   const { data: pendants = [], isLoading, error } = useQuery<Pendant[]>({
     queryKey: ['/images/jewelry/pendants/pendants.json'],
-    queryFn: async () => {
-      const response = await fetch('/images/jewelry/pendants/pendants.json');
-      if (!response.ok) {
-        throw new Error('Failed to fetch pendants data');
-      }
-      return response.json();
-    },
   });
 
   // Parse URL parameters for filters and pagination
@@ -91,8 +84,8 @@ function PendantsPageContent() {
   // Initialize filters from URL
   const [filters, setFilters] = useState<FilterState>(() => {
     const allPrices = pendants.length > 0 ? pendants.map(p => p.price) : [0, 1000000];
-    const minPrice = Math.min(...allPrices);
-    const maxPrice = Math.max(...allPrices);
+    const minPrice = allPrices.length > 0 ? Math.min(...allPrices) : 0;
+    const maxPrice = allPrices.length > 0 ? Math.max(...allPrices) : 1000000;
     
     return {
       metal: urlParams.metal,
@@ -133,10 +126,14 @@ function PendantsPageContent() {
     if (newFilters.metal) params.set('metal', newFilters.metal);
     if (newFilters.primaryGem) params.set('gem', newFilters.primaryGem);
     if (newFilters.style) params.set('style', newFilters.style);
-    if (newFilters.priceRange[0] !== Math.min(...pendants.map(p => p.price))) {
+    const allPrices = pendants.map(p => p.price);
+    const minPrice = allPrices.length > 0 ? Math.min(...allPrices) : 0;
+    const maxPrice = allPrices.length > 0 ? Math.max(...allPrices) : 1000000;
+    
+    if (newFilters.priceRange[0] !== minPrice) {
       params.set('priceFrom', newFilters.priceRange[0].toString());
     }
-    if (newFilters.priceRange[1] !== Math.max(...pendants.map(p => p.price))) {
+    if (newFilters.priceRange[1] !== maxPrice) {
       params.set('priceTo', newFilters.priceRange[1].toString());
     }
     if (newFilters.sortBy !== 'featured') params.set('sort', newFilters.sortBy);
@@ -221,17 +218,6 @@ function PendantsPageContent() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* SEO Meta Tags */}
-      <title>Ceylon Pendants Collection | Ceylon Crown Jewels</title>
-      <meta 
-        name="description" 
-        content="Discover our exquisite collection of Ceylon pendant necklaces featuring emeralds, sapphires, and rubies in 18K gold and platinum settings. Handcrafted luxury pendants from Sri Lanka's finest gemstones." 
-      />
-      <meta property="og:title" content="Ceylon Pendants Collection | Ceylon Crown Jewels" />
-      <meta property="og:description" content="Exquisite Ceylon pendant necklaces featuring emeralds, sapphires, and rubies in luxury settings." />
-      <meta property="og:image" content="/images/jewelry/pendants/emerald-halo-pendant-1.jpg" />
-      <meta property="og:url" content="https://ceyloncrownjewels.com/jewelry/pendants" />
-
       <div className="container mx-auto px-4 py-6">
         {/* Breadcrumbs */}
         <Breadcrumbs
@@ -349,14 +335,20 @@ function PendantsPageContent() {
                     Try adjusting your filters to see more results.
                   </p>
                   <Button 
-                    onClick={() => handleFiltersChange({
-                      metal: '',
-                      primaryGem: '',
-                      style: '',
-                      priceRange: [Math.min(...pendants.map(p => p.price)), Math.max(...pendants.map(p => p.price))],
-                      sortBy: 'featured',
-                      inStockOnly: false,
-                    })}
+                    onClick={() => {
+                      const allPrices = pendants.map(p => p.price);
+                      const minPrice = allPrices.length > 0 ? Math.min(...allPrices) : 0;
+                      const maxPrice = allPrices.length > 0 ? Math.max(...allPrices) : 1000000;
+                      
+                      handleFiltersChange({
+                        metal: '',
+                        primaryGem: '',
+                        style: '',
+                        priceRange: [minPrice, maxPrice],
+                        sortBy: 'featured',
+                        inStockOnly: false,
+                      });
+                    }}
                   >
                     Clear all filters
                   </Button>

@@ -124,13 +124,6 @@ export default function PendantDetailPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* SEO Meta Tags */}
-      <title>{pendant.name} | Ceylon Pendant Collection</title>
-      <meta name="description" content={pendant.description} />
-      <meta property="og:title" content={`${pendant.name} | Ceylon Pendant Collection`} />
-      <meta property="og:description" content={pendant.description} />
-      <meta property="og:image" content={pendant.thumbnail} />
-
       <div className="container mx-auto px-4 py-8">
         {/* Back Button */}
         <Link href="/jewelry/pendants">

@@ -24,7 +24,7 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
   
   // Generate appropriate route and test IDs based on product type
   const baseRoute = `/jewelry/${productType}`;
-  const productPrefix = productType === 'earrings' ? 'earring' : 'ring';
+  const productPrefix = productType === 'earrings' ? 'earring' : productType === 'pendants' ? 'pendant' : 'ring';
 
   return (
     <Link 
@@ -78,7 +78,7 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
           {/* Price */}
           <p 
             className="text-lg font-semibold text-gray-900"
-            data-testid={`ring-price-${ring.slug}`}
+            data-testid={`${productPrefix}-price-${ring.slug}`}
           >
             {formatPrice(ring.price, ring.currency)}
           </p>
