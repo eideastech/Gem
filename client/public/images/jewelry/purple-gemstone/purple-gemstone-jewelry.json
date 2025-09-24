@@ -1,0 +1,401 @@
+[
+  {
+    "slug": "amethyst-diamond-ring-18k-white-gold",
+    "name": "Amethyst Diamond Ring - 18K White Gold",
+    "type": "Ring",
+    "price": 9850,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Amethyst",
+    "style": "Luxury",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_6431519b.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-01",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_6431519b.jpg",
+      "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_83888b7c.jpg"
+    ],
+    "description": "Stunning Ceylon amethyst ring featuring a brilliant 4.2 carat center stone surrounded by sparkling diamonds in 18K white gold setting.",
+    "details": {
+      "caratWeight": "4.2 ct",
+      "cut": "Oval",
+      "metal": "18K White Gold",
+      "totalDiamonds": "0.38 ct",
+      "size": "6 (Resizable)"
+    },
+    "tags": ["Ring", "Amethyst", "18K White Gold", "Diamond", "Luxury", "$5k-10k", "Featured"]
+  },
+  {
+    "slug": "purple-sapphire-drop-earrings-18k-rose-gold",
+    "name": "Purple Sapphire Drop Earrings - 18K Rose Gold",
+    "type": "Earrings",
+    "price": 11750,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Purple Sapphire",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_091486ef.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-15",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_091486ef.jpg",
+      "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_8c2e07e1.jpg"
+    ],
+    "description": "Exquisite purple sapphire drop earrings featuring rare Ceylon purple sapphires with diamond halos in warm rose gold settings.",
+    "details": {
+      "caratWeight": "3.8 ct total",
+      "cut": "Pear",
+      "metal": "18K Rose Gold",
+      "totalDiamonds": "0.42 ct",
+      "length": "1.4 inches"
+    },
+    "tags": ["Earrings", "Purple Sapphire", "18K Rose Gold", "Diamond", "Drop", "$10k-15k", "Featured"]
+  },
+  {
+    "slug": "tanzanite-tennis-bracelet-platinum",
+    "name": "Tanzanite Tennis Bracelet - Platinum",
+    "type": "Bracelet",
+    "price": 14250,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Tanzanite",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_6f07165f.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-20",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_6f07165f.jpg",
+      "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_e1511ef9.jpg"
+    ],
+    "description": "Magnificent tanzanite tennis bracelet featuring 20 oval cut stones in graduated sizes, perfectly matched for color intensity.",
+    "details": {
+      "caratWeight": "18.5 ct total",
+      "cut": "Oval",
+      "metal": "Platinum",
+      "stoneCount": "20",
+      "length": "7.5 inches"
+    },
+    "tags": ["Bracelet", "Tanzanite", "Platinum", "Tennis", "$10k-15k", "Best Seller"]
+  },
+  {
+    "slug": "iolite-pendant-with-chain-14k-white-gold",
+    "name": "Iolite Pendant with Chain - 14K White Gold",
+    "type": "Pendant",
+    "price": 3650,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Iolite",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_2313d8e7.jpg",
+    "inStock": true,
+    "addedAt": "2024-07-10",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_2313d8e7.jpg",
+      "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_f840ea63.jpg"
+    ],
+    "description": "Beautiful iolite pendant showcasing the gemstone's unique pleochroism, suspended from a delicate 14K white gold chain.",
+    "details": {
+      "caratWeight": "5.6 ct",
+      "cut": "Cushion",
+      "metal": "14K White Gold",
+      "chainLength": "18 inches",
+      "pendantSize": "12mm x 10mm"
+    },
+    "tags": ["Pendant", "Iolite", "14K White Gold", "Chain", "$3k-5k"]
+  },
+  {
+    "slug": "amethyst-stud-earrings-14k-yellow-gold",
+    "name": "Amethyst Stud Earrings - 14K Yellow Gold",
+    "type": "Earrings",
+    "price": 4850,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Amethyst",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_ec157cf3.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-05",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_ec157cf3.jpg",
+      "/images/jewelry/purple-gemstone/stock/purple_gemstone_coll_f7f332db.jpg"
+    ],
+    "description": "Classic amethyst stud earrings featuring matched pair of round brilliant stones in secure four-prong yellow gold settings.",
+    "details": {
+      "caratWeight": "3.2 ct total",
+      "cut": "Round Brilliant",
+      "metal": "14K Yellow Gold",
+      "setting": "Four-Prong",
+      "backingType": "Secure Push-Back"
+    },
+    "tags": ["Earrings", "Amethyst", "14K Yellow Gold", "Stud", "$3k-5k"]
+  },
+  {
+    "slug": "purple-sapphire-cocktail-ring-platinum",
+    "name": "Purple Sapphire Cocktail Ring - Platinum",
+    "type": "Ring",
+    "price": 16850,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Purple Sapphire",
+    "style": "Bold",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_42256ee8.jpg",
+    "inStock": true,
+    "addedAt": "2024-07-25",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_42256ee8.jpg",
+      "/images/jewelry/purple-gemstone/stock/purple_gemstone_coll_164b362e.jpg"
+    ],
+    "description": "Bold purple sapphire cocktail ring featuring an oversized 6.8 carat center stone with diamond accents in platinum setting.",
+    "details": {
+      "caratWeight": "6.8 ct",
+      "cut": "Emerald",
+      "metal": "Platinum",
+      "totalDiamonds": "0.65 ct",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Purple Sapphire", "Platinum", "Cocktail", "$15k+", "Featured"]
+  },
+  {
+    "slug": "tanzanite-halo-earrings-18k-white-gold",
+    "name": "Tanzanite Halo Earrings - 18K White Gold",
+    "type": "Earrings",
+    "price": 8950,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Tanzanite",
+    "style": "Graceful",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_1d9d4a21.jpg",
+    "inStock": true,
+    "addedAt": "2024-06-30",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_1d9d4a21.jpg",
+      "/images/jewelry/purple-gemstone/stock/purple_gemstone_coll_932bf29f.jpg"
+    ],
+    "description": "Graceful tanzanite halo earrings with cushion-cut centers surrounded by brilliant diamonds in 18K white gold.",
+    "details": {
+      "caratWeight": "4.4 ct total",
+      "cut": "Cushion",
+      "metal": "18K White Gold",
+      "totalDiamonds": "0.36 ct",
+      "setting": "Lever-Back"
+    },
+    "tags": ["Earrings", "Tanzanite", "18K White Gold", "Halo", "$5k-10k"]
+  },
+  {
+    "slug": "iolite-beaded-bracelet-14k-rose-gold",
+    "name": "Iolite Beaded Bracelet - 14K Rose Gold",
+    "type": "Bracelet",
+    "price": 2950,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Iolite",
+    "style": "Delicate",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_4f82a48e.jpg",
+    "inStock": true,
+    "addedAt": "2024-05-15",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_4f82a48e.jpg",
+      "/images/jewelry/purple-gemstone/stock/lavender_jewelry_pur_570000b4.jpg"
+    ],
+    "description": "Delicate iolite beaded bracelet with polished 7mm beads showcasing the stone's violet-blue pleochroism.",
+    "details": {
+      "caratWeight": "22.4 ct total",
+      "beadSize": "7mm",
+      "metal": "14K Rose Gold",
+      "beadCount": "26",
+      "length": "7.5 inches"
+    },
+    "tags": ["Bracelet", "Iolite", "14K Rose Gold", "Beaded", "$1k-3k"]
+  },
+  {
+    "slug": "amethyst-vintage-ring-18k-yellow-gold",
+    "name": "Amethyst Vintage Ring - 18K Yellow Gold",
+    "type": "Ring",
+    "price": 7450,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Amethyst",
+    "style": "Vintage",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/lavender_jewelry_pur_bf4fc5ab.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-10",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/lavender_jewelry_pur_bf4fc5ab.jpg",
+      "/images/jewelry/purple-gemstone/stock/lavender_jewelry_pur_30525a8d.jpg"
+    ],
+    "description": "Vintage-inspired amethyst ring with intricate filigree work and milgrain details in warm 18K yellow gold.",
+    "details": {
+      "caratWeight": "5.2 ct",
+      "cut": "Oval",
+      "metal": "18K Yellow Gold",
+      "style": "Art Deco Inspired",
+      "size": "6.5 (Resizable)"
+    },
+    "tags": ["Ring", "Amethyst", "18K Yellow Gold", "Vintage", "$5k-10k"]
+  },
+  {
+    "slug": "purple-sapphire-pendant-necklace-14k-white-gold",
+    "name": "Purple Sapphire Pendant Necklace - 14K White Gold",
+    "type": "Pendant",
+    "price": 6250,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Purple Sapphire",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_091486ef.jpg",
+    "inStock": true,
+    "addedAt": "2024-06-05",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_091486ef.jpg"
+    ],
+    "description": "Elegant purple sapphire solitaire pendant featuring a brilliant cushion cut stone on a delicate 14K white gold chain.",
+    "details": {
+      "caratWeight": "2.8 ct",
+      "cut": "Cushion",
+      "metal": "14K White Gold",
+      "chainLength": "16 inches",
+      "pendantSize": "8mm x 8mm"
+    },
+    "tags": ["Pendant", "Purple Sapphire", "14K White Gold", "Solitaire", "$5k-10k"]
+  },
+  {
+    "slug": "tanzanite-cluster-ring-18k-rose-gold",
+    "name": "Tanzanite Cluster Ring - 18K Rose Gold",
+    "type": "Ring",
+    "price": 9450,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Tanzanite",
+    "style": "Artistic",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_6f07165f.jpg",
+    "inStock": true,
+    "addedAt": "2024-07-20",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_6f07165f.jpg"
+    ],
+    "description": "Artistic tanzanite cluster ring featuring multiple stones in varying sizes creating a beautiful flower design.",
+    "details": {
+      "caratWeight": "5.8 ct total",
+      "cut": "Mixed",
+      "metal": "18K Rose Gold",
+      "stoneCount": "9",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Tanzanite", "18K Rose Gold", "Cluster", "$5k-10k"]
+  },
+  {
+    "slug": "amethyst-chandelier-earrings-14k-white-gold",
+    "name": "Amethyst Chandelier Earrings - 14K White Gold",
+    "type": "Earrings",
+    "price": 5650,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Amethyst",
+    "style": "Dramatic",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_83888b7c.jpg",
+    "inStock": true,
+    "addedAt": "2024-05-28",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/luxury_amethyst_ring_83888b7c.jpg"
+    ],
+    "description": "Dramatic amethyst chandelier earrings with cascading briolette stones creating elegant movement and light play.",
+    "details": {
+      "caratWeight": "12.2 ct total",
+      "cut": "Briolette",
+      "metal": "14K White Gold",
+      "length": "2.8 inches",
+      "stoneCount": "16 per earring"
+    },
+    "tags": ["Earrings", "Amethyst", "14K White Gold", "Chandelier", "$5k-10k"]
+  },
+  {
+    "slug": "iolite-eternity-band-18k-white-gold",
+    "name": "Iolite Eternity Band - 18K White Gold",
+    "type": "Ring",
+    "price": 4750,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Iolite",
+    "style": "Sophisticated",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_2313d8e7.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-12",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/iolite_pendant_neckl_2313d8e7.jpg"
+    ],
+    "description": "Sophisticated iolite eternity band featuring continuous oval stones showcasing color-changing properties.",
+    "details": {
+      "caratWeight": "4.2 ct total",
+      "cut": "Oval",
+      "metal": "18K White Gold",
+      "stoneCount": "12",
+      "size": "6 (Resizable)"
+    },
+    "tags": ["Ring", "Iolite", "18K White Gold", "Eternity", "$3k-5k"]
+  },
+  {
+    "slug": "purple-sapphire-station-necklace-18k-rose-gold",
+    "name": "Purple Sapphire Station Necklace - 18K Rose Gold",
+    "type": "Necklace",
+    "price": 8250,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Purple Sapphire",
+    "style": "Refined",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_8c2e07e1.jpg",
+    "inStock": true,
+    "addedAt": "2024-06-18",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/purple_sapphire_earr_8c2e07e1.jpg"
+    ],
+    "description": "Refined purple sapphire station necklace with seven graduated stones spaced along a delicate rose gold chain.",
+    "details": {
+      "caratWeight": "4.6 ct total",
+      "cut": "Round",
+      "metal": "18K Rose Gold",
+      "chainLength": "20 inches",
+      "stoneCount": "7"
+    },
+    "tags": ["Necklace", "Purple Sapphire", "18K Rose Gold", "Station", "$5k-10k"]
+  },
+  {
+    "slug": "tanzanite-bypass-ring-platinum",
+    "name": "Tanzanite Bypass Ring - Platinum",
+    "type": "Ring",
+    "price": 12850,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Tanzanite",
+    "style": "Modern",
+    "thumbnail": "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_e1511ef9.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-22",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/purple-gemstone/stock/tanzanite_bracelet_v_e1511ef9.jpg"
+    ],
+    "description": "Modern tanzanite bypass ring featuring two pear-shaped stones in a contemporary platinum setting with diamond accents.",
+    "details": {
+      "caratWeight": "4.8 ct total",
+      "cut": "Pear",
+      "metal": "Platinum",
+      "totalDiamonds": "0.22 ct",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Tanzanite", "Platinum", "Bypass", "$10k-15k"]
+  }
+]
