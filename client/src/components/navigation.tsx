@@ -736,14 +736,14 @@ export default function Navigation() {
                           />
                           <span>Green Gemstone Jewelry</span>
                         </Link>
-                        <a href="#blue-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-blue-jewelry">
+                        <Link href="/blue-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-blue-jewelry">
                           <img 
                             src={blueGemstoneJewelryImage} 
                             alt="Blue Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Blue Gemstone Jewelry</span>
-                        </a>
+                        </Link>
                         <a href="#pink-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-pink-jewelry">
                           <img 
                             src={pinkGemstoneJewelryImage} 
@@ -963,10 +963,10 @@ export default function Navigation() {
                   <img src={greenGemstoneJewelryImage} alt="Green Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Green Gemstone Jewelry</span>
                 </Link>
-                <a href="#blue-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-blue-600" data-testid="mobile-nav-blue-jewelry">
+                <Link href="/blue-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-blue-600" data-testid="mobile-nav-blue-jewelry">
                   <img src={blueGemstoneJewelryImage} alt="Blue Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Blue Gemstone Jewelry</span>
-                </a>
+                </Link>
                 <a href="#pink-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">
                   <img src={pinkGemstoneJewelryImage} alt="Pink Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Pink Gemstone Jewelry</span>
