@@ -1,6 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
 import type { Gem, JewelryPiece } from "@shared/schema";
-import Navigation from "@/components/navigation";
 import HeroSlideshow from "@/components/hero-slideshow";
 import GemShowcase from "@/components/gem-showcase";
 import CeylonGemsCabinet from "@/components/ceylon-gems-cabinet";
@@ -17,8 +16,7 @@ export default function Home() {
   });
 
   return (
-    <div className="min-h-screen bg-pearl">
-      <Navigation />
+    <div>
       <HeroSlideshow />
       <CeylonGemsCabinet />
       <GemShowcase />
