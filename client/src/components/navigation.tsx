@@ -705,14 +705,14 @@ export default function Navigation() {
                           />
                           <span>Silver Pendants</span>
                         </Link>
-                        <a href="#silver-bracelet" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-bracelet">
+                        <Link href="/silver-bracelet" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-bracelet">
                           <img 
                             src={silverBraceletImage} 
                             alt="Silver Bracelet" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Silver Bracelet</span>
-                        </a>
+                        </Link>
                       </div>
                     </div>
 
@@ -949,10 +949,10 @@ export default function Navigation() {
                   <img src={silverPendantImage} alt="Silver Pendant" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Pendants</span>
                 </Link>
-                <a href="#silver-bracelet" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-bracelet">
+                <Link href="/silver-bracelet" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-bracelet">
                   <img src={silverBraceletImage} alt="Silver Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Bracelet</span>
-                </a>
+                </Link>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Color</p>
                 <a href="#red-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-red-600" data-testid="mobile-nav-red-jewelry">
