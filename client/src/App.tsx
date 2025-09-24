@@ -61,6 +61,8 @@ import RedGemstoneJewelryPage from "@/pages/red-gemstone-jewelry";
 import RedGemstoneJewelryDetailPage from "@/pages/jewelry/red-gemstone-jewelry-detail";
 import GreenGemstoneJewelryPage from "@/pages/green-gemstone-jewelry";
 import GreenGemstoneJewelryDetailPage from "@/pages/jewelry/green-gemstone-jewelry-detail";
+import BlueGemstoneJewelryPage from "@/pages/blue-gemstone-jewelry";
+import BlueGemstoneJewelryDetailPage from "@/pages/jewelry/blue-gemstone-jewelry-detail";
 import JewelryPage from "@/pages/jewelry/index";
 
 function Router() {
@@ -123,6 +125,8 @@ function Router() {
       <Route path="/jewelry/red-gemstone-jewelry/:slug" component={RedGemstoneJewelryDetailPage}/>
       <Route path="/green-gemstone-jewelry" component={GreenGemstoneJewelryPage}/>
       <Route path="/jewelry/green-gemstone-jewelry/:slug" component={GreenGemstoneJewelryDetailPage}/>
+      <Route path="/blue-gemstone-jewelry" component={BlueGemstoneJewelryPage}/>
+      <Route path="/jewelry/blue-gemstone-jewelry/:slug" component={BlueGemstoneJewelryDetailPage}/>
       <Route component={NotFound} />
     </Switch>
   );
