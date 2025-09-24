@@ -62,6 +62,26 @@ interface FilterState {
   sortBy: string;
 }
 
+// Helper function to extract color from tags
+function getColorFromTags(tags: string[]): string {
+  const colorMap: Record<string, string> = {
+    'purple': 'Purple',
+    'yellow': 'Yellow', 
+    'red': 'Red',
+    'green': 'Green',
+    'blue': 'Blue',
+    'pink': 'Pink',
+    'brown': 'Brown'
+  };
+  
+  for (const tag of tags) {
+    if (colorMap[tag.toLowerCase()]) {
+      return colorMap[tag.toLowerCase()];
+    }
+  }
+  return '';
+}
+
 interface SidebarFiltersProps {
   pendants: Pendant[];
   filters: FilterState;
@@ -71,13 +91,21 @@ interface SidebarFiltersProps {
 function SidebarFilters({ pendants, filters, onFiltersChange }: SidebarFiltersProps) {
   // Get unique values
   const uniqueGems = Array.from(new Set(pendants.map(p => p.primaryGem))).sort();
-  const uniqueColors = Array.from(new Set(pendants.map(p => p.style))).sort();
+  const uniqueColors = Array.from(new Set(pendants.map(p => getColorFromTags(p.tags || [])).filter(Boolean))).sort();
   
-  // Gem type counts
+  // Dynamic counts
   const gemCounts = uniqueGems.reduce((acc, gem) => {
     acc[gem] = pendants.filter(p => p.primaryGem === gem).length;
     return acc;
   }, {} as Record<string, number>);
+  
+  const colorCounts = uniqueColors.reduce((acc, color) => {
+    acc[color] = pendants.filter(p => getColorFromTags(p.tags || []) === color).length;
+    return acc;
+  }, {} as Record<string, number>);
+  
+  const totalPendants = pendants.length;
+  const metalCount = pendants.filter(p => p.metal === 'Sterling Silver').length;
 
   return (
     <div className="w-64 bg-white">
@@ -141,10 +169,10 @@ function SidebarFilters({ pendants, filters, onFiltersChange }: SidebarFiltersPr
             <div className="flex items-center space-x-2">
               <Checkbox
                 id="metal-silver"
-                checked={filters.metal === 'Silver'}
-                onCheckedChange={(checked) => onFiltersChange({ ...filters, metal: checked ? 'Silver' : '' })}
+                checked={filters.metal === 'Sterling Silver'}
+                onCheckedChange={(checked) => onFiltersChange({ ...filters, metal: checked ? 'Sterling Silver' : '' })}
               />
-              <Label htmlFor="metal-silver" className="text-sm text-gray-700">Silver (107)</Label>
+              <Label htmlFor="metal-silver" className="text-sm text-gray-700">Silver ({metalCount})</Label>
             </div>
           </div>
         </div>
@@ -172,7 +200,7 @@ function SidebarFilters({ pendants, filters, onFiltersChange }: SidebarFiltersPr
         <div className="mb-6">
           <Label className="text-sm font-medium text-gray-900 mb-3">Color</Label>
           <div className="space-y-2">
-            {['Red', 'Green', 'Blue', 'Pink', 'Yellow', 'Purple', 'Brown'].map(color => (
+            {uniqueColors.map(color => (
               <div key={color} className="flex items-center space-x-2">
                 <Checkbox
                   id={`color-${color.toLowerCase()}`}
@@ -180,7 +208,7 @@ function SidebarFilters({ pendants, filters, onFiltersChange }: SidebarFiltersPr
                   onCheckedChange={(checked) => onFiltersChange({ ...filters, color: checked ? color : '' })}
                 />
                 <Label htmlFor={`color-${color.toLowerCase()}`} className="text-sm text-gray-700">
-                  {color} (0)
+                  {color} ({colorCounts[color] || 0})
                 </Label>
               </div>
             ))}
@@ -197,7 +225,7 @@ function SidebarFilters({ pendants, filters, onFiltersChange }: SidebarFiltersPr
                 checked={filters.type === 'Pendants'}
                 onCheckedChange={(checked) => onFiltersChange({ ...filters, type: checked ? 'Pendants' : '' })}
               />
-              <Label htmlFor="type-pendants" className="text-sm text-gray-700">Pendants (106)</Label>
+              <Label htmlFor="type-pendants" className="text-sm text-gray-700">Pendants ({totalPendants})</Label>
             </div>
           </div>
         </div>
@@ -231,7 +259,8 @@ export default function SilverPendantsPage() {
     queryFn: async () => {
       const response = await fetch('/images/jewelry/silver-pendants/silver-pendants.json');
       if (!response.ok) throw new Error('Failed to fetch pendants');
-      return response.json() as Pendant[];
+      const data = await response.json();
+      return data as Pendant[];
     }
   });
 
@@ -239,6 +268,10 @@ export default function SilverPendantsPage() {
   const filteredPendants = pendants?.filter(pendant => {
     if (filters.gem && pendant.primaryGem !== filters.gem) return false;
     if (filters.metal && pendant.metal !== filters.metal) return false;
+    if (filters.color && getColorFromTags(pendant.tags || []) !== filters.color) return false;
+    if (filters.type && filters.type === 'Pendants') {
+      // All items are pendants, so this filter doesn't exclude anything
+    }
     if (filters.priceFrom && pendant.price < parseInt(filters.priceFrom)) return false;
     if (filters.priceTo && pendant.price > parseInt(filters.priceTo)) return false;
     return true;
@@ -247,6 +280,18 @@ export default function SilverPendantsPage() {
   // Sort pendants
   const sortedPendants = [...filteredPendants].sort((a, b) => {
     switch (filters.sortBy) {
+      case 'featured':
+        // Featured items first, then by name
+        if (a.isFeatured !== b.isFeatured) {
+          return b.isFeatured ? 1 : -1;
+        }
+        return a.name.localeCompare(b.name);
+      case 'best-selling':
+        // Sort by price descending as proxy for best selling, then by name
+        if (a.price !== b.price) {
+          return b.price - a.price;
+        }
+        return a.name.localeCompare(b.name);
       case 'price-low-high':
         return a.price - b.price;
       case 'price-high-low':
@@ -255,6 +300,10 @@ export default function SilverPendantsPage() {
         return a.name.localeCompare(b.name);
       case 'alphabetical-za':
         return b.name.localeCompare(a.name);
+      case 'date-old-new':
+        return new Date(a.addedAt).getTime() - new Date(b.addedAt).getTime();
+      case 'date-new-old':
+        return new Date(b.addedAt).getTime() - new Date(a.addedAt).getTime();
       default:
         return 0;
     }
@@ -422,7 +471,7 @@ export default function SilverPendantsPage() {
                 {sortedPendants.map((pendant) => (
                   <MinimalProductCard
                     key={pendant.slug}
-                    ring={pendant as any}
+                    ring={pendant}
                     productType="silver-pendants"
                   />
                 ))}
