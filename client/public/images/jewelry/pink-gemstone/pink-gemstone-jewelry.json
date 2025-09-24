@@ -7,6 +7,11 @@
     "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Pink Sapphire",
+    "style": "Luxury",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_d8bb388b.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-01",
+    "isFeatured": true,
     "images": [
       "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_d8bb388b.jpg",
       "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_f28253ee.jpg"
@@ -29,6 +34,11 @@
     "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Morganite",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_52e3bde3.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-15",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_52e3bde3.jpg",
       "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_80e7f25f.jpg"
@@ -51,6 +61,11 @@
     "currency": "USD",
     "metal": "14K White Gold",
     "primaryGem": "Pink Tourmaline",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a39fb39c.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-20",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a39fb39c.jpg",
       "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a8aa5e6b.jpg"
@@ -73,6 +88,11 @@
     "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Rose Quartz",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__b84a6214.jpg",
+    "inStock": true,
+    "addedAt": "2024-07-10",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__b84a6214.jpg",
       "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__f298744f.jpg"
@@ -95,6 +115,11 @@
     "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Pink Sapphire",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_a0b5b6ad.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-05",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_a0b5b6ad.jpg",
       "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_4a53a445.jpg"
@@ -117,6 +142,11 @@
     "currency": "USD",
     "metal": "14K Rose Gold",
     "primaryGem": "Morganite",
+    "style": "Bold",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_2b6efaa9.jpg",
+    "inStock": true,
+    "addedAt": "2024-07-25",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_2b6efaa9.jpg",
       "/images/jewelry/pink-gemstone/stock/pink_jewelry_collect_ca9a83b8.jpg"
@@ -139,6 +169,11 @@
     "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Pink Tourmaline",
+    "style": "Graceful",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_49c2ef0e.jpg",
+    "inStock": true,
+    "addedAt": "2024-06-30",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_49c2ef0e.jpg",
       "/images/jewelry/pink-gemstone/stock/pink_jewelry_collect_ce83bbfb.jpg"
@@ -161,6 +196,11 @@
     "currency": "USD",
     "metal": "14K Rose Gold",
     "primaryGem": "Rose Quartz",
+    "style": "Delicate",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__eb9d9d11.jpg",
+    "inStock": true,
+    "addedAt": "2024-05-15",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__eb9d9d11.jpg",
       "/images/jewelry/pink-gemstone/stock/pink_jewelry_collect_f7c3a34e.jpg"
@@ -183,6 +223,11 @@
     "currency": "USD",
     "metal": "Platinum",
     "primaryGem": "Pink Sapphire",
+    "style": "Luxury",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_8f8b1e21.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-10",
+    "isFeatured": true,
     "images": [
       "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_8f8b1e21.jpg",
       "/images/jewelry/pink-gemstone/stock/pink_gemstone_earrin_2cbc09da.jpg"
@@ -205,6 +250,11 @@
     "currency": "USD",
     "metal": "14K White Gold",
     "primaryGem": "Morganite",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_52e3bde3.jpg",
+    "inStock": true,
+    "addedAt": "2024-06-05",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_52e3bde3.jpg"
     ],
@@ -226,6 +276,11 @@
     "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Pink Tourmaline",
+    "style": "Artistic",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a39fb39c.jpg",
+    "inStock": true,
+    "addedAt": "2024-07-20",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a39fb39c.jpg"
     ],
@@ -247,6 +302,11 @@
     "currency": "USD",
     "metal": "14K Yellow Gold",
     "primaryGem": "Rose Quartz",
+    "style": "Dramatic",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__f298744f.jpg",
+    "inStock": true,
+    "addedAt": "2024-05-28",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/rose_quartz_pendant__f298744f.jpg"
     ],
@@ -268,6 +328,11 @@
     "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Pink Sapphire",
+    "style": "Sophisticated",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_f28253ee.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-12",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/luxury_pink_sapphire_f28253ee.jpg"
     ],
@@ -289,6 +354,11 @@
     "currency": "USD",
     "metal": "14K Rose Gold",
     "primaryGem": "Morganite",
+    "style": "Refined",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_80e7f25f.jpg",
+    "inStock": true,
+    "addedAt": "2024-06-18",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/elegant_morganite_ea_80e7f25f.jpg"
     ],
@@ -310,6 +380,11 @@
     "currency": "USD",
     "metal": "Platinum",
     "primaryGem": "Pink Tourmaline",
+    "style": "Modern",
+    "thumbnail": "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a8aa5e6b.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-22",
+    "isFeatured": false,
     "images": [
       "/images/jewelry/pink-gemstone/stock/pink_tourmaline_brac_a8aa5e6b.jpg"
     ],
