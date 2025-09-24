@@ -42,6 +42,9 @@ import PendantsPage from "@/pages/jewelry/pendants";
 import PendantDetailPage from "@/pages/jewelry/pendant-detail";
 import BraceletsPage from "@/pages/jewelry/bracelets";
 import BraceletDetailPage from "@/pages/jewelry/bracelet-detail";
+import GoldenRingsPage from "@/pages/jewelry/golden-rings";
+import GoldenRingDetailPage from "@/pages/jewelry/golden-ring-detail";
+import JewelryPage from "@/pages/jewelry/index";
 
 function Router() {
   return (
@@ -74,6 +77,7 @@ function Router() {
       <Route path="/ceylon-diopside" component={CeylonDiopside}/>
       <Route path="/ceylon-kyanite" component={CeylonKyanite}/>
       <Route path="/admin/inventory" component={AdminInventory}/>
+      <Route path="/jewelry" component={JewelryPage}/>
       <Route path="/jewelry/rings" component={RingsPage}/>
       <Route path="/jewelry/rings/:slug" component={RingDetailPage}/>
       <Route path="/jewelry/earrings" component={EarringsPage}/>
@@ -82,6 +86,8 @@ function Router() {
       <Route path="/jewelry/pendants/:slug" component={PendantDetailPage}/>
       <Route path="/jewelry/bracelets" component={BraceletsPage}/>
       <Route path="/jewelry/bracelets/:slug" component={BraceletDetailPage}/>
+      <Route path="/jewelry/golden-rings" component={GoldenRingsPage}/>
+      <Route path="/jewelry/golden-rings/:slug" component={GoldenRingDetailPage}/>
       <Route component={NotFound} />
     </Switch>
   );

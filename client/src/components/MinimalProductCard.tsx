@@ -4,7 +4,7 @@ import type { Ring, Earring, Pendant, Bracelet } from "@shared/schema";
 
 interface MinimalProductCardProps {
   ring: Ring | Earring | Pendant | Bracelet;
-  productType?: 'rings' | 'earrings' | 'pendants' | 'bracelets';
+  productType?: 'rings' | 'earrings' | 'pendants' | 'bracelets' | 'golden-rings';
 }
 
 export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {
@@ -24,7 +24,7 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
   
   // Generate appropriate route and test IDs based on product type
   const baseRoute = `/jewelry/${productType}`;
-  const productPrefix = productType === 'earrings' ? 'earring' : productType === 'pendants' ? 'pendant' : productType === 'bracelets' ? 'bracelet' : 'ring';
+  const productPrefix = productType === 'earrings' ? 'earring' : productType === 'pendants' ? 'pendant' : productType === 'bracelets' ? 'bracelet' : productType === 'golden-rings' ? 'ring' : 'ring';
 
   return (
     <Link 
