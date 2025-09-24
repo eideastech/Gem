@@ -8,10 +8,10 @@
     "primaryGem": "Diamond",
     "style": "Tennis",
     "images": [
-      "/images/jewelry/bracelets/diamond-tennis-1.jpg",
-      "/images/jewelry/bracelets/diamond-tennis-2.jpg"
+      "@assets/stock_images/elegant_diamond_tenn_91f53b33.jpg",
+      "@assets/stock_images/elegant_diamond_tenn_f8a1be09.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/diamond-tennis-1.jpg",
+    "thumbnail": "@assets/stock_images/elegant_diamond_tenn_91f53b33.jpg",
     "description": "A timeless classic tennis bracelet featuring brilliant round diamonds in 18K white gold. Each diamond is meticulously set to create a continuous line of sparkle around the wrist. Perfect for special occasions or elegant everyday wear.",
     "sku": "BTB-DT-001",
     "inStock": true,
@@ -34,10 +34,10 @@
     "primaryGem": "Diamond",
     "style": "Tennis",
     "images": [
-      "/images/jewelry/bracelets/diamond-tennis-3.jpg",
-      "/images/jewelry/bracelets/diamond-tennis-1.jpg"
+      "@assets/stock_images/elegant_diamond_tenn_f8a1be09.jpg",
+      "@assets/stock_images/elegant_diamond_tenn_c3855668.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/diamond-tennis-3.jpg",
+    "thumbnail": "@assets/stock_images/elegant_diamond_tenn_f8a1be09.jpg",
     "description": "Our premium diamond tennis bracelet showcases larger, higher-grade diamonds in an exquisite 18K white gold setting. Features exceptional clarity and brilliance with a secure clasp design.",
     "sku": "BTB-DTP-002",
     "inStock": true,
@@ -60,10 +60,10 @@
     "primaryGem": "Emerald",
     "style": "Chain",
     "images": [
-      "/images/jewelry/bracelets/emerald-gold-1.jpg",
-      "/images/jewelry/bracelets/emerald-gold-2.jpg"
+      "@assets/stock_images/luxury_gemstone_brac_1d8eb520.jpg",
+      "@assets/stock_images/luxury_gemstone_brac_3cc5867f.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/emerald-gold-1.jpg",
+    "thumbnail": "@assets/stock_images/luxury_gemstone_brac_1d8eb520.jpg",
     "description": "Stunning emerald bracelet featuring vibrant green emeralds set in warm 18K yellow gold. Each emerald is carefully selected for its exceptional color and clarity, creating a truly magnificent piece.",
     "sku": "BTB-EM-003",
     "inStock": true,
@@ -86,10 +86,10 @@
     "primaryGem": "Emerald",
     "style": "Chain",
     "images": [
-      "/images/jewelry/bracelets/emerald-white-gold.jpg",
-      "/images/jewelry/bracelets/emerald-gold-1.jpg"
+      "@assets/stock_images/luxury_gemstone_brac_3cc5867f.jpg",
+      "@assets/stock_images/luxury_gemstone_brac_7758229a.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/emerald-white-gold.jpg",
+    "thumbnail": "@assets/stock_images/luxury_gemstone_brac_3cc5867f.jpg",
     "description": "Exquisite Ceylon emerald bracelet showcasing the finest emeralds from Sri Lanka set in elegant 18K white gold. Features exceptional transparency and the signature Ceylon emerald glow.",
     "sku": "BTB-CEM-004",
     "inStock": true,
@@ -112,10 +112,10 @@
     "primaryGem": "Mixed Gemstones",
     "style": "Chain",
     "images": [
-      "/images/jewelry/bracelets/gold-gemstone-1.jpg",
-      "/images/jewelry/bracelets/gold-gemstone-2.jpg"
+      "@assets/stock_images/luxury_gemstone_brac_7758229a.jpg",
+      "@assets/stock_images/luxury_gemstone_brac_1d8eb520.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/gold-gemstone-1.jpg",
+    "thumbnail": "@assets/stock_images/luxury_gemstone_brac_7758229a.jpg",
     "description": "A vibrant celebration of colored gemstones set in warm 18K rose gold. Features sapphires, emeralds, and other precious stones creating a rainbow of colors around your wrist.",
     "sku": "BTB-MG-005",
     "inStock": true,
@@ -138,10 +138,10 @@
     "primaryGem": "Blue Sapphire",
     "style": "Tennis",
     "images": [
-      "/images/jewelry/bracelets/sapphire-tennis-1.jpg",
-      "/images/jewelry/bracelets/sapphire-tennis-2.jpg"
+      "@assets/stock_images/elegant_diamond_tenn_c3855668.jpg",
+      "@assets/stock_images/elegant_diamond_tenn_91f53b33.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/sapphire-tennis-1.jpg",
+    "thumbnail": "@assets/stock_images/elegant_diamond_tenn_c3855668.jpg",
     "description": "Magnificent Ceylon blue sapphire tennis bracelet featuring the legendary cornflower blue sapphires from Sri Lanka. Set in lustrous 18K white gold with exceptional craftsmanship.",
     "sku": "BTB-CBS-006",
     "inStock": true,
@@ -164,10 +164,10 @@
     "primaryGem": "Blue Sapphire",
     "style": "Tennis",
     "images": [
-      "/images/jewelry/bracelets/sapphire-tennis-2.jpg",
-      "/images/jewelry/bracelets/sapphire-tennis-1.jpg"
+      "@assets/stock_images/gold_chain_bracelet__2c2afaeb.jpg",
+      "@assets/stock_images/gold_chain_bracelet__c5c91ace.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/sapphire-tennis-2.jpg",
+    "thumbnail": "@assets/stock_images/gold_chain_bracelet__2c2afaeb.jpg",
     "description": "Elegant royal blue sapphire bracelet with perfectly matched stones creating a continuous line of deep blue brilliance. Expertly crafted in 18K white gold for lasting beauty.",
     "sku": "BTB-RSB-007",
     "inStock": true,
@@ -190,10 +190,10 @@
     "primaryGem": "Ruby",
     "style": "Chain",
     "images": [
-      "/images/jewelry/bracelets/ruby-bracelet-1.jpg",
-      "/images/jewelry/bracelets/ruby-bracelet-2.jpg"
+      "@assets/stock_images/vintage_antique_brac_9524ca83.jpg",
+      "@assets/stock_images/vintage_antique_brac_4a145ce5.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/ruby-bracelet-1.jpg",
+    "thumbnail": "@assets/stock_images/vintage_antique_brac_9524ca83.jpg",
     "description": "Vintage-inspired ruby bracelet featuring the finest Ceylon rubies known for their exceptional pigeon blood red color. Set in warm 18K yellow gold with intricate craftsmanship.",
     "sku": "BTB-CRV-008",
     "inStock": true,
@@ -216,10 +216,10 @@
     "primaryGem": "Ruby",
     "style": "Tennis",
     "images": [
-      "/images/jewelry/bracelets/ruby-bracelet-2.jpg",
-      "/images/jewelry/bracelets/ruby-bracelet-1.jpg"
+      "@assets/stock_images/gold_chain_bracelet__c5c91ace.jpg",
+      "@assets/stock_images/gold_chain_bracelet__2c2afaeb.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/ruby-bracelet-2.jpg",
+    "thumbnail": "@assets/stock_images/gold_chain_bracelet__c5c91ace.jpg",
     "description": "Luxury ruby tennis bracelet showcasing vibrant red rubies in romantic 18K rose gold. Each ruby displays exceptional color saturation and clarity for maximum brilliance.",
     "sku": "BTB-LRT-009",
     "inStock": true,
@@ -242,10 +242,10 @@
     "primaryGem": "Mixed Gemstones",
     "style": "Bangle",
     "images": [
-      "/images/jewelry/bracelets/gold-gemstone-3.jpg",
-      "/images/jewelry/bracelets/gold-gemstone-1.jpg"
+      "@assets/stock_images/vintage_antique_brac_4a145ce5.jpg",
+      "@assets/stock_images/vintage_antique_brac_9524ca83.jpg"
     ],
-    "thumbnail": "/images/jewelry/bracelets/gold-gemstone-3.jpg",
+    "thumbnail": "@assets/stock_images/vintage_antique_brac_4a145ce5.jpg",
     "description": "Premium bangle bracelet featuring an array of carefully selected gemstones including sapphires, emeralds, and diamonds set in lustrous 18K yellow gold. A true statement piece.",
     "sku": "BTB-PMG-010",
     "inStock": false,
