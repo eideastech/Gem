@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Grid, List, Filter, ChevronDown } from 'lucide-react';
+import { Grid, List, Filter } from 'lucide-react';
 import MinimalProductCard from '@/components/MinimalProductCard';
 
 interface SilverBracelet {
@@ -197,22 +197,6 @@ function SidebarFilters({ bracelets, filters, onFiltersChange }: SidebarFiltersP
           ))}
         </div>
       </div>
-
-      {/* Type */}
-      <div>
-        <Label className="text-sm font-medium text-gray-900 mb-3">Type</Label>
-        <div className="space-y-2">
-          <div className="flex items-center space-x-2">
-            <Checkbox
-              id="type-bracelets"
-              checked={filters.type === 'Bracelets'}
-              onCheckedChange={(checked) => onFiltersChange({ ...filters, type: checked ? 'Bracelets' : '' })}
-              data-testid="type-bracelets"
-            />
-            <Label htmlFor="type-bracelets" className="text-sm text-gray-700">Bracelets ({totalBracelets})</Label>
-          </div>
-        </div>
-      </div>
     </div>
   );
 }
@@ -250,13 +234,11 @@ export default function SilverBracelets() {
   const sortedBracelets = [...filteredBracelets].sort((a, b) => {
     switch (filters.sortBy) {
       case 'featured':
-        // Featured items first, then by name
         if (a.isFeatured !== b.isFeatured) {
           return b.isFeatured ? 1 : -1;
         }
         return a.name.localeCompare(b.name);
       case 'best-selling':
-        // Sort by price descending as proxy for best selling, then by name
         if (a.price !== b.price) {
           return b.price - a.price;
         }
@@ -297,140 +279,142 @@ export default function SilverBracelets() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-        {/* Header */}
-        <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-gray-900 mb-4">Silver Bracelets</h1>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            A collection of silver bracelets with natural gemstones. Understated, versatile, and designed to complement any look.
-          </p>
+      {/* Header */}
+      <div className="text-center mb-12">
+        <h1 className="text-4xl font-bold text-gray-900 mb-4">Silver Bracelets</h1>
+        <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          A collection of silver bracelets with natural gemstones. Understated, versatile, and designed to complement any look.
+        </p>
+      </div>
+
+      {/* SELECTION BY GEMSTONE */}
+      <div className="mb-16">
+        <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">SELECTION BY GEMSTONE</h2>
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+          {gemstoneCategories.map((category, index) => (
+            <div key={index} className="text-center group cursor-pointer">
+              <div className="aspect-square rounded-lg overflow-hidden mb-3 bg-gray-100">
+                <img 
+                  src={category.image}
+                  alt={category.name}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <h3 className="text-sm font-medium text-gray-900 group-hover:text-blue-600 transition-colors">
+                {category.name}
+              </h3>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Main Content */}
+      <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
+        {/* Sidebar Filters - Desktop */}
+        <div className="hidden lg:block lg:col-span-1">
+          <div className="sticky top-4">
+            <SidebarFilters 
+              bracelets={bracelets || []} 
+              filters={filters} 
+              onFiltersChange={setFilters} 
+            />
+          </div>
         </div>
 
-        {/* SELECTION BY GEMSTONE */}
-        <div className="mb-16">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8 text-center">SELECTION BY GEMSTONE</h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-            {gemstoneCategories.map((category, index) => (
-              <div key={index} className="text-center group cursor-pointer">
-                <div className="aspect-square rounded-lg overflow-hidden mb-3 bg-gray-100">
-                  <img 
-                    src={category.image}
-                    alt={category.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+        {/* Products */}
+        <div className="lg:col-span-3">
+          {/* Mobile Controls */}
+          <div className="lg:hidden mb-6 flex items-center justify-between">
+            <Sheet>
+              <SheetTrigger asChild>
+                <Button variant="outline" size="sm" className="flex items-center gap-2">
+                  <Filter className="h-4 w-4" />
+                  Filter & Sort
+                </Button>
+              </SheetTrigger>
+              <SheetContent side="left" className="w-80">
+                <div className="py-4">
+                  <SidebarFilters 
+                    bracelets={bracelets || []} 
+                    filters={filters} 
+                    onFiltersChange={setFilters} 
                   />
                 </div>
-                <h3 className="text-sm font-medium text-gray-900 group-hover:text-blue-600 transition-colors">
-                  {category.name}
-                </h3>
-              </div>
-            ))}
-          </div>
-        </div>
+              </SheetContent>
+            </Sheet>
 
-        {/* Main Content */}
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
-          {/* Sidebar Filters - Desktop */}
-          <div className="hidden lg:block lg:col-span-1">
-            <div className="sticky top-4">
-              <SidebarFilters 
-                bracelets={bracelets || []} 
-                filters={filters} 
-                onFiltersChange={setFilters} 
-              />
+            <div className="flex items-center gap-2">
+              <Button
+                variant={viewMode === 'list' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setViewMode('list')}
+                className="p-2"
+                data-testid="view-list-button"
+              >
+                <List className="h-4 w-4" />
+              </Button>
+              <Button
+                variant={viewMode === 'grid' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setViewMode('grid')}
+                className="p-2"
+                data-testid="view-grid-button"
+              >
+                <Grid className="h-4 w-4" />
+              </Button>
             </div>
           </div>
 
-          {/* Products */}
-          <div className="lg:col-span-3">
-            {/* Mobile Controls */}
-            <div className="lg:hidden mb-6 flex items-center justify-between">
-              <Sheet>
-                <SheetTrigger asChild>
-                  <Button variant="outline" size="sm" className="flex items-center gap-2">
-                    <Filter className="h-4 w-4" />
-                    Filter & Sort
-                  </Button>
-                </SheetTrigger>
-                <SheetContent side="left" className="w-80">
-                  <div className="py-4">
-                    <SidebarFilters 
-                      bracelets={bracelets || []} 
-                      filters={filters} 
-                      onFiltersChange={setFilters} 
-                    />
-                  </div>
-                </SheetContent>
-              </Sheet>
-
-              <div className="flex items-center gap-2">
-                <Button
-                  variant={viewMode === 'list' ? 'default' : 'outline'}
-                  size="sm"
-                  onClick={() => setViewMode('list')}
-                  className="p-2"
-                  data-testid="view-list-button"
-                >
-                  <List className="h-4 w-4" />
-                </Button>
-                <Button
-                  variant={viewMode === 'grid' ? 'default' : 'outline'}
-                  size="sm"
-                  onClick={() => setViewMode('grid')}
-                  className="p-2"
-                  data-testid="view-grid-button"
-                >
-                  <Grid className="h-4 w-4" />
-                </Button>
-              </div>
+          {/* Desktop View Toggle */}
+          <div className="hidden lg:flex items-center justify-between mb-6">
+            <div className="text-sm text-gray-600">
+              {sortedBracelets.length} product{sortedBracelets.length !== 1 ? 's' : ''}
             </div>
-
-            {/* Desktop View Toggle */}
-            <div className="hidden lg:flex items-center justify-between mb-6">
-              <div className="text-sm text-gray-600">
-                {sortedBracelets.length} product{sortedBracelets.length !== 1 ? 's' : ''}
-              </div>
-              <div className="flex items-center gap-2">
-                <span className="text-sm text-gray-600">View as</span>
-                <Button
-                  variant={viewMode === 'list' ? 'default' : 'outline'}
-                  size="sm"
-                  onClick={() => setViewMode('list')}
-                  className="p-2"
-                  data-testid="view-list-button"
-                >
-                  <List className="h-4 w-4" />
-                </Button>
-                <Button
-                  variant={viewMode === 'grid' ? 'default' : 'outline'}
-                  size="sm"
-                  onClick={() => setViewMode('grid')}
-                  className="p-2"
-                  data-testid="view-grid-button"
-                >
-                  <Grid className="h-4 w-4" />
-                </Button>
-              </div>
+            <div className="flex items-center gap-2">
+              <span className="text-sm text-gray-600">View as</span>
+              <Button
+                variant={viewMode === 'list' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setViewMode('list')}
+                className="p-2"
+                data-testid="view-list-button"
+              >
+                <List className="h-4 w-4" />
+              </Button>
+              <Button
+                variant={viewMode === 'grid' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setViewMode('grid')}
+                className="p-2"
+                data-testid="view-grid-button"
+              >
+                <Grid className="h-4 w-4" />
+              </Button>
             </div>
+          </div>
 
-            {/* Products Grid */}
-            <div className={viewMode === 'grid' 
+          {/* Products Grid */}
+          <div 
+            className={viewMode === 'grid' 
               ? "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" 
               : "space-y-4"
-            } data-testid="products-grid">
-              {sortedBracelets.map((bracelet) => (
-                <MinimalProductCard
-                  key={bracelet.slug}
-                  ring={bracelet}
-                  productType="silver-bracelets"
-                />
-              ))}
-            </div>
-
-            {sortedBracelets.length === 0 && !isLoading && (
-              <div className="text-center py-12">
-                <p className="text-gray-500">No bracelets found matching your criteria.</p>
-              </div>
-            )}
+            } 
+            data-testid="products-grid"
+          >
+            {sortedBracelets.map((bracelet) => (
+              <MinimalProductCard
+                key={bracelet.slug}
+                ring={bracelet}
+                productType="silver-bracelets"
+              />
+            ))}
           </div>
+
+          {sortedBracelets.length === 0 && !isLoading && (
+            <div className="text-center py-12">
+              <p className="text-gray-500">No bracelets found matching your criteria.</p>
+            </div>
+          )}
         </div>
       </div>
     </div>
