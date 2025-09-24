@@ -34,6 +34,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/ruby_rose_gold_bracelet_8ct_1.jpg",
       "/images/jewelry/red-gemstone/ruby_rose_gold_bracelet_8ct_2.jpg"
@@ -60,6 +61,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Rings",
+    "style": "Cocktail",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_rose_gold_ring_6ct_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_rose_gold_ring_6ct_2.jpg"
@@ -86,6 +88,7 @@
     "metal": "14K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_rose_gold_bracelet_15ct_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_rose_gold_bracelet_15ct_2.jpg"
@@ -112,6 +115,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/red_tourmaline_bracelet_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/red_tourmaline_bracelet_diamonds_2.jpg"
@@ -138,6 +142,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Rings",
+    "style": "Solitaire",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_5ct_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_5ct_2.jpg"
@@ -164,6 +169,7 @@
     "metal": "14K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Rings",
+    "style": "Classic",
     "images": [
       "/images/jewelry/red-gemstone/ruby_ring_rose_gold_3ct_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/ruby_ring_rose_gold_3ct_diamonds_2.jpg"
@@ -190,6 +196,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_diamonds_2.jpg"
@@ -216,6 +223,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1ct_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1ct_diamonds_2.jpg"
@@ -242,6 +250,7 @@
     "metal": "18K Yellow Gold",
     "primaryGem": "Ruby",
     "type": "Rings",
+    "style": "Classic",
     "images": [
       "/images/jewelry/red-gemstone/ruby_ring_yellow_gold_1ct_diamond_1.jpg",
       "/images/jewelry/red-gemstone/ruby_ring_yellow_gold_1ct_diamond_2.jpg"
@@ -268,6 +277,7 @@
     "metal": "14K Yellow Gold",
     "primaryGem": "Ruby",
     "type": "Pendants",
+    "style": "Drop",
     "images": [
       "/images/jewelry/red-gemstone/ruby_pendant_yellow_gold_4ct_1.jpg",
       "/images/jewelry/red-gemstone/ruby_pendant_yellow_gold_4ct_2.jpg"
@@ -294,6 +304,7 @@
     "metal": "14K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Rings",
+    "style": "Classic",
     "images": [
       "/images/jewelry/red-gemstone/ruby_ring_unisex_rose_gold_1ct_1.jpg",
       "/images/jewelry/red-gemstone/ruby_ring_unisex_rose_gold_1ct_2.jpg"
@@ -320,6 +331,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1_66ct_1.jpg",
       "/images/jewelry/red-gemstone/ruby_bracelet_rose_gold_1_66ct_2.jpg"
@@ -346,6 +358,7 @@
     "metal": "18K White Gold",
     "primaryGem": "Ruby",
     "type": "Pendants",
+    "style": "Drop",
     "images": [
       "/images/jewelry/red-gemstone/ruby_pendant_white_gold_3ct_1.jpg",
       "/images/jewelry/red-gemstone/ruby_pendant_white_gold_3ct_2.jpg"
@@ -372,6 +385,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_3ct_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/pink_tourmaline_bracelet_3ct_diamonds_2.jpg"
@@ -398,6 +412,7 @@
     "metal": "14K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Rings",
+    "style": "Classic",
     "images": [
       "/images/jewelry/red-gemstone/ruby_ring_unisex_2ct_rose_gold_1.jpg",
       "/images/jewelry/red-gemstone/ruby_ring_unisex_2ct_rose_gold_2.jpg"
@@ -424,6 +439,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Ruby",
     "type": "Pendants",
+    "style": "Drop",
     "images": [
       "/images/jewelry/red-gemstone/ruby_pendants_rose_gold_1ct_1.jpg",
       "/images/jewelry/red-gemstone/ruby_pendants_rose_gold_1ct_2.jpg"
@@ -450,6 +466,7 @@
     "metal": "18K White Gold",
     "primaryGem": "Ruby",
     "type": "Pendants",
+    "style": "Drop",
     "images": [
       "/images/jewelry/red-gemstone/ruby_pendant_white_gold_5ct_diamond_1.jpg",
       "/images/jewelry/red-gemstone/ruby_pendant_white_gold_5ct_diamond_2.jpg"
@@ -476,6 +493,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Rings",
+    "style": "Solitaire",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_ring_3ct_rose_gold_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_ring_3ct_rose_gold_diamonds_2.jpg"
@@ -502,6 +520,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Rings",
+    "style": "Solitaire",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_1_61ct_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_ring_rose_gold_1_61ct_2.jpg"
@@ -528,6 +547,7 @@
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "type": "Pendants",
+    "style": "Drop",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_pendant_rose_gold_3ct_diamonds_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_pendant_rose_gold_3ct_diamonds_2.jpg"
@@ -554,6 +574,7 @@
     "metal": "14K White Gold",
     "primaryGem": "Tourmaline",
     "type": "Rings",
+    "style": "Solitaire",
     "images": [
       "/images/jewelry/red-gemstone/tourmaline_crown_ring_white_gold_2ct_1.jpg",
       "/images/jewelry/red-gemstone/tourmaline_crown_ring_white_gold_2ct_2.jpg"
@@ -580,6 +601,7 @@
     "metal": "Sterling Silver",
     "primaryGem": "Garnet",
     "type": "Bracelets",
+    "style": "Tennis",
     "images": [
       "/images/jewelry/red-gemstone/garnet_silver_tennis_bracelet_1.jpg",
       "/images/jewelry/red-gemstone/garnet_silver_tennis_bracelet_2.jpg"
@@ -606,6 +628,7 @@
     "metal": "Sterling Silver",
     "primaryGem": "Garnet",
     "type": "Earrings",
+    "style": "Stud",
     "images": [
       "/images/jewelry/red-gemstone/garnet_silver_stud_earrings_1.jpg",
       "/images/jewelry/red-gemstone/garnet_silver_stud_earrings_2.jpg"
