@@ -4,6 +4,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Suspense } from "react";
+import Navigation from "@/components/navigation";
 import "./i18n";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
@@ -129,8 +130,11 @@ function App() {
             <p className="text-charcoal mt-2">Loading...</p>
           </div>
         </div>}>
-          <Toaster />
-          <Router />
+          <Navigation />
+          <main className="min-h-screen bg-pearl">
+            <Toaster />
+            <Router />
+          </main>
         </Suspense>
       </TooltipProvider>
     </QueryClientProvider>
