@@ -49,9 +49,9 @@ export default function GoldenPendantsPage() {
   
   // State management
   const [filters, setFilters] = useState<FilterState>({
-    metal: "",
-    primaryGem: "",
-    style: "",
+    metal: params.get("metal") || "",
+    primaryGem: params.get("gem") || "",
+    style: params.get("style") || "",
     priceRange: [0, 10000],
     sortBy: "featured",
     inStockOnly: false
@@ -228,31 +228,84 @@ export default function GoldenPendantsPage() {
           </div>
         </div>
 
-        {/* Featured Golden Pendants Section */}
-        <div className="py-16">
+        {/* Selection by Gemstone Section */}
+        <div className="py-16 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <h2 className="text-2xl font-medium text-gray-900 mb-4">Featured Golden Pendants</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
-                Exceptional pendants featuring rare gemstones in premium gold settings, perfect for discerning collectors
-              </p>
+              <h2 className="text-3xl font-medium text-gray-900 mb-4">SELECTION BY GEMSTONE</h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 mb-8">
-              {pendants.slice(0, 5).map((pendant, index) => (
-                <Link key={index} href={`/jewelry/golden-pendants/${pendant.slug}`} className="group block">
-                  <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105">
-                    <img
-                      src={pendant.thumbnail}
-                      alt={pendant.name}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <div className="mt-4 text-center">
-                    <h3 className="text-sm font-medium text-gray-900 mb-1">{pendant.primaryGem} Pendants</h3>
-                    <p className="text-xs text-gray-500">Starting from ${Math.round(pendant.price / 300).toLocaleString()}</p>
-                  </div>
-                </Link>
-              ))}
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+              {/* Emerald Pendants */}
+              <Link href="/jewelry/golden-pendants?gem=Emerald" className="group text-center">
+                <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
+                  <img
+                    src="/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg"
+                    alt="Emerald Golden Pendant"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-sm font-medium text-gray-900 hover:text-gray-700">Emerald Pendants</h3>
+              </Link>
+              
+              {/* Ruby Pendants */}
+              <Link href="/jewelry/golden-pendants?gem=Ruby" className="group text-center">
+                <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
+                  <img
+                    src="/images/jewelry/golden-pendants/professional_golden__9c2ade1c.jpg"
+                    alt="Ruby Golden Pendant"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-sm font-medium text-gray-900 hover:text-gray-700">Ruby Pendants</h3>
+              </Link>
+              
+              {/* Sapphire Pendants */}
+              <Link href="/jewelry/golden-pendants?gem=Sapphire" className="group text-center">
+                <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
+                  <img
+                    src="/images/jewelry/golden-pendants/professional_golden__64318ab8.jpg"
+                    alt="Sapphire Golden Necklace"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-sm font-medium text-gray-900 hover:text-gray-700">Sapphire Pendants</h3>
+              </Link>
+              
+              {/* Tanzanite Pendants */}
+              <Link href="/jewelry/golden-pendants?gem=Tanzanite" className="group text-center">
+                <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
+                  <img
+                    src="/images/jewelry/golden-pendants/professional_golden__bd120656.jpg"
+                    alt="Tanzanite Golden Pendant"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-sm font-medium text-gray-900 hover:text-gray-700">Tanzanite Pendants</h3>
+              </Link>
+              
+              {/* Tsavorite Pendants */}
+              <Link href="/jewelry/golden-pendants?gem=Tsavorite" className="group text-center">
+                <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
+                  <img
+                    src="/images/jewelry/golden-pendants/professional_golden__a5536115.jpg"
+                    alt="Tsavorite Gold Pendant"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-sm font-medium text-gray-900 hover:text-gray-700">Tsavorite Pendants</h3>
+              </Link>
+              
+              {/* Tourmaline Pendants */}
+              <Link href="/jewelry/golden-pendants?gem=Tourmaline" className="group text-center">
+                <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
+                  <img
+                    src="/images/jewelry/golden-pendants/professional_golden__3fbfcbe9.jpg"
+                    alt="Tourmaline Golden Pendant"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <h3 className="text-sm font-medium text-gray-900 hover:text-gray-700">Tourmaline Pendants</h3>
+              </Link>
             </div>
           </div>
         </div>
