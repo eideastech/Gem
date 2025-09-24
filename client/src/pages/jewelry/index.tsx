@@ -39,6 +39,20 @@ export default function JewelryPage() {
       image: "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
       description: "Premium golden rings in yellow, rose, and white gold settings",
       count: "10+ designs"
+    },
+    {
+      name: "Golden Pendants",
+      href: "/jewelry/golden-pendants",
+      image: "/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg",
+      description: "Exquisite golden pendants featuring rare gemstones in premium gold settings",
+      count: "10+ designs"
+    },
+    {
+      name: "Golden Earrings",
+      href: "/jewelry/golden-earrings", 
+      image: "/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg",
+      description: "Luxury golden earrings from refined studs to dramatic drops with genuine gemstones",
+      count: "10+ designs"
     }
   ];
 

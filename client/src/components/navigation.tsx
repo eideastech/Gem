@@ -650,14 +650,14 @@ export default function Navigation() {
                           />
                           <span>Golden Rings</span>
                         </Link>
-                        <a href="#golden-earrings" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-earrings">
+                        <Link href="/jewelry/golden-earrings" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-earrings">
                           <img 
                             src={goldenEarringsImage} 
                             alt="Golden Earrings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Golden Earrings</span>
-                        </a>
+                        </Link>
                         <Link href="/jewelry/golden-pendants" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-pendants">
                           <img 
                             src={goldenPendantImage} 
@@ -923,10 +923,10 @@ export default function Navigation() {
                   <img src={goldenRingsImage} alt="Golden Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Rings</span>
                 </Link>
-                <a href="#golden-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-earrings">
+                <Link href="/jewelry/golden-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-earrings">
                   <img src={goldenEarringsImage} alt="Golden Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Earrings</span>
-                </a>
+                </Link>
                 <Link href="/jewelry/golden-pendants" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-pendants">
                   <img src={goldenPendantImage} alt="Golden Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Pendants</span>

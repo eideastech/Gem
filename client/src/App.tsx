@@ -46,6 +46,8 @@ import GoldenRingsPage from "@/pages/jewelry/golden-rings";
 import GoldenRingDetailPage from "@/pages/jewelry/golden-ring-detail";
 import GoldenPendantsPage from "@/pages/jewelry/golden-pendants";
 import GoldenPendantDetailPage from "@/pages/jewelry/golden-pendant-detail";
+import GoldenEarringsPage from "@/pages/jewelry/golden-earrings";
+import GoldenEarringDetailPage from "@/pages/jewelry/golden-earring-detail";
 import JewelryPage from "@/pages/jewelry/index";
 
 function Router() {
@@ -92,6 +94,8 @@ function Router() {
       <Route path="/jewelry/bracelets/:slug" component={BraceletDetailPage}/>
       <Route path="/jewelry/golden-rings" component={GoldenRingsPage}/>
       <Route path="/jewelry/golden-rings/:slug" component={GoldenRingDetailPage}/>
+      <Route path="/jewelry/golden-earrings" component={GoldenEarringsPage}/>
+      <Route path="/jewelry/golden-earrings/:slug" component={GoldenEarringDetailPage}/>
       <Route component={NotFound} />
     </Switch>
   );
