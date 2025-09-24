@@ -157,3 +157,29 @@ export const earringSchema = z.object({
 });
 
 export type Earring = z.infer<typeof earringSchema>;
+
+// Pendant schema for frontend-only pendants collection (no database table)
+export const pendantSchema = z.object({
+  slug: z.string(),
+  name: z.string(),
+  price: z.number().positive(),
+  currency: z.string().default("LKR"),
+  metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold"
+  primaryGem: z.string(), // e.g., "Blue Sapphire", "Ruby", "Emerald"
+  style: z.string(), // e.g., "Solitaire", "Halo", "Drop", "Geometric", "Vintage"
+  images: z.array(z.string()).min(1), // Array of image URLs
+  thumbnail: z.string(), // Main thumbnail image
+  description: z.string(),
+  sku: z.string().optional(),
+  inStock: z.boolean().default(true),
+  addedAt: z.string(), // ISO date string for "Newest" sorting
+  tags: z.array(z.string()).optional(),
+  details: z.object({
+    gemWeightCt: z.number().optional(),
+    chainLength: z.string().optional(), // "16 inches", "18 inches", "20 inches"
+    certificate: z.string().optional(),
+  }).optional(),
+  isFeatured: z.boolean().default(false),
+});
+
+export type Pendant = z.infer<typeof pendantSchema>;
