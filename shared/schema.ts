@@ -183,3 +183,30 @@ export const pendantSchema = z.object({
 });
 
 export type Pendant = z.infer<typeof pendantSchema>;
+
+// Bracelet schema for frontend-only bracelets collection (no database table)
+export const braceletSchema = z.object({
+  slug: z.string(),
+  name: z.string(),
+  price: z.number().positive(),
+  currency: z.string().default("LKR"),
+  metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold", "Silver"
+  primaryGem: z.string(), // e.g., "Diamond", "Blue Sapphire", "Ruby", "Emerald", "Tanzanite"
+  style: z.string(), // e.g., "Tennis", "Chain", "Bangle", "Charm", "Cuff"
+  images: z.array(z.string()).min(1), // Array of image URLs
+  thumbnail: z.string(), // Main thumbnail image
+  description: z.string(),
+  sku: z.string().optional(),
+  inStock: z.boolean().default(true),
+  addedAt: z.string(), // ISO date string for "Newest" sorting
+  tags: z.array(z.string()).optional(),
+  details: z.object({
+    gemWeightCt: z.number().optional(),
+    length: z.string().optional(), // "7 inches", "8 inches"
+    width: z.string().optional(), // Width of bracelet band
+    certificate: z.string().optional(),
+  }).optional(),
+  isFeatured: z.boolean().default(false),
+});
+
+export type Bracelet = z.infer<typeof braceletSchema>;
