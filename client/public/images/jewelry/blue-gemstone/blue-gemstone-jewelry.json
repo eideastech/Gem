@@ -1,0 +1,407 @@
+[
+  {
+    "slug": "sapphire-diamond-flower-earrings-18k-white-gold",
+    "name": "Sapphire 18.50ct & Diamond 1.20ct Flower Earrings - 18K White Gold",
+    "price": 11250,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Sapphire",
+    "type": "Earrings",
+    "style": "Flower",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_1ca59a4d.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_d2d1003d.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_1ca59a4d.jpg",
+    "description": "Magnificent 18K white gold flower earrings featuring 18.50 carats of brilliant Ceylon sapphires complemented by 1.20 carats of sparkling diamonds in an elegant floral design.",
+    "sku": "SAP-FL-EAR-001",
+    "inStock": true,
+    "addedAt": "2024-12-24T08:00:00Z",
+    "details": {
+      "gemWeightCt": 18.50,
+      "length": "2.8 cm",
+      "certificate": "Sapphire Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Sapphire", "Diamond", "White Gold", "18k", "Blue", "Earrings", "Flower", "Ceylon"],
+    "isFeatured": true
+  },
+  {
+    "slug": "tanzanite-bracelet-18k-white-gold-diamond-12-40ct",
+    "name": "18Kt White Gold 12.40 ct Tanzanite Bracelet with Natural Diamond",
+    "price": 9850,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Bracelets",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_05f8073e.jpg",
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_bd405792.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_05f8073e.jpg",
+    "description": "Exquisite 18K white gold tennis bracelet featuring 12.40 carats of premium tanzanite complemented by natural diamonds. Perfect for luxury occasions and investment collections.",
+    "sku": "TAN-BR-WG-002",
+    "inStock": true,
+    "addedAt": "2024-12-24T08:15:00Z",
+    "details": {
+      "gemWeightCt": 12.40,
+      "length": "7.5 inches",
+      "certificate": "Tanzanite Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Tanzanite", "Diamond", "White Gold", "18k", "Blue", "Bracelets", "Tennis", "Unisex"],
+    "isFeatured": true
+  },
+  {
+    "slug": "aquamarine-pendant-18k-white-gold-diamond-6-25ct",
+    "name": "18Kt White Gold Diamonds 6.25 ct Aquamarine Pendant",
+    "price": 8750,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Aquamarine",
+    "type": "Pendants",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_d0ee077d.jpg",
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_e0bc951d.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_d0ee077d.jpg",
+    "description": "Magnificent 18K white gold pendant featuring a 6.25 carat aquamarine surrounded by brilliant diamonds. Unisex design perfect for sophisticated elegance.",
+    "sku": "AQM-PD-WG-003",
+    "inStock": true,
+    "addedAt": "2024-12-24T08:30:00Z",
+    "details": {
+      "gemWeightCt": 6.25,
+      "length": "3.2 cm",
+      "certificate": "Aquamarine Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Aquamarine", "Diamond", "White Gold", "18k", "Blue", "Pendants", "Halo", "Unisex"],
+    "isFeatured": true
+  },
+  {
+    "slug": "sapphire-bracelet-18k-white-gold-8-75ct-diamonds",
+    "name": "18Kt White Gold 8.75 ct Sapphire Bracelet with Diamonds",
+    "price": 7899,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Sapphire",
+    "type": "Bracelets",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_f10cfb4e.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_d061c0b6.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_f10cfb4e.jpg",
+    "description": "Elegant 18K white gold bracelet featuring 8.75 carats of natural Ceylon sapphires with complementary diamonds. Unisex design suitable for any occasion.",
+    "sku": "SAP-BR-WG-004",
+    "inStock": true,
+    "addedAt": "2024-12-24T08:45:00Z",
+    "details": {
+      "gemWeightCt": 8.75,
+      "length": "7.0 inches",
+      "certificate": "Sapphire Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Sapphire", "Diamond", "White Gold", "18k", "Blue", "Bracelets", "Tennis", "Unisex"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-pendant-18k-yellow-gold-3-80ct-diamond",
+    "name": "18Kt Yellow Gold Diamond & 3.80 ct Tanzanite Pendant",
+    "price": 7450,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Pendants",
+    "style": "Classic",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_8c30251e.jpg",
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_263203b1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_8c30251e.jpg",
+    "description": "Classic 18K yellow gold pendant featuring a 3.80 carat tanzanite enhanced with brilliant diamonds. Timeless elegance for discerning collectors.",
+    "sku": "TAN-PD-YG-005",
+    "inStock": true,
+    "addedAt": "2024-12-24T09:00:00Z",
+    "details": {
+      "gemWeightCt": 3.80,
+      "length": "3.0 cm",
+      "certificate": "Tanzanite Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Tanzanite", "Diamond", "Yellow Gold", "18k", "Blue", "Pendants", "Classic"],
+    "isFeatured": false
+  },
+  {
+    "slug": "aquamarine-ring-14k-gold-diamond-4-20ct",
+    "name": "14Kt Gold Diamond 4.20 ct Aquamarine Ring",
+    "price": 6995,
+    "currency": "USD",
+    "metal": "14K Gold",
+    "primaryGem": "Aquamarine",
+    "type": "Rings",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_d5a074d3.jpg",
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_13820341.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_d5a074d3.jpg",
+    "description": "Stunning 14K gold ring featuring a 4.20 carat aquamarine with diamond accents. Perfect engagement or cocktail ring for aquamarine enthusiasts.",
+    "sku": "AQM-RG-14K-006",
+    "inStock": true,
+    "addedAt": "2024-12-24T09:15:00Z",
+    "details": {
+      "gemWeightCt": 4.20,
+      "length": "Size 7 (Adjustable)",
+      "certificate": "Aquamarine Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Aquamarine", "Diamond", "Yellow Gold", "14k", "Blue", "Rings", "Solitaire"],
+    "isFeatured": false
+  },
+  {
+    "slug": "blue-topaz-bracelet-18k-yellow-gold-10-50ct-diamond",
+    "name": "18Kt Yellow Gold 10.50 ct Blue Topaz Bracelet with Natural Diamond",
+    "price": 5950,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Blue Topaz",
+    "type": "Bracelets",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_eff9f819.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_5a12c750.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_eff9f819.jpg",
+    "description": "Magnificent 18K yellow gold tennis bracelet showcasing 10.50 carats of natural blue topaz with diamond enhancement. Investment-quality craftsmanship.",
+    "sku": "BTZ-BR-YG-007",
+    "inStock": true,
+    "addedAt": "2024-12-24T09:30:00Z",
+    "details": {
+      "gemWeightCt": 10.50,
+      "length": "7.5 inches",
+      "certificate": "Blue Topaz Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Blue Topaz", "Diamond", "Yellow Gold", "18k", "Blue", "Bracelets", "Tennis"],
+    "isFeatured": false
+  },
+  {
+    "slug": "sapphire-ring-14k-gold-diamond-5-65ct",
+    "name": "14Kt Gold Diamond 5.65 ct Sapphire Ring",
+    "price": 6595,
+    "currency": "USD",
+    "metal": "14K Gold",
+    "primaryGem": "Sapphire",
+    "type": "Rings",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_d2d1003d.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_1ca59a4d.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_d2d1003d.jpg",
+    "description": "Exquisite 14K gold halo ring featuring a 5.65 carat Ceylon sapphire surrounded by brilliant diamonds. Statement piece with exceptional fire and brilliance.",
+    "sku": "SAP-RG-14K-008",
+    "inStock": true,
+    "addedAt": "2024-12-24T09:45:00Z",
+    "details": {
+      "gemWeightCt": 5.65,
+      "length": "Size 7 (Adjustable)",
+      "certificate": "Sapphire Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Sapphire", "Diamond", "Yellow Gold", "14k", "Blue", "Rings", "Halo"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-earrings-18k-white-gold-3-45ct-diamonds",
+    "name": "18Kt White Gold 3.45ct Tanzanite Earrings with Diamonds",
+    "price": 5280,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Earrings",
+    "style": "Drop",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_bd405792.jpg",
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_05f8073e.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_bd405792.jpg",
+    "description": "Elegant 18K white gold drop earrings featuring 3.45 carats of natural tanzanite with diamond accents. Perfect for formal occasions and evening wear.",
+    "sku": "TAN-ER-WG-009",
+    "inStock": true,
+    "addedAt": "2024-12-24T10:00:00Z",
+    "details": {
+      "gemWeightCt": 3.45,
+      "length": "3.8 cm",
+      "certificate": "Tanzanite Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Tanzanite", "Diamond", "White Gold", "18k", "Blue", "Earrings", "Drop"],
+    "isFeatured": false
+  },
+  {
+    "slug": "aquamarine-bracelet-18k-rose-gold-2-75ct-diamonds",
+    "name": "18Kt Rose Gold 2.75ct Aquamarine Bracelet with Diamonds",
+    "price": 4890,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Aquamarine",
+    "type": "Bracelets",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_e0bc951d.jpg",
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_d0ee077d.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_e0bc951d.jpg",
+    "description": "Stunning 18K rose gold tennis bracelet featuring 2.75 carats of vibrant aquamarine enhanced with diamonds. Rare and collectible piece.",
+    "sku": "AQM-BR-RG-010",
+    "inStock": true,
+    "addedAt": "2024-12-24T10:15:00Z",
+    "details": {
+      "gemWeightCt": 2.75,
+      "length": "7.0 inches",
+      "certificate": "Aquamarine Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Aquamarine", "Diamond", "Rose Gold", "18k", "Blue", "Bracelets", "Tennis"],
+    "isFeatured": false
+  },
+  {
+    "slug": "blue-topaz-pendant-18k-yellow-gold-chain",
+    "name": "18Kt Yellow Gold 4.85ct Blue Topaz Pendant with Chain",
+    "price": 3650,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Blue Topaz",
+    "type": "Pendants",
+    "style": "Classic",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_8dd14fb1.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_31d18223.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_8dd14fb1.jpg",
+    "description": "Beautiful 18K yellow gold pendant featuring a 4.85 carat blue topaz gemstone. Classic design perfect for everyday elegance and special occasions.",
+    "sku": "BTZ-PD-YG-011",
+    "inStock": true,
+    "addedAt": "2024-12-24T10:30:00Z",
+    "details": {
+      "gemWeightCt": 4.85,
+      "length": "2.8 cm with 18 inch chain",
+      "certificate": "Blue Topaz Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Blue Topaz", "Yellow Gold", "18k", "Blue", "Pendants", "Classic", "Chain"],
+    "isFeatured": false
+  },
+  {
+    "slug": "sapphire-earrings-18k-white-gold-ceylon",
+    "name": "18Kt White Gold 6.40ct Ceylon Sapphire Earrings",
+    "price": 4750,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Sapphire",
+    "type": "Earrings",
+    "style": "Stud",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_f10cfb4e.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_d061c0b6.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_sapphire_jewelr_f10cfb4e.jpg",
+    "description": "Vibrant 18K white gold stud earrings featuring 6.40 carats of Ceylon sapphire. Intense blue color and exceptional brilliance make these truly special.",
+    "sku": "SAP-ER-WG-012",
+    "inStock": true,
+    "addedAt": "2024-12-24T10:45:00Z",
+    "details": {
+      "gemWeightCt": 6.40,
+      "length": "1.8 cm",
+      "certificate": "Ceylon Sapphire Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Sapphire", "White Gold", "18k", "Blue", "Earrings", "Stud", "Ceylon"],
+    "isFeatured": false
+  },
+  {
+    "slug": "blue-topaz-bracelet-14k-yellow-gold",
+    "name": "14Kt Yellow Gold 8.20ct Blue Topaz Bracelet",
+    "price": 3190,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Blue Topaz",
+    "type": "Bracelets",
+    "style": "Link",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_5a12c750.jpg",
+      "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_eff9f819.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/blue_topaz_jewelry_b_5a12c750.jpg",
+    "description": "Exquisite 14K yellow gold link bracelet featuring 8.20 carats of blue topaz. Beautiful color saturation and natural crystal clarity.",
+    "sku": "BTZ-BR-YG-013",
+    "inStock": true,
+    "addedAt": "2024-12-24T11:00:00Z",
+    "details": {
+      "gemWeightCt": 8.20,
+      "length": "7.5 inches",
+      "certificate": "Blue Topaz Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Blue Topaz", "Yellow Gold", "14k", "Blue", "Bracelets", "Link"],
+    "isFeatured": false
+  },
+  {
+    "slug": "aquamarine-earrings-14k-white-gold-vintage",
+    "name": "14Kt White Gold 7.30ct Aquamarine Vintage Earrings",
+    "price": 2980,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Aquamarine",
+    "type": "Earrings",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_13820341.jpg",
+      "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_d5a074d3.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/aquamarine_jewelry_p_13820341.jpg",
+    "description": "Vintage-inspired 14K white gold earrings featuring 7.30 carats of aquamarine. Art deco design with modern craftsmanship and timeless appeal.",
+    "sku": "AQM-ER-WG-014",
+    "inStock": false,
+    "addedAt": "2024-12-24T11:15:00Z",
+    "details": {
+      "gemWeightCt": 7.30,
+      "length": "3.2 cm",
+      "certificate": "Aquamarine Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Aquamarine", "White Gold", "14k", "Blue", "Earrings", "Vintage"],
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-earrings-14k-rose-gold-diamond",
+    "name": "14Kt Rose Gold 4.25ct Tanzanite Earrings with Diamond",
+    "price": 4680,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Earrings",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_263203b1.jpg",
+      "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_8c30251e.jpg"
+    ],
+    "thumbnail": "/images/jewelry/blue-gemstone/stock/tanzanite_jewelry_ea_263203b1.jpg",
+    "description": "Romantic 14K rose gold halo earrings featuring 4.25 carats of tanzanite surrounded by diamonds. Perfect blend of classic elegance and modern romance.",
+    "sku": "TAN-ER-RG-015",
+    "inStock": true,
+    "addedAt": "2024-12-24T11:30:00Z",
+    "details": {
+      "gemWeightCt": 4.25,
+      "length": "2.5 cm",
+      "certificate": "Tanzanite Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Tanzanite", "Diamond", "Rose Gold", "14k", "Blue", "Earrings", "Halo"],
+    "isFeatured": false
+  }
+]
