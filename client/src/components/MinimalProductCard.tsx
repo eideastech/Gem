@@ -1,10 +1,10 @@
 import { Link } from "wouter";
 import { useState } from "react";
-import type { Ring, Earring } from "@shared/schema";
+import type { Ring, Earring, Pendant } from "@shared/schema";
 
 interface MinimalProductCardProps {
-  ring: Ring | Earring;
-  productType?: 'rings' | 'earrings';
+  ring: Ring | Earring | Pendant;
+  productType?: 'rings' | 'earrings' | 'pendants';
 }
 
 export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {

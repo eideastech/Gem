@@ -619,14 +619,14 @@ export default function Navigation() {
                           />
                           <span>Earrings</span>
                         </Link>
-                        <a href="#jewelry-pendants" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-pendants">
+                        <Link href="/jewelry/pendants" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-pendants">
                           <img 
                             src={pendantsImage} 
                             alt="Pendants" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Pendants</span>
-                        </a>
+                        </Link>
                         <a href="#jewelry-bracelets" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-bracelets">
                           <img 
                             src={braceletsImage} 
