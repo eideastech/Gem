@@ -508,18 +508,8 @@ export default function GreenGemstoneJewelryPage() {
                 {filteredJewelry.map((item) => (
                   <MinimalProductCard
                     key={item.slug}
-                    product={{
-                      id: item.slug,
-                      name: item.name,
-                      price: item.price,
-                      currency: item.currency,
-                      image: item.thumbnail,
-                      category: 'Green Gemstone Jewelry',
-                      inStock: item.inStock,
-                      sku: item.sku
-                    }}
+                    ring={item}
                     productType="green-gemstone-jewelry"
-                    layout={viewMode}
                   />
                 ))}
               </div>
