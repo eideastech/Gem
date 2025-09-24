@@ -17,6 +17,7 @@ interface RedGemstoneJewelry {
   metal: string;
   primaryGem: string;
   type: string;
+  style: string;
   images: string[];
   thumbnail: string;
   description: string;
@@ -508,24 +509,8 @@ export default function RedGemstoneJewelry() {
                 {sortedJewelry.map((item) => (
                   <MinimalProductCard
                     key={item.slug}
-                    product={{
-                      id: item.slug,
-                      name: item.name,
-                      price: item.price,
-                      currency: item.currency,
-                      image: item.thumbnail,
-                      slug: item.slug,
-                      category: 'red-gemstone-jewelry',
-                      description: item.description,
-                      details: {
-                        metal: item.metal,
-                        primaryGem: item.primaryGem,
-                        gemWeight: `${item.details.gemWeightCt} ct`,
-                        certificate: item.details.certificate
-                      }
-                    }}
+                    ring={item}
                     productType="red-gemstone-jewelry"
-                    className={viewMode === 'list' ? 'flex-row' : ''}
                   />
                 ))}
               </div>
