@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "classic-diamond-tennis-bracelet",
+    "name": "Classic Diamond Tennis Bracelet - 18K White Gold",
+    "price": 850000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Diamond",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/bracelets/diamond-tennis-1.jpg",
+      "/images/jewelry/bracelets/diamond-tennis-2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/diamond-tennis-1.jpg",
+    "description": "A timeless classic tennis bracelet featuring brilliant round diamonds in 18K white gold. Each diamond is meticulously set to create a continuous line of sparkle around the wrist. Perfect for special occasions or elegant everyday wear.",
+    "sku": "BTB-DT-001",
+    "inStock": true,
+    "addedAt": "2024-01-15T00:00:00Z",
+    "tags": ["diamond", "tennis", "classic", "formal"],
+    "details": {
+      "gemWeightCt": 2.5,
+      "length": "7 inches",
+      "width": "4mm",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "luxury-diamond-tennis-premium",
+    "name": "Luxury Diamond Tennis Bracelet - Premium Collection",
+    "price": 1200000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Diamond",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/bracelets/diamond-tennis-3.jpg",
+      "/images/jewelry/bracelets/diamond-tennis-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/diamond-tennis-3.jpg",
+    "description": "Our premium diamond tennis bracelet showcases larger, higher-grade diamonds in an exquisite 18K white gold setting. Features exceptional clarity and brilliance with a secure clasp design.",
+    "sku": "BTB-DTP-002",
+    "inStock": true,
+    "addedAt": "2024-01-20T00:00:00Z",
+    "tags": ["diamond", "tennis", "premium", "luxury"],
+    "details": {
+      "gemWeightCt": 3.2,
+      "length": "7.5 inches",
+      "width": "5mm",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "emerald-gold-bracelet-elegant",
+    "name": "Elegant Emerald Bracelet - 18K Yellow Gold",
+    "price": 680000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Emerald",
+    "style": "Chain",
+    "images": [
+      "/images/jewelry/bracelets/emerald-gold-1.jpg",
+      "/images/jewelry/bracelets/emerald-gold-2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/emerald-gold-1.jpg",
+    "description": "Stunning emerald bracelet featuring vibrant green emeralds set in warm 18K yellow gold. Each emerald is carefully selected for its exceptional color and clarity, creating a truly magnificent piece.",
+    "sku": "BTB-EM-003",
+    "inStock": true,
+    "addedAt": "2024-01-25T00:00:00Z",
+    "tags": ["emerald", "gold", "elegant", "colored"],
+    "details": {
+      "gemWeightCt": 4.8,
+      "length": "7 inches",
+      "width": "8mm",
+      "certificate": "Ceylon Emerald"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "ceylon-emerald-bracelet-luxury",
+    "name": "Ceylon Emerald Luxury Bracelet - 18K White Gold",
+    "price": 920000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Emerald",
+    "style": "Chain",
+    "images": [
+      "/images/jewelry/bracelets/emerald-white-gold.jpg",
+      "/images/jewelry/bracelets/emerald-gold-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/emerald-white-gold.jpg",
+    "description": "Exquisite Ceylon emerald bracelet showcasing the finest emeralds from Sri Lanka set in elegant 18K white gold. Features exceptional transparency and the signature Ceylon emerald glow.",
+    "sku": "BTB-CEM-004",
+    "inStock": true,
+    "addedAt": "2024-02-01T00:00:00Z",
+    "tags": ["ceylon", "emerald", "luxury", "premium"],
+    "details": {
+      "gemWeightCt": 5.2,
+      "length": "7.5 inches",
+      "width": "10mm",
+      "certificate": "Ceylon Origin Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "gold-gemstone-bracelet-multicolor",
+    "name": "Multi-Gemstone Bracelet - 18K Rose Gold",
+    "price": 720000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Mixed Gemstones",
+    "style": "Chain",
+    "images": [
+      "/images/jewelry/bracelets/gold-gemstone-1.jpg",
+      "/images/jewelry/bracelets/gold-gemstone-2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/gold-gemstone-1.jpg",
+    "description": "A vibrant celebration of colored gemstones set in warm 18K rose gold. Features sapphires, emeralds, and other precious stones creating a rainbow of colors around your wrist.",
+    "sku": "BTB-MG-005",
+    "inStock": true,
+    "addedAt": "2024-02-05T00:00:00Z",
+    "tags": ["multicolor", "gemstones", "rose gold", "colorful"],
+    "details": {
+      "gemWeightCt": 6.1,
+      "length": "7 inches",
+      "width": "12mm",
+      "certificate": "Multi-Stone Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "ceylon-sapphire-tennis-bracelet",
+    "name": "Ceylon Blue Sapphire Tennis Bracelet - 18K White Gold",
+    "price": 980000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/bracelets/sapphire-tennis-1.jpg",
+      "/images/jewelry/bracelets/sapphire-tennis-2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/sapphire-tennis-1.jpg",
+    "description": "Magnificent Ceylon blue sapphire tennis bracelet featuring the legendary cornflower blue sapphires from Sri Lanka. Set in lustrous 18K white gold with exceptional craftsmanship.",
+    "sku": "BTB-CBS-006",
+    "inStock": true,
+    "addedAt": "2024-02-10T00:00:00Z",
+    "tags": ["ceylon", "sapphire", "tennis", "blue"],
+    "details": {
+      "gemWeightCt": 8.5,
+      "length": "7 inches",
+      "width": "6mm",
+      "certificate": "Ceylon Origin Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "royal-sapphire-bracelet-elegant",
+    "name": "Royal Sapphire Bracelet - 18K White Gold",
+    "price": 820000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/bracelets/sapphire-tennis-2.jpg",
+      "/images/jewelry/bracelets/sapphire-tennis-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/sapphire-tennis-2.jpg",
+    "description": "Elegant royal blue sapphire bracelet with perfectly matched stones creating a continuous line of deep blue brilliance. Expertly crafted in 18K white gold for lasting beauty.",
+    "sku": "BTB-RSB-007",
+    "inStock": true,
+    "addedAt": "2024-02-15T00:00:00Z",
+    "tags": ["royal", "sapphire", "elegant", "tennis"],
+    "details": {
+      "gemWeightCt": 7.2,
+      "length": "7.5 inches",
+      "width": "5mm",
+      "certificate": "Sapphire Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "ceylon-ruby-bracelet-vintage",
+    "name": "Ceylon Ruby Vintage Bracelet - 18K Yellow Gold",
+    "price": 890000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Ruby",
+    "style": "Chain",
+    "images": [
+      "/images/jewelry/bracelets/ruby-bracelet-1.jpg",
+      "/images/jewelry/bracelets/ruby-bracelet-2.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/ruby-bracelet-1.jpg",
+    "description": "Vintage-inspired ruby bracelet featuring the finest Ceylon rubies known for their exceptional pigeon blood red color. Set in warm 18K yellow gold with intricate craftsmanship.",
+    "sku": "BTB-CRV-008",
+    "inStock": true,
+    "addedAt": "2024-02-20T00:00:00Z",
+    "tags": ["ceylon", "ruby", "vintage", "red"],
+    "details": {
+      "gemWeightCt": 6.8,
+      "length": "7 inches",
+      "width": "9mm",
+      "certificate": "Ceylon Ruby Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "luxury-ruby-tennis-bracelet",
+    "name": "Luxury Ruby Tennis Bracelet - 18K Rose Gold",
+    "price": 1050000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/bracelets/ruby-bracelet-2.jpg",
+      "/images/jewelry/bracelets/ruby-bracelet-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/ruby-bracelet-2.jpg",
+    "description": "Luxury ruby tennis bracelet showcasing vibrant red rubies in romantic 18K rose gold. Each ruby displays exceptional color saturation and clarity for maximum brilliance.",
+    "sku": "BTB-LRT-009",
+    "inStock": true,
+    "addedAt": "2024-02-25T00:00:00Z",
+    "tags": ["luxury", "ruby", "tennis", "rose gold"],
+    "details": {
+      "gemWeightCt": 9.1,
+      "length": "7.5 inches",
+      "width": "7mm",
+      "certificate": "Ruby Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "premium-gold-bracelet-mixed",
+    "name": "Premium Mixed Gemstone Bracelet - 18K Gold",
+    "price": 760000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Mixed Gemstones",
+    "style": "Bangle",
+    "images": [
+      "/images/jewelry/bracelets/gold-gemstone-3.jpg",
+      "/images/jewelry/bracelets/gold-gemstone-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/bracelets/gold-gemstone-3.jpg",
+    "description": "Premium bangle bracelet featuring an array of carefully selected gemstones including sapphires, emeralds, and diamonds set in lustrous 18K yellow gold. A true statement piece.",
+    "sku": "BTB-PMG-010",
+    "inStock": false,
+    "addedAt": "2024-03-01T00:00:00Z",
+    "tags": ["premium", "mixed", "bangle", "statement"],
+    "details": {
+      "gemWeightCt": 7.5,
+      "length": "8 inches",
+      "width": "15mm",
+      "certificate": "Multi-Gemstone Certificate"
+    },
+    "isFeatured": false
+  }
+]
