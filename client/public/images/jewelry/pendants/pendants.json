@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "classic-emerald-halo-pendant",
+    "name": "Classic Emerald Halo Pendant",
+    "price": 285000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Emerald",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/pendants/emerald-halo-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/emerald-halo-pendant-1.jpg",
+    "description": "Stunning 18K white gold pendant featuring a magnificent Ceylon emerald surrounded by brilliant diamonds in a classic halo setting. Perfect for special occasions and everyday elegance.",
+    "sku": "CEP-EH-001",
+    "inStock": true,
+    "addedAt": "2024-12-20T10:00:00Z",
+    "tags": ["emerald", "halo", "diamonds", "luxury"],
+    "details": {
+      "gemWeightCt": 2.5,
+      "chainLength": "18 inches",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "elegant-sapphire-drop-pendant",
+    "name": "Elegant Blue Sapphire Drop Pendant",
+    "price": 195000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Drop",
+    "images": [
+      "/images/jewelry/pendants/sapphire-drop-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/sapphire-drop-pendant-1.jpg",
+    "description": "Exquisite drop pendant featuring a brilliant Ceylon blue sapphire in 18K white gold. The elegant teardrop design captures light beautifully.",
+    "sku": "CEP-SD-002",
+    "inStock": true,
+    "addedAt": "2024-12-19T15:30:00Z",
+    "tags": ["sapphire", "drop", "elegant", "ceylon"],
+    "details": {
+      "gemWeightCt": 1.8,
+      "chainLength": "16 inches",
+      "certificate": "Ceylon Gem Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "vintage-ruby-solitaire-pendant",
+    "name": "Vintage Ruby Solitaire Pendant",
+    "price": 320000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Ruby",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/pendants/ruby-solitaire-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/ruby-solitaire-pendant-1.jpg",
+    "description": "Timeless vintage-inspired solitaire pendant showcasing a magnificent Ceylon ruby in warm 18K yellow gold setting. A true collectors piece.",
+    "sku": "CEP-RS-003",
+    "inStock": true,
+    "addedAt": "2024-12-18T12:15:00Z",
+    "tags": ["ruby", "solitaire", "vintage", "collectors"],
+    "details": {
+      "gemWeightCt": 3.2,
+      "chainLength": "20 inches",
+      "certificate": "SSEF Certified"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "emerald-cut-solitaire-pendant",
+    "name": "Emerald Cut Solitaire Pendant",
+    "price": 275000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "Emerald",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/pendants/emerald-solitaire-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/emerald-solitaire-pendant-1.jpg",
+    "description": "Sophisticated emerald cut solitaire pendant in platinum showcasing the natural beauty of Ceylon emerald with exceptional clarity and color.",
+    "sku": "CEP-ES-004",
+    "inStock": true,
+    "addedAt": "2024-12-17T09:45:00Z",
+    "tags": ["emerald", "emerald-cut", "platinum", "solitaire"],
+    "details": {
+      "gemWeightCt": 2.1,
+      "chainLength": "18 inches",
+      "certificate": "Gübelin Certified"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "art-deco-emerald-pendant",
+    "name": "Art Deco Emerald Pendant",
+    "price": 380000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Emerald",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/pendants/emerald-vintage-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/emerald-vintage-pendant-1.jpg",
+    "description": "Stunning Art Deco inspired pendant featuring a magnificent emerald in intricate 18K rose gold setting with geometric diamond accents.",
+    "sku": "CEP-EV-005",
+    "inStock": true,
+    "addedAt": "2024-12-16T14:20:00Z",
+    "tags": ["emerald", "art-deco", "vintage", "rose-gold"],
+    "details": {
+      "gemWeightCt": 2.8,
+      "chainLength": "16 inches",
+      "certificate": "AGL Certified"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "emerald-drop-geometric-pendant",
+    "name": "Emerald Drop Geometric Pendant",
+    "price": 225000,
+    "currency": "LKR",
+    "metal": "14K White Gold",
+    "primaryGem": "Emerald",
+    "style": "Geometric",
+    "images": [
+      "/images/jewelry/pendants/emerald-drop-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/emerald-drop-pendant-1.jpg",
+    "description": "Modern geometric drop pendant featuring a beautiful Ceylon emerald in contemporary 14K white gold setting with clean lines and minimalist design.",
+    "sku": "CEP-ED-006",
+    "inStock": true,
+    "addedAt": "2024-12-15T11:10:00Z",
+    "tags": ["emerald", "geometric", "modern", "minimalist"],
+    "details": {
+      "gemWeightCt": 1.6,
+      "chainLength": "18 inches",
+      "certificate": "Ceylon Gem Certificate"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "royal-blue-sapphire-pendant",
+    "name": "Royal Blue Sapphire Pendant",
+    "price": 295000,
+    "currency": "LKR",
+    "metal": "18K White Gold",
+    "primaryGem": "Blue Sapphire",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/pendants/blue-sapphire-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/blue-sapphire-pendant-1.jpg",
+    "description": "Majestic royal blue Ceylon sapphire pendant in 18K white gold with exceptional color saturation and clarity. A true investment piece.",
+    "sku": "CEP-BS-007",
+    "inStock": true,
+    "addedAt": "2024-12-14T16:35:00Z",
+    "tags": ["sapphire", "royal-blue", "investment", "ceylon"],
+    "details": {
+      "gemWeightCt": 2.9,
+      "chainLength": "20 inches",
+      "certificate": "GIA Certified"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "sunshine-yellow-sapphire-pendant",
+    "name": "Sunshine Yellow Sapphire Pendant",
+    "price": 165000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/pendants/yellow-sapphire-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/yellow-sapphire-pendant-1.jpg",
+    "description": "Radiant yellow Ceylon sapphire pendant in matching 18K yellow gold setting. The warm golden hues complement each other beautifully.",
+    "sku": "CEP-YS-008",
+    "inStock": true,
+    "addedAt": "2024-12-13T13:25:00Z",
+    "tags": ["sapphire", "yellow", "warm", "golden"],
+    "details": {
+      "gemWeightCt": 1.9,
+      "chainLength": "16 inches",
+      "certificate": "SSEF Certified"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "romantic-pink-sapphire-pendant",
+    "name": "Romantic Pink Sapphire Pendant",
+    "price": 210000,
+    "currency": "LKR",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Pink Sapphire",
+    "style": "Halo",
+    "images": [
+      "/images/jewelry/pendants/pink-sapphire-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/pink-sapphire-pendant-1.jpg",
+    "description": "Romantic pink Ceylon sapphire pendant surrounded by diamonds in 18K rose gold. Perfect for expressing love and affection.",
+    "sku": "CEP-PS-009",
+    "inStock": true,
+    "addedAt": "2024-12-12T08:50:00Z",
+    "tags": ["sapphire", "pink", "romantic", "diamonds"],
+    "details": {
+      "gemWeightCt": 1.5,
+      "chainLength": "18 inches",
+      "certificate": "Gübelin Certified"
+    },
+    "isFeatured": false
+  },
+  {
+    "slug": "pure-white-sapphire-pendant",
+    "name": "Pure White Sapphire Pendant",
+    "price": 145000,
+    "currency": "LKR",
+    "metal": "Platinum",
+    "primaryGem": "White Sapphire",
+    "style": "Solitaire",
+    "images": [
+      "/images/jewelry/pendants/white-sapphire-pendant-1.jpg"
+    ],
+    "thumbnail": "/images/jewelry/pendants/white-sapphire-pendant-1.jpg",
+    "description": "Brilliant white Ceylon sapphire pendant in platinum setting. The colorless sapphire offers diamond-like brilliance at exceptional value.",
+    "sku": "CEP-WS-010",
+    "inStock": true,
+    "addedAt": "2024-12-11T17:15:00Z",
+    "tags": ["sapphire", "white", "brilliant", "value"],
+    "details": {
+      "gemWeightCt": 2.3,
+      "chainLength": "20 inches",
+      "certificate": "AGL Certified"
+    },
+    "isFeatured": false
+  }
+]
