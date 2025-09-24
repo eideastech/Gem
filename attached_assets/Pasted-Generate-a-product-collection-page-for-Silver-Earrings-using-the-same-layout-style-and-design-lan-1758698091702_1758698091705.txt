@@ -1,0 +1,51 @@
+Generate a product collection page for Silver Earrings, using the same layout, style, and design language as the the example at sosnagems.com/collections/silver-earrings.
+
+Requirements:
+
+Header / Hero
+— Title “Silver Earrings”
+— Subtitle or short description (e.g. “Sterling silver earrings set with vibrant gemstones. Classic studs and modern drops for timeless wearability.”)
+— A navigation / filter bar below (e.g. selection by gemstone, filter & sort)
+
+Navigation Tabs / Filters
+— Show “Selection by Gemstone” (list of gemstones categories)
+— Filter & Sort dropdowns (e.g. Best selling, Alphabetical, Price low → high / high → low)
+— View mode toggle (Grid / List)
+
+Product Grid / List
+— Show a grid of product thumbnails (image, name, price)
+— Each product card should show product name, price, and hover effect (e.g. alternative view or “Quick View”)
+— Enough spacing, clean layout, consistent styling
+
+Footer / Call to Action
+— After product grid, include a section “We Create Jewelry That’s Uniquely Yours” with a call to “Design Your Own Jewellery” link or button
+— Contact info, support links, newsletter signup, social links, payment methods, etc.
+
+Styling / Aesthetic
+— Clean, elegant, minimal, white (or light) background
+— Use subtle lines, consistent typography, and spacing to match the reference
+— Emphasis on product images (well-sized images, consistent aspect ratio)
+
+Pagination
+— If many products, add page navigation (Page 1 / 2 / 3, Next)
+
+Responsiveness
+— Ensure the layout works on desktop, tablet, mobile
+
+Use the reference page as visual style guide.”
+
+Tips & Things to Check / Adjust
+
+Make sure your product images are uniform (same aspect ratio, background, image resolution) so the grid looks clean.
+
+Use consistent font sizes, weights, and color palette.
+
+If Refit AI supports component reuse, you can specify which parts are reusable (filter bar, product card, footer).
+
+Review spacing / padding / margins so things aren’t cramped.
+
+Check how hover / hover-effects / image overlay / “Quick View” show up.
+
+Test how many columns in the grid (4 columns desktop, 2 columns tablet, 1 column mobile).
+
+If your site has branding (logo, primary color), incorporate them but keep reference design’s structure.
