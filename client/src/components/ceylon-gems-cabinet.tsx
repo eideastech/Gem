@@ -1,11 +1,12 @@
 import { useQuery } from "@tanstack/react-query";
 import type { Gem } from "@shared/schema";
+import newCeylonSapphireImage from "@assets/unnamed (6)_1758781888189.webp";
 
 const ceylonGems = [
   {
     name: "Ceylon Blue Sapphire",
     type: "sapphire",
-    image: "/attached_assets/unnamed (6)_1758781888189.webp",
+    image: newCeylonSapphireImage,
     caratRange: "2.50 - 15.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Natural",
