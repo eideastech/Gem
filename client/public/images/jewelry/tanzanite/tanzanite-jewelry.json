@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "merelani-tanzanite-engagement-ring",
+    "name": "Merelani Tanzanite Engagement Ring",
+    "price": 12800,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Merelani Tanzanite",
+    "type": "Engagement Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_357ff4ff.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_da4429bf.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_357ff4ff.jpg",
+    "description": "Exquisite Merelani tanzanite engagement ring featuring a 3.2ct cushion-cut tanzanite in a vintage-inspired halo setting with diamond accents.",
+    "details": {
+      "caratWeight": "3.2ct",
+      "cut": "Cushion",
+      "color": "Vivid Blue-Purple",
+      "clarity": "VS1",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Vintage Halo Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Blue", "Engagement", "Merelani", "Cushion", "Premium"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "tanzanite-tennis-necklace",
+    "name": "Tanzanite Tennis Necklace",
+    "price": 28500,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Tanzanite",
+    "type": "Tennis Necklace",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_fbf4a2cf.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_47812ef6.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_fbf4a2cf.jpg",
+    "description": "Magnificent tanzanite tennis necklace with 42 perfectly matched oval tanzanites totaling 21.8 carats in platinum setting.",
+    "details": {
+      "caratWeight": "21.8ct total",
+      "cut": "Oval",
+      "color": "Violetish Blue",
+      "clarity": "VVS-VS",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Secure Prong Setting",
+      "certification": "Multiple GIA Certificates"
+    },
+    "tags": ["Purple", "Blue", "Tennis Necklace", "Oval", "Investment"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "violet-tanzanite-cocktail-ring",
+    "name": "Violet Tanzanite Cocktail Ring",
+    "price": 18900,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Violet Tanzanite",
+    "type": "Cocktail Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_0c1507c7.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_d448f9f5.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_0c1507c7.jpg",
+    "description": "Stunning violet tanzanite cocktail ring showcasing exceptional pleochroism in an art nouveau inspired mounting with diamond pavé.",
+    "details": {
+      "caratWeight": "6.84ct",
+      "cut": "Emerald",
+      "color": "Intense Violet",
+      "clarity": "VS2",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Art Nouveau Halo",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Violet", "Cocktail Ring", "Emerald Cut", "Rare"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "tanzanite-drop-earrings",
+    "name": "Tanzanite Drop Earrings",
+    "price": 8400,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Drop Earrings",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_38bd1cf4.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_306342fa.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_38bd1cf4.jpg",
+    "description": "Elegant tanzanite drop earrings featuring matched 2.1ct pear-shaped stones in delicate lever-back settings.",
+    "details": {
+      "caratWeight": "4.2ct total",
+      "cut": "Pear",
+      "color": "Blue-Purple",
+      "clarity": "VS1",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Lever-Back Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Blue", "Drop Earrings", "Pear", "Classic"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-solitaire-pendant",
+    "name": "Tanzanite Solitaire Pendant",
+    "price": 5800,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Pendant Necklace",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_c483a254.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_f0650d67.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_c483a254.jpg",
+    "description": "Timeless tanzanite solitaire pendant displaying exceptional color change properties in elegant four-prong setting.",
+    "details": {
+      "caratWeight": "2.95ct",
+      "cut": "Round Brilliant",
+      "color": "Trichroic Blue-Purple-Red",
+      "clarity": "VVS2",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Four-Prong Solitaire",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Blue", "Pendant", "Round", "Solitaire"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-eternity-band",
+    "name": "Tanzanite Eternity Band",
+    "price": 9200,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Tanzanite",
+    "type": "Eternity Band",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_357ff4ff.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_da4429bf.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_da4429bf.jpg",
+    "description": "Luxurious tanzanite eternity band featuring 18 princess-cut tanzanites in seamless channel setting.",
+    "details": {
+      "caratWeight": "5.4ct total",
+      "cut": "Princess",
+      "color": "Deep Blue-Purple",
+      "clarity": "VS",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Channel Setting",
+      "certification": "Multiple Certificates"
+    },
+    "tags": ["Purple", "Blue", "Eternity Band", "Princess", "Anniversary"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-three-stone-ring",
+    "name": "Tanzanite Three-Stone Ring",
+    "price": 14600,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Three-Stone Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_fbf4a2cf.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_47812ef6.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_47812ef6.jpg",
+    "description": "Classic three-stone ring featuring a 2.8ct center tanzanite flanked by matching 1.2ct stones in platinum mounting.",
+    "details": {
+      "caratWeight": "5.2ct total",
+      "cut": "Oval",
+      "color": "Vivid Blue-Purple",
+      "clarity": "VVS1",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Three-Stone Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Blue", "Three-Stone", "Oval", "Classic"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-stud-earrings",
+    "name": "Tanzanite Stud Earrings",
+    "price": 6700,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Stud Earrings",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_0c1507c7.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_d448f9f5.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_d448f9f5.jpg",
+    "description": "Classic tanzanite stud earrings featuring perfectly matched 1.8ct stones in secure bezel settings.",
+    "details": {
+      "caratWeight": "3.6ct total",
+      "cut": "Round Brilliant",
+      "color": "Blue-Purple",
+      "clarity": "VS1",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Bezel Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Blue", "Stud Earrings", "Round", "Classic"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-vintage-brooch",
+    "name": "Tanzanite Vintage Brooch",
+    "price": 11800,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Vintage Brooch",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_38bd1cf4.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_306342fa.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_306342fa.jpg",
+    "description": "Magnificent vintage-inspired tanzanite brooch featuring intricate filigree work and graduated tanzanite arrangement.",
+    "details": {
+      "caratWeight": "8.9ct total",
+      "cut": "Mixed Cuts",
+      "color": "Violetish Blue",
+      "clarity": "VS-VVS",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Vintage Filigree",
+      "certification": "Multiple Certificates"
+    },
+    "tags": ["Purple", "Blue", "Brooch", "Vintage", "Filigree"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-halo-ring",
+    "name": "Tanzanite Halo Ring",
+    "price": 7900,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Halo Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_c483a254.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_f0650d67.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_f0650d67.jpg",
+    "description": "Elegant tanzanite halo ring with brilliant diamond surround enhancing the center stone's exceptional pleochroism.",
+    "details": {
+      "caratWeight": "2.4ct center",
+      "cut": "Cushion",
+      "color": "Blue-Purple",
+      "clarity": "VS2",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Diamond Halo",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Purple", "Blue", "Halo Ring", "Cushion", "Diamond"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tanzanite-bracelet-tennis",
+    "name": "Tanzanite Tennis Bracelet",
+    "price": 16400,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Tanzanite",
+    "type": "Tennis Bracelet",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_357ff4ff.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_da4429bf.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_357ff4ff.jpg",
+    "description": "Stunning tanzanite tennis bracelet featuring 28 emerald-cut tanzanites in graduated sizes with secure clasp.",
+    "details": {
+      "caratWeight": "11.2ct total",
+      "cut": "Emerald",
+      "color": "Vivid Blue-Purple",
+      "clarity": "VS-VVS",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Prong Setting",
+      "certification": "Multiple Certificates"
+    },
+    "tags": ["Purple", "Blue", "Tennis Bracelet", "Emerald Cut", "Statement"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "tanzanite-chandelier-earrings",
+    "name": "Tanzanite Chandelier Earrings",
+    "price": 22500,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Tanzanite",
+    "type": "Chandelier Earrings",
+    "images": [
+      "/attached_assets/stock_images/luxury_tanzanite_jew_fbf4a2cf.jpg",
+      "/attached_assets/stock_images/luxury_tanzanite_jew_47812ef6.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_tanzanite_jew_fbf4a2cf.jpg",
+    "description": "Spectacular tanzanite chandelier earrings with cascading design showcasing multiple cuts and exceptional color saturation.",
+    "details": {
+      "caratWeight": "15.6ct total",
+      "cut": "Mixed Cuts",
+      "color": "Exceptional Blue-Purple",
+      "clarity": "VVS-VS",
+      "origin": "Merelani Hills, Tanzania",
+      "setting": "Chandelier Design",
+      "certification": "Multiple GIA Certificates"
+    },
+    "tags": ["Purple", "Blue", "Chandelier Earrings", "Mixed", "Museum Quality"],
+    "inStock": true,
+    "isFeatured": true
+  }
+]
