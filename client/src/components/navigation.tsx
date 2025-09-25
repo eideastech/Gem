@@ -768,14 +768,14 @@ export default function Navigation() {
                           />
                           <span>Yellow Gemstone Jewelry</span>
                         </Link>
-                        <a href="#brown-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-yellow-800 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-brown-jewelry">
+                        <Link href="/brown-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-amber-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-brown-jewelry">
                           <img 
                             src={brownGemstoneJewelryImage} 
                             alt="Brown Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Brown Gemstone Jewelry</span>
-                        </a>
+                        </Link>
                       </div>
                     </div>
 
@@ -978,6 +978,10 @@ export default function Navigation() {
                 <Link href="/yellow-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-yellow-jewelry">
                   <img src={yellowGemstoneJewelryImage} alt="Yellow Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Yellow Gemstone Jewelry</span>
+                </Link>
+                <Link href="/brown-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-amber-600" data-testid="mobile-nav-brown-jewelry">
+                  <img src={brownGemstoneJewelryImage} alt="Brown Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Brown Gemstone Jewelry</span>
                 </Link>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
