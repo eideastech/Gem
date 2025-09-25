@@ -800,14 +800,14 @@ export default function Navigation() {
                           />
                           <span>Sapphire Jewelry</span>
                         </Link>
-                        <a href="#tanzanite-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-tanzanite-jewelry">
+                        <Link href="/tanzanite-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-purple-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-tanzanite-jewelry">
                           <img 
                             src={tanzaniteJewelryImage} 
                             alt="Tanzanite Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Tanzanite Jewelry</span>
-                        </a>
+                        </Link>
                         <a href="#garnet-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-red-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-garnet-jewelry">
                           <img 
                             src={garnetJewelryImage} 
@@ -987,6 +987,7 @@ export default function Navigation() {
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
                 <Link href="/ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</Link>
                 <Link href="/sapphire-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-sapphire-jewelry">Sapphire Jewelry</Link>
+                <Link href="/tanzanite-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-purple-700" data-testid="mobile-nav-tanzanite-jewelry">Tanzanite Jewelry</Link>
                 <a href="#emerald-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-emerald-jewelry">Emerald Jewelry</a>
               </div>
             </div>
