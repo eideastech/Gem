@@ -5,7 +5,7 @@ const ceylonGems = [
   {
     name: "Ceylon Blue Sapphire",
     type: "sapphire",
-    image: "/attached_assets/0cfbcfde-5431-42b5-a64e-5ab7d2ba7809 (1)_1758127596723.webp",
+    image: "/attached_assets/unnamed (6)_1758781888189.webp",
     caratRange: "2.50 - 15.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Natural",
