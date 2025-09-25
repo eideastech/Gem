@@ -967,10 +967,10 @@ export default function Navigation() {
                   <img src={blueGemstoneJewelryImage} alt="Blue Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Blue Gemstone Jewelry</span>
                 </Link>
-                <a href="#pink-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">
+                <Link href="/pink-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">
                   <img src={pinkGemstoneJewelryImage} alt="Pink Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Pink Gemstone Jewelry</span>
-                </a>
+                </Link>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
                 <a href="#ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</a>
