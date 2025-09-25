@@ -1,0 +1,326 @@
+[
+  {
+    "slug": "ceylon-blue-sapphire-engagement-ring",
+    "name": "Ceylon Blue Sapphire Engagement Ring",
+    "price": 9200,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Ceylon Blue Sapphire",
+    "type": "Engagement Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_53561fb7.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_83164d07.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_53561fb7.jpg",
+    "description": "Exquisite Ceylon blue sapphire engagement ring featuring a 2.85ct oval-cut sapphire in a classic cathedral setting with diamond accents.",
+    "details": {
+      "caratWeight": "2.85ct",
+      "cut": "Oval",
+      "color": "Vivid Blue",
+      "clarity": "VS1",
+      "origin": "Ceylon (Sri Lanka)",
+      "setting": "Cathedral Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Blue", "Engagement", "Ceylon", "Oval", "Premium"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "kashmir-sapphire-tennis-necklace",
+    "name": "Kashmir Sapphire Tennis Necklace",
+    "price": 24500,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Kashmir Sapphire",
+    "type": "Tennis Necklace",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_f91a3936.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_5331bead.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_f91a3936.jpg",
+    "description": "Magnificent Kashmir sapphire tennis necklace with 35 perfectly matched round sapphires totaling 18.5 carats in platinum setting.",
+    "details": {
+      "caratWeight": "18.5ct total",
+      "cut": "Round Brilliant",
+      "color": "Cornflower Blue",
+      "clarity": "VVS",
+      "origin": "Kashmir",
+      "setting": "Bezel Setting",
+      "certification": "Gübelin Certified"
+    },
+    "tags": ["Blue", "Tennis Necklace", "Kashmir", "Round", "Investment"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "padparadscha-sapphire-cocktail-ring",
+    "name": "Padparadscha Sapphire Cocktail Ring",
+    "price": 15800,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Padparadscha Sapphire",
+    "type": "Cocktail Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_18480573.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_f4f9e2c0.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_18480573.jpg",
+    "description": "Rare padparadscha sapphire cocktail ring showcasing the sunset hues in an art deco inspired mounting with diamond pavé.",
+    "details": {
+      "caratWeight": "5.12ct",
+      "cut": "Cushion",
+      "color": "Lotus Pink-Orange",
+      "clarity": "VS2",
+      "origin": "Ceylon (Sri Lanka)",
+      "setting": "Art Deco Halo",
+      "certification": "SSEF Certified"
+    },
+    "tags": ["Pink", "Orange", "Cocktail Ring", "Padparadscha", "Rare"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "yellow-sapphire-stud-earrings",
+    "name": "Yellow Sapphire Stud Earrings",
+    "price": 4200,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Yellow Sapphire",
+    "type": "Stud Earrings",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_7105f914.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_0680a821.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_7105f914.jpg",
+    "description": "Brilliant yellow sapphire stud earrings featuring matched 1.25ct stones in elegant four-prong settings.",
+    "details": {
+      "caratWeight": "2.5ct total",
+      "cut": "Round Brilliant",
+      "color": "Canary Yellow",
+      "clarity": "VS1",
+      "origin": "Ceylon (Sri Lanka)",
+      "setting": "Four-Prong Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Yellow", "Stud Earrings", "Ceylon", "Round", "Classic"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "star-sapphire-cabochon-ring",
+    "name": "Star Sapphire Cabochon Ring",
+    "price": 7800,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Star Sapphire",
+    "type": "Statement Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_62d1886e.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_a43dac1b.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_62d1886e.jpg",
+    "description": "Mesmerizing star sapphire ring displaying a sharp six-ray star in a modern bezel setting with diamond shoulders.",
+    "details": {
+      "caratWeight": "8.74ct",
+      "cut": "Cabochon",
+      "color": "Deep Blue",
+      "clarity": "Translucent",
+      "origin": "Ceylon (Sri Lanka)",
+      "setting": "Bezel Setting",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Blue", "Star Sapphire", "Cabochon", "Statement", "Unique"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "pink-sapphire-eternity-band",
+    "name": "Pink Sapphire Eternity Band",
+    "price": 6900,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Pink Sapphire",
+    "type": "Eternity Band",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_53561fb7.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_83164d07.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_83164d07.jpg",
+    "description": "Delicate pink sapphire eternity band featuring 15 princess-cut sapphires in seamless channel setting.",
+    "details": {
+      "caratWeight": "3.75ct total",
+      "cut": "Princess",
+      "color": "Baby Pink",
+      "clarity": "VS",
+      "origin": "Madagascar",
+      "setting": "Channel Setting",
+      "certification": "AGL Certified"
+    },
+    "tags": ["Pink", "Eternity Band", "Princess", "Madagascar", "Romantic"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "blue-sapphire-three-stone-ring",
+    "name": "Blue Sapphire Three-Stone Ring",
+    "price": 11200,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Blue Sapphire",
+    "type": "Three-Stone Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_f91a3936.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_5331bead.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_5331bead.jpg",
+    "description": "Classic three-stone ring featuring a 2.1ct center sapphire flanked by matching 0.75ct stones in platinum mounting.",
+    "details": {
+      "caratWeight": "3.6ct total",
+      "cut": "Emerald",
+      "color": "Royal Blue",
+      "clarity": "VVS2",
+      "origin": "Ceylon (Sri Lanka)",
+      "setting": "Three-Stone Setting",
+      "certification": "SSEF Certified"
+    },
+    "tags": ["Blue", "Three-Stone", "Emerald Cut", "Ceylon", "Classic"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "white-sapphire-bridal-set",
+    "name": "White Sapphire Bridal Set",
+    "price": 5400,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "White Sapphire",
+    "type": "Bridal Set",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_18480573.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_f4f9e2c0.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_f4f9e2c0.jpg",
+    "description": "Elegant white sapphire bridal set featuring a 1.5ct center stone with matching diamond band in coordinated design.",
+    "details": {
+      "caratWeight": "1.5ct center",
+      "cut": "Round Brilliant",
+      "color": "Colorless",
+      "clarity": "VVS1",
+      "origin": "Ceylon (Sri Lanka)",
+      "setting": "Pave Halo",
+      "certification": "GIA Certified"
+    },
+    "tags": ["White", "Bridal Set", "Round", "Ceylon", "Wedding"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "orange-sapphire-pendant-necklace",
+    "name": "Orange Sapphire Pendant Necklace",
+    "price": 3800,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Orange Sapphire",
+    "type": "Pendant Necklace",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_7105f914.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_0680a821.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_0680a821.jpg",
+    "description": "Vibrant orange sapphire pendant showcasing brilliant fire in a modern floating design with delicate chain.",
+    "details": {
+      "caratWeight": "2.35ct",
+      "cut": "Pear",
+      "color": "Sunset Orange",
+      "clarity": "VS1",
+      "origin": "Madagascar",
+      "setting": "Floating Design",
+      "certification": "AGL Certified"
+    },
+    "tags": ["Orange", "Pendant", "Pear", "Madagascar", "Modern"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "teal-sapphire-vintage-ring",
+    "name": "Teal Sapphire Vintage Ring",
+    "price": 8900,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Teal Sapphire",
+    "type": "Vintage Ring",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_62d1886e.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_a43dac1b.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_a43dac1b.jpg",
+    "description": "Rare teal sapphire vintage-inspired ring featuring intricate milgrain details and geometric Art Deco design.",
+    "details": {
+      "caratWeight": "3.42ct",
+      "cut": "Asscher",
+      "color": "Teal Blue-Green",
+      "clarity": "VS2",
+      "origin": "Montana",
+      "setting": "Art Deco Vintage",
+      "certification": "GIA Certified"
+    },
+    "tags": ["Teal", "Vintage", "Asscher", "Montana", "Art Deco"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "multi-color-sapphire-bracelet",
+    "name": "Multi-Color Sapphire Bracelet",
+    "price": 12800,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Multi-Color Sapphire",
+    "type": "Tennis Bracelet",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_53561fb7.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_83164d07.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_53561fb7.jpg",
+    "description": "Stunning multi-color sapphire bracelet featuring rainbow hues including blue, pink, yellow, and orange sapphires.",
+    "details": {
+      "caratWeight": "14.2ct total",
+      "cut": "Mixed Cuts",
+      "color": "Rainbow Colors",
+      "clarity": "VS-VVS",
+      "origin": "Various Origins",
+      "setting": "Flexible Link",
+      "certification": "Multiple Certificates"
+    },
+    "tags": ["Multi-Color", "Bracelet", "Rainbow", "Mixed", "Statement"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "cornflower-blue-sapphire-earrings",
+    "name": "Cornflower Blue Sapphire Earrings",
+    "price": 16500,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Cornflower Blue Sapphire",
+    "type": "Drop Earrings",
+    "images": [
+      "/attached_assets/stock_images/luxury_sapphire_jewe_f91a3936.jpg",
+      "/attached_assets/stock_images/luxury_sapphire_jewe_5331bead.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/luxury_sapphire_jewe_f91a3936.jpg",
+    "description": "Exceptional cornflower blue sapphire drop earrings with perfectly matched 3ct stones and diamond halos.",
+    "details": {
+      "caratWeight": "6ct total",
+      "cut": "Oval",
+      "color": "Cornflower Blue",
+      "clarity": "VVS1",
+      "origin": "Kashmir",
+      "setting": "Halo Drop",
+      "certification": "Gübelin Certified"
+    },
+    "tags": ["Blue", "Drop Earrings", "Kashmir", "Oval", "Museum Quality"],
+    "inStock": true,
+    "isFeatured": true
+  }
+]
