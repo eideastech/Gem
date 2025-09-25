@@ -816,40 +816,6 @@ export default function Navigation() {
                           />
                           <span>Garnet Jewelry</span>
                         </Link>
-                        
-                        <p className="text-sm font-medium text-navy mb-2 mt-4">Group B</p>
-                        <a href="#emerald-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-emerald-jewelry">
-                          <img 
-                            src={emeraldJewelryImage} 
-                            alt="Emerald Jewelry" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Emerald Jewelry</span>
-                        </a>
-                        <a href="#tsavorite-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-tsavorite-jewelry">
-                          <img 
-                            src={tsavoriteJewelryImage} 
-                            alt="Tsavorite Jewelry" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Tsavorite Jewelry</span>
-                        </a>
-                        <a href="#chrome-diopside-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-green-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-chrome-diopside-jewelry">
-                          <img 
-                            src={chromeDiopsideJewelryImage} 
-                            alt="Chrome Diopside Jewelry" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Chrome Diopside Jewelry</span>
-                        </a>
-                        <a href="#peridot-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-green-500 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-peridot-jewelry">
-                          <img 
-                            src={peridotJewelryImage} 
-                            alt="Peridot Jewelry" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Peridot Jewelry</span>
-                        </a>
                       </div>
                     </div>
 
