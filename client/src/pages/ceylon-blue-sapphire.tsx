@@ -30,7 +30,7 @@ import ceylonSapphire155 from "@assets/ChatGPT Image Aug 27, 2025, 04_49_23 PM_1
 import newCeylonBlueSapphire567 from "@assets/ChatGPT Image Aug 27, 2025, 06_58_18 PM_1756301351594.webp";
 import ceylonBlueSapphire298 from "@assets/ChatGPT Image Aug 27, 2025, 07_04_16 PM_1756301713869.webp";
 import ceylonBlueSapphire345 from "@assets/ChatGPT Image Aug 27, 2025, 07_09_27 PM_1756302031275.webp";
-import mainCeylonSapphireImage from "@assets/b_s_main_1758778698699.webp";
+import mainCeylonSapphireImage from "@assets/0cfbcfde-5431-42b5-a64e-5ab7d2ba7809 (1)_1758127596723.webp";
 
 // Sample Ceylon Blue Sapphire variants
 const ceylonSapphires = [
