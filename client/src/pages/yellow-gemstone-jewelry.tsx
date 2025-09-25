@@ -466,9 +466,8 @@ export default function YellowGemstoneJewelryPage() {
                 {sortedJewelry.map((item) => (
                   <MinimalProductCard
                     key={item.slug}
-                    product={item}
+                    ring={item}
                     productType="yellow-gemstone-jewelry"
-                    viewMode={viewMode}
                   />
                 ))}
               </div>
