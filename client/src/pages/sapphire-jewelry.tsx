@@ -519,18 +519,8 @@ export default function SapphireJewelryPage() {
               {sortedJewelry.map((item) => (
                 <MinimalProductCard
                   key={item.slug}
-                  product={{
-                    id: item.slug,
-                    name: item.name,
-                    price: `$${item.price.toLocaleString()}`,
-                    image: item.thumbnail,
-                    images: item.images,
-                    style: item.style,
-                    inStock: item.inStock
-                  }}
+                  ring={item}
                   productType="sapphire-jewelry"
-                  className="bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200"
-                  data-testid={`jewelry-card-${item.slug}`}
                 />
               ))}
             </div>
