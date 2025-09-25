@@ -4,7 +4,7 @@ import type { Ring, Earring, Pendant, Bracelet } from "@shared/schema";
 
 interface MinimalProductCardProps {
   ring: Ring | Earring | Pendant | Bracelet;
-  productType?: 'rings' | 'earrings' | 'pendants' | 'bracelets' | 'golden-rings' | 'golden-pendants' | 'golden-earrings' | 'silver-rings' | 'silver-earrings' | 'silver-pendants' | 'silver-bracelets' | 'red-gemstone-jewelry' | 'green-gemstone-jewelry' | 'blue-gemstone-jewelry' | 'pink-gemstone-jewelry' | 'purple-gemstone-jewelry' | 'yellow-gemstone-jewelry';
+  productType?: 'rings' | 'earrings' | 'pendants' | 'bracelets' | 'golden-rings' | 'golden-pendants' | 'golden-earrings' | 'silver-rings' | 'silver-earrings' | 'silver-pendants' | 'silver-bracelets' | 'red-gemstone-jewelry' | 'green-gemstone-jewelry' | 'blue-gemstone-jewelry' | 'pink-gemstone-jewelry' | 'purple-gemstone-jewelry' | 'yellow-gemstone-jewelry' | 'brown-gemstone-jewelry';
 }
 
 export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {
@@ -24,7 +24,7 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
   
   // Generate appropriate route and test IDs based on product type
   const baseRoute = `/jewelry/${productType}`;
-  const productPrefix = productType === 'earrings' ? 'earring' : productType === 'pendants' ? 'pendant' : productType === 'bracelets' ? 'bracelet' : productType === 'golden-rings' ? 'ring' : productType === 'golden-pendants' ? 'pendant' : productType === 'golden-earrings' ? 'earring' : productType === 'silver-rings' ? 'ring' : productType === 'silver-earrings' ? 'earring' : productType === 'silver-pendants' ? 'pendant' : productType === 'silver-bracelets' ? 'bracelet' : productType === 'red-gemstone-jewelry' ? 'jewelry' : productType === 'green-gemstone-jewelry' ? 'jewelry' : productType === 'blue-gemstone-jewelry' ? 'jewelry' : productType === 'pink-gemstone-jewelry' ? 'jewelry' : productType === 'purple-gemstone-jewelry' ? 'jewelry' : productType === 'yellow-gemstone-jewelry' ? 'jewelry' : 'ring';
+  const productPrefix = productType === 'earrings' ? 'earring' : productType === 'pendants' ? 'pendant' : productType === 'bracelets' ? 'bracelet' : productType === 'golden-rings' ? 'ring' : productType === 'golden-pendants' ? 'pendant' : productType === 'golden-earrings' ? 'earring' : productType === 'silver-rings' ? 'ring' : productType === 'silver-earrings' ? 'earring' : productType === 'silver-pendants' ? 'pendant' : productType === 'silver-bracelets' ? 'bracelet' : productType === 'red-gemstone-jewelry' ? 'jewelry' : productType === 'green-gemstone-jewelry' ? 'jewelry' : productType === 'blue-gemstone-jewelry' ? 'jewelry' : productType === 'pink-gemstone-jewelry' ? 'jewelry' : productType === 'purple-gemstone-jewelry' ? 'jewelry' : productType === 'yellow-gemstone-jewelry' ? 'jewelry' : productType === 'brown-gemstone-jewelry' ? 'jewelry' : 'ring';
 
   return (
     <Link 
