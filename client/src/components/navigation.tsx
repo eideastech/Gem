@@ -784,14 +784,14 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Gemstone</h3>
                       <div className="space-y-1">
                         <p className="text-sm font-medium text-navy mb-2">Group A</p>
-                        <a href="#ruby-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ruby-jewelry">
+                        <Link href="/ruby-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ruby-jewelry">
                           <img 
                             src={rubyJewelryImage} 
                             alt="Ruby Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ruby Jewelry</span>
-                        </a>
+                        </Link>
                         <a href="#sapphire-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-sapphire-jewelry">
                           <img 
                             src={sapphireJewelryImage} 
@@ -985,7 +985,7 @@ export default function Navigation() {
                 </Link>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
-                <a href="#ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</a>
+                <Link href="/ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</Link>
                 <a href="#sapphire-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-sapphire-jewelry">Sapphire Jewelry</a>
                 <a href="#emerald-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-emerald-jewelry">Emerald Jewelry</a>
               </div>

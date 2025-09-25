@@ -1,0 +1,319 @@
+[
+  {
+    "slug": "burmese-ruby-engagement-ring",
+    "name": "Burmese Ruby Engagement Ring",
+    "price": 8500,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Burmese Ruby",
+    "type": "Ring",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_d1b1d46f.jpg",
+      "/attached_assets/stock_images/professional_ruby_je_b5acc5c2.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_d1b1d46f.jpg",
+    "description": "A stunning Burmese ruby engagement ring featuring a vivid red ruby center stone surrounded by brilliant diamonds in elegant 18K white gold setting.",
+    "details": {
+      "caratWeight": "2.45 ct",
+      "cut": "Oval",
+      "color": "Pigeon Blood Red",
+      "clarity": "VS",
+      "origin": "Myanmar (Burma)",
+      "setting": "Halo",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "engagement", "white gold", "luxury", "burmese", "oval", "halo"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "thai-ruby-tennis-necklace",
+    "name": "Thai Ruby Tennis Necklace",
+    "price": 15200,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Thai Ruby",
+    "type": "Necklace",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_f4e319ea.jpg",
+      "/attached_assets/stock_images/professional_ruby_je_136a4ac7.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_f4e319ea.jpg",
+    "description": "An exquisite tennis necklace featuring graduated Thai rubies in warm 18K yellow gold settings, perfect for special occasions.",
+    "details": {
+      "caratWeight": "12.8 ct total",
+      "cut": "Round Brilliant",
+      "color": "Deep Red",
+      "clarity": "VS-SI",
+      "origin": "Thailand",
+      "length": "16 inches",
+      "certification": "AGL Certified"
+    },
+    "tags": ["ruby", "red", "tennis", "necklace", "yellow gold", "luxury", "thai", "round"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "mozambique-ruby-stud-earrings",
+    "name": "Mozambique Ruby Stud Earrings",
+    "price": 4750,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Mozambique Ruby",
+    "type": "Earrings",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_0dddff00.jpg",
+      "/attached_assets/stock_images/professional_ruby_je_6097a195.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_0dddff00.jpg",
+    "description": "Classic platinum stud earrings featuring matched Mozambique rubies with exceptional color and clarity.",
+    "details": {
+      "caratWeight": "3.2 ct total",
+      "cut": "Cushion",
+      "color": "Vivid Red",
+      "clarity": "VVS",
+      "origin": "Mozambique",
+      "setting": "Four Prong",
+      "certification": "Gübelin Certified"
+    },
+    "tags": ["ruby", "red", "stud", "earrings", "platinum", "luxury", "mozambique", "cushion"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-diamond-bracelet",
+    "name": "Ruby Diamond Bracelet",
+    "price": 11800,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Bracelet",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_062f56e7.jpg",
+      "/attached_assets/stock_images/professional_ruby_je_8c7eff17.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_062f56e7.jpg",
+    "description": "An elegant alternating ruby and diamond bracelet in warm 18K rose gold, featuring exceptional craftsmanship and brilliant stones.",
+    "details": {
+      "caratWeight": "8.5 ct ruby, 2.1 ct diamond",
+      "cut": "Oval and Round",
+      "color": "Deep Red",
+      "clarity": "VS-VVS",
+      "origin": "Various",
+      "length": "7 inches",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "diamond", "bracelet", "rose gold", "luxury", "oval", "alternating"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "vintage-ruby-cocktail-ring",
+    "name": "Vintage Ruby Cocktail Ring",
+    "price": 6900,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Ruby",
+    "type": "Ring",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_6a3ca1d8.jpg",
+      "/attached_assets/stock_images/professional_ruby_je_0898a50d.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_6a3ca1d8.jpg",
+    "description": "A magnificent vintage-inspired cocktail ring featuring a large central ruby surrounded by smaller rubies in ornate 14K yellow gold setting.",
+    "details": {
+      "caratWeight": "5.8 ct total",
+      "cut": "Emerald and Round",
+      "color": "Rich Red",
+      "clarity": "VS",
+      "origin": "Various",
+      "setting": "Cluster",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "vintage", "cocktail", "yellow gold", "cluster", "emerald cut", "statement"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "star-ruby-pendant",
+    "name": "Star Ruby Pendant",
+    "price": 3200,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Star Ruby",
+    "type": "Pendant",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_d1b1d46f.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_d1b1d46f.jpg",
+    "description": "A mystical star ruby pendant showcasing the rare asterism phenomenon in an elegant sterling silver setting.",
+    "details": {
+      "caratWeight": "4.2 ct",
+      "cut": "Cabochon",
+      "color": "Deep Red with Star",
+      "clarity": "Translucent",
+      "origin": "Myanmar",
+      "setting": "Bezel",
+      "certification": "AGL Certified"
+    },
+    "tags": ["ruby", "red", "star", "pendant", "silver", "cabochon", "asterism", "myanmar"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "pigeon-blood-ruby-ring",
+    "name": "Pigeon Blood Ruby Ring",
+    "price": 22500,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Pigeon Blood Ruby",
+    "type": "Ring",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_b5acc5c2.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_b5acc5c2.jpg",
+    "description": "An exceptional pigeon blood ruby ring, the finest quality of ruby with the most sought-after color in premium platinum setting.",
+    "details": {
+      "caratWeight": "3.85 ct",
+      "cut": "Cushion",
+      "color": "Pigeon Blood Red",
+      "clarity": "VVS",
+      "origin": "Myanmar (Burma)",
+      "setting": "Three Stone",
+      "certification": "Gübelin Certified"
+    },
+    "tags": ["ruby", "red", "pigeon blood", "platinum", "luxury", "cushion", "burmese", "investment"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "ruby-drop-earrings",
+    "name": "Ruby Drop Earrings",
+    "price": 7200,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Ruby",
+    "type": "Earrings",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_f4e319ea.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_f4e319ea.jpg",
+    "description": "Elegant ruby drop earrings featuring pear-shaped rubies suspended from diamond-set tops in 18K white gold.",
+    "details": {
+      "caratWeight": "4.6 ct ruby, 0.8 ct diamond",
+      "cut": "Pear and Round",
+      "color": "Vivid Red",
+      "clarity": "VS",
+      "origin": "Thailand",
+      "setting": "Lever Back",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "drop", "earrings", "white gold", "pear", "diamond", "elegant"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-eternity-band",
+    "name": "Ruby Eternity Band",
+    "price": 5400,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Ruby",
+    "type": "Ring",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_136a4ac7.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_136a4ac7.jpg",
+    "description": "A beautiful ruby eternity band featuring perfectly matched round rubies in classic 18K yellow gold channel setting.",
+    "details": {
+      "caratWeight": "3.2 ct total",
+      "cut": "Round Brilliant",
+      "color": "Deep Red",
+      "clarity": "VS",
+      "origin": "Various",
+      "setting": "Channel",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "eternity", "band", "yellow gold", "round", "channel", "wedding"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-flower-brooch",
+    "name": "Ruby Flower Brooch",
+    "price": 4800,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "type": "Brooch",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_0dddff00.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_0dddff00.jpg",
+    "description": "An artistic ruby flower brooch with ruby petals and diamond accents in warm 18K rose gold, perfect for special occasions.",
+    "details": {
+      "caratWeight": "6.2 ct ruby, 1.1 ct diamond",
+      "cut": "Various",
+      "color": "Deep Red",
+      "clarity": "VS-SI",
+      "origin": "Various",
+      "setting": "Prong and Pavé",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "flower", "brooch", "rose gold", "diamond", "artistic", "vintage"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "ruby-statement-necklace",
+    "name": "Ruby Statement Necklace",
+    "price": 18500,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Ruby",
+    "type": "Necklace",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_6097a195.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_6097a195.jpg",
+    "description": "A breathtaking ruby statement necklace featuring graduated rubies with diamond accents in luxurious platinum setting.",
+    "details": {
+      "caratWeight": "28.5 ct ruby, 5.2 ct diamond",
+      "cut": "Various",
+      "color": "Vivid Red",
+      "clarity": "VS-VVS",
+      "origin": "Myanmar and Thailand",
+      "length": "18 inches",
+      "certification": "Gübelin Certified"
+    },
+    "tags": ["ruby", "red", "statement", "necklace", "platinum", "diamond", "graduated", "luxury"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "ruby-cufflinks",
+    "name": "Ruby Cufflinks",
+    "price": 3600,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Ruby",
+    "type": "Cufflinks",
+    "images": [
+      "/attached_assets/stock_images/professional_ruby_je_062f56e7.jpg"
+    ],
+    "thumbnail": "/attached_assets/stock_images/professional_ruby_je_062f56e7.jpg",
+    "description": "Sophisticated ruby cufflinks featuring matched oval rubies in elegant 18K white gold settings, perfect for formal occasions.",
+    "details": {
+      "caratWeight": "2.4 ct total",
+      "cut": "Oval",
+      "color": "Deep Red",
+      "clarity": "VS",
+      "origin": "Thailand",
+      "setting": "Bezel",
+      "certification": "GIA Certified"
+    },
+    "tags": ["ruby", "red", "cufflinks", "white gold", "oval", "formal", "men", "luxury"],
+    "inStock": true,
+    "isFeatured": false
+  }
+]
