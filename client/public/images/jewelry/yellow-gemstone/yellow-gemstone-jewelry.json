@@ -1,0 +1,409 @@
+[
+  {
+    "slug": "citrine-diamond-ring-18k-yellow-gold",
+    "name": "Citrine Diamond Ring - 18K Yellow Gold",
+    "type": "Ring",
+    "price": 9850,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Citrine",
+    "style": "Luxury",
+    "thumbnail": "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_604e3794.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-01",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_604e3794.jpg",
+      "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_ed4f0db4.jpg"
+    ],
+    "description": "Radiant Brazilian citrine ring featuring a stunning 4.2 carat emerald cut center stone surrounded by brilliant diamonds in 18K yellow gold.",
+    "details": {
+      "caratWeight": "4.2 ct",
+      "cut": "Emerald",
+      "metal": "18K Yellow Gold",
+      "totalDiamonds": "0.55 ct",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Citrine", "18K Yellow Gold", "Diamond", "Luxury", "$5k-10k", "Featured"]
+  },
+  {
+    "slug": "yellow-sapphire-drop-earrings-18k-gold",
+    "name": "Yellow Sapphire Drop Earrings - 18K Gold",
+    "type": "Earrings",
+    "price": 11950,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Elegant",
+    "thumbnail": "/images/jewelry/yellow-gemstone/yellow_sapphire_earr_ab84d2c1.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-20",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/yellow_sapphire_earr_ab84d2c1.jpg",
+      "/images/jewelry/yellow-gemstone/yellow_sapphire_earr_71dfd2d7.jpg"
+    ],
+    "description": "Exquisite Ceylon yellow sapphire drop earrings with diamond accents, showcasing the vibrant golden brilliance of natural sapphires.",
+    "details": {
+      "caratWeight": "3.8 ct total",
+      "cut": "Oval",
+      "metal": "18K Yellow Gold",
+      "totalDiamonds": "0.28 ct",
+      "length": "1.5 inches"
+    },
+    "tags": ["Earrings", "Yellow Sapphire", "18K Yellow Gold", "Diamond", "Drop", "$10k-15k", "Featured"]
+  },
+  {
+    "slug": "golden-beryl-pendant-18k-gold-chain",
+    "name": "Golden Beryl Pendant - 18K Gold Chain",
+    "type": "Pendant",
+    "price": 7450,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Golden Beryl",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/golden_beryl_pendant_7512e92d.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-15",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/golden_beryl_pendant_7512e92d.jpg",
+      "/images/jewelry/yellow-gemstone/golden_beryl_pendant_28c7eaea.jpg"
+    ],
+    "description": "Magnificent golden beryl pendant featuring a 5.2 carat cushion cut stone with exceptional clarity and brilliant golden fire.",
+    "details": {
+      "caratWeight": "5.2 ct",
+      "cut": "Cushion",
+      "metal": "18K Yellow Gold",
+      "chainLength": "18 inches",
+      "pendantSize": "15mm x 12mm"
+    },
+    "tags": ["Pendant", "Golden Beryl", "18K Yellow Gold", "Cushion Cut", "$5k-10k"]
+  },
+  {
+    "slug": "yellow-topaz-tennis-bracelet-14k-gold",
+    "name": "Yellow Topaz Tennis Bracelet - 14K Gold",
+    "type": "Bracelet",
+    "price": 4850,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Yellow Topaz",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_87c4196f.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-05",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_87c4196f.jpg",
+      "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_687cf5e9.jpg"
+    ],
+    "description": "Classic yellow topaz tennis bracelet featuring 22 round brilliant cut stones perfectly matched for color intensity and clarity.",
+    "details": {
+      "caratWeight": "15.8 ct total",
+      "cut": "Round Brilliant",
+      "metal": "14K Yellow Gold",
+      "length": "7.25 inches",
+      "stoneCount": "22"
+    },
+    "tags": ["Bracelet", "Yellow Topaz", "14K Yellow Gold", "Tennis", "$1k-5k"]
+  },
+  {
+    "slug": "canary-diamond-engagement-ring-platinum",
+    "name": "Canary Diamond Engagement Ring - Platinum",
+    "type": "Ring",
+    "price": 24950,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Canary Diamond",
+    "style": "Luxury",
+    "thumbnail": "/images/jewelry/yellow-gemstone/canary_yellow_diamon_a0bdb214.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-25",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/canary_yellow_diamon_a0bdb214.jpg",
+      "/images/jewelry/yellow-gemstone/canary_yellow_diamon_91d11843.jpg"
+    ],
+    "description": "Rare fancy vivid yellow diamond engagement ring featuring a 2.1 carat radiant cut canary diamond in platinum setting with white diamond accents.",
+    "details": {
+      "caratWeight": "2.1 ct",
+      "cut": "Radiant",
+      "metal": "Platinum",
+      "colorGrade": "Fancy Vivid Yellow",
+      "clarity": "VS1",
+      "size": "6 (Resizable)"
+    },
+    "tags": ["Ring", "Canary Diamond", "Platinum", "Engagement", "Luxury", "$20k+", "Featured"]
+  },
+  {
+    "slug": "amber-vintage-earrings-14k-gold",
+    "name": "Amber Vintage Earrings - 14K Gold",
+    "type": "Earrings",
+    "price": 3250,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Amber",
+    "style": "Vintage",
+    "thumbnail": "/images/jewelry/yellow-gemstone/amber_gemstone_earri_aeb3d7cf.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-10",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/amber_gemstone_earri_aeb3d7cf.jpg",
+      "/images/jewelry/yellow-gemstone/amber_gemstone_earri_7455edad.jpg"
+    ],
+    "description": "Vintage-inspired Baltic amber earrings featuring warm honey-colored stones with beautiful inclusions in ornate 14K gold settings.",
+    "details": {
+      "caratWeight": "8.5 ct total",
+      "origin": "Baltic",
+      "metal": "14K Yellow Gold",
+      "style": "Art Deco",
+      "length": "1.8 inches"
+    },
+    "tags": ["Earrings", "Amber", "14K Yellow Gold", "Vintage", "Baltic", "$1k-5k"]
+  },
+  {
+    "slug": "citrine-cluster-cocktail-ring-rose-gold",
+    "name": "Citrine Cluster Cocktail Ring - Rose Gold",
+    "type": "Ring",
+    "price": 5950,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Citrine",
+    "style": "Modern",
+    "thumbnail": "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_d731b16b.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-30",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_d731b16b.jpg",
+      "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_ed4f0db4.jpg"
+    ],
+    "description": "Bold modern cocktail ring featuring a cluster of brilliant citrine stones in varying cuts, creating a stunning sunburst effect.",
+    "details": {
+      "caratWeight": "8.2 ct total",
+      "cut": "Mixed",
+      "metal": "18K Rose Gold",
+      "design": "Cluster",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Citrine", "18K Rose Gold", "Cocktail", "Modern", "$5k-10k"]
+  },
+  {
+    "slug": "yellow-sapphire-halo-stud-earrings-white-gold",
+    "name": "Yellow Sapphire Halo Stud Earrings - White Gold",
+    "type": "Earrings",
+    "price": 8750,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/yellow_sapphire_earr_af6f3b9a.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-12",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/yellow_sapphire_earr_af6f3b9a.jpg",
+      "/images/jewelry/yellow-gemstone/yellow_sapphire_earr_71dfd2d7.jpg"
+    ],
+    "description": "Elegant yellow sapphire stud earrings with diamond halos, featuring perfectly matched Ceylon sapphires in white gold settings.",
+    "details": {
+      "caratWeight": "2.4 ct total",
+      "cut": "Round",
+      "metal": "18K White Gold",
+      "totalDiamonds": "0.48 ct",
+      "diameter": "8mm"
+    },
+    "tags": ["Earrings", "Yellow Sapphire", "18K White Gold", "Halo", "Stud", "$5k-10k"]
+  },
+  {
+    "slug": "golden-beryl-art-deco-necklace-platinum",
+    "name": "Golden Beryl Art Deco Necklace - Platinum",
+    "type": "Necklace",
+    "price": 15750,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Golden Beryl",
+    "style": "Art Deco",
+    "thumbnail": "/images/jewelry/yellow-gemstone/golden_beryl_pendant_1f926486.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-18",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/golden_beryl_pendant_1f926486.jpg",
+      "/images/jewelry/yellow-gemstone/golden_beryl_pendant_28c7eaea.jpg"
+    ],
+    "description": "Magnificent Art Deco inspired necklace featuring a spectacular 12.8 carat golden beryl centerpiece with geometric diamond motifs.",
+    "details": {
+      "caratWeight": "12.8 ct",
+      "cut": "Emerald",
+      "metal": "Platinum",
+      "totalDiamonds": "1.25 ct",
+      "length": "16 inches"
+    },
+    "tags": ["Necklace", "Golden Beryl", "Platinum", "Art Deco", "Diamond", "$15k-20k", "Featured"]
+  },
+  {
+    "slug": "yellow-topaz-statement-cuff-bracelet-gold",
+    "name": "Yellow Topaz Statement Cuff Bracelet - Gold",
+    "type": "Bracelet",
+    "price": 6850,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Yellow Topaz",
+    "style": "Modern",
+    "thumbnail": "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_2063296a.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-08",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_2063296a.jpg",
+      "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_687cf5e9.jpg"
+    ],
+    "description": "Bold contemporary cuff bracelet featuring three large emerald cut yellow topaz stones in a sleek geometric gold setting.",
+    "details": {
+      "caratWeight": "18.5 ct total",
+      "cut": "Emerald",
+      "metal": "18K Yellow Gold",
+      "width": "25mm",
+      "adjustable": "Yes"
+    },
+    "tags": ["Bracelet", "Yellow Topaz", "18K Yellow Gold", "Cuff", "Statement", "$5k-10k"]
+  },
+  {
+    "slug": "canary-diamond-halo-pendant-yellow-gold",
+    "name": "Canary Diamond Halo Pendant - Yellow Gold",
+    "type": "Pendant",
+    "price": 18950,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Canary Diamond",
+    "style": "Luxury",
+    "thumbnail": "/images/jewelry/yellow-gemstone/canary_yellow_diamon_dab4896a.jpg",
+    "inStock": true,
+    "addedAt": "2024-08-28",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/canary_yellow_diamon_dab4896a.jpg",
+      "/images/jewelry/yellow-gemstone/canary_yellow_diamon_91d11843.jpg"
+    ],
+    "description": "Extraordinary fancy yellow diamond pendant featuring a 1.8 carat cushion cut canary diamond surrounded by brilliant white diamonds.",
+    "details": {
+      "caratWeight": "1.8 ct",
+      "cut": "Cushion",
+      "metal": "18K Yellow Gold",
+      "colorGrade": "Fancy Yellow",
+      "totalDiamonds": "0.65 ct",
+      "chainLength": "20 inches"
+    },
+    "tags": ["Pendant", "Canary Diamond", "18K Yellow Gold", "Halo", "Luxury", "$15k-20k", "Featured"]
+  },
+  {
+    "slug": "amber-bohemian-chandelier-earrings-gold",
+    "name": "Amber Bohemian Chandelier Earrings - Gold",
+    "type": "Earrings",
+    "price": 4250,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Amber",
+    "style": "Bohemian",
+    "thumbnail": "/images/jewelry/yellow-gemstone/amber_gemstone_earri_ab238a74.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-15",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/amber_gemstone_earri_ab238a74.jpg",
+      "/images/jewelry/yellow-gemstone/amber_gemstone_earri_7455edad.jpg"
+    ],
+    "description": "Dramatic bohemian chandelier earrings featuring multiple graduated amber drops in warm honey and cognac tones.",
+    "details": {
+      "caratWeight": "12.2 ct total",
+      "origin": "Dominican",
+      "metal": "14K Yellow Gold",
+      "style": "Chandelier",
+      "length": "3.2 inches"
+    },
+    "tags": ["Earrings", "Amber", "14K Yellow Gold", "Chandelier", "Bohemian", "$1k-5k"]
+  },
+  {
+    "slug": "citrine-vintage-brooch-pin-antique-gold",
+    "name": "Citrine Vintage Brooch Pin - Antique Gold",
+    "type": "Brooch",
+    "price": 3850,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Citrine",
+    "style": "Vintage",
+    "thumbnail": "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_604e3794.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-20",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_604e3794.jpg",
+      "/images/jewelry/yellow-gemstone/luxury_yellow_citrin_ed4f0db4.jpg"
+    ],
+    "description": "Exquisite vintage-style brooch featuring a magnificent oval citrine centerpiece surrounded by delicate filigree work in antique gold.",
+    "details": {
+      "caratWeight": "6.8 ct",
+      "cut": "Oval",
+      "metal": "18K Yellow Gold",
+      "era": "Victorian Style",
+      "size": "45mm x 35mm"
+    },
+    "tags": ["Brooch", "Citrine", "18K Yellow Gold", "Vintage", "Victorian", "$1k-5k"]
+  },
+  {
+    "slug": "yellow-topaz-three-stone-ring-white-gold",
+    "name": "Yellow Topaz Three Stone Ring - White Gold",
+    "type": "Ring",
+    "price": 5450,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Yellow Topaz",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_87c4196f.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-18",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_87c4196f.jpg",
+      "/images/jewelry/yellow-gemstone/yellow_topaz_bracele_2063296a.jpg"
+    ],
+    "description": "Elegant three stone ring featuring a center yellow topaz flanked by two matching stones in a classic white gold cathedral setting.",
+    "details": {
+      "caratWeight": "7.5 ct total",
+      "cut": "Oval",
+      "metal": "14K White Gold",
+      "setting": "Cathedral",
+      "size": "6.5 (Resizable)"
+    },
+    "tags": ["Ring", "Yellow Topaz", "14K White Gold", "Three Stone", "Classic", "$5k-10k"]
+  },
+  {
+    "slug": "golden-beryl-modern-bypass-ring-rose-gold",
+    "name": "Golden Beryl Modern Bypass Ring - Rose Gold",
+    "type": "Ring",
+    "price": 7250,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Golden Beryl",
+    "style": "Modern",
+    "thumbnail": "/images/jewelry/yellow-gemstone/golden_beryl_pendant_7512e92d.jpg",
+    "inStock": true,
+    "addedAt": "2024-09-22",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/golden_beryl_pendant_7512e92d.jpg",
+      "/images/jewelry/yellow-gemstone/golden_beryl_pendant_1f926486.jpg"
+    ],
+    "description": "Contemporary bypass ring design featuring two pear-shaped golden beryl stones crossing in an elegant infinity-inspired setting.",
+    "details": {
+      "caratWeight": "4.6 ct total",
+      "cut": "Pear",
+      "metal": "18K Rose Gold",
+      "design": "Bypass",
+      "size": "7 (Resizable)"
+    },
+    "tags": ["Ring", "Golden Beryl", "18K Rose Gold", "Bypass", "Modern", "$5k-10k"]
+  }
+]
