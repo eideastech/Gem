@@ -74,6 +74,16 @@ Extended Ceylon gem pages from 7 to 12 total pages, all following consistent cey
 - Updated App.tsx routing to include all 12 Ceylon gemstone pages
 - Integrated multi-language translations throughout navigation menus and page components
 
+**Navigation Simplification and Ceylon Blue Sapphire Enhancement (September 25, 2025):**
+- Completely removed "Gemstones" section from both desktop mega menu and mobile navigation per user request
+- Simplified navigation structure to only display Ceylon Gems and Jewelry sections
+- Updated Ceylon Blue Sapphire main page with new high-quality sapphire image (b_s_main_1758778698699.webp)
+- Added detailed specifications box to Ceylon Blue Sapphire page featuring:
+  - Weight Range: 2.50 - 15.00 ct
+  - Origin: Ratnapura, Sri Lanka
+- Specifications displayed in elegant blue-themed box with proper styling and layout
+- Navigation now cleaner and more focused on core Ceylon gemstone offerings
+
 ## System Architecture
 
 ### Frontend Architecture
