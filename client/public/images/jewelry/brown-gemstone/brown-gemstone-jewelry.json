@@ -1,0 +1,392 @@
+[
+  {
+    "slug": "smoky-quartz-vintage-ring",
+    "name": "Smoky Quartz Vintage Ring",
+    "price": 4500,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Smoky Quartz",
+    "type": "Ring",
+    "images": [
+      "/images/jewelry/brown-gemstone/brown_gemstone_jewel_ddc38e83.jpg",
+      "/images/jewelry/brown-gemstone/brown_gemstone_jewel_cdfa15e4.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/brown_gemstone_jewel_ddc38e83.jpg",
+    "description": "A sophisticated vintage-inspired ring featuring a large smoky quartz center stone set in warm 18K rose gold with intricate filigree details.",
+    "details": {
+      "caratWeight": "8.5 ct",
+      "cut": "Cushion",
+      "clarity": "Eye Clean",
+      "treatment": "Natural",
+      "setting": "Prong Setting",
+      "bandWidth": "3mm"
+    },
+    "tags": ["Brown", "Vintage", "Smoky Quartz", "Rose Gold"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "cognac-diamond-pendant-necklace",
+    "name": "Cognac Diamond Pendant Necklace",
+    "price": 12500,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Cognac Diamond",
+    "type": "Pendant",
+    "images": [
+      "/images/jewelry/brown-gemstone/cognac_diamond_penda_b105400a.jpg",
+      "/images/jewelry/brown-gemstone/cognac_diamond_penda_c39768bb.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/cognac_diamond_penda_b105400a.jpg",
+    "description": "An exquisite cognac diamond pendant featuring a brilliant round-cut center stone surrounded by white diamond accents in luxurious 18K yellow gold.",
+    "details": {
+      "caratWeight": "2.3 ct center, 0.8 ct accents",
+      "cut": "Round Brilliant",
+      "clarity": "SI1",
+      "treatment": "Natural Color",
+      "chainLength": "18 inches",
+      "pendantSize": "15mm"
+    },
+    "tags": ["Brown", "Cognac Diamond", "Yellow Gold", "Luxury"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "citrine-drop-earrings",
+    "name": "Citrine Drop Earrings",
+    "price": 3200,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Citrine",
+    "type": "Earrings",
+    "images": [
+      "/images/jewelry/brown-gemstone/citrine_earrings_bro_258be43c.jpg",
+      "/images/jewelry/brown-gemstone/citrine_earrings_bro_926a915e.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/citrine_earrings_bro_258be43c.jpg",
+    "description": "Elegant citrine drop earrings showcasing warm honey-colored pear-shaped stones in classic 14K yellow gold settings with secure leverback closures.",
+    "details": {
+      "caratWeight": "6.0 ct each",
+      "cut": "Pear",
+      "clarity": "Eye Clean",
+      "treatment": "Heat Enhanced",
+      "setting": "Bezel Setting",
+      "dropLength": "25mm"
+    },
+    "tags": ["Brown", "Citrine", "Yellow Gold", "Drop Earrings"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "tiger-eye-beaded-bracelet",
+    "name": "Tiger's Eye Beaded Bracelet",
+    "price": 850,
+    "currency": "USD",
+    "metal": "Silver",
+    "primaryGem": "Tiger's Eye",
+    "type": "Bracelet",
+    "images": [
+      "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_66abb44e.jpg",
+      "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_2a52990f.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_66abb44e.jpg",
+    "description": "A striking tiger's eye beaded bracelet featuring chatoyant brown and gold striped stones with sterling silver accents and adjustable clasp.",
+    "details": {
+      "beadSize": "8mm",
+      "braceletLength": "7.5 inches adjustable",
+      "treatment": "Natural",
+      "clasp": "Sterling Silver Toggle",
+      "weight": "25g",
+      "origin": "South Africa"
+    },
+    "tags": ["Brown", "Tiger's Eye", "Silver", "Beaded", "Casual"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "hessonite-garnet-cocktail-ring",
+    "name": "Hessonite Garnet Cocktail Ring",
+    "price": 5800,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Hessonite Garnet",
+    "type": "Ring",
+    "images": [
+      "/images/jewelry/brown-gemstone/brown_garnet_hessoni_b6c23eab.jpg",
+      "/images/jewelry/brown-gemstone/brown_garnet_hessoni_c26e97af.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/brown_garnet_hessoni_b6c23eab.jpg",
+    "description": "A bold cocktail ring featuring a large oval hessonite garnet in warm cinnamon tones, set in an ornate 18K yellow gold mounting with detailed gallery work.",
+    "details": {
+      "caratWeight": "12.8 ct",
+      "cut": "Oval",
+      "clarity": "Eye Clean",
+      "treatment": "Natural",
+      "setting": "Elaborate Prong Setting",
+      "ringSize": "7 (resizable)"
+    },
+    "tags": ["Brown", "Hessonite Garnet", "Yellow Gold", "Cocktail Ring"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "chocolate-moonstone-brooch",
+    "name": "Chocolate Moonstone Art Deco Brooch",
+    "price": 2400,
+    "currency": "USD",
+    "metal": "Silver",
+    "primaryGem": "Chocolate Moonstone",
+    "type": "Brooch",
+    "images": [
+      "/images/jewelry/brown-gemstone/chocolate_moonstone__a70a90f6.jpg",
+      "/images/jewelry/brown-gemstone/chocolate_moonstone__27d8e2a3.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/chocolate_moonstone__a70a90f6.jpg",
+    "description": "An Art Deco-inspired brooch featuring a cabochon chocolate moonstone with subtle adularescence, set in sterling silver with geometric design elements.",
+    "details": {
+      "caratWeight": "15.2 ct",
+      "cut": "Cabochon",
+      "clarity": "Translucent",
+      "treatment": "Natural",
+      "broochSize": "40mm x 25mm",
+      "vintage": "Art Deco Style"
+    },
+    "tags": ["Brown", "Chocolate Moonstone", "Silver", "Art Deco", "Vintage"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "brown-diamond-stud-earrings",
+    "name": "Brown Diamond Stud Earrings",
+    "price": 8900,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Brown Diamond",
+    "type": "Earrings",
+    "images": [
+      "/images/jewelry/brown-gemstone/citrine_earrings_bro_218a407a.jpg",
+      "/images/jewelry/brown-gemstone/cognac_diamond_penda_41491dd7.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/citrine_earrings_bro_218a407a.jpg",
+    "description": "Classic brown diamond stud earrings featuring perfectly matched round brilliant-cut stones in secure 18K rose gold four-prong settings.",
+    "details": {
+      "caratWeight": "1.5 ct each (3.0 ct total)",
+      "cut": "Round Brilliant",
+      "clarity": "SI2",
+      "treatment": "Natural Color",
+      "setting": "Four-Prong Setting",
+      "backing": "Friction Post and Back"
+    },
+    "tags": ["Brown", "Brown Diamond", "Rose Gold", "Stud Earrings"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "smoky-quartz-tennis-bracelet",
+    "name": "Smoky Quartz Tennis Bracelet",
+    "price": 6200,
+    "currency": "USD",
+    "metal": "18K White Gold",
+    "primaryGem": "Smoky Quartz",
+    "type": "Bracelet",
+    "images": [
+      "/images/jewelry/brown-gemstone/brown_gemstone_jewel_76efdfe8.jpg",
+      "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_6f1662b5.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/brown_gemstone_jewel_76efdfe8.jpg",
+    "description": "An elegant tennis bracelet featuring graduated smoky quartz stones in warm brown tones, set in 18K white gold with a secure box clasp and safety chain.",
+    "details": {
+      "caratWeight": "35.0 ct total",
+      "cut": "Round",
+      "clarity": "Eye Clean",
+      "treatment": "Natural",
+      "braceletLength": "7 inches",
+      "stoneCount": "28 stones"
+    },
+    "tags": ["Brown", "Smoky Quartz", "White Gold", "Tennis Bracelet"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "cognac-sapphire-halo-ring",
+    "name": "Cognac Sapphire Halo Ring",
+    "price": 9500,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Cognac Sapphire",
+    "type": "Ring",
+    "images": [
+      "/images/jewelry/brown-gemstone/brown_garnet_hessoni_73a03df3.jpg",
+      "/images/jewelry/brown-gemstone/brown_gemstone_jewel_cdfa15e4.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/brown_garnet_hessoni_73a03df3.jpg",
+    "description": "A sophisticated halo ring featuring a rich cognac sapphire center stone surrounded by brilliant white diamonds in luxurious 18K yellow gold.",
+    "details": {
+      "caratWeight": "3.2 ct center, 0.75 ct halo",
+      "cut": "Oval",
+      "clarity": "Eye Clean",
+      "treatment": "Heat Enhanced",
+      "setting": "Halo Setting",
+      "ringSize": "6.5 (resizable)"
+    },
+    "tags": ["Brown", "Cognac Sapphire", "Yellow Gold", "Halo Ring"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "brown-tourmaline-pendant",
+    "name": "Brown Tourmaline Pendant",
+    "price": 3800,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Brown Tourmaline",
+    "type": "Pendant",
+    "images": [
+      "/images/jewelry/brown-gemstone/chocolate_moonstone__39c08eca.jpg",
+      "/images/jewelry/brown-gemstone/cognac_diamond_penda_c39768bb.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/chocolate_moonstone__39c08eca.jpg",
+    "description": "A striking brown tourmaline pendant featuring an emerald-cut stone in rich chocolate tones, elegantly suspended from a delicate 14K rose gold chain.",
+    "details": {
+      "caratWeight": "7.8 ct",
+      "cut": "Emerald",
+      "clarity": "Eye Clean",
+      "treatment": "Natural",
+      "chainLength": "20 inches",
+      "pendantSize": "18mm x 12mm"
+    },
+    "tags": ["Brown", "Brown Tourmaline", "Rose Gold", "Pendant"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "andalusite-vintage-ring",
+    "name": "Andalusite Vintage Ring",
+    "price": 4100,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Andalusite",
+    "type": "Ring",
+    "images": [
+      "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_2a52990f.jpg",
+      "/images/jewelry/brown-gemstone/brown_gemstone_jewel_ddc38e83.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_2a52990f.jpg",
+    "description": "A unique vintage-style ring featuring pleochroic andalusite that displays brown, green, and yellow colors depending on the viewing angle, set in classic 14K yellow gold.",
+    "details": {
+      "caratWeight": "4.6 ct",
+      "cut": "Cushion",
+      "clarity": "Eye Clean",
+      "treatment": "Natural",
+      "setting": "Cathedral Setting",
+      "pleochroism": "Brown/Green/Yellow"
+    },
+    "tags": ["Brown", "Andalusite", "Yellow Gold", "Vintage", "Color-Change"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "smoky-topaz-chandelier-earrings",
+    "name": "Smoky Topaz Chandelier Earrings",
+    "price": 5400,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Smoky Topaz",
+    "type": "Earrings",
+    "images": [
+      "/images/jewelry/brown-gemstone/citrine_earrings_bro_926a915e.jpg",
+      "/images/jewelry/brown-gemstone/chocolate_moonstone__27d8e2a3.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/citrine_earrings_bro_926a915e.jpg",
+    "description": "Dramatic chandelier earrings featuring cascading smoky topaz stones in graduated sizes, set in warm 18K rose gold with intricate metalwork details.",
+    "details": {
+      "caratWeight": "18.5 ct total each earring",
+      "cut": "Mixed (Oval, Pear, Round)",
+      "clarity": "Eye Clean",
+      "treatment": "Natural",
+      "earringLength": "65mm",
+      "closure": "Leverback"
+    },
+    "tags": ["Brown", "Smoky Topaz", "Rose Gold", "Chandelier Earrings"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "bronze-pearl-strand-necklace",
+    "name": "Bronze Pearl Strand Necklace",
+    "price": 2800,
+    "currency": "USD",
+    "metal": "14K Yellow Gold",
+    "primaryGem": "Bronze Pearls",
+    "type": "Necklace",
+    "images": [
+      "/images/jewelry/brown-gemstone/cognac_diamond_penda_41491dd7.jpg",
+      "/images/jewelry/brown-gemstone/tiger_eye_bracelet_b_66abb44e.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/cognac_diamond_penda_41491dd7.jpg",
+    "description": "A lustrous strand of bronze-colored South Sea pearls with rich chocolate overtones, finished with an elegant 14K yellow gold clasp set with diamonds.",
+    "details": {
+      "pearlSize": "10-12mm",
+      "pearlType": "South Sea Cultured",
+      "strandLength": "18 inches",
+      "luster": "High",
+      "surface": "Clean",
+      "clasp": "Diamond-set 14K Gold"
+    },
+    "tags": ["Brown", "Bronze Pearls", "Yellow Gold", "Strand Necklace"],
+    "inStock": true,
+    "isFeatured": false
+  },
+  {
+    "slug": "chocolate-diamond-cluster-ring",
+    "name": "Chocolate Diamond Cluster Ring",
+    "price": 11200,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Chocolate Diamond",
+    "type": "Ring",
+    "images": [
+      "/images/jewelry/brown-gemstone/brown_garnet_hessoni_c26e97af.jpg",
+      "/images/jewelry/brown-gemstone/brown_gemstone_jewel_76efdfe8.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/brown_garnet_hessoni_c26e97af.jpg",
+    "description": "An opulent cluster ring featuring multiple chocolate diamonds in varying sizes, creating a dramatic floral motif in warm 18K rose gold setting.",
+    "details": {
+      "caratWeight": "4.8 ct total",
+      "cut": "Round Brilliant",
+      "clarity": "SI1-SI2",
+      "treatment": "Natural Color",
+      "setting": "Shared Prong Cluster",
+      "clusterDiameter": "20mm"
+    },
+    "tags": ["Brown", "Chocolate Diamond", "Rose Gold", "Cluster Ring"],
+    "inStock": true,
+    "isFeatured": true
+  },
+  {
+    "slug": "golden-citrine-statement-necklace",
+    "name": "Golden Citrine Statement Necklace",
+    "price": 7600,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Golden Citrine",
+    "type": "Necklace",
+    "images": [
+      "/images/jewelry/brown-gemstone/chocolate_moonstone__a70a90f6.jpg",
+      "/images/jewelry/brown-gemstone/citrine_earrings_bro_258be43c.jpg"
+    ],
+    "thumbnail": "/images/jewelry/brown-gemstone/chocolate_moonstone__a70a90f6.jpg",
+    "description": "A stunning statement necklace featuring a large golden citrine centerpiece surrounded by smaller citrine stations, all set in luxurious 18K yellow gold.",
+    "details": {
+      "caratWeight": "45.0 ct total",
+      "cut": "Mixed (Oval center, Round stations)",
+      "clarity": "Eye Clean",
+      "treatment": "Heat Enhanced",
+      "necklaceLength": "22 inches",
+      "centerpieceSize": "25mm x 18mm"
+    },
+    "tags": ["Brown", "Golden Citrine", "Yellow Gold", "Statement Necklace"],
+    "inStock": true,
+    "isFeatured": true
+  }
+]
