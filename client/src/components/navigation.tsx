@@ -752,22 +752,22 @@ export default function Navigation() {
                           />
                           <span>Pink Gemstone Jewelry</span>
                         </Link>
-                        <a href="#purple-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-purple-jewelry">
+                        <Link href="/purple-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-purple-jewelry">
                           <img 
                             src={purpleGemstoneJewelryImage} 
                             alt="Purple Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Purple Gemstone Jewelry</span>
-                        </a>
-                        <a href="#yellow-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-yellow-jewelry">
+                        </Link>
+                        <Link href="/yellow-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-yellow-jewelry">
                           <img 
                             src={yellowGemstoneJewelryImage} 
                             alt="Yellow Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Yellow Gemstone Jewelry</span>
-                        </a>
+                        </Link>
                         <a href="#brown-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-yellow-800 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-brown-jewelry">
                           <img 
                             src={brownGemstoneJewelryImage} 
@@ -970,6 +970,14 @@ export default function Navigation() {
                 <Link href="/pink-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">
                   <img src={pinkGemstoneJewelryImage} alt="Pink Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Pink Gemstone Jewelry</span>
+                </Link>
+                <Link href="/purple-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-purple-600" data-testid="mobile-nav-purple-jewelry">
+                  <img src={purpleGemstoneJewelryImage} alt="Purple Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Purple Gemstone Jewelry</span>
+                </Link>
+                <Link href="/yellow-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-yellow-jewelry">
+                  <img src={yellowGemstoneJewelryImage} alt="Yellow Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <span>Yellow Gemstone Jewelry</span>
                 </Link>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
