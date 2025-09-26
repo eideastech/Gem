@@ -1,17 +1,11 @@
 import { useQuery } from "@tanstack/react-query";
 import type { Gem } from "@shared/schema";
-import newCeylonSapphireImage from "@assets/unnamed (6)_1758781888189.webp";
-import newPadparadschaImage from "@assets/Gemini_Generated_Image_uugmn0uugmn0uugm_1758782491129.webp";
-import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
-import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
-import goldenRingsImage from "@assets/IMG_8753_1756050526831.webp";
-import silverPendantsImage from "@assets/ChatGPT Image Aug 25, 2025, 11_56_45 AM_1756103308502.webp";
 
 const ceylonGems = [
   {
     name: "Ceylon Blue Sapphire",
     type: "sapphire",
-    image: newCeylonSapphireImage,
+    image: "/attached_assets/unnamed (6)_1758781888189.webp",
     caratRange: "2.50 - 15.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Natural",
@@ -20,7 +14,7 @@ const ceylonGems = [
   {
     name: "Padparadscha",
     type: "sapphire",
-    image: newPadparadschaImage,
+    image: "/src/assets/2.jpg",
     caratRange: "1.25 - 8.50 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Rare",
@@ -97,109 +91,6 @@ export default function CeylonGemsCabinet() {
           </p>
         </div>
 
-        {/* Related Gemstone Collections Section */}
-        <div className="mb-16">
-          <div className="text-center mb-12">
-            <h3 className="text-3xl font-serif font-bold text-charcoal mb-4" data-testid="gem-cabinet-subtitle">
-              Discover Our Gem Cabinet
-            </h3>
-            <p className="text-lg text-navy max-w-3xl mx-auto leading-relaxed">
-              Explore the rich variety of Sri Lankan gemstones
-            </p>
-            <p className="text-base text-navy max-w-4xl mx-auto mt-4 leading-relaxed">
-              Each gemstone in our curated collection represents the pinnacle of Ceylon's geological artistry. From the legendary cornflower blue sapphires to the rare padparadscha, every stone tells a story of millions of years in formation, bringing you the Earth's most treasured natural masterpieces.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="group relative overflow-hidden rounded-xl shadow-gem hover:shadow-luxury transition-all duration-300">
-              <img 
-                src={newCeylonSapphireImage} 
-                alt="Ceylon Blue Sapphires"
-                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                data-testid="related-sapphires-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <div className="absolute bottom-4 left-4 text-white">
-                <h4 className="font-serif font-bold text-lg">Ceylon Sapphires</h4>
-                <p className="text-sm opacity-90">Royal Blue Collection</p>
-              </div>
-            </div>
-            
-            <div className="group relative overflow-hidden rounded-xl shadow-gem hover:shadow-luxury transition-all duration-300">
-              <img 
-                src={newPadparadschaImage} 
-                alt="Padparadscha Sapphires"
-                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                data-testid="related-padparadscha-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <div className="absolute bottom-4 left-4 text-white">
-                <h4 className="font-serif font-bold text-lg">Padparadscha</h4>
-                <p className="text-sm opacity-90">Sunset Treasures</p>
-              </div>
-            </div>
-            
-            <div className="group relative overflow-hidden rounded-xl shadow-gem hover:shadow-luxury transition-all duration-300">
-              <img 
-                src={ceylonRubyImage} 
-                alt="Ceylon Rubies"
-                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                data-testid="related-rubies-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <div className="absolute bottom-4 left-4 text-white">
-                <h4 className="font-serif font-bold text-lg">Ceylon Rubies</h4>
-                <p className="text-sm opacity-90">Pigeon Blood Red</p>
-              </div>
-            </div>
-            
-            <div className="group relative overflow-hidden rounded-xl shadow-gem hover:shadow-luxury transition-all duration-300">
-              <img 
-                src={ceylonEmeraldImage} 
-                alt="Ceylon Emeralds"
-                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                data-testid="related-emeralds-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <div className="absolute bottom-4 left-4 text-white">
-                <h4 className="font-serif font-bold text-lg">Ceylon Emeralds</h4>
-                <p className="text-sm opacity-90">Vivid Green Gems</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
-            <div className="group relative overflow-hidden rounded-xl shadow-gem hover:shadow-luxury transition-all duration-300">
-              <img 
-                src={goldenRingsImage} 
-                alt="Golden Jewelry Collection"
-                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                data-testid="related-golden-jewelry-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <div className="absolute bottom-4 left-4 text-white">
-                <h4 className="font-serif font-bold text-lg">Golden Jewelry</h4>
-                <p className="text-sm opacity-90">Handcrafted Elegance</p>
-              </div>
-            </div>
-            
-            <div className="group relative overflow-hidden rounded-xl shadow-gem hover:shadow-luxury transition-all duration-300">
-              <img 
-                src={silverPendantsImage} 
-                alt="Silver Pendant Collection"
-                className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-500"
-                data-testid="related-silver-jewelry-image"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-              <div className="absolute bottom-4 left-4 text-white">
-                <h4 className="font-serif font-bold text-lg">Silver Collection</h4>
-                <p className="text-sm opacity-90">Premium Pendants</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {ceylonGems.map((gem, index) => (
             <div 
