@@ -1,6 +1,13 @@
 import { useQuery } from "@tanstack/react-query";
 import type { Gem } from "@shared/schema";
 import newCeylonBlueSapphireImage from "@assets/b_s_main_1758940626422.webp";
+import padparadschaImage from "@assets/Padparadscha_mainSep 29, 2025, 02_32_06 PM_1759144781935.webp";
+import alexandriteImage from "@assets/Alexandrite_Image Sep 29, 2025, 03_16_22 PM_1759144793318.png";
+import catsEyeImage from "@assets/Cat's Eye_Image Sep 29, 2025, 04_06_18 PM_1759144804104.webp";
+import starSapphireImage from "@assets/Star Sapphire_Image Sep 29, 2025, 05_09_36 PM_1759146083135.webp";
+import rubyImage from "@assets/Ruby_Image Sep 29, 2025, 04_19_42 PM_1759146094152.webp";
+import spinelImage from "@assets/Spinel_Image Sep 29, 2025, 04_27_19 PM_1759146103687.webp";
+import tourmalineImage from "@assets/Tourmaline_Image Sep 29, 2025, 04_32_24 PM_1759146113128.webp";
 
 const ceylonGems = [
   {
@@ -15,7 +22,7 @@ const ceylonGems = [
   {
     name: "Padparadscha",
     type: "sapphire",
-    image: "/src/assets/2.jpg",
+    image: padparadschaImage,
     caratRange: "1.25 - 8.50 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Rare",
@@ -24,7 +31,7 @@ const ceylonGems = [
   {
     name: "Alexandrite",
     type: "alexandrite",
-    image: "/src/assets/3.jpg",
+    image: alexandriteImage,
     caratRange: "0.75 - 5.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Color Change",
@@ -33,7 +40,7 @@ const ceylonGems = [
   {
     name: "Cat's Eye",
     type: "chrysoberyl",
-    image: "/src/assets/4.jpg",
+    image: catsEyeImage,
     caratRange: "3.00 - 12.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Certified",
@@ -42,7 +49,7 @@ const ceylonGems = [
   {
     name: "Star Sapphire",
     type: "sapphire",
-    image: "/src/assets/5.jpg",
+    image: starSapphireImage,
     caratRange: "5.00 - 25.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Asterism",
@@ -51,7 +58,7 @@ const ceylonGems = [
   {
     name: "Ruby",
     type: "ruby",
-    image: "/src/assets/6.jpg",
+    image: rubyImage,
     caratRange: "1.50 - 10.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Natural",
@@ -60,7 +67,7 @@ const ceylonGems = [
   {
     name: "Spinel",
     type: "spinel",
-    image: "/src/assets/7.jpg",
+    image: spinelImage,
     caratRange: "2.00 - 8.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Certified",
@@ -69,7 +76,7 @@ const ceylonGems = [
   {
     name: "Tourmaline",
     type: "tourmaline",
-    image: "/src/assets/8.jpg",
+    image: tourmalineImage,
     caratRange: "1.00 - 6.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Quality",
