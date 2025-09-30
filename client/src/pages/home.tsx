@@ -26,14 +26,6 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
-              <img 
-                src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
-                alt="Investment Gemstones Collection" 
-                className="rounded-2xl shadow-luxury w-full"
-                data-testid="investment-hero-image"
-              />
-            </div>
-            <div>
               <span className="text-emerald font-semibold tracking-wide uppercase" data-testid="investment-category">
                 Investment Gemstones
               </span>
@@ -83,6 +75,44 @@ export default function Home() {
               >
                 Shop Investment Gemstones
               </a>
+            </div>
+            
+            <div className="space-y-6">
+              <div className="relative group">
+                <img 
+                  src="/attached_assets/b_s_main_1758940626422.webp" 
+                  alt="Ceylon Blue Sapphire - Investment Grade" 
+                  className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
+                  data-testid="investment-sapphire-image"
+                />
+                <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
+                  <p className="text-sm font-semibold text-sapphire">Ceylon Blue Sapphire</p>
+                </div>
+              </div>
+              
+              <div className="relative group">
+                <img 
+                  src="/attached_assets/Ruby_Image Sep 29, 2025, 04_19_42 PM_1759146094152.webp" 
+                  alt="Ceylon Ruby - Investment Grade" 
+                  className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
+                  data-testid="investment-ruby-image"
+                />
+                <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
+                  <p className="text-sm font-semibold text-ruby">Ceylon Ruby</p>
+                </div>
+              </div>
+              
+              <div className="relative group">
+                <img 
+                  src="/attached_assets/Padparadscha_mainSep 29, 2025, 02_32_06 PM_1759144781935.webp" 
+                  alt="Padparadscha Sapphire - Investment Grade" 
+                  className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
+                  data-testid="investment-padparadscha-image"
+                />
+                <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
+                  <p className="text-sm font-semibold text-gold">Padparadscha Sapphire</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
