@@ -147,17 +147,11 @@ export default function CeylonGemsCabinet() {
         </div>
         
         <div className="mt-16">
-          <h3 className="text-5xl font-serif font-bold text-charcoal mb-12 text-center tracking-wide">
-            THE ISLAND OF GEMS HERITAGE
-          </h3>
-          
-          <div className="w-full">
-            <img 
-              src="/attached_assets/a500f3f2-0553-43af-a444-96de019a0023_1759275163348.webp" 
-              alt="Ceylon Gemstones Collection - Sapphire, Ruby, Padparadscha" 
-              className="w-full rounded-2xl shadow-luxury"
-            />
-          </div>
+          <img 
+            src="/attached_assets/b0612791-b26d-4d69-8a7b-1546982d8e26_1759276227763.webp" 
+            alt="The Island of Gems Heritage - Ceylon Gemstones Collection" 
+            className="w-full rounded-2xl shadow-luxury"
+          />
         </div>
         
         <div className="text-center mt-12">
