@@ -147,36 +147,16 @@ export default function CeylonGemsCabinet() {
         </div>
         
         <div className="mt-16">
-          <h3 className="text-5xl font-serif font-bold text-charcoal mb-16 text-center tracking-wide">
+          <h3 className="text-5xl font-serif font-bold text-charcoal mb-12 text-center tracking-wide">
             THE ISLAND OF GEMS HERITAGE
           </h3>
           
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="space-y-6">
-              <p className="text-lg text-charcoal leading-relaxed">
-                Natural Sri Lankan gemstones are among the Earth's most beautiful and rarest treasures. For over 2,000 years, 
-                the ancient island of Ceylon has been renowned as the <strong>'Ratna-Dweepa'</strong> or Island of Gems, 
-                producing some of the world's finest sapphires, rubies, and rare gemstones.
-              </p>
-              <p className="text-lg text-charcoal leading-relaxed">
-                Each stone is unique, shaped over millions of years through geological processes in the gem-rich gravels of Ratnapura, 
-                giving Ceylon gems their extraordinary <strong>color, brilliance, and inner charm</strong>. From the legendary 
-                cornflower blue of Ceylon sapphires to the rare lotus blossom hue of padparadscha, these gemstones captivate with 
-                their diversity and timeless beauty.
-              </p>
-              <p className="text-lg text-charcoal leading-relaxed">
-                European collectors particularly value Ceylon gems for their <strong>exceptional clarity, natural beauty, and ethical sourcing</strong>, 
-                making them the perfect choice for both investment and luxury jewelry collections.
-              </p>
-            </div>
-            
-            <div className="flex justify-center lg:justify-end">
-              <img 
-                src="/attached_assets/a500f3f2-0553-43af-a444-96de019a0023_1759275163348.webp" 
-                alt="Ceylon Gemstones Collection - Sapphire, Ruby, Padparadscha" 
-                className="w-full max-w-lg rounded-2xl shadow-luxury"
-              />
-            </div>
+          <div className="w-full">
+            <img 
+              src="/attached_assets/a500f3f2-0553-43af-a444-96de019a0023_1759275163348.webp" 
+              alt="Ceylon Gemstones Collection - Sapphire, Ruby, Padparadscha" 
+              className="w-full rounded-2xl shadow-luxury"
+            />
           </div>
         </div>
         
