@@ -220,8 +220,8 @@ export default function Home() {
             
             <div className="text-center" data-testid="feature-investment">
               <img 
-                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300" 
-                alt="Investment Grade Gems" 
+                src="/attached_assets/Gemini_Generated_Image_ftvua9ftvua9ftvu_1759218130845.webp" 
+                alt="Investment Grade Ceylon Gems with Appreciation Chart" 
                 className="w-full h-48 object-cover rounded-2xl shadow-gem mb-6"
               />
               <h3 className="text-xl font-serif font-bold text-charcoal mb-4">Proven Investment Value</h3>
@@ -233,8 +233,8 @@ export default function Home() {
             
             <div className="text-center" data-testid="feature-ethical">
               <img 
-                src="https://pixabay.com/get/g06e1a6772fc8f5b29d8cb4225db34afac7bd0d5a3c2116e4cde4667b41fe7b0b8332264c7669c1377d2690f97b48b8b09f19ecffa71e06093054fa24de12ce97_1280.jpg" 
-                alt="Ethical Ceylon Gem Mining" 
+                src="/attached_assets/unnamed (7)_1759272240347.webp" 
+                alt="Traditional Sri Lankan Gem Mining Community" 
                 className="w-full h-48 object-cover rounded-2xl shadow-gem mb-6"
               />
               <h3 className="text-xl font-serif font-bold text-charcoal mb-4">Ethical & Sustainable</h3>
