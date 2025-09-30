@@ -184,7 +184,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/pendants/sapphire-pendant.png" 
+                src="/attached_assets/stock_images/elegant_sapphire_pen_b4f62148.jpg" 
                 alt="Pendants" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -272,7 +272,7 @@ export default function JewelryShowcase() {
             
             <Link href="/silver-bracelet" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/silver-bracelets/sterling_silver_bracelet_with_sapphire_chain_01a8c0a1.jpg" 
+                src="/attached_assets/stock_images/sterling_silver_brac_51694837.jpg" 
                 alt="Silver Bracelets" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
