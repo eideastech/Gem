@@ -207,8 +207,8 @@ export default function Home() {
             
             <div className="text-center" data-testid="feature-standards">
               <img 
-                src="https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300" 
-                alt="European Luxury Standards" 
+                src="/attached_assets/Gemini_Generated_Image_b2q1bgb2q1bgb2q1_1759217935928.webp" 
+                alt="Master Artisan Crafting Luxury Jewelry" 
                 className="w-full h-48 object-cover rounded-2xl shadow-gem mb-6"
               />
               <h3 className="text-xl font-serif font-bold text-charcoal mb-4">European Luxury Standards</h3>
