@@ -2,6 +2,28 @@ import { Link } from "wouter";
 
 const jewelryCollections = [
   {
+    id: "rings-blue-sapphire",
+    name: "Blue Sapphire Solitaire Ring",
+    type: "Ring",
+    image: "/images/jewelry/rings/blue-sapphire-solitaire.png",
+    gemstone: "Blue Sapphire",
+    metal: "Platinum",
+    price: "€5,850",
+    link: "/jewelry/rings",
+    color: "text-sapphire"
+  },
+  {
+    id: "golden-earrings-luxury",
+    name: "Luxury Golden Drop Earrings",
+    type: "Earrings",
+    image: "/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg",
+    gemstone: "Ceylon Gems",
+    metal: "18K Yellow Gold",
+    price: "LKR 2,850,000",
+    link: "/jewelry/golden-earrings",
+    color: "text-gold"
+  },
+  {
     id: "silver-pendants-amethyst",
     name: "Sterling Silver Amethyst Pendant",
     type: "Pendant",
@@ -13,25 +35,91 @@ const jewelryCollections = [
     color: "text-purple-600"
   },
   {
-    id: "golden-earrings-emerald",
-    name: "18K Golden Emerald Earrings",
-    type: "Earrings",
-    image: "/images/jewelry/golden-earrings/18k_yellow_gold_emer_bb4bc0f0.jpg",
+    id: "bracelets-diamond-tennis",
+    name: "Elegant Diamond Tennis Bracelet",
+    type: "Bracelet",
+    image: "/images/jewelry/bracelets/elegant_diamond_tenn_91f53b33.jpg",
+    gemstone: "Diamonds",
+    metal: "18K White Gold",
+    price: "€8,950",
+    link: "/jewelry/bracelets",
+    color: "text-gray-400"
+  },
+  {
+    id: "golden-rings-emerald",
+    name: "Emerald Gold Engagement Ring",
+    type: "Ring",
+    image: "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
     gemstone: "Emerald",
     metal: "18K Yellow Gold",
-    price: "LKR 1,850,000",
-    link: "/jewelry/golden-earrings",
+    price: "€4,250",
+    link: "/jewelry/golden-rings",
     color: "text-emerald-600"
   },
   {
-    id: "silver-pendants-sapphire",
-    name: "Sterling Silver Blue Sapphire Pendant",
+    id: "silver-earrings-amethyst",
+    name: "Sterling Silver Amethyst Earrings",
+    type: "Earrings",
+    image: "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg",
+    gemstone: "Amethyst",
+    metal: "Sterling Silver",
+    price: "$185 USD",
+    link: "/jewelry/silver-earrings",
+    color: "text-purple-600"
+  },
+  {
+    id: "golden-pendants-luxury",
+    name: "Professional Golden Pendant",
     type: "Pendant",
-    image: "/images/jewelry/silver-pendants/sterling_silver_sapp_c397feb3.jpg",
+    image: "/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg",
+    gemstone: "Rare Ceylon Gem",
+    metal: "18K Yellow Gold",
+    price: "LKR 1,650,000",
+    link: "/jewelry/golden-pendants",
+    color: "text-gold"
+  },
+  {
+    id: "silver-rings-gemstone",
+    name: "Sterling Silver Gemstone Ring",
+    type: "Ring",
+    image: "/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg",
+    gemstone: "Natural Gemstone",
+    metal: "Sterling Silver",
+    price: "$295 USD",
+    link: "/jewelry/silver-rings",
+    color: "text-sapphire"
+  },
+  {
+    id: "earrings-sapphire-stud",
+    name: "Blue Sapphire Stud Earrings",
+    type: "Earrings",
+    image: "/images/jewelry/earrings/blue-sapphire-stud.png",
+    gemstone: "Blue Sapphire",
+    metal: "Platinum",
+    price: "€3,450",
+    link: "/jewelry/earrings",
+    color: "text-sapphire"
+  },
+  {
+    id: "pendants-sapphire",
+    name: "Ceylon Sapphire Pendant",
+    type: "Pendant",
+    image: "/images/jewelry/pendants/sapphire-pendant.png",
+    gemstone: "Ceylon Sapphire",
+    metal: "18K White Gold",
+    price: "€2,850",
+    link: "/jewelry/pendants",
+    color: "text-sapphire"
+  },
+  {
+    id: "silver-bracelets-sapphire",
+    name: "Sterling Silver Sapphire Bracelet",
+    type: "Bracelet",
+    image: "/images/jewelry/silver-bracelets/sterling_silver_bracelet_with_sapphire_chain_01a8c0a1.jpg",
     gemstone: "Blue Sapphire",
     metal: "Sterling Silver",
-    price: "$195 USD",
-    link: "/jewelry/silver-pendants",
+    price: "$425 USD",
+    link: "/silver-bracelet",
     color: "text-sapphire"
   },
   {
@@ -44,50 +132,6 @@ const jewelryCollections = [
     price: "LKR 2,350,000",
     link: "/jewelry/golden-earrings",
     color: "text-ruby"
-  },
-  {
-    id: "silver-pendants-citrine",
-    name: "Sterling Silver Citrine Pendant",
-    type: "Pendant",
-    image: "/images/jewelry/silver-pendants/sterling_silver_citr_b6cd8752.jpg",
-    gemstone: "Citrine",
-    metal: "Sterling Silver",
-    price: "$85 USD",
-    link: "/jewelry/silver-pendants",
-    color: "text-yellow-600"
-  },
-  {
-    id: "golden-earrings-tanzanite",
-    name: "18K Golden Tanzanite Earrings",
-    type: "Earrings",
-    image: "/images/jewelry/golden-earrings/18k_yellow_gold_tanz_2dbef0e0.jpg",
-    gemstone: "Tanzanite",
-    metal: "18K Yellow Gold",
-    price: "LKR 3,250,000",
-    link: "/jewelry/golden-earrings",
-    color: "text-indigo-600"
-  },
-  {
-    id: "silver-pendants-garnet",
-    name: "Sterling Silver Garnet Pendant",
-    type: "Pendant",
-    image: "/images/jewelry/silver-pendants/sterling_silver_garn_77d35c95.jpg",
-    gemstone: "Garnet",
-    metal: "Sterling Silver",
-    price: "$95 USD",
-    link: "/jewelry/silver-pendants",
-    color: "text-red-700"
-  },
-  {
-    id: "golden-earrings-sapphire",
-    name: "18K Golden Blue Sapphire Earrings",
-    type: "Earrings",
-    image: "/images/jewelry/golden-earrings/18k_yellow_gold_blue_6a7f77b5.jpg",
-    gemstone: "Blue Sapphire",
-    metal: "18K Yellow Gold",
-    price: "LKR 2,850,000",
-    link: "/jewelry/golden-earrings",
-    color: "text-sapphire"
   }
 ];
 
