@@ -118,67 +118,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* About Ceylon Gems Educational Section */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <img 
-            src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&h=600" 
-            alt="Ceylon Gem Mining in Ratnapura" 
-            className="w-full h-96 object-cover rounded-2xl shadow-luxury mb-16"
-            data-testid="ceylon-heritage-image"
-          />
-          
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-4xl font-serif font-bold text-charcoal mb-6" data-testid="heritage-title">
-                The Island of Gems Heritage
-              </h2>
-              <p className="text-lg text-navy mb-6 leading-relaxed" data-testid="heritage-description-1">
-                Natural Sri Lankan gemstones are among the Earth's most beautiful and rarest treasures. For over 2,000 years, 
-                the ancient island of Ceylon has been renowned as the <strong>"Ratna-Dweepa"</strong> or Island of Gems, 
-                producing some of the world's finest sapphires, rubies, and rare gemstones.
-              </p>
-              <p className="text-lg text-navy mb-6 leading-relaxed" data-testid="heritage-description-2">
-                Each stone is unique, shaped over millions of years through geological processes in the gem-rich gravels of Ratnapura, 
-                giving Ceylon gems their extraordinary <strong>color, brilliance, and inner charm</strong>. From the legendary 
-                cornflower blue of Ceylon sapphires to the rare lotus blossom hue of padparadscha, these gemstones captivate with 
-                their diversity and timeless beauty.
-              </p>
-              <p className="text-lg text-navy mb-8 leading-relaxed" data-testid="heritage-description-3">
-                European collectors particularly value Ceylon gems for their <strong>exceptional clarity, natural beauty, and ethical sourcing</strong>, 
-                making them the perfect choice for both investment and luxury jewelry collections.
-              </p>
-            </div>
-            <div className="grid grid-cols-2 gap-4">
-              <img 
-                src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-                alt="Rough Ceylon Sapphires" 
-                className="rounded-xl shadow-gem"
-                data-testid="heritage-image-1"
-              />
-              <img 
-                src="https://pixabay.com/get/g36e94a9c239b2da326521a9dc4ae82e0b0445ccaf026a9e24e81caaa2db23510575b14b6ad60ac159deac196a8ec61e86b6073d37bb10e202d4ddfca01751579_1280.jpg" 
-                alt="Ceylon Gem Cutting Tools" 
-                className="rounded-xl shadow-gem"
-                data-testid="heritage-image-2"
-              />
-              <img 
-                src="https://images.unsplash.com/photo-1544376664-80b17f09d399?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-                alt="Collection of Ceylon Gems" 
-                className="rounded-xl shadow-gem"
-                data-testid="heritage-image-3"
-              />
-              <img 
-                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-                alt="Ceylon Gem Expert" 
-                className="rounded-xl shadow-gem"
-                data-testid="heritage-image-4"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Why Choose Us Section */}
       <section className="py-20 bg-ivory">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
