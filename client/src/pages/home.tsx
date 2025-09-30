@@ -80,7 +80,7 @@ export default function Home() {
             <div className="space-y-6">
               <div className="relative group">
                 <img 
-                  src="/attached_assets/b_s_main_1758940626422.webp" 
+                  src="/attached_assets/Brilliant Blue Sapphire Close-Up_1758637238472.webp" 
                   alt="Ceylon Blue Sapphire - Investment Grade" 
                   className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
                   data-testid="investment-sapphire-image"
@@ -92,7 +92,7 @@ export default function Home() {
               
               <div className="relative group">
                 <img 
-                  src="/attached_assets/Ruby_Image Sep 29, 2025, 04_19_42 PM_1759146094152.webp" 
+                  src="/attached_assets/Radiant Ruby and Diamond Elegance_1756082470018.png" 
                   alt="Ceylon Ruby - Investment Grade" 
                   className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
                   data-testid="investment-ruby-image"
@@ -104,7 +104,7 @@ export default function Home() {
               
               <div className="relative group">
                 <img 
-                  src="/attached_assets/Padparadscha_mainSep 29, 2025, 02_32_06 PM_1759144781935.webp" 
+                  src="/attached_assets/Elegant Pink Gemstone Jewelry Set_1756058285935.png" 
                   alt="Padparadscha Sapphire - Investment Grade" 
                   className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
                   data-testid="investment-padparadscha-image"
