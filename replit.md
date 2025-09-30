@@ -84,6 +84,24 @@ Extended Ceylon gem pages from 7 to 12 total pages, all following consistent cey
 - Specifications displayed in elegant blue-themed box with proper styling and layout
 - Navigation now cleaner and more focused on core Ceylon gemstone offerings
 
+**Homepage Enhancement - "Why Choose Us" Section (September 30, 2025):**
+- Added 4 custom images to "Why European Collectors Choose Us" section on homepage
+- **100% Authentic Ceylon Gems**: GIA certification image with gemstones, certificates, and magnifying glass
+- **European Luxury Standards**: Master artisan crafting luxury jewelry in European workshop
+- **Proven Investment Value**: Investment-grade gems with appreciation charts and professional setting
+- **Ethical & Sustainable**: Authentic Sri Lankan traditional gem mining community workers
+- All images perfectly aligned with section messaging about quality, authenticity, and ethical practices
+
+**Jewelry Cabinet Section Enhancement (September 30, 2025):**
+- Added visual jewelry type preview grid to "Discover Our Jewelry Cabinet" section on homepage
+- Grid displays 11 jewelry categories with professional product images from actual collection pages
+- Categories included: Rings, Earrings, Pendants, Bracelets, Golden Rings, Golden Pendants, Golden Earrings, Silver Rings, Silver Earrings, Silver Pendants, Silver Bracelets
+- Responsive grid layout: 2 columns (mobile), 3 (small), 4 (medium), 6 (large screens)
+- Interactive hover effects with image zoom and shadow transitions
+- Each category clickable with direct navigation to respective jewelry collection page
+- Positioned below subtitle "Explore our exquisite handcrafted jewelry collection"
+- Successfully tested navigation functionality and visual display
+
 ## System Architecture
 
 ### Frontend Architecture

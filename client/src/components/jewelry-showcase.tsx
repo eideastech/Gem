@@ -157,6 +157,131 @@ export default function JewelryShowcase() {
           <p className="text-lg text-sapphire font-medium mb-6" data-testid="jewelry-showcase-subtitle">
             Explore our exquisite handcrafted jewelry collection
           </p>
+          
+          {/* Jewelry by Type Images */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 max-w-6xl mx-auto my-12">
+            <Link href="/jewelry/rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/rings/blue-sapphire-solitaire.png" 
+                alt="Rings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Rings</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/earrings/blue-sapphire-stud.png" 
+                alt="Earrings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Earrings</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/pendants/sapphire-pendant.png" 
+                alt="Pendants" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Pendants</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/bracelets" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/bracelets/elegant_diamond_tenn_91f53b33.jpg" 
+                alt="Bracelets" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Bracelets</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/golden-rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png" 
+                alt="Golden Rings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Golden Rings</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/golden-pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg" 
+                alt="Golden Pendants" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Golden Pendants</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/golden-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg" 
+                alt="Golden Earrings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Golden Earrings</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/silver-rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg" 
+                alt="Silver Rings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Silver Rings</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/silver-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg" 
+                alt="Silver Earrings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Silver Earrings</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/silver-pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg" 
+                alt="Silver Pendants" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Silver Pendants</span>
+              </div>
+            </Link>
+            
+            <Link href="/silver-bracelet" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/images/jewelry/silver-bracelets/sterling_silver_bracelet_with_sapphire_chain_01a8c0a1.jpg" 
+                alt="Silver Bracelets" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Silver Bracelets</span>
+              </div>
+            </Link>
+          </div>
+          
           <p className="text-lg text-navy max-w-4xl mx-auto leading-relaxed" data-testid="jewelry-showcase-description">
             Each piece in our curated jewelry collection showcases the finest Ceylon gemstones set in premium metals. 
             From elegant silver pendants to luxurious golden earrings, every design combines traditional craftsmanship 
