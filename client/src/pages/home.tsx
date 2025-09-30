@@ -194,8 +194,8 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center" data-testid="feature-authentic">
               <img 
-                src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300" 
-                alt="Certified Ceylon Gems" 
+                src="/attached_assets/Gemini_Generated_Image_2j2g22j2g22j2g22_1759217567368.webp" 
+                alt="Certified Ceylon Gems with GIA Certificates" 
                 className="w-full h-48 object-cover rounded-2xl shadow-gem mb-6"
               />
               <h3 className="text-xl font-serif font-bold text-charcoal mb-4">100% Authentic Ceylon Gems</h3>
