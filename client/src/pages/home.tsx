@@ -35,10 +35,10 @@ export default function Home() {
             </div>
             <div>
               <span className="text-emerald font-semibold tracking-wide uppercase" data-testid="investment-category">
-                Ceylon Sapphire, Ruby & Padparadscha
+                Investment Gemstones
               </span>
               <h2 className="text-4xl font-serif font-bold text-charcoal mt-4 mb-6" data-testid="investment-title">
-                Investment Gemstones
+                Ceylon Sapphire, Ruby & Padparadscha
               </h2>
               <p className="text-lg text-navy mb-8 leading-relaxed" data-testid="investment-description">
                 Investment gemstones offer a <strong>unique way to preserve wealth</strong>, maintaining and 
