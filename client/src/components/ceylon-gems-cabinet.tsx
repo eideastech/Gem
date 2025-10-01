@@ -148,7 +148,7 @@ export default function CeylonGemsCabinet() {
         
         <div className="mt-16">
           <img 
-            src="/attached_assets/b0612791-b26d-4d69-8a7b-1546982d8e26_1759276227763.webp" 
+            src="/attached_assets/ChatGPT Image Oct 1, 2025, 05_25_30 AM_1759276566806.webp" 
             alt="The Island of Gems Heritage - Ceylon Gemstones Collection" 
             className="w-full rounded-2xl shadow-luxury"
           />
