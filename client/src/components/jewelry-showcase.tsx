@@ -137,7 +137,7 @@ const jewelryCollections = [
 
 export default function JewelryShowcase() {
   return (
-    <section id="jewelry" className="py-24 bg-white relative overflow-hidden">
+    <section id="jewelry" className="pt-12 pb-24 bg-white relative overflow-hidden">
       {/* Elegant background pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{

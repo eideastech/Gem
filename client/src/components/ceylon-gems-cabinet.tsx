@@ -79,7 +79,7 @@ const ceylonGems = [
 
 export default function CeylonGemsCabinet() {
   return (
-    <section id="ceylon-gems" className="py-20 bg-pearl">
+    <section id="ceylon-gems" className="pt-20 pb-0 bg-pearl">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-5xl font-serif font-bold text-charcoal mb-6" data-testid="ceylon-cabinet-title">
@@ -154,7 +154,7 @@ export default function CeylonGemsCabinet() {
           />
         </div>
         
-        <div className="text-center mt-12">
+        <div className="text-center mt-8 mb-0">
           <a 
             href="#contact" 
             className="inline-block bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-gem"
