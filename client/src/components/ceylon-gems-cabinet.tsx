@@ -1,12 +1,17 @@
-import { useQuery } from "@tanstack/react-query";
-import type { Gem } from "@shared/schema";
-import newCeylonBlueSapphireImage from "@assets/b_s_main_1758940626422.webp";
+import ceylonBlueSapphireImage from "@assets/stock_images/professional_ceylon__3453354b.jpg";
+import padparadscha from "@assets/stock_images/padparadscha_sapphir_a7cf3939.jpg";
+import alexandriteImage from "@assets/stock_images/alexandrite_color_ch_d8cb6082.jpg";
+import catsEyeImage from "@assets/stock_images/cats_eye_chrysoberyl_bb33831d.jpg";
+import starSapphireImage from "@assets/stock_images/star_sapphire_asteri_ddea673c.jpg";
+import rubyImage from "@assets/stock_images/ceylon_ruby_red_gems_e6a2fcf4.jpg";
+import spinelImage from "@assets/stock_images/pink_spinel_gemstone_ae6697f2.jpg";
+import tourmalineImage from "@assets/stock_images/green_tourmaline_gem_9c255bbf.jpg";
 
 const ceylonGems = [
   {
     name: "Ceylon Blue Sapphire",
     type: "sapphire",
-    image: newCeylonBlueSapphireImage,
+    image: ceylonBlueSapphireImage,
     caratRange: "2.50 - 15.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Natural",
@@ -15,7 +20,7 @@ const ceylonGems = [
   {
     name: "Padparadscha",
     type: "sapphire",
-    image: "/attached_assets/Padparadscha_mainSep 29, 2025, 02_32_06 PM_1759144781935.webp",
+    image: padparadscha,
     caratRange: "1.25 - 8.50 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Rare",
@@ -24,7 +29,7 @@ const ceylonGems = [
   {
     name: "Alexandrite",
     type: "alexandrite",
-    image: "/attached_assets/Alexandrite_Image Sep 29, 2025, 03_16_22 PM_1759144793318.png",
+    image: alexandriteImage,
     caratRange: "0.75 - 5.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Color Change",
@@ -33,7 +38,7 @@ const ceylonGems = [
   {
     name: "Cat's Eye",
     type: "chrysoberyl",
-    image: "/attached_assets/Cat's Eye_Image Sep 29, 2025, 04_06_18 PM_1759144804104.webp",
+    image: catsEyeImage,
     caratRange: "3.00 - 12.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Certified",
@@ -42,7 +47,7 @@ const ceylonGems = [
   {
     name: "Star Sapphire",
     type: "sapphire",
-    image: "/attached_assets/Star Sapphire_Image Sep 29, 2025, 05_09_36 PM_1759146083135.webp",
+    image: starSapphireImage,
     caratRange: "5.00 - 25.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Asterism",
@@ -51,7 +56,7 @@ const ceylonGems = [
   {
     name: "Ruby",
     type: "ruby",
-    image: "/attached_assets/Ruby_Image Sep 29, 2025, 04_19_42 PM_1759146094152.webp",
+    image: rubyImage,
     caratRange: "1.50 - 10.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Natural",
@@ -60,7 +65,7 @@ const ceylonGems = [
   {
     name: "Spinel",
     type: "spinel",
-    image: "/attached_assets/Spinel_Image Sep 29, 2025, 04_27_19 PM_1759146103687.webp",
+    image: spinelImage,
     caratRange: "2.00 - 8.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Certified",
@@ -69,7 +74,7 @@ const ceylonGems = [
   {
     name: "Tourmaline",
     type: "tourmaline",
-    image: "/attached_assets/Tourmaline_Image Sep 29, 2025, 04_32_24 PM_1759146113128.webp",
+    image: tourmalineImage,
     caratRange: "1.00 - 6.00 ct",
     origin: "Ratnapura, Sri Lanka",
     description: "Quality",
