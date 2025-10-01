@@ -145,24 +145,6 @@ export default function CeylonGemsCabinet() {
             </div>
           ))}
         </div>
-        
-        <div className="mt-16">
-          <img 
-            src="/attached_assets/ChatGPT Image Oct 1, 2025, 05_25_30 AM_1759276566806.webp" 
-            alt="The Island of Gems Heritage - Ceylon Gemstones Collection" 
-            className="w-full rounded-2xl shadow-luxury"
-          />
-        </div>
-        
-        <div className="text-center mt-8 mb-0">
-          <a 
-            href="#contact" 
-            className="inline-block bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-gem"
-            data-testid="ceylon-cabinet-cta"
-          >
-            Schedule Expert Consultation
-          </a>
-        </div>
       </div>
     </section>
   );

@@ -118,8 +118,32 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Choose Us Section */}
+      {/* The Island of Gems Heritage Section */}
       <section className="py-20 bg-ivory">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div>
+            <img 
+              src="/attached_assets/ChatGPT Image Oct 1, 2025, 05_25_30 AM_1759276566806.webp" 
+              alt="The Island of Gems Heritage - Ceylon Gemstones Collection" 
+              className="w-full rounded-2xl shadow-luxury"
+              data-testid="heritage-image"
+            />
+          </div>
+          
+          <div className="text-center mt-8">
+            <a 
+              href="#contact" 
+              className="inline-block bg-gold hover:bg-gold-dark text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-gem"
+              data-testid="heritage-cta"
+            >
+              Schedule Expert Consultation
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us Section */}
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-serif font-bold text-charcoal mb-6" data-testid="why-choose-title">
