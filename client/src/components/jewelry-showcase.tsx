@@ -159,7 +159,7 @@ export default function JewelryShowcase() {
           </p>
           
           {/* Jewelry by Type Images */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 max-w-6xl mx-auto my-12">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 max-w-6xl mx-auto my-12">
             <Link href="/jewelry/rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
                 src="/attached_assets/R_rims_1759420588470.webp" 
@@ -245,6 +245,17 @@ export default function JewelryShowcase() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
                 <span className="text-white font-semibold text-sm">Silver Pendants</span>
+              </div>
+            </Link>
+            
+            <Link href="/jewelry/silver-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
+              <img 
+                src="/attached_assets/SiliverEreRin_1759420740605.webp" 
+                alt="Silver Earrings" 
+                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
+                <span className="text-white font-semibold text-sm">Silver Earrings</span>
               </div>
             </Link>
             
