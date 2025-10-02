@@ -162,7 +162,7 @@ export default function JewelryShowcase() {
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 max-w-6xl mx-auto my-12">
             <Link href="/jewelry/rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/rings/blue-sapphire-solitaire.png" 
+                src="/attached_assets/R_rims_1759420588470.webp" 
                 alt="Rings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -173,7 +173,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/earrings/blue-sapphire-stud.png" 
+                src="/attached_assets/E_ring_1759420629189.webp" 
                 alt="Earrings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -184,7 +184,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/stock_images/elegant_sapphire_pen_b4f62148.jpg" 
+                src="/attached_assets/Pendent_01_1759420645062.webp" 
                 alt="Pendants" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -195,7 +195,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/bracelets" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/bracelets/elegant_diamond_tenn_91f53b33.jpg" 
+                src="/attached_assets/Beslert_main_1759420666355.webp" 
                 alt="Bracelets" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -206,7 +206,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/golden-rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png" 
+                src="/attached_assets/Gold_ring_1759420679284.webp" 
                 alt="Golden Rings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -217,7 +217,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/golden-pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg" 
+                src="/attached_assets/Gold_pendent_1759420697634.webp" 
                 alt="Golden Pendants" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -228,7 +228,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/golden-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg" 
+                src="/attached_assets/GoldenEarring_1759420712370.webp" 
                 alt="Golden Earrings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -237,31 +237,9 @@ export default function JewelryShowcase() {
               </div>
             </Link>
             
-            <Link href="/jewelry/silver-rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
-              <img 
-                src="/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg" 
-                alt="Silver Rings" 
-                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
-                <span className="text-white font-semibold text-sm">Silver Rings</span>
-              </div>
-            </Link>
-            
-            <Link href="/jewelry/silver-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
-              <img 
-                src="/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg" 
-                alt="Silver Earrings" 
-                className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
-                <span className="text-white font-semibold text-sm">Silver Earrings</span>
-              </div>
-            </Link>
-            
             <Link href="/jewelry/silver-pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg" 
+                src="/attached_assets/SiliverPendent_1759420755205.webp" 
                 alt="Silver Pendants" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -272,7 +250,7 @@ export default function JewelryShowcase() {
             
             <Link href="/silver-bracelet" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/stock_images/sterling_silver_brac_51694837.jpg" 
+                src="/attached_assets/SiliverBracelert_1759420772134.webp" 
                 alt="Silver Bracelets" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
