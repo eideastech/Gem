@@ -278,49 +278,6 @@ export default function JewelryShowcase() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
-          {jewelryCollections.map((item) => (
-            <Link 
-              key={item.id} 
-              href={item.link}
-              className="jewelry-showcase-tile"
-            >
-              <div className="bg-gradient-to-br from-white to-ivory rounded-2xl shadow-gem hover:shadow-luxury transition-all duration-500 transform hover:-translate-y-3 overflow-hidden group border border-gold border-opacity-20">
-                <div className="relative overflow-hidden">
-                  <img 
-                    src={item.image} 
-                    alt={item.name}
-                    className="w-full h-52 object-cover group-hover:scale-110 transition-transform duration-700"
-                    data-testid={`jewelry-image-${item.id}`}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                  <div className="absolute top-3 right-3">
-                    <span className="px-2 py-1 text-xs font-semibold rounded-full bg-emerald text-white shadow-sm">
-                      {item.type}
-                    </span>
-                  </div>
-                </div>
-                <div className="p-6 bg-gradient-to-b from-transparent to-ivory/30">
-                  <h3 className="text-xl font-serif font-bold text-charcoal mb-2 group-hover:text-sapphire transition-colors duration-300" data-testid={`jewelry-name-${item.id}`}>
-                    {item.name}
-                  </h3>
-                  <p className={`${item.color} font-semibold mb-2 text-sm`} data-testid={`jewelry-gemstone-${item.id}`}>
-                    {item.gemstone}
-                  </p>
-                  <p className="text-sm text-navy mb-2" data-testid={`jewelry-metal-${item.id}`}>
-                    {item.metal}
-                  </p>
-                  <div className="flex items-center justify-between pt-3 border-t border-gray-100">
-                    <span className="text-lg font-bold text-emerald" data-testid={`jewelry-price-${item.id}`}>
-                      {item.price}
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </Link>
-          ))}
-        </div>
-        
         <div className="text-center mt-16">
           <div className="bg-gradient-to-r from-ivory via-white to-ivory p-8 rounded-2xl shadow-luxury max-w-2xl mx-auto border border-gold border-opacity-20">
             <h3 className="text-2xl font-serif font-bold text-charcoal mb-4">
