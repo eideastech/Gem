@@ -78,39 +78,39 @@ export default function Home() {
             </div>
             
             <div className="space-y-6">
-              <div className="relative group">
-                <img 
-                  src="/attached_assets/Brilliant Blue Sapphire Close-Up_1758637238472.webp" 
-                  alt="Ceylon Blue Sapphire - Investment Grade" 
-                  className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
-                  data-testid="investment-sapphire-image"
-                />
-                <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
-                  <p className="text-sm font-semibold text-sapphire">Ceylon Blue Sapphire</p>
+              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
+                <div className="text-center">
+                  <img 
+                    src="/attached_assets/Brilliant Blue Sapphire Close-Up_1758637238472.webp" 
+                    alt="Ceylon Blue Sapphire - Investment Grade" 
+                    className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
+                    data-testid="investment-sapphire-image"
+                  />
+                  <p className="text-base font-semibold text-sapphire">Ceylon Blue Sapphire</p>
                 </div>
               </div>
               
-              <div className="relative group">
-                <img 
-                  src="/attached_assets/Radiant Ruby and Diamond Elegance_1756082470018.png" 
-                  alt="Ceylon Ruby - Investment Grade" 
-                  className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
-                  data-testid="investment-ruby-image"
-                />
-                <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
-                  <p className="text-sm font-semibold text-ruby">Ceylon Ruby</p>
+              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
+                <div className="text-center">
+                  <img 
+                    src="/attached_assets/Radiant Ruby and Diamond Elegance_1756082470018.png" 
+                    alt="Ceylon Ruby - Investment Grade" 
+                    className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
+                    data-testid="investment-ruby-image"
+                  />
+                  <p className="text-base font-semibold text-ruby">Ceylon Ruby</p>
                 </div>
               </div>
               
-              <div className="relative group">
-                <img 
-                  src="/attached_assets/Elegant Pink Gemstone Jewelry Set_1756058285935.png" 
-                  alt="Padparadscha Sapphire - Investment Grade" 
-                  className="rounded-2xl shadow-luxury w-full h-64 object-cover transform transition-transform duration-300 group-hover:scale-105"
-                  data-testid="investment-padparadscha-image"
-                />
-                <div className="absolute bottom-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-lg">
-                  <p className="text-sm font-semibold text-gold">Padparadscha Sapphire</p>
+              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
+                <div className="text-center">
+                  <img 
+                    src="/attached_assets/Elegant Pink Gemstone Jewelry Set_1756058285935.png" 
+                    alt="Padparadscha Sapphire - Investment Grade" 
+                    className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
+                    data-testid="investment-padparadscha-image"
+                  />
+                  <p className="text-base font-semibold text-gold">Padparadscha Sapphire</p>
                 </div>
               </div>
             </div>
