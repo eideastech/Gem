@@ -31,7 +31,7 @@ export default function SilverRingDetailPage() {
   // Update document title when ring is found
   useEffect(() => {
     if (ring) {
-      document.title = `${ring.name} | Ceylon Crown Jewels - Silver Rings Collection`;
+      document.title = `${ring.name} | Manidara - Silver Rings Collection`;
     }
   }, [ring]);
 
@@ -117,7 +117,7 @@ export default function SilverRingDetailPage() {
       <div dangerouslySetInnerHTML={{
         __html: `
           <meta name="description" content="${ring.description}" />
-          <meta property="og:title" content="${ring.name} | Ceylon Crown Jewels" />
+          <meta property="og:title" content="${ring.name} | Manidara" />
           <meta property="og:description" content="${ring.description}" />
           <meta property="og:type" content="product" />
           <meta property="og:image" content="${ring.thumbnail}" />

@@ -46,7 +46,7 @@ export default function CeylonTopaz() {
   // SEO Meta Tags Update
   useEffect(() => {
     // Update document title
-    document.title = "Ceylon Topaz | Natural Sri Lankan Topaz Gems - Ceylon Crown Jewels";
+    document.title = "Ceylon Topaz | Natural Sri Lankan Topaz Gems - Manidara";
     
     // Update or create meta description
     let metaDescription = document.querySelector('meta[name="description"]');
@@ -76,7 +76,7 @@ export default function CeylonTopaz() {
 
     // Cleanup function to reset title when component unmounts
     return () => {
-      document.title = "Ceylon Crown Jewels";
+      document.title = "Manidara";
     };
   }, []);
 

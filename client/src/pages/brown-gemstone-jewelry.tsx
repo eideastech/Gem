@@ -371,12 +371,12 @@ export default function BrownGemstoneJewelryPage() {
   return (
     <>
       {/* SEO Meta Tags */}
-      <title>Brown Gemstone Jewelry - Smoky Quartz, Cognac Diamonds, Tiger's Eye | Ceylon Crown Jewels</title>
+      <title>Brown Gemstone Jewelry - Smoky Quartz, Cognac Diamonds, Tiger's Eye | Manidara</title>
       <meta 
         name="description" 
         content="Discover our exquisite brown gemstone jewelry collection featuring smoky quartz rings, cognac diamond pendants, tiger's eye bracelets, and hessonite garnet pieces. Luxury brown jewelry with authentic Ceylon stones." 
       />
-      <meta property="og:title" content="Brown Gemstone Jewelry Collection | Ceylon Crown Jewels" />
+      <meta property="og:title" content="Brown Gemstone Jewelry Collection | Manidara" />
       <meta property="og:description" content="Browse luxury brown gemstone jewelry including smoky quartz, cognac diamonds, tiger's eye, and more. Handcrafted pieces with authentic Ceylon stones." />
       <meta property="og:type" content="website" />
       

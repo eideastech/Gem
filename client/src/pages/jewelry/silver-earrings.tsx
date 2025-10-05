@@ -73,18 +73,18 @@ export default function SilverEarringsPage() {
 
   // Set document title and meta tags
   useEffect(() => {
-    document.title = "Silver Earrings - Ceylon Crown Jewels | Sterling Silver Earring Collection";
+    document.title = "Silver Earrings - Manidara | Sterling Silver Earring Collection";
     
     // Update meta description
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Sterling silver earrings set with vibrant gemstones. Classic studs and modern drops for timeless wearability. Shop Ceylon Crown Jewels silver earrings collection.");
+      metaDescription.setAttribute("content", "Sterling silver earrings set with vibrant gemstones. Classic studs and modern drops for timeless wearability. Shop Manidara silver earrings collection.");
     }
 
     // Update Open Graph tags
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) {
-      ogTitle.setAttribute("content", "Silver Earrings - Ceylon Crown Jewels");
+      ogTitle.setAttribute("content", "Silver Earrings - Manidara");
     }
 
     const ogDescription = document.querySelector('meta[property="og:description"]');

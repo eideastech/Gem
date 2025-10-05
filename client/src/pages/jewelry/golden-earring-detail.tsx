@@ -31,7 +31,7 @@ export default function GoldenEarringDetailPage() {
   // Update document title when earring is found
   useEffect(() => {
     if (earring) {
-      document.title = `${earring.name} | Ceylon Crown Jewels - Golden Earrings Collection`;
+      document.title = `${earring.name} | Manidara - Golden Earrings Collection`;
     }
   }, [earring]);
 

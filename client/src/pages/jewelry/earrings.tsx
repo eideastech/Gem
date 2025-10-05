@@ -209,7 +209,7 @@ function EarringsPageContent() {
 
   // Update document title
   useEffect(() => {
-    document.title = "Ceylon Earrings Collection | Ceylon Crown Jewels";
+    document.title = "Ceylon Earrings Collection | Manidara";
   }, []);
 
   // Loading state

@@ -55,7 +55,7 @@ export default function GreenGemstoneJewelryDetailPage() {
   // Update document title when item is found
   useEffect(() => {
     if (item) {
-      document.title = `${item.name} | Ceylon Crown Jewels`;
+      document.title = `${item.name} | Manidara`;
     }
   }, [item]);
 

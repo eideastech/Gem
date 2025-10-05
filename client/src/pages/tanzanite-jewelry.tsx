@@ -366,9 +366,9 @@ export default function TanzaniteJewelryPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* SEO Meta Tags */}
-      <title>Tanzanite Jewelry Collection - Ceylon Crown Jewels</title>
+      <title>Tanzanite Jewelry Collection - Manidara</title>
       <meta name="description" content="Discover our exquisite collection of tanzanite jewelry featuring rare Merelani tanzanites and violet gems. Premium engagement rings, necklaces, and earrings." />
-      <meta property="og:title" content="Tanzanite Jewelry Collection - Ceylon Crown Jewels" />
+      <meta property="og:title" content="Tanzanite Jewelry Collection - Manidara" />
       <meta property="og:description" content="Luxury tanzanite jewelry collection featuring rare Merelani tanzanites and exceptional pleochroism. Investment-grade pieces with GIA certification." />
       <meta property="og:type" content="website" />
 

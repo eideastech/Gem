@@ -79,7 +79,7 @@ function SilverPendantDetailPageContent() {
   // Update page title and meta when pendant loads
   useEffect(() => {
     if (pendant) {
-      document.title = `${pendant.name} | Ceylon Crown Jewels`
+      document.title = `${pendant.name} | Manidara`
       
       // Update meta description
       const metaDescription = document.querySelector('meta[name="description"]') ||
@@ -101,7 +101,7 @@ function SilverPendantDetailPageContent() {
         tag.setAttribute('content', content)
       }
 
-      updateOrCreateOGTag('og:title', `${pendant.name} | Ceylon Crown Jewels`)
+      updateOrCreateOGTag('og:title', `${pendant.name} | Manidara`)
       updateOrCreateOGTag('og:description', pendant.description)
       updateOrCreateOGTag('og:image', pendant.thumbnail)
       updateOrCreateOGTag('og:type', 'product')

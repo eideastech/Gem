@@ -31,7 +31,7 @@ export default function GoldenRingDetailPage() {
   // Update document title when ring is found
   useEffect(() => {
     if (ring) {
-      document.title = `${ring.name} | Ceylon Crown Jewels - Golden Rings Collection`;
+      document.title = `${ring.name} | Manidara - Golden Rings Collection`;
     }
   }, [ring]);
 

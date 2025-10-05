@@ -267,7 +267,7 @@ export default function PinkGemstoneJewelryPage() {
   });
 
   // Set page title and meta description
-  document.title = 'Pink Gemstone Jewelry | Ceylon Crown Jewels';
+  document.title = 'Pink Gemstone Jewelry | Manidara';
   const metaDescription = document.querySelector('meta[name="description"]');
   if (metaDescription) {
     metaDescription.setAttribute('content', 'Discover our exquisite collection of pink gemstone jewelry featuring pink sapphires, morganite, rose quartz, and pink tourmaline. Premium Ceylon craftsmanship.');

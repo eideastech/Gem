@@ -287,7 +287,7 @@ export default function GreenGemstoneJewelryPage() {
   });
 
   // Set page title
-  document.title = 'Green Gemstone Jewelry | Ceylon Crown Jewels';
+  document.title = 'Green Gemstone Jewelry | Manidara';
 
   // Fetch jewelry data
   const { data: jewelry = [], isLoading, error } = useQuery<GreenGemstoneJewelry[]>({

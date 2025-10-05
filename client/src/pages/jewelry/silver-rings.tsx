@@ -73,7 +73,7 @@ export default function SilverRingsPage() {
 
   // Set document title
   useEffect(() => {
-    document.title = "Silver Rings - Ceylon Crown Jewels | Sterling Silver Ring Collection";
+    document.title = "Silver Rings - Manidara | Sterling Silver Ring Collection";
   }, []);
 
   // Filter and sort rings
@@ -154,7 +154,7 @@ export default function SilverRingsPage() {
         <div dangerouslySetInnerHTML={{
           __html: `
             <meta name="description" content="Sterling silver rings with natural gemstones. Designed for effortless style with real materials and refined detail. Amethyst, citrine, garnet, chrome diopside, peridot, sapphire, tanzanite, topaz, and ruby rings." />
-            <meta property="og:title" content="Silver Rings - Ceylon Crown Jewels" />
+            <meta property="og:title" content="Silver Rings - Manidara" />
             <meta property="og:description" content="Sterling silver rings collection featuring natural gemstones with refined detail and effortless style." />
             <meta property="og:type" content="website" />
           `

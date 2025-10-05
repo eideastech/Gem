@@ -73,7 +73,7 @@ export default function GoldenPendantsPage() {
 
   // Set document title
   useEffect(() => {
-    document.title = "Golden Pendants - Ceylon Crown Jewels | Luxury Pendant Collection";
+    document.title = "Golden Pendants - Manidara | Luxury Pendant Collection";
   }, []);
 
   // Filter and sort pendants

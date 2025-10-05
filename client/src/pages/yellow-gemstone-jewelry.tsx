@@ -355,9 +355,9 @@ export default function YellowGemstoneJewelryPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* SEO Meta Tags */}
-      <title>Yellow Gemstone Jewelry | Ceylon Crown Jewels</title>
+      <title>Yellow Gemstone Jewelry | Manidara</title>
       <meta name="description" content="Discover our exquisite collection of yellow gemstone jewelry featuring citrine, yellow sapphire, golden beryl, and canary diamonds. Handcrafted luxury pieces from Ceylon." />
-      <meta property="og:title" content="Yellow Gemstone Jewelry | Ceylon Crown Jewels" />
+      <meta property="og:title" content="Yellow Gemstone Jewelry | Manidara" />
       <meta property="og:description" content="Discover our exquisite collection of yellow gemstone jewelry featuring citrine, yellow sapphire, golden beryl, and canary diamonds. Handcrafted luxury pieces from Ceylon." />
       <meta property="og:type" content="website" />
 

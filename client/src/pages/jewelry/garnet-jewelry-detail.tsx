@@ -76,12 +76,12 @@ export default function GarnetJewelryDetailPage() {
   return (
     <>
       {/* SEO Meta Tags */}
-      <title>{product.name} - Garnet Jewelry | Ceylon Crown Jewels</title>
+      <title>{product.name} - Garnet Jewelry | Manidara</title>
       <meta 
         name="description" 
         content={`${product.description} Featuring ${product.primaryGem} in ${product.metal}. ${product.details.caratWeight} ${product.details.cut} cut. Premium Ceylon jewelry.`} 
       />
-      <meta property="og:title" content={`${product.name} | Ceylon Crown Jewels`} />
+      <meta property="og:title" content={`${product.name} | Manidara`} />
       <meta property="og:description" content={product.description} />
       <meta property="og:image" content={product.thumbnail} />
       <meta property="og:type" content="product" />

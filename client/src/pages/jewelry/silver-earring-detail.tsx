@@ -31,7 +31,7 @@ export default function SilverEarringDetailPage() {
   // Update document title and meta tags when earring is found
   useEffect(() => {
     if (earring) {
-      document.title = `${earring.name} | Ceylon Crown Jewels - Silver Earrings Collection`;
+      document.title = `${earring.name} | Manidara - Silver Earrings Collection`;
       
       // Update meta description
       const metaDescription = document.querySelector('meta[name="description"]');
@@ -42,7 +42,7 @@ export default function SilverEarringDetailPage() {
       // Update Open Graph tags
       const ogTitle = document.querySelector('meta[property="og:title"]');
       if (ogTitle) {
-        ogTitle.setAttribute("content", `${earring.name} | Ceylon Crown Jewels`);
+        ogTitle.setAttribute("content", `${earring.name} | Manidara`);
       }
 
       const ogDescription = document.querySelector('meta[property="og:description"]');

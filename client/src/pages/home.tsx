@@ -285,7 +285,7 @@ export default function Home() {
                 </div>
               </div>
               <p className="text-gray-400 text-sm" data-testid="footer-copyright">
-                © 2024 Ceylon Crown Jewels. All rights reserved.
+                © 2024 Manidara. All rights reserved.
               </p>
             </div>
           </div>

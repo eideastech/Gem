@@ -366,9 +366,9 @@ export default function GarnetJewelryPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* SEO Meta Tags */}
-      <title>Garnet Jewelry Collection - Ceylon Crown Jewels</title>
+      <title>Garnet Jewelry Collection - Manidara</title>
       <meta name="description" content="Discover our exquisite collection of garnet jewelry featuring rare gemstones in various colors. Premium engagement rings, necklaces, and earrings." />
-      <meta property="og:title" content="Garnet Jewelry Collection - Ceylon Crown Jewels" />
+      <meta property="og:title" content="Garnet Jewelry Collection - Manidara" />
       <meta property="og:description" content="Luxury garnet jewelry collection featuring exceptional gemstones from around the world. Investment-grade pieces with GIA certification." />
       <meta property="og:type" content="website" />
 

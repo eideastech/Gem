@@ -71,7 +71,7 @@ export default function YellowGemstoneJewelryDetailPage() {
   // Update document title when item is found
   useEffect(() => {
     if (item) {
-      document.title = `${item.name} | Ceylon Crown Jewels`;
+      document.title = `${item.name} | Manidara`;
     }
   }, [item]);
 
@@ -182,9 +182,9 @@ export default function YellowGemstoneJewelryDetailPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* SEO Meta Tags */}
-      <title>{item.name} | Ceylon Crown Jewels</title>
+      <title>{item.name} | Manidara</title>
       <meta name="description" content={item.description} />
-      <meta property="og:title" content={`${item.name} | Ceylon Crown Jewels`} />
+      <meta property="og:title" content={`${item.name} | Manidara`} />
       <meta property="og:description" content={item.description} />
       <meta property="og:image" content={item.thumbnail} />
       <meta property="og:type" content="product" />

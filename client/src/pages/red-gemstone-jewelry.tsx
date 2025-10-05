@@ -351,7 +351,7 @@ export default function RedGemstoneJewelry() {
   return (
     <div className="bg-white">
       {/* SEO Meta Tags */}
-      <title>Red Gemstone Jewelry - Ruby, Garnet & Tourmaline | Ceylon Crown Jewels</title>
+      <title>Red Gemstone Jewelry - Ruby, Garnet & Tourmaline | Manidara</title>
       <meta 
         name="description" 
         content="Discover exquisite red gemstone jewelry featuring rubies, garnets, and tourmalines. Premium collection with rings, bracelets, earrings, and pendants. Authentic Ceylon gemstones with certificates." 

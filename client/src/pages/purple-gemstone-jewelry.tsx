@@ -267,7 +267,7 @@ export default function PurpleGemstoneJewelryPage() {
   });
 
   // Set page title and meta description
-  document.title = 'Purple Gemstone Jewelry | Ceylon Crown Jewels';
+  document.title = 'Purple Gemstone Jewelry | Manidara';
   const metaDescription = document.querySelector('meta[name="description"]');
   if (metaDescription) {
     metaDescription.setAttribute('content', 'Discover our exquisite collection of purple gemstone jewelry featuring amethyst, purple sapphire, tanzanite, and iolite. Premium Ceylon craftsmanship.');

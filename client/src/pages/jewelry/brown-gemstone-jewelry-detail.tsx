@@ -97,12 +97,12 @@ export default function BrownGemstoneJewelryDetailPage() {
   return (
     <>
       {/* SEO Meta Tags */}
-      <title>{product.name} - Brown Gemstone Jewelry | Ceylon Crown Jewels</title>
+      <title>{product.name} - Brown Gemstone Jewelry | Manidara</title>
       <meta 
         name="description" 
         content={`${product.description} Featuring ${product.primaryGem} in ${product.metal}. ${product.details.caratWeight} ${product.details.cut} cut. Premium Ceylon jewelry.`} 
       />
-      <meta property="og:title" content={`${product.name} | Ceylon Crown Jewels`} />
+      <meta property="og:title" content={`${product.name} | Manidara`} />
       <meta property="og:description" content={product.description} />
       <meta property="og:image" content={product.thumbnail} />
       <meta property="og:type" content="product" />

@@ -363,9 +363,9 @@ export default function SapphireJewelryPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* SEO Meta Tags */}
-      <title>Sapphire Jewelry Collection - Ceylon Crown Jewels</title>
+      <title>Sapphire Jewelry Collection - Manidara</title>
       <meta name="description" content="Discover our exquisite collection of sapphire jewelry featuring Ceylon blue sapphires, Kashmir sapphires, and rare padparadscha. Premium engagement rings, necklaces, and earrings." />
-      <meta property="og:title" content="Sapphire Jewelry Collection - Ceylon Crown Jewels" />
+      <meta property="og:title" content="Sapphire Jewelry Collection - Manidara" />
       <meta property="og:description" content="Luxury sapphire jewelry collection featuring Ceylon blue sapphires, Kashmir sapphires, and rare varieties. Investment-grade pieces with GIA certification." />
       <meta property="og:type" content="website" />
 

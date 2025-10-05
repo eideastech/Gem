@@ -73,7 +73,7 @@ export default function GoldenEarringsPage() {
 
   // Set document title
   useEffect(() => {
-    document.title = "Golden Earrings - Ceylon Crown Jewels | Luxury Earring Collection";
+    document.title = "Golden Earrings - Manidara | Luxury Earring Collection";
   }, []);
 
   // Filter and sort earrings

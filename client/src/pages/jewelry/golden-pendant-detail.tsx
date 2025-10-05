@@ -31,7 +31,7 @@ export default function GoldenPendantDetailPage() {
   // Set document title
   useEffect(() => {
     if (pendant) {
-      document.title = `${pendant.name} - Golden Pendants | Ceylon Crown Jewels`;
+      document.title = `${pendant.name} - Golden Pendants | Manidara`;
     }
   }, [pendant]);
 
