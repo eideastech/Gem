@@ -104,15 +104,15 @@ export default function ContactForm() {
               <div className="space-y-3">
                 <p className="flex items-center text-navy" data-testid="contact-phone">
                   <Phone className="h-5 w-5 text-sapphire mr-3" />
-                  +94 (0) 77 123 4567
+                  +94 (0) 764265786
                 </p>
                 <p className="flex items-center text-navy" data-testid="contact-email">
                   <Mail className="h-5 w-5 text-emerald mr-3" />
-                  experts@ceyloncrownjewels.com
+                  manidara2024@gmail.com
                 </p>
                 <p className="flex items-center text-navy" data-testid="contact-address">
                   <MapPin className="h-5 w-5 text-ruby mr-3" />
-                  Gem Palace, Ratnapura, Sri Lanka
+                  57/1 Dhamadara Road, Rathmalana, Sri Lanka
                 </p>
               </div>
             </div>
