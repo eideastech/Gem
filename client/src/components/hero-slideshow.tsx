@@ -1,14 +1,15 @@
 import { useState, useEffect } from "react";
 import emeraldImage1 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799700065.png";
 import emeraldImage2 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png";
+import ceylonGemsHero from "@assets/Gemini_Generated_Image_vq8eo4vq8eo4vq8e_1759682337883.png";
 
 const slides = [
   {
-    image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
-    alt: "Ceylon Blue Sapphire",
-    title: "Ceylon's Crown Jewels",
-    subtitle: "Authentic Sri Lankan gemstones, sourced from the Island of Gems for discerning European collectors",
-    buttonText: "Discover Our Collection",
+    image: ceylonGemsHero,
+    alt: "Discover Ceylon Gems - Timeless Beauty",
+    title: "Discover Ceylon Gems",
+    subtitle: "Timeless Beauty, Crafted in Sri Lanka",
+    buttonText: "Shop the Collection",
     buttonLink: "#gems",
     buttonColor: "bg-gold hover:bg-gold-dark"
   },
