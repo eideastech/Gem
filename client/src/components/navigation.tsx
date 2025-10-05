@@ -666,7 +666,7 @@ export default function Navigation() {
               )}
             </div>
             <a href="#investment" className="menu-item text-charcoal hover:text-emerald transition-colors duration-200" data-testid="nav-investment">Investment</a>
-            <a href="#about" className="menu-item text-charcoal hover:text-ruby transition-colors duration-200" data-testid="nav-about">About</a>
+            <Link href="/about" className="menu-item text-charcoal hover:text-ruby transition-colors duration-200" data-testid="nav-about">About</Link>
             <a href="#contact" className="bg-gold hover:bg-gold-dark text-white px-6 py-2 rounded-full menu-item transition-all duration-200 transform hover:scale-105" data-testid="nav-contact">Contact</a>
           </div>
           
