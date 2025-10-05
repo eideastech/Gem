@@ -96,7 +96,8 @@ export default function Navigation() {
               </button>
               
               {/* Ceylon Gems Mega Menu */}
-              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isCeylonGemsDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+              {isCeylonGemsDropdownOpen && (
+              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 opacity-100 visible`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                     
@@ -105,7 +106,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Selected Ceylon Gems</h3>
                       <div className="space-y-1">
                         <a href="/ceylon-blue-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-sapphires">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonSapphireImage} 
                             alt="Ceylon Blue Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -113,7 +114,7 @@ export default function Navigation() {
                           <span>{t('nav.ceylonBlueSapphire')}</span>
                         </a>
                         <a href="/ceylon-ruby" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-rubies">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonRubyImage} 
                             alt="Ceylon Ruby" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -121,7 +122,7 @@ export default function Navigation() {
                           <span>{t('nav.ceylonRuby')}</span>
                         </a>
                         <a href="/ceylon-emerald" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-emeralds">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonEmeraldImage} 
                             alt="Ceylon Emerald" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -129,7 +130,7 @@ export default function Navigation() {
                           <span>{t('nav.ceylonEmerald')}</span>
                         </a>
                         <a href="/padparadscha-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
-                          <img 
+                          <img loading="lazy" 
                             src={padparadschaImage} 
                             alt="Padparadscha Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -137,7 +138,7 @@ export default function Navigation() {
                           <span>Padparadscha Sapphire</span>
                         </a>
                         <Link href="/ceylon-alexandrite" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-alexandrite">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAlexandriteImage} 
                             alt="Ceylon Alexandrite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -145,7 +146,7 @@ export default function Navigation() {
                           <span>Ceylon Alexandrite</span>
                         </Link>
                         <a href="/ceylon-cats-eye" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-cats-eye">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonCatsEyeImage} 
                             alt="Ceylon Cat's Eye" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -153,7 +154,7 @@ export default function Navigation() {
                           <span>Ceylon Cat's Eye</span>
                         </a>
                         <Link href="/ceylon-star-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-sapphire">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonStarSapphireImage} 
                             alt="Ceylon Star Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -161,7 +162,7 @@ export default function Navigation() {
                           <span>Ceylon Star Sapphire</span>
                         </Link>
                         <Link href="/ceylon-star-ruby" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-ruby">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonStarRubyImage} 
                             alt="Ceylon Star Ruby" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -169,7 +170,7 @@ export default function Navigation() {
                           <span>Ceylon Star Ruby</span>
                         </Link>
                         <Link href="/ceylon-spinel" className="flex items-center space-x-2 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-spinel">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonSpinelImage} 
                             alt="Ceylon Spinel" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -177,7 +178,7 @@ export default function Navigation() {
                           <span>Ceylon Spinel</span>
                         </Link>
                         <Link href="/ceylon-tourmaline" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-tourmaline">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonTourmalineImage} 
                             alt="Ceylon Tourmaline" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -185,7 +186,7 @@ export default function Navigation() {
                           <span>Ceylon Tourmaline</span>
                         </Link>
                         <Link href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAmethystImage} 
                             alt="Ceylon Amethyst" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -193,7 +194,7 @@ export default function Navigation() {
                           <span>Ceylon Amethyst</span>
                         </Link>
                         <Link href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAquamarineImage} 
                             alt="Ceylon Aquamarine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -201,7 +202,7 @@ export default function Navigation() {
                           <span>Ceylon Aquamarine</span>
                         </Link>
                         <a href="#ceylon-gems" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-all-selected">
-                          <img 
+                          <img loading="lazy" 
                             src={allCeylonCollectionImage} 
                             alt="All Ceylon Collection" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -216,7 +217,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Investment Ceylon Gems</h3>
                       <div className="space-y-1">
                         <Link href="/ceylon-alexandrite" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-alexandrite-investment">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAlexandriteImage} 
                             alt="Ceylon Alexandrite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -224,7 +225,7 @@ export default function Navigation() {
                           <span>Ceylon Alexandrite</span>
                         </Link>
                         <Link href="/ceylon-star-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-sapphire-investment">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonStarSapphireImage} 
                             alt="Ceylon Star Sapphire" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -232,7 +233,7 @@ export default function Navigation() {
                           <span>Ceylon Star Sapphire</span>
                         </Link>
                         <Link href="/ceylon-star-ruby" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-star-ruby">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonStarRubyImage} 
                             alt="Ceylon Star Ruby" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -240,7 +241,7 @@ export default function Navigation() {
                           <span>Ceylon Star Ruby</span>
                         </Link>
                         <Link href="/ceylon-spinel" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-spinel">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonSpinelImage} 
                             alt="Ceylon Spinel" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -248,7 +249,7 @@ export default function Navigation() {
                           <span>Ceylon Spinel</span>
                         </Link>
                         <Link href="/ceylon-tourmaline" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-tourmaline">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonTourmalineImage} 
                             alt="Ceylon Tourmaline" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -256,7 +257,7 @@ export default function Navigation() {
                           <span>Ceylon Tourmaline</span>
                         </Link>
                         <Link href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAmethystImage} 
                             alt="Ceylon Amethyst" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -264,7 +265,7 @@ export default function Navigation() {
                           <span>Ceylon Amethyst</span>
                         </Link>
                         <Link href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAquamarineImage} 
                             alt="Ceylon Aquamarine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -279,7 +280,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Popular Ceylon Gems</h3>
                       <div className="space-y-1">
                         <Link href="/ceylon-amethyst" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-amethyst-popular">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAmethystImage} 
                             alt="Ceylon Amethyst" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -287,7 +288,7 @@ export default function Navigation() {
                           <span>Ceylon Amethyst</span>
                         </Link>
                         <Link href="/ceylon-aquamarine" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-aquamarine-popular">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonAquamarineImage} 
                             alt="Ceylon Aquamarine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -295,7 +296,7 @@ export default function Navigation() {
                           <span>Ceylon Aquamarine</span>
                         </Link>
                         <a href="/ceylon-citrine" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-citrine">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonCitrineImage} 
                             alt="Ceylon Citrine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -303,7 +304,7 @@ export default function Navigation() {
                           <span>Ceylon Citrine</span>
                         </a>
                         <a href="/ceylon-garnet" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-garnet">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonGarnetImage} 
                             alt="Ceylon Garnet" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -311,7 +312,7 @@ export default function Navigation() {
                           <span>Ceylon Garnet</span>
                         </a>
                         <a href="/ceylon-moonstone" className="flex items-center space-x-2 text-charcoal hover:text-gray-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-moonstone">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonMoonstoneImage} 
                             alt="Ceylon Moonstone" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -319,7 +320,7 @@ export default function Navigation() {
                           <span>Ceylon Moonstone</span>
                         </a>
                         <a href="/ceylon-peridot" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-peridot">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonPeridotImage} 
                             alt="Ceylon Peridot" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -327,7 +328,7 @@ export default function Navigation() {
                           <span>Ceylon Peridot</span>
                         </a>
                         <a href="/ceylon-topaz" className="flex items-center space-x-2 text-charcoal hover:text-blue-400 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-topaz">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonTopazImage} 
                             alt="Ceylon Topaz" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -335,7 +336,7 @@ export default function Navigation() {
                           <span>Ceylon Topaz</span>
                         </a>
                         <a href="/ceylon-iolite" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-iolite">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonIoliteImage} 
                             alt="Ceylon Iolite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -350,7 +351,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Rare & Collector's Ceylon Gems</h3>
                       <div className="space-y-1">
                         <a href="/ceylon-chrysoberyl" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-chrysoberyl">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonChrysoberylImage} 
                             alt="Ceylon Chrysoberyl" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -358,7 +359,7 @@ export default function Navigation() {
                           <span>Ceylon Chrysoberyl</span>
                         </a>
                         <a href="/ceylon-sapphirine" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sapphirine">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonSapphirineImage} 
                             alt="Ceylon Sapphirine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -366,7 +367,7 @@ export default function Navigation() {
                           <span>Ceylon Sapphirine</span>
                         </a>
                         <a href="/ceylon-scapolite" className="flex items-center space-x-2 text-charcoal hover:text-yellow-500 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-scapolite">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonScapoliteImage} 
                             alt="Ceylon Scapolite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -374,7 +375,7 @@ export default function Navigation() {
                           <span>Ceylon Scapolite</span>
                         </a>
                         <a href="/ceylon-zircon" className="flex items-center space-x-2 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-zircon">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonZirconImage} 
                             alt="Ceylon Zircon" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -382,7 +383,7 @@ export default function Navigation() {
                           <span>Ceylon Zircon</span>
                         </a>
                         <a href="/ceylon-kornerupine" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kornerupine">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonKornerupineImage} 
                             alt="Ceylon Kornerupine" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -390,7 +391,7 @@ export default function Navigation() {
                           <span>Ceylon Kornerupine</span>
                         </a>
                         <a href="/ceylon-sinhalite" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sinhalite">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonSinhaliteImage} 
                             alt="Ceylon Sinhalite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -398,7 +399,7 @@ export default function Navigation() {
                           <span>Ceylon Sinhalite</span>
                         </a>
                         <a href="/ceylon-diopside" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-diopside">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonDiopsideImage} 
                             alt="Ceylon Diopside" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -406,7 +407,7 @@ export default function Navigation() {
                           <span>Ceylon Diopside</span>
                         </a>
                         <a href="/ceylon-kyanite" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kyanite">
-                          <img 
+                          <img loading="lazy" 
                             src={ceylonKyaniteImage} 
                             alt="Ceylon Kyanite" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -419,6 +420,7 @@ export default function Navigation() {
                   </div>
                 </div>
               </div>
+              )}
             </div>
             <div 
               className="relative group"
@@ -433,7 +435,8 @@ export default function Navigation() {
               </button>
               
               {/* Jewelry Mega Menu */}
-              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 ${isJewelryDropdownOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}>
+              {isJewelryDropdownOpen && (
+              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 opacity-100 visible`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
                     
@@ -442,7 +445,7 @@ export default function Navigation() {
                       <h3 className="navigation-dropdown text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Type</h3>
                       <div className="space-y-1">
                         <Link href="/jewelry/rings" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-rings">
-                          <img 
+                          <img loading="lazy" 
                             src={ringsImage} 
                             alt="Rings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -450,7 +453,7 @@ export default function Navigation() {
                           <span>Rings</span>
                         </Link>
                         <Link href="/jewelry/earrings" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-earrings">
-                          <img 
+                          <img loading="lazy" 
                             src={earringsImage} 
                             alt="Earrings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -458,7 +461,7 @@ export default function Navigation() {
                           <span>Earrings</span>
                         </Link>
                         <Link href="/jewelry/pendants" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-pendants">
-                          <img 
+                          <img loading="lazy" 
                             src={pendantsImage} 
                             alt="Pendants" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -466,7 +469,7 @@ export default function Navigation() {
                           <span>Pendants</span>
                         </Link>
                         <Link href="/jewelry/bracelets" className="flex items-center space-x-2 text-charcoal hover:text-gold hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-bracelets">
-                          <img 
+                          <img loading="lazy" 
                             src={braceletsImage} 
                             alt="Bracelets" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -481,7 +484,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Golden Jewelry</h3>
                       <div className="space-y-1">
                         <Link href="/jewelry/golden-rings" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-rings">
-                          <img 
+                          <img loading="lazy" 
                             src={goldenRingsImage} 
                             alt="Golden Rings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -489,7 +492,7 @@ export default function Navigation() {
                           <span>Golden Rings</span>
                         </Link>
                         <Link href="/jewelry/golden-earrings" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-earrings">
-                          <img 
+                          <img loading="lazy" 
                             src={goldenEarringsImage} 
                             alt="Golden Earrings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -497,7 +500,7 @@ export default function Navigation() {
                           <span>Golden Earrings</span>
                         </Link>
                         <Link href="/jewelry/golden-pendants" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-pendants">
-                          <img 
+                          <img loading="lazy" 
                             src={goldenPendantImage} 
                             alt="Golden Pendants" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -505,7 +508,7 @@ export default function Navigation() {
                           <span>Golden Pendants</span>
                         </Link>
                         <a href="#golden-bracelet" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-bracelet">
-                          <img 
+                          <img loading="lazy" 
                             src={goldenBraceletImage} 
                             alt="Golden Bracelet" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -520,7 +523,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Silver Jewelry</h3>
                       <div className="space-y-1">
                         <Link href="/jewelry/silver-rings" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-rings">
-                          <img 
+                          <img loading="lazy" 
                             src={silverRingsImage} 
                             alt="Silver Rings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -528,7 +531,7 @@ export default function Navigation() {
                           <span>Silver Rings</span>
                         </Link>
                         <Link href="/jewelry/silver-earrings" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-earrings">
-                          <img 
+                          <img loading="lazy" 
                             src={silverEarringsImage} 
                             alt="Silver Earrings" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -536,7 +539,7 @@ export default function Navigation() {
                           <span>Silver Earrings</span>
                         </Link>
                         <Link href="/jewelry/silver-pendants" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-pendant">
-                          <img 
+                          <img loading="lazy" 
                             src={silverPendantImage} 
                             alt="Silver Pendant" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -544,7 +547,7 @@ export default function Navigation() {
                           <span>Silver Pendants</span>
                         </Link>
                         <Link href="/silver-bracelet" className="flex items-center space-x-2 text-charcoal hover:text-gray-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-silver-bracelet">
-                          <img 
+                          <img loading="lazy" 
                             src={silverBraceletImage} 
                             alt="Silver Bracelet" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -559,7 +562,7 @@ export default function Navigation() {
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Jewelry by Color</h3>
                       <div className="space-y-1">
                         <Link href="/red-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-red-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-red-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={redGemstoneJewelryImage} 
                             alt="Red Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -567,7 +570,7 @@ export default function Navigation() {
                           <span>Red Gemstone Jewelry</span>
                         </Link>
                         <Link href="/green-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-green-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={greenGemstoneJewelryImage} 
                             alt="Green Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -575,7 +578,7 @@ export default function Navigation() {
                           <span>Green Gemstone Jewelry</span>
                         </Link>
                         <Link href="/blue-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-blue-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={blueGemstoneJewelryImage} 
                             alt="Blue Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -583,7 +586,7 @@ export default function Navigation() {
                           <span>Blue Gemstone Jewelry</span>
                         </Link>
                         <Link href="/pink-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-pink-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-pink-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={pinkGemstoneJewelryImage} 
                             alt="Pink Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -591,7 +594,7 @@ export default function Navigation() {
                           <span>Pink Gemstone Jewelry</span>
                         </Link>
                         <Link href="/purple-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-purple-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-purple-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={purpleGemstoneJewelryImage} 
                             alt="Purple Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -599,7 +602,7 @@ export default function Navigation() {
                           <span>Purple Gemstone Jewelry</span>
                         </Link>
                         <Link href="/yellow-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-yellow-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={yellowGemstoneJewelryImage} 
                             alt="Yellow Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -607,7 +610,7 @@ export default function Navigation() {
                           <span>Yellow Gemstone Jewelry</span>
                         </Link>
                         <Link href="/brown-gemstone-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-amber-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-brown-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={brownGemstoneJewelryImage} 
                             alt="Brown Gemstone Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -623,7 +626,7 @@ export default function Navigation() {
                       <div className="space-y-1">
                         <p className="text-sm font-medium text-navy mb-2">Group A</p>
                         <Link href="/ruby-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-ruby hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ruby-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={rubyJewelryImage} 
                             alt="Ruby Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -631,7 +634,7 @@ export default function Navigation() {
                           <span>Ruby Jewelry</span>
                         </Link>
                         <Link href="/sapphire-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-sapphire hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-sapphire-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={sapphireJewelryImage} 
                             alt="Sapphire Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -639,7 +642,7 @@ export default function Navigation() {
                           <span>Sapphire Jewelry</span>
                         </Link>
                         <Link href="/tanzanite-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-purple-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-tanzanite-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={tanzaniteJewelryImage} 
                             alt="Tanzanite Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -647,7 +650,7 @@ export default function Navigation() {
                           <span>Tanzanite Jewelry</span>
                         </Link>
                         <Link href="/garnet-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-red-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-garnet-jewelry">
-                          <img 
+                          <img loading="lazy" 
                             src={garnetJewelryImage} 
                             alt="Garnet Jewelry" 
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
@@ -660,6 +663,7 @@ export default function Navigation() {
                   </div>
                 </div>
               </div>
+              )}
             </div>
             <a href="#investment" className="menu-item text-charcoal hover:text-emerald transition-colors duration-200" data-testid="nav-investment">Investment</a>
             <a href="#about" className="menu-item text-charcoal hover:text-ruby transition-colors duration-200" data-testid="nav-about">About</a>
@@ -697,85 +701,85 @@ export default function Navigation() {
               <div className="pl-4 space-y-1">
                 <p className="mobile-nav px-4 py-1 text-navy">By Type</p>
                 <a href="#jewelry-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-rings">
-                  <img src={ringsImage} alt="Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={ringsImage} alt="Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Rings</span>
                 </a>
                 <a href="#jewelry-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-earrings">
-                  <img src={earringsImage} alt="Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={earringsImage} alt="Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Earrings</span>
                 </a>
                 <a href="#jewelry-pendants" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-pendants">
-                  <img src={pendantsImage} alt="Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={pendantsImage} alt="Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Pendants</span>
                 </a>
                 <a href="#jewelry-bracelets" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gold" data-testid="mobile-nav-bracelets">
-                  <img src={braceletsImage} alt="Bracelets" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={braceletsImage} alt="Bracelets" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Bracelets</span>
                 </a>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">Golden Jewelry</p>
                 <Link href="/jewelry/golden-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-rings">
-                  <img src={goldenRingsImage} alt="Golden Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={goldenRingsImage} alt="Golden Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Rings</span>
                 </Link>
                 <Link href="/jewelry/golden-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-earrings">
-                  <img src={goldenEarringsImage} alt="Golden Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={goldenEarringsImage} alt="Golden Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Earrings</span>
                 </Link>
                 <Link href="/jewelry/golden-pendants" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-pendants">
-                  <img src={goldenPendantImage} alt="Golden Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={goldenPendantImage} alt="Golden Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Pendants</span>
                 </Link>
                 <a href="#golden-bracelet" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-bracelet">
-                  <img src={goldenBraceletImage} alt="Golden Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={goldenBraceletImage} alt="Golden Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Bracelet</span>
                 </a>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">Silver Jewelry</p>
                 <Link href="/jewelry/silver-rings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-rings">
-                  <img src={silverRingsImage} alt="Silver Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={silverRingsImage} alt="Silver Rings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Rings</span>
                 </Link>
                 <Link href="/jewelry/silver-earrings" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-earrings">
-                  <img src={silverEarringsImage} alt="Silver Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={silverEarringsImage} alt="Silver Earrings" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Earrings</span>
                 </Link>
                 <Link href="/jewelry/silver-pendants" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-pendant">
-                  <img src={silverPendantImage} alt="Silver Pendant" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={silverPendantImage} alt="Silver Pendant" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Pendants</span>
                 </Link>
                 <Link href="/silver-bracelet" className="flex items-center px-6 py-1 text-sm text-navy hover:text-gray-600" data-testid="mobile-nav-silver-bracelet">
-                  <img src={silverBraceletImage} alt="Silver Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={silverBraceletImage} alt="Silver Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Silver Bracelet</span>
                 </Link>
                 
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Color</p>
                 <Link href="/red-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-red-600" data-testid="mobile-nav-red-jewelry">
-                  <img src={redGemstoneJewelryImage} alt="Red Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={redGemstoneJewelryImage} alt="Red Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Red Gemstone Jewelry</span>
                 </Link>
                 <Link href="/green-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-green-600" data-testid="mobile-nav-green-jewelry">
-                  <img src={greenGemstoneJewelryImage} alt="Green Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={greenGemstoneJewelryImage} alt="Green Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Green Gemstone Jewelry</span>
                 </Link>
                 <Link href="/blue-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-blue-600" data-testid="mobile-nav-blue-jewelry">
-                  <img src={blueGemstoneJewelryImage} alt="Blue Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={blueGemstoneJewelryImage} alt="Blue Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Blue Gemstone Jewelry</span>
                 </Link>
                 <Link href="/pink-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-pink-600" data-testid="mobile-nav-pink-jewelry">
-                  <img src={pinkGemstoneJewelryImage} alt="Pink Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={pinkGemstoneJewelryImage} alt="Pink Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Pink Gemstone Jewelry</span>
                 </Link>
                 <Link href="/purple-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-purple-600" data-testid="mobile-nav-purple-jewelry">
-                  <img src={purpleGemstoneJewelryImage} alt="Purple Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={purpleGemstoneJewelryImage} alt="Purple Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Purple Gemstone Jewelry</span>
                 </Link>
                 <Link href="/yellow-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-yellow-jewelry">
-                  <img src={yellowGemstoneJewelryImage} alt="Yellow Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={yellowGemstoneJewelryImage} alt="Yellow Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Yellow Gemstone Jewelry</span>
                 </Link>
                 <Link href="/brown-gemstone-jewelry" className="flex items-center px-6 py-1 text-sm text-navy hover:text-amber-600" data-testid="mobile-nav-brown-jewelry">
-                  <img src={brownGemstoneJewelryImage} alt="Brown Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
+                  <img loading="lazy" src={brownGemstoneJewelryImage} alt="Brown Gemstone Jewelry" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Brown Gemstone Jewelry</span>
                 </Link>
                 
