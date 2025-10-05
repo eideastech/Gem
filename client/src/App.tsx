@@ -80,6 +80,7 @@ import TanzaniteJewelryDetailPage from "@/pages/jewelry/tanzanite-jewelry-detail
 import GarnetJewelryPage from "@/pages/garnet-jewelry";
 import GarnetJewelryDetailPage from "@/pages/jewelry/garnet-jewelry-detail";
 import JewelryPage from "@/pages/jewelry/index";
+import About from "@/pages/about";
 
 function Router() {
   return (
@@ -159,6 +160,7 @@ function Router() {
       <Route path="/jewelry/tanzanite-jewelry/:slug" component={TanzaniteJewelryDetailPage}/>
       <Route path="/garnet-jewelry" component={GarnetJewelryPage}/>
       <Route path="/jewelry/garnet-jewelry/:slug" component={GarnetJewelryDetailPage}/>
+      <Route path="/about" component={About}/>
       <Route component={NotFound} />
     </Switch>
   );

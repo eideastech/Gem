@@ -5,6 +5,7 @@
     "ceylonGems": "Ceylon Gems",
     "jewelry": "Jewelry",
     "investment": "Investment",
+    "about": "About",
     "contact": "Contact",
     "ceylonBlueSapphire": "Ceylon Blue Sapphire",
     "ceylonRuby": "Ceylon Ruby",
@@ -68,6 +69,45 @@
     "subtitle": "Ceylon Sapphire, Ruby & Padparadscha",
     "description": "Investment gemstones offer a unique way to preserve wealth, maintaining and steadily increasing in value over time. Among the most sought-after investment stones are Ceylon sapphire, ruby, and padparadscha – all prized for their beauty, rarity, and lasting worth from the legendary Island of Gems.",
     "cta": "Shop Investment Gemstones"
+  },
+  "about": {
+    "title": "About Manidara",
+    "subtitle": "Celebrating Sri Lanka's Rich Gem Heritage Since Our Foundation",
+    "heritage": {
+      "title": "Sri Lanka's Timeless Gem Legacy",
+      "description1": "Manidara, operated by Luminous Nexus (Pvt) Ltd, proudly carries forward Sri Lanka's 2,500-year tradition as the world's premier source of exceptional gemstones. Known historically as Ceylon and celebrated as the 'Island of Gems,' Sri Lanka has adorned royal crowns, embellished the world's most prestigious jewelry houses, and captivated collectors across continents.",
+      "description2": "Our homeland's unique geology has blessed it with an extraordinary diversity of gemstones—from the legendary cornflower blue Ceylon sapphires to vibrant rubies, rare padparadschas, and exquisite emeralds. Each stone carries within it the ancient geological heritage of our island, formed over millions of years beneath Sri Lanka's verdant landscapes.",
+      "description3": "At Manidara, we honor this legacy by bringing you only the finest specimens, each carefully selected to represent the pinnacle of Ceylon gemstone excellence. Our commitment to authenticity and quality ensures that every piece in our collection embodies the timeless beauty and enduring value that has made Sri Lankan gems treasured worldwide."
+    },
+    "values": {
+      "title": "Our Core Values",
+      "authenticity": {
+        "title": "Authenticity Guaranteed",
+        "description": "Every gemstone and jewelry piece is certified authentic, ethically sourced from Sri Lanka's renowned gem-bearing deposits. We provide complete transparency and certification for every purchase."
+      },
+      "craftsmanship": {
+        "title": "Master Craftsmanship",
+        "description": "Our artisans combine centuries-old Sri Lankan techniques with contemporary design, creating jewelry that honors tradition while embracing modern elegance and sophistication."
+      },
+      "trust": {
+        "title": "Building Trust",
+        "description": "We are dedicated to building lasting relationships with our European clientele through exceptional service, transparent practices, and unwavering commitment to quality and integrity."
+      }
+    },
+    "mission": {
+      "title": "Our Mission for European Excellence",
+      "description1": "Manidara's mission is to bring the finest Ceylon gemstones and handcrafted jewelry to discerning collectors and connoisseurs throughout Europe. We specialize in serving clients who appreciate authenticity, quality, and the rich heritage behind each piece.",
+      "description2": "Through Luminous Nexus (Pvt) Ltd, we have established a trusted bridge between Sri Lanka's gem artisans and European markets, offering multilingual support in English, Spanish, French, and German to serve our diverse international clientele with personalized attention.",
+      "description3": "We are committed to sustainable and ethical practices, ensuring that our operations benefit local communities while preserving Sri Lanka's precious natural resources for future generations. Every purchase from Manidara supports traditional craftsmanship and sustainable gem mining practices."
+    },
+    "promise": {
+      "title": "The Manidara Promise",
+      "description": "When you choose Manidara, you are not simply acquiring a gemstone or piece of jewelry—you are investing in a legacy of excellence, authenticity, and timeless beauty. We stand behind every piece with our guarantee of quality, certification, and dedicated customer service that extends across borders to serve you with distinction.",
+      "cta": "Explore Our Collection"
+    },
+    "company": {
+      "info": "Manidara is a registered brand of Luminous Nexus (Pvt) Ltd, Sri Lanka"
+    }
   },
   "footer": {
     "companyName": "Manidara",

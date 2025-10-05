@@ -791,9 +791,9 @@ export default function Navigation() {
                 <a href="#emerald-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-emerald-jewelry">Emerald Jewelry</a>
               </div>
             </div>
-            <a href="#investment" className="mobile-nav block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-investment">Investment</a>
-            <a href="#about" className="mobile-nav block px-4 py-2 text-charcoal hover:text-ruby" data-testid="mobile-nav-about">About</a>
-            <a href="#contact" className="mobile-nav block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-contact">Contact</a>
+            <a href="#investment" className="mobile-nav block px-4 py-2 text-charcoal hover:text-emerald" data-testid="mobile-nav-investment">{t('nav.investment')}</a>
+            <Link href="/about" className="mobile-nav block px-4 py-2 text-charcoal hover:text-ruby" data-testid="mobile-nav-about">{t('nav.about')}</Link>
+            <a href="#contact" className="mobile-nav block px-4 py-2 text-charcoal hover:text-gold" data-testid="mobile-nav-contact">{t('nav.contact')}</a>
           </div>
         </div>
       )}

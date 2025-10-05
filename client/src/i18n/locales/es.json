@@ -5,6 +5,7 @@
     "ceylonGems": "Gemas de Ceilán",
     "jewelry": "Joyería",
     "investment": "Inversión",
+    "about": "Acerca de",
     "contact": "Contacto",
     "ceylonBlueSapphire": "Zafiro Azul de Ceilán",
     "ceylonRuby": "Rubí de Ceilán",
@@ -68,6 +69,45 @@
     "subtitle": "Zafiro de Ceilán, Rubí y Padparadscha",
     "description": "Las gemas de inversión ofrecen una forma única de preservar la riqueza, mantener y aumentar constantemente el valor a lo largo del tiempo. Entre las piedras de inversión más buscadas están el zafiro de Ceilán, rubí y padparadscha – todos valorados por su belleza, rareza y valor duradero de la legendaria Isla de las Gemas.",
     "cta": "Comprar Gemas de Inversión"
+  },
+  "about": {
+    "title": "Sobre Manidara",
+    "subtitle": "Celebrando el Rico Patrimonio de Gemas de Sri Lanka Desde Nuestra Fundación",
+    "heritage": {
+      "title": "El Legado Atemporal de Gemas de Sri Lanka",
+      "description1": "Manidara, operado por Luminous Nexus (Pvt) Ltd, continúa con orgullo la tradición de 2,500 años de Sri Lanka como la fuente mundial principal de gemas excepcionales. Conocido históricamente como Ceilán y celebrado como la 'Isla de las Gemas,' Sri Lanka ha adornado coronas reales, embellecido las casas de joyería más prestigiosas del mundo y cautivado a coleccionistas en todos los continentes.",
+      "description2": "La geología única de nuestra tierra natal la ha bendecido con una extraordinaria diversidad de gemas—desde los legendarios zafiros azul aciano de Ceilán hasta rubíes vibrantes, raros padparadscha y exquisitas esmeraldas. Cada piedra lleva dentro de sí la antigua herencia geológica de nuestra isla, formada durante millones de años bajo los verdes paisajes de Sri Lanka.",
+      "description3": "En Manidara, honramos este legado trayéndole solo los mejores especímenes, cada uno cuidadosamente seleccionado para representar el pináculo de la excelencia de las gemas de Ceilán. Nuestro compromiso con la autenticidad y calidad asegura que cada pieza de nuestra colección encarne la belleza atemporal y el valor duradero que ha hecho que las gemas de Sri Lanka sean atesoradas en todo el mundo."
+    },
+    "values": {
+      "title": "Nuestros Valores Fundamentales",
+      "authenticity": {
+        "title": "Autenticidad Garantizada",
+        "description": "Cada gema y pieza de joyería está certificada como auténtica, obtenida éticamente de los renombrados depósitos de gemas de Sri Lanka. Proporcionamos completa transparencia y certificación para cada compra."
+      },
+      "craftsmanship": {
+        "title": "Maestría Artesanal",
+        "description": "Nuestros artesanos combinan técnicas centenarias de Sri Lanka con diseño contemporáneo, creando joyería que honra la tradición mientras abraza la elegancia y sofisticación modernas."
+      },
+      "trust": {
+        "title": "Construyendo Confianza",
+        "description": "Estamos dedicados a construir relaciones duraderas con nuestra clientela europea a través de un servicio excepcional, prácticas transparentes y un compromiso inquebrantable con la calidad e integridad."
+      }
+    },
+    "mission": {
+      "title": "Nuestra Misión para la Excelencia Europea",
+      "description1": "La misión de Manidara es traer las mejores gemas de Ceilán y joyería artesanal a coleccionistas y conocedores exigentes en toda Europa. Nos especializamos en servir a clientes que aprecian la autenticidad, calidad y el rico patrimonio detrás de cada pieza.",
+      "description2": "A través de Luminous Nexus (Pvt) Ltd, hemos establecido un puente de confianza entre los artesanos de gemas de Sri Lanka y los mercados europeos, ofreciendo soporte multilingüe en inglés, español, francés y alemán para servir a nuestra diversa clientela internacional con atención personalizada.",
+      "description3": "Estamos comprometidos con prácticas sostenibles y éticas, asegurando que nuestras operaciones beneficien a las comunidades locales mientras preservamos los preciosos recursos naturales de Sri Lanka para las generaciones futuras. Cada compra de Manidara apoya la artesanía tradicional y las prácticas sostenibles de minería de gemas."
+    },
+    "promise": {
+      "title": "La Promesa de Manidara",
+      "description": "Cuando elige Manidara, no está simplemente adquiriendo una gema o pieza de joyería—está invirtiendo en un legado de excelencia, autenticidad y belleza atemporal. Respaldamos cada pieza con nuestra garantía de calidad, certificación y servicio al cliente dedicado que se extiende más allá de las fronteras para servirle con distinción.",
+      "cta": "Explorar Nuestra Colección"
+    },
+    "company": {
+      "info": "Manidara es una marca registrada de Luminous Nexus (Pvt) Ltd, Sri Lanka"
+    }
   },
   "footer": {
     "companyName": "Manidara",

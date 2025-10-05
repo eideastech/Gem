@@ -5,6 +5,7 @@
     "ceylonGems": "Ceylon Edelsteine",
     "jewelry": "Schmuck",
     "investment": "Investition",
+    "about": "Über Uns",
     "contact": "Kontakt",
     "ceylonBlueSapphire": "Ceylon Blauer Saphir",
     "ceylonRuby": "Ceylon Rubin",
@@ -68,6 +69,45 @@
     "subtitle": "Ceylon Saphir, Rubin & Padparadscha",
     "description": "Investment-Edelsteine bieten eine einzigartige Möglichkeit, Vermögen zu bewahren, zu erhalten und im Laufe der Zeit stetig an Wert zu gewinnen. Zu den begehrtesten Investment-Steinen gehören Ceylon Saphir, Rubin und Padparadscha – alle geschätzt für ihre Schönheit, Seltenheit und dauerhaften Wert von der legendären Insel der Edelsteine.",
     "cta": "Investment Edelsteine Kaufen"
+  },
+  "about": {
+    "title": "Über Manidara",
+    "subtitle": "Wir Feiern Sri Lankas Reiches Edelstein-Erbe Seit Unserer Gründung",
+    "heritage": {
+      "title": "Sri Lankas Zeitloses Edelstein-Erbe",
+      "description1": "Manidara, betrieben von Luminous Nexus (Pvt) Ltd, führt stolz Sri Lankas 2.500-jährige Tradition als weltweit führende Quelle außergewöhnlicher Edelsteine fort. Historisch als Ceylon bekannt und als 'Insel der Edelsteine' gefeiert, hat Sri Lanka königliche Kronen geschmückt, die weltweit renommiertesten Schmuckhäuser verziert und Sammler auf allen Kontinenten fasziniert.",
+      "description2": "Die einzigartige Geologie unserer Heimat hat sie mit einer außergewöhnlichen Vielfalt an Edelsteinen gesegnet—von den legendären kornblumenblauen Ceylon Saphiren bis zu lebendigen Rubinen, seltenen Padparadschas und exquisiten Smaragden. Jeder Stein trägt das alte geologische Erbe unserer Insel in sich, das über Millionen von Jahren unter Sri Lankas grünen Landschaften geformt wurde.",
+      "description3": "Bei Manidara ehren wir dieses Erbe, indem wir Ihnen nur die besten Exemplare bringen, jedes sorgfältig ausgewählt, um den Gipfel der Ceylon Edelstein-Exzellenz zu repräsentieren. Unser Engagement für Authentizität und Qualität stellt sicher, dass jedes Stück in unserer Kollektion die zeitlose Schönheit und den dauerhaften Wert verkörpert, die sri-lankische Edelsteine weltweit geschätzt machen."
+    },
+    "values": {
+      "title": "Unsere Grundwerte",
+      "authenticity": {
+        "title": "Garantierte Authentizität",
+        "description": "Jeder Edelstein und jedes Schmuckstück ist als authentisch zertifiziert, ethisch bezogen aus Sri Lankas renommierten edelsteinführenden Lagerstätten. Wir bieten vollständige Transparenz und Zertifizierung für jeden Kauf."
+      },
+      "craftsmanship": {
+        "title": "Meisterhandwerk",
+        "description": "Unsere Handwerker kombinieren jahrhundertealte sri-lankische Techniken mit zeitgenössischem Design und schaffen Schmuck, der Tradition ehrt und gleichzeitig moderne Eleganz und Raffinesse umarmt."
+      },
+      "trust": {
+        "title": "Vertrauen Aufbauen",
+        "description": "Wir sind bestrebt, dauerhafte Beziehungen zu unserer europäischen Kundschaft durch außergewöhnlichen Service, transparente Praktiken und unerschütterliches Engagement für Qualität und Integrität aufzubauen."
+      }
+    },
+    "mission": {
+      "title": "Unsere Mission für Europäische Exzellenz",
+      "description1": "Manidaras Mission ist es, die feinsten Ceylon Edelsteine und handgefertigten Schmuck an anspruchsvolle Sammler und Kenner in ganz Europa zu bringen. Wir sind spezialisiert darauf, Kunden zu bedienen, die Authentizität, Qualität und das reiche Erbe hinter jedem Stück schätzen.",
+      "description2": "Durch Luminous Nexus (Pvt) Ltd haben wir eine vertrauensvolle Brücke zwischen Sri Lankas Edelstein-Handwerkern und europäischen Märkten etabliert und bieten mehrsprachigen Support in Englisch, Spanisch, Französisch und Deutsch an, um unsere vielfältige internationale Kundschaft mit persönlicher Aufmerksamkeit zu bedienen.",
+      "description3": "Wir engagieren uns für nachhaltige und ethische Praktiken und stellen sicher, dass unsere Operationen lokalen Gemeinschaften zugutekommen, während wir Sri Lankas kostbare natürliche Ressourcen für zukünftige Generationen bewahren. Jeder Kauf bei Manidara unterstützt traditionelles Handwerk und nachhaltige Edelstein-Abbaupraktiken."
+    },
+    "promise": {
+      "title": "Das Manidara Versprechen",
+      "description": "Wenn Sie Manidara wählen, erwerben Sie nicht einfach einen Edelstein oder ein Schmuckstück—Sie investieren in ein Erbe von Exzellenz, Authentizität und zeitloser Schönheit. Wir stehen hinter jedem Stück mit unserer Garantie für Qualität, Zertifizierung und engagierten Kundenservice, der über Grenzen hinweg reicht, um Sie mit Auszeichnung zu bedienen.",
+      "cta": "Unsere Kollektion Erkunden"
+    },
+    "company": {
+      "info": "Manidara ist eine eingetragene Marke von Luminous Nexus (Pvt) Ltd, Sri Lanka"
+    }
   },
   "footer": {
     "companyName": "Manidara",
