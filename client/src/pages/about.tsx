@@ -53,8 +53,8 @@ export default function About() {
           <div className="grid grid-cols-2 gap-3">
             <div className="relative overflow-hidden rounded-xl shadow-md group">
               <img 
-                src="/attached_assets/Brilliant Blue Sapphire Close-Up_1758637238472.webp" 
-                alt="Ceylon Blue Sapphire" 
+                src="/attached_assets/Gemini_Generated_Image_t1wjh6t1wjh6t1wj_1759830985064.webp" 
+                alt="Ceylon Blue Sapphire Collection" 
                 className="w-full h-48 object-cover transform transition-transform duration-300 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-sapphire/80 to-transparent flex items-end p-3">
@@ -63,7 +63,7 @@ export default function About() {
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group">
               <img 
-                src="/attached_assets/Radiant Ruby and Diamond Elegance_1756082470018.png" 
+                src="/attached_assets/Gemini_Generated_Image_z6ozcjz6ozcjz6oz_1759831007907.webp" 
                 alt="Ceylon Ruby Collection" 
                 className="w-full h-48 object-cover transform transition-transform duration-300 group-hover:scale-110"
               />
@@ -73,12 +73,12 @@ export default function About() {
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group col-span-2">
               <img 
-                src="/attached_assets/Elegant Pink Gemstone Jewelry Set_1756058285935.png" 
-                alt="Padparadscha Collection" 
+                src="/attached_assets/Gemini_Generated_Image_a5qhwia5qhwia5qh_1759829819979.webp" 
+                alt="Ceylon Sapphire, Ruby & Padparadscha Collection" 
                 className="w-full h-40 object-cover transform transition-transform duration-300 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-gold/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Padparadscha Sapphire</p>
+                <p className="text-white text-sm font-semibold">Sapphire, Ruby & Padparadscha</p>
               </div>
             </div>
           </div>
