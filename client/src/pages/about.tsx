@@ -6,7 +6,7 @@ export default function About() {
       {/* Hero Section */}
       <div className="relative h-[40vh] overflow-hidden">
         <img 
-          src="/attached_assets/ChatGPT Image Oct 1, 2025, 05_25_30 AM_1759276566806.webp" 
+          src="/attached_assets/Gemini_Generated_Image_7zeq3e7zeq3e7zeq_1759819605994.webp" 
           alt="About Manidara - Ceylon Gems Heritage" 
           className="w-full h-full object-cover"
         />
