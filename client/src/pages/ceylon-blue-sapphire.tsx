@@ -26,10 +26,10 @@ import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
 import ceylonSapphire423 from "@assets/25_1756264666907.jpg";
 import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
 import ceylonPinkSapphire567 from "@assets/20276cd7-a5ed-4148-a456-ef11508a07be_1756293012208.webp";
-import ceylonSapphire155 from "@assets/ChatGPT Image Aug 27, 2025, 04_49_23 PM_1756293635633.webp";
-import newCeylonBlueSapphire567 from "@assets/ChatGPT Image Aug 27, 2025, 06_58_18 PM_1756301351594.webp";
-import ceylonBlueSapphire298 from "@assets/ChatGPT Image Aug 27, 2025, 07_04_16 PM_1756301713869.webp";
-import ceylonBlueSapphire345 from "@assets/ChatGPT Image Aug 27, 2025, 07_09_27 PM_1756302031275.webp";
+import ceylonSapphire155 from "@assets/Cornflower Blue shppier_1759932121599.webp";
+import newCeylonBlueSapphire567 from "@assets/Blue_shppier_1759932121599.webp";
+import ceylonBlueSapphire298 from "@assets/b_s_main_1759932121598.webp";
+import ceylonBlueSapphire345 from "@assets/royal-blue-sapphire_1759932121600.webp";
 import mainCeylonSapphireImage from "@assets/0cfbcfde-5431-42b5-a64e-5ab7d2ba7809 (1)_1758127596723.webp";
 
 // Sample Ceylon Blue Sapphire variants
