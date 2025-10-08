@@ -29,41 +29,41 @@ export default function Home() {
               <span className="text-emerald font-semibold tracking-wide uppercase" data-testid="investment-category">
                 Investment Gemstones
               </span>
-              <h2 className="text-4xl font-serif font-bold text-charcoal mt-4 mb-6" data-testid="investment-title">
+              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mt-4 mb-6" data-testid="investment-title">
                 Ceylon Sapphire, Ruby & Padparadscha
               </h2>
-              <p className="text-lg text-navy mb-8 leading-relaxed" data-testid="investment-description">
+              <p className="sosna-education-content text-gray-700 mb-8 leading-relaxed text-justify" data-testid="investment-description">
                 Investment gemstones offer a <strong>unique way to preserve wealth</strong>, maintaining and 
                 <strong>steadily increasing in value over time</strong>. Among the <strong>most sought-after investment stones</strong> are 
                 <strong>Ceylon sapphire, ruby, and padparadscha</strong> – all prized for their beauty, rarity, and lasting worth 
                 from the legendary Island of Gems.
               </p>
               
-              <div className="space-y-4 mb-8">
+              <div className="sosna-education-content space-y-4 mb-8">
                 <div className="flex items-start">
                   <div className="w-2 h-2 bg-sapphire rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                  <div>
-                    <strong className="text-charcoal">Ceylon Blue Sapphire</strong> – A symbol of royal elegance, valued for its 
+                  <div className="text-gray-700 text-justify">
+                    <strong className="text-gray-900">Ceylon Blue Sapphire</strong> – A symbol of royal elegance, valued for its 
                     <strong>exceptional hardness and legendary cornflower blue color</strong>. Rare specimens fetch record prices at international auctions.
                   </div>
                 </div>
                 <div className="flex items-start">
                   <div className="w-2 h-2 bg-ruby rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                  <div>
-                    <strong className="text-charcoal">Ceylon Ruby</strong> – A gemstone of passion and luxury, its 
+                  <div className="text-gray-700 text-justify">
+                    <strong className="text-gray-900">Ceylon Ruby</strong> – A gemstone of passion and luxury, its 
                     <strong>pristine clarity and vibrant red hue</strong> make it a highly desirable investment from the Island of Gems.
                   </div>
                 </div>
                 <div className="flex items-start">
                   <div className="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                  <div>
-                    <strong className="text-charcoal">Padparadscha Sapphire</strong> – The <strong>rarest of all sapphires</strong>, 
+                  <div className="text-gray-700 text-justify">
+                    <strong className="text-gray-900">Padparadscha Sapphire</strong> – The <strong>rarest of all sapphires</strong>, 
                     its unique lotus blossom color and Ceylon origin make it the <strong>crown jewel of collectors worldwide</strong>.
                   </div>
                 </div>
               </div>
               
-              <p className="text-navy mb-8">
+              <p className="sosna-education-content text-gray-700 mb-8 text-justify">
                 Each of these gemstones is a <strong>unique natural treasure</strong> from Sri Lanka's ancient gem-bearing gravels, 
                 combining unmatched beauty with <strong>long-term investment security</strong> and European market appreciation.
               </p>
