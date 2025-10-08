@@ -81,6 +81,7 @@ import GarnetJewelryPage from "@/pages/garnet-jewelry";
 import GarnetJewelryDetailPage from "@/pages/jewelry/garnet-jewelry-detail";
 import JewelryPage from "@/pages/jewelry/index";
 import About from "@/pages/about";
+import Contact from "@/pages/contact";
 
 function Router() {
   return (
@@ -161,6 +162,7 @@ function Router() {
       <Route path="/garnet-jewelry" component={GarnetJewelryPage}/>
       <Route path="/jewelry/garnet-jewelry/:slug" component={GarnetJewelryDetailPage}/>
       <Route path="/about" component={About}/>
+      <Route path="/contact" component={Contact}/>
       <Route component={NotFound} />
     </Switch>
   );
