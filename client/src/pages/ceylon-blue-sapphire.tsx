@@ -15,11 +15,11 @@ import colorMixSapphireImage from "@assets/ILA5476_171_1756209297628.webp";
 import royalBlueSapphireImage from "@assets/royal-blue-1_1756209370562.webp";
 
 // Featured Sapphire Gallery Images
-import royalBlueTileImage from "@assets/1_1756258759695.jpg";
-import cornflowerBlueTileImage from "@assets/2_1756258759696.jpg";
-import peacockSapphireTileImage from "@assets/7_1756258808062.jpg";
-import tealSapphireTileImage from "@assets/15_1756258808062.jpg";
-import deepBlueTileImage from "@assets/25_1756258808062.jpg";
+import royalBlueTileImage from "@assets/royal-blue-sapphire_1759931541545.webp";
+import cornflowerBlueTileImage from "@assets/Cornflower Blue shppier_1759931560219.webp";
+import peacockSapphireTileImage from "@assets/Peacock Sapphire_1759931569596.webp";
+import tealSapphireTileImage from "@assets/Teal Blue Sapphire_1759931685181.webp";
+import deepBlueTileImage from "@assets/Deep Blue Sapphire_1759931695013.webp";
 import newCeylonSapphire from "@assets/2_1756262879295.jpg";
 import ceylonSapphire312 from "@assets/1_1756264596817.jpg";
 import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
