@@ -81,7 +81,7 @@ export default function Home() {
               <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
                 <div className="text-center">
                   <img 
-                    src="/attached_assets/Brilliant Blue Sapphire Close-Up_1758637238472.webp" 
+                    src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
                     alt="Ceylon Blue Sapphire - Investment Grade" 
                     className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
                     data-testid="investment-sapphire-image"
@@ -93,7 +93,7 @@ export default function Home() {
               <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
                 <div className="text-center">
                   <img 
-                    src="/attached_assets/Radiant Ruby and Diamond Elegance_1756082470018.png" 
+                    src="/attached_assets/Cornflower Blue shppier_1759932121599.webp" 
                     alt="Ceylon Ruby - Investment Grade" 
                     className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
                     data-testid="investment-ruby-image"
@@ -105,7 +105,7 @@ export default function Home() {
               <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
                 <div className="text-center">
                   <img 
-                    src="/attached_assets/Elegant Pink Gemstone Jewelry Set_1756058285935.png" 
+                    src="/attached_assets/Blue_shppier_1759932121599.webp" 
                     alt="Padparadscha Sapphire - Investment Grade" 
                     className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
                     data-testid="investment-padparadscha-image"
