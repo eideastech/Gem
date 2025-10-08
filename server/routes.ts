@@ -96,6 +96,35 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Contact form submission
+  app.post("/api/contact", async (req, res) => {
+    try {
+      const contactSchema = z.object({
+        name: z.string().min(2),
+        email: z.string().email(),
+        phone: z.string().min(10),
+        message: z.string().min(10),
+      });
+      
+      const validatedData = contactSchema.parse(req.body);
+      
+      // Log the contact message (in a real app, you'd save to database or send email)
+      console.log('Contact form submission:', validatedData);
+      
+      res.status(200).json({ 
+        message: "Message received successfully. We'll contact you soon!"
+      });
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        return res.status(400).json({ 
+          message: "Invalid request data",
+          errors: error.errors 
+        });
+      }
+      res.status(500).json({ message: "Failed to submit message" });
+    }
+  });
+
   // Inventory Management API Endpoints
 
   // Update gem stock
