@@ -1,5 +1,30 @@
 [
   {
+    "slug": "gold-sapphire-leather-bracelet",
+    "name": "Gold 0.36 ct Sapphire Bracelet with Sapphire",
+    "price": 1200,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Sapphire",
+    "style": "Leather Bracelet",
+    "images": [
+      "/attached_assets/Gemini_Generated_Image_pdhatdpdhatdpdha_1759996797625.webp",
+      "/attached_assets/Gemini_Generated_Image_pdhatdpdhatdpdha_1759996797625.webp"
+    ],
+    "thumbnail": "/attached_assets/Gemini_Generated_Image_pdhatdpdhatdpdha_1759996797625.webp",
+    "description": "Sophisticated braided black leather bracelet featuring a stunning 0.36 carat Ceylon sapphire set in 18K yellow gold. The luxurious rose gold magnetic clasp adds a modern touch to this elegant piece, perfect for both casual and formal occasions.",
+    "sku": "GB-SAP-002",
+    "inStock": true,
+    "addedAt": "2025-10-09T00:00:00Z",
+    "tags": ["sapphire", "blue", "yellow gold", "leather", "modern", "luxury"],
+    "details": {
+      "gemWeightCt": 0.36,
+      "length": "8 inches",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": true
+  },
+  {
     "slug": "sapphire-diamond-gold-tennis-bracelet",
     "name": "18Kt Yellow Gold Sapphire & Diamond Tennis Bracelet",
     "price": 1250000,
