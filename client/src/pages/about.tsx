@@ -53,32 +53,32 @@ export default function About() {
           <div className="grid grid-cols-2 gap-3">
             <div className="relative overflow-hidden rounded-xl shadow-md group">
               <img 
-                src="/attached_assets/Gemini_Generated_Image_t1wjh6t1wjh6t1wj_1759830985064.webp" 
+                src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
                 alt="Ceylon Blue Sapphire Collection" 
                 className="w-full h-48 object-cover transform transition-transform duration-300 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-sapphire/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Ceylon Blue Sapphire</p>
+                <p className="text-white text-sm font-semibold">Royal Blue Sapphire</p>
               </div>
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group">
               <img 
-                src="/attached_assets/Gemini_Generated_Image_z6ozcjz6ozcjz6oz_1759831007907.webp" 
-                alt="Ceylon Ruby Collection" 
+                src="/attached_assets/Cornflower Blue shppier_1759932121599.webp" 
+                alt="Cornflower Blue Sapphire Collection" 
                 className="w-full h-48 object-cover transform transition-transform duration-300 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ruby/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Ceylon Ruby</p>
+                <p className="text-white text-sm font-semibold">Cornflower Blue</p>
               </div>
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group col-span-2">
               <img 
-                src="/attached_assets/Gemini_Generated_Image_a5qhwia5qhwia5qh_1759829819979.webp" 
-                alt="Ceylon Sapphire, Ruby & Padparadscha Collection" 
+                src="/attached_assets/Blue_shppier_1759932121599.webp" 
+                alt="Premium Ceylon Blue Sapphire" 
                 className="w-full h-40 object-cover transform transition-transform duration-300 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-gold/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Sapphire, Ruby & Padparadscha</p>
+                <p className="text-white text-sm font-semibold">Premium Ceylon Sapphire</p>
               </div>
             </div>
           </div>
