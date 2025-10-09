@@ -507,7 +507,7 @@ export default function Navigation() {
                           />
                           <span>Golden Pendants</span>
                         </Link>
-                        <a href="#golden-bracelet" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-bracelet">
+                        <a href="/jewelry/golden-bracelets" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-golden-bracelet">
                           <img loading="lazy" 
                             src={goldenBraceletImage} 
                             alt="Golden Bracelet" 
@@ -730,7 +730,7 @@ export default function Navigation() {
                   <img loading="lazy" src={goldenPendantImage} alt="Golden Pendants" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Pendants</span>
                 </Link>
-                <a href="#golden-bracelet" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-bracelet">
+                <a href="/jewelry/golden-bracelets" className="flex items-center px-6 py-1 text-sm text-navy hover:text-yellow-600" data-testid="mobile-nav-golden-bracelet">
                   <img loading="lazy" src={goldenBraceletImage} alt="Golden Bracelet" className="w-6 h-4 object-cover rounded shadow-sm mr-2" />
                   <span>Golden Bracelet</span>
                 </a>

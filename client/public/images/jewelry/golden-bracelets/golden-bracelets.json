@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "sapphire-diamond-gold-tennis-bracelet",
+    "name": "18Kt Yellow Gold Sapphire & Diamond Tennis Bracelet",
+    "price": 1250000,
+    "currency": "LKR",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Sapphire",
+    "style": "Tennis Bracelet",
+    "images": [
+      "/attached_assets/ChatGPT Image Aug 24, 2025, 10_42_16 PM_1756055546127.png",
+      "/attached_assets/ChatGPT Image Aug 24, 2025, 10_42_16 PM_1756055546127.png"
+    ],
+    "thumbnail": "/attached_assets/ChatGPT Image Aug 24, 2025, 10_42_16 PM_1756055546127.png",
+    "description": "Exquisite 18K yellow gold tennis bracelet featuring brilliant Ceylon sapphires alternating with sparkling diamonds. A timeless piece that radiates elegance and luxury.",
+    "sku": "GB-SD-001",
+    "inStock": true,
+    "addedAt": "2024-01-15T00:00:00Z",
+    "tags": ["sapphire", "diamond", "yellow gold", "tennis bracelet", "luxury"],
+    "details": {
+      "gemWeightCt": 15.0,
+      "length": "7.5 inches",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": true
+  }
+]
