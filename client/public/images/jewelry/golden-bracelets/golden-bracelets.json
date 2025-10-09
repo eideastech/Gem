@@ -1,5 +1,130 @@
 [
   {
+    "slug": "oval-sapphire-diamond-link-bracelet",
+    "name": "Gold Sapphire Bracelet",
+    "price": 1600,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Sapphire",
+    "style": "Link Bracelet",
+    "images": [
+      "/attached_assets/Gemini_Generated_Image_xj8hv4xj8hv4xj8h_1759999778251.png",
+      "/attached_assets/Gemini_Generated_Image_xj8hv4xj8hv4xj8h_1759999778251.png"
+    ],
+    "thumbnail": "/attached_assets/Gemini_Generated_Image_xj8hv4xj8hv4xj8h_1759999778251.png",
+    "description": "Elegant 18K yellow gold link bracelet featuring oval Ceylon blue sapphires alternating with diamond-accented infinity links. The timeless design combines classic sophistication with modern brilliance.",
+    "sku": "GB-SAP-003",
+    "inStock": true,
+    "addedAt": "2025-10-09T01:00:00Z",
+    "tags": ["sapphire", "blue", "diamond", "yellow gold", "link bracelet", "luxury"],
+    "details": {
+      "gemWeightCt": 8.5,
+      "length": "7.5 inches",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "emerald-cut-sapphire-multi-row-bracelet",
+    "name": "Gold Sapphire Bracelet",
+    "price": 3200,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Sapphire",
+    "style": "Statement Bracelet",
+    "images": [
+      "/attached_assets/Gemini_Generated_Image_8hqaqt8hqaqt8hqa (1)_1759999785529.webp",
+      "/attached_assets/Gemini_Generated_Image_8hqaqt8hqaqt8hqa (1)_1759999785529.webp"
+    ],
+    "thumbnail": "/attached_assets/Gemini_Generated_Image_8hqaqt8hqaqt8hqa (1)_1759999785529.webp",
+    "description": "Magnificent 18K yellow gold statement bracelet showcasing a stunning emerald-cut Ceylon sapphire centerpiece surrounded by multiple rows of brilliant blue sapphires and sparkling diamonds. A true masterpiece of luxury jewelry craftsmanship.",
+    "sku": "GB-SAP-004",
+    "inStock": true,
+    "addedAt": "2025-10-09T02:00:00Z",
+    "tags": ["sapphire", "blue", "diamond", "yellow gold", "statement", "luxury"],
+    "details": {
+      "gemWeightCt": 28.5,
+      "length": "7 inches",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "rose-gold-ruby-infinity-bracelet",
+    "name": "Gold Ruby Bracelet",
+    "price": 4200,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "style": "Infinity Bracelet",
+    "images": [
+      "/attached_assets/Gemini_Generated_Image_2fvew02fvew02fve_1759999864607.webp",
+      "/attached_assets/Gemini_Generated_Image_2fvew02fvew02fve_1759999864607.webp"
+    ],
+    "thumbnail": "/attached_assets/Gemini_Generated_Image_2fvew02fvew02fve_1759999864607.webp",
+    "description": "Exquisite 18K rose gold infinity bracelet adorned with oval-cut Ceylon rubies and diamonds. The elegant infinity wave design symbolizes eternal love and luxury, making this piece perfect for special occasions.",
+    "sku": "GB-RUB-001",
+    "inStock": true,
+    "addedAt": "2025-10-09T03:00:00Z",
+    "tags": ["ruby", "red", "diamond", "rose gold", "infinity", "luxury"],
+    "details": {
+      "gemWeightCt": 12.0,
+      "length": "7.25 inches",
+      "certificate": "Ceylon Ruby Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "mother-of-pearl-ruby-open-bangle",
+    "name": "Gold Mother-of-Pearl Ruby Open Bangle Bracelet",
+    "price": 2000,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Ruby",
+    "style": "Open Bangle",
+    "images": [
+      "/attached_assets/Gemini_Generated_Image_1quxxq1quxxq1qux_1759999921812.webp",
+      "/attached_assets/Gemini_Generated_Image_1quxxq1quxxq1qux_1759999921812.webp"
+    ],
+    "thumbnail": "/attached_assets/Gemini_Generated_Image_1quxxq1quxxq1qux_1759999921812.webp",
+    "description": "Stunning 18K rose gold open bangle featuring a magnificent Ceylon ruby and lustrous mother-of-pearl, both surrounded by brilliant diamond halos. The open design combines contemporary elegance with traditional gemstone artistry.",
+    "sku": "GB-RUB-002",
+    "inStock": true,
+    "addedAt": "2025-10-09T04:00:00Z",
+    "tags": ["ruby", "red", "mother-of-pearl", "diamond", "rose gold", "bangle", "luxury"],
+    "details": {
+      "gemWeightCt": 5.5,
+      "length": "Adjustable",
+      "certificate": "Ceylon Ruby Certificate"
+    },
+    "isFeatured": true
+  },
+  {
+    "slug": "rose-gold-sapphire-halo-bracelet",
+    "name": "Gold Sapphire Bracelet",
+    "price": 1850,
+    "currency": "USD",
+    "metal": "18K Rose Gold",
+    "primaryGem": "Sapphire",
+    "style": "Tennis Bracelet",
+    "images": [
+      "/attached_assets/Gemini_Generated_Image_wfbnirwfbnirwfbn_1760000005283.webp",
+      "/attached_assets/Gemini_Generated_Image_wfbnirwfbnirwfbn_1760000005283.webp"
+    ],
+    "thumbnail": "/attached_assets/Gemini_Generated_Image_wfbnirwfbnirwfbn_1760000005283.webp",
+    "description": "Beautiful 18K rose gold tennis bracelet featuring oval Ceylon blue sapphires, each surrounded by a delicate diamond halo. The adjustable slider clasp ensures a perfect fit while the rose gold setting adds warmth and sophistication.",
+    "sku": "GB-SAP-005",
+    "inStock": true,
+    "addedAt": "2025-10-09T05:00:00Z",
+    "tags": ["sapphire", "blue", "diamond", "rose gold", "tennis bracelet", "luxury"],
+    "details": {
+      "gemWeightCt": 10.0,
+      "length": "Adjustable 7-8 inches",
+      "certificate": "Ceylon Sapphire Certificate"
+    },
+    "isFeatured": true
+  },
+  {
     "slug": "gold-sapphire-leather-bracelet",
     "name": "Gold 0.36 ct Sapphire Bracelet with Sapphire",
     "price": 1200,
