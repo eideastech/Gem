@@ -10,6 +10,15 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Filter, Grid, List } from "lucide-react";
+import amethystRingImage from "@assets/Amethyst Rings_1760001822207.webp";
+import citrineRingImage from "@assets/Gemini_Generated_Image_lz9azelz9azelz9a_1760008691690.webp";
+import garnetRingImage from "@assets/2009655_1760008745250.webp";
+import chromeDiopsideRingImage from "@assets/Chrome Dip_1760008786313.webp";
+import peridotRingImage from "@assets/images (30)_1760008804790.webp";
+import sapphireRingImage from "@assets/Gemini_Generated_Image_e4h08ve4h08ve4h0_1760008823962.png";
+import tanzaniteRingImage from "@assets/Tanznite_R_1760008858511.webp";
+import topazRingImage from "@assets/Gemini_Generated_Image_6kjdw66kjdw66kjd_1760008878199.webp";
+import rubyRingImage from "@assets/Gemini_Generated_Image_1u286b1u286b1u28_1760008901180.webp";
 
 // Error Boundary to catch React errors
 class ErrorBoundary extends Component<
@@ -196,7 +205,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Amethyst" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/elegant_silver_ring__50a63cf3.jpg"
+                    src={amethystRingImage}
                     alt="Amethyst Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-amethyst-image"
@@ -209,7 +218,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Citrine" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/silver_ring_with_cit_c05d898f.jpg"
+                    src={citrineRingImage}
                     alt="Citrine Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-citrine-image"
@@ -222,7 +231,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Garnet" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/silver_ring_garnet_g_7fdc5de6.jpg"
+                    src={garnetRingImage}
                     alt="Garnet Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-garnet-image"
@@ -235,7 +244,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Chrome Diopside" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg"
+                    src={chromeDiopsideRingImage}
                     alt="Chrome Diopside Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-chrome-diopside-image"
@@ -248,7 +257,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Peridot" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/silver_ring_peridot__cc359e7a.jpg"
+                    src={peridotRingImage}
                     alt="Peridot Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-peridot-image"
@@ -261,7 +270,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Sapphire" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/silver_ring_blue_sap_6840c5d5.jpg"
+                    src={sapphireRingImage}
                     alt="Sapphire Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-sapphire-image"
@@ -274,7 +283,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Tanzanite" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/silver_ring_tanzanit_0ab039b6.jpg"
+                    src={tanzaniteRingImage}
                     alt="Tanzanite Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-tanzanite-image"
@@ -287,7 +296,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Topaz" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/silver_ring_blue_top_1df4500e.jpg"
+                    src={topazRingImage}
                     alt="Topaz Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-topaz-image"
@@ -300,7 +309,7 @@ export default function SilverRingsPage() {
               <Link href="/jewelry/silver-rings?gem=Ruby" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/silver-rings/sterling_silver_ring_b31fe63c.jpg"
+                    src={rubyRingImage}
                     alt="Ruby Silver Rings"
                     className="w-full h-full object-cover"
                     data-testid="gemstone-ruby-image"
