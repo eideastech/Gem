@@ -97,7 +97,7 @@ export default function Navigation() {
               
               {/* Ceylon Gems Mega Menu */}
               {isCeylonGemsDropdownOpen && (
-              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 opacity-100 visible`}>
+              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                     
@@ -436,7 +436,7 @@ export default function Navigation() {
               
               {/* Jewelry Mega Menu */}
               {isJewelryDropdownOpen && (
-              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 mt-2 opacity-100 visible`}>
+              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
                     
