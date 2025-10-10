@@ -17,37 +17,37 @@ import { Filter, Grid, List } from 'lucide-react'
 const gemstoneCategories = [
   {
     name: "Amethyst",
-    image: "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
+    image: "/attached_assets/Amethyst Pendants_1760120930070.webp",
     href: "/jewelry/silver-pendants?gem=Amethyst"
   },
   {
     name: "Citrine", 
-    image: "/images/jewelry/silver-pendants/sterling_silver_citr_b6cd8752.jpg",
+    image: "/attached_assets/Citrine Pendants_1760120958717.webp",
     href: "/jewelry/silver-pendants?gem=Citrine"
   },
   {
     name: "Garnet",
-    image: "/images/jewelry/silver-pendants/sterling_silver_garn_77d35c95.jpg", 
+    image: "/attached_assets/Pendants Garnet Silver_1760120982508.webp", 
     href: "/jewelry/silver-pendants?gem=Garnet"
   },
   {
     name: "Peridot",
-    image: "/images/jewelry/silver-pendants/sterling_silver_peri_5f3ea904.jpg",
+    image: "/attached_assets/Peridot Pendants_1760121037804.webp",
     href: "/jewelry/silver-pendants?gem=Peridot"
   },
   {
     name: "Sapphire",
-    image: "/images/jewelry/silver-pendants/sterling_silver_sapp_c397feb3.jpg",
+    image: "/attached_assets/Sapphire Pendants_1760121097980.webp",
     href: "/jewelry/silver-pendants?gem=Sapphire"
   },
   {
     name: "Tourmaline",
-    image: "/images/jewelry/silver-pendants/sterling_silver_tour_ec9128fe.jpg",
+    image: "/attached_assets/Tourmaline Silver Pendants_1760121125463.webp",
     href: "/jewelry/silver-pendants?gem=Tourmaline"
   },
   {
     name: "Topaz",
-    image: "/images/jewelry/silver-pendants/sterling_silver_topa_6c4aa3a6.jpg",
+    image: "/attached_assets/Topaz Pendants_1760121158823.webp",
     href: "/jewelry/silver-pendants?gem=Topaz"
   }
 ];
