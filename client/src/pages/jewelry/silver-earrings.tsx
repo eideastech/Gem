@@ -221,15 +221,15 @@ export default function SilverEarringsPage() {
 
   // Gemstone categories for the selection section
   const gemstoneCategories = [
-    { name: "Amethyst", image: "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg" },
-    { name: "Citrine", image: "/images/jewelry/silver-earrings/sterling_silver_citrine_earrings_063b78fa.jpg" },
-    { name: "Garnet", image: "/images/jewelry/silver-earrings/sterling_silver_garnet_earrings_c45796eb.jpg" },
-    { name: "Chrome Diopside", image: "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg" },
-    { name: "Ruby", image: "/images/jewelry/silver-earrings/sterling_silver_ruby_earrings_1c2b5af0.jpg" },
-    { name: "Sapphire", image: "/images/jewelry/silver-earrings/sterling_silver_sapphire_earrings_d45a9de8.jpg" },
-    { name: "Tanzanite", image: "/images/jewelry/silver-earrings/sterling_silver_tanzanite_earrings_c7e5c684.jpg" },
-    { name: "Topaz", image: "/images/jewelry/silver-earrings/sterling_silver_topaz_earrings_5686c233.jpg" },
-    { name: "Black Spinel", image: "/images/jewelry/silver-earrings/sterling_silver_spinel_earrings_c54a07a6.jpg" }
+    { name: "Amethyst", image: "/attached_assets/amethyst Silver Earrings_1760114206449.webp" },
+    { name: "Citrine", image: "/attached_assets/citrine silver earrings_1760114215945.webp" },
+    { name: "Garnet", image: "/attached_assets/garnet silver earrings_1760114234826.webp" },
+    { name: "Chrome Diopside", image: "/attached_assets/chrome diopside siliver earrings_1760114243853.webp" },
+    { name: "Ruby", image: "/attached_assets/ruby silver earrings_1760114252204.webp" },
+    { name: "Sapphire", image: "/attached_assets/Sapphire ere rin_1760114265755.webp" },
+    { name: "Tanzanite", image: "/attached_assets/tanzanite silver earrings_1760114278361.webp" },
+    { name: "Topaz", image: "/attached_assets/topaz silver earrings_1760114288309.webp" },
+    { name: "Black Spinel", image: "/attached_assets/spinal silver earrings_1760114297626.webp" }
   ];
 
   return (
