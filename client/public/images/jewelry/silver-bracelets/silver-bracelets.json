@@ -1,53 +1,147 @@
 [
   {
-    "slug": "silver-amethyst-bracelet",
-    "name": "Silver Amethyst Bracelet",
-    "price": 210,
+    "slug": "mens-silver-bracelet-london-blue-topaz-01",
+    "name": "Men's Silver Bracelet with London Blue Topaz",
+    "price": 935,
     "currency": "USD",
     "metal": "Sterling Silver",
-    "primaryGem": "Amethyst",
-    "style": "Classic",
+    "primaryGem": "Topaz",
+    "style": "Men's",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_amethyst_bracelet_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_amethyst_bracelet_2.jpg"
+      "/attached_assets/01 Men's Silver Bracelet with London Blue Topaz_1760287936518.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_amethyst_bracelet_1.jpg",
-    "description": "Elegant sterling silver bracelet featuring genuine amethyst gemstones. The purple hues create a stunning contrast against the polished silver setting.",
-    "sku": "SBR-AME-001",
+    "thumbnail": "/attached_assets/01 Men's Silver Bracelet with London Blue Topaz_1760287936518.webp",
+    "description": "Masculine sterling silver bracelet designed for men with stunning London blue topaz oval gemstones. Bold and sophisticated design perfect for the modern gentleman.",
+    "sku": "SBR-TOP-001",
     "inStock": true,
-    "addedAt": "2024-01-15T00:00:00Z",
+    "addedAt": "2024-01-01T00:00:00Z",
     "details": {
-      "gemWeightCt": 8.5,
-      "length": "7 inches",
-      "certificate": "Gemological Authenticity"
+      "gemWeightCt": 13.42,
+      "length": "8.5 inches",
+      "certificate": "London Blue Topaz Certificate"
     },
-    "tags": ["bracelet", "amethyst", "sterling-silver", "classic", "purple"],
+    "tags": ["bracelet", "topaz", "sterling-silver", "mens", "blue"],
     "isFeatured": true
   },
   {
-    "slug": "silver-4-37-ct-peridot",
-    "name": "Silver 4.37 ct Peridot",
-    "price": 105,
+    "slug": "mens-silver-bracelet-london-blue-topaz-02",
+    "name": "Men's Silver Bracelet with London Blue Topaz",
+    "price": 950,
     "currency": "USD",
     "metal": "Sterling Silver",
-    "primaryGem": "Peridot",
-    "style": "Classic",
+    "primaryGem": "Topaz",
+    "style": "Men's",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_peridot_bracelet_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_peridot_bracelet_2.jpg"
+      "/attached_assets/02 Men's Silver Bracelet with London Blue Topaz_1760287936518.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_peridot_bracelet_1.jpg",
-    "description": "Beautiful sterling silver bracelet with 4.37 carat peridot gemstones. The fresh green color brings vitality to this elegant piece.",
-    "sku": "SBR-PER-002",
+    "thumbnail": "/attached_assets/02 Men's Silver Bracelet with London Blue Topaz_1760287936518.webp",
+    "description": "Premium men's sterling silver tennis bracelet featuring London blue topaz round gemstones. Exceptional quality and modern craftsmanship.",
+    "sku": "SBR-TOP-002",
     "inStock": true,
-    "addedAt": "2024-01-20T00:00:00Z",
+    "addedAt": "2024-01-02T00:00:00Z",
     "details": {
-      "gemWeightCt": 4.37,
-      "length": "7 inches",
+      "gemWeightCt": 14.55,
+      "length": "8.5 inches",
+      "certificate": "London Blue Topaz Certificate"
+    },
+    "tags": ["bracelet", "topaz", "sterling-silver", "mens", "blue"],
+    "isFeatured": true
+  },
+  {
+    "slug": "silver-garnet-41-ct-bracelet-unisex",
+    "name": "Silver Garnet 41.00 ct Bracelet (Unisex)",
+    "price": 417,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "style": "Statement",
+    "images": [
+      "/attached_assets/03 Silver Garnet 41.00 ct Bracelet (Unisex)_1760287936519.webp"
+    ],
+    "thumbnail": "/attached_assets/03 Silver Garnet 41.00 ct Bracelet (Unisex)_1760287936519.webp",
+    "description": "Bold statement bracelet in sterling silver with 41.00 carats of deep red garnet round gemstones. A stunning unisex piece that makes an impact.",
+    "sku": "SBR-GAR-003",
+    "inStock": true,
+    "addedAt": "2024-01-03T00:00:00Z",
+    "details": {
+      "gemWeightCt": 41.0,
+      "length": "8 inches",
       "certificate": "Gemological Authenticity"
     },
-    "tags": ["bracelet", "peridot", "sterling-silver", "classic", "green"],
-    "isFeatured": false
+    "tags": ["bracelet", "garnet", "sterling-silver", "statement", "red", "unisex"],
+    "isFeatured": true
+  },
+  {
+    "slug": "silver-citrine-bracelet-17-50-ct",
+    "name": "Silver Citrine Bracelet 17.50 ct",
+    "price": 305,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Citrine",
+    "style": "Premium",
+    "images": [
+      "/attached_assets/04 Silver Citrine Bracelet 17.50 ct_1760287936519.webp"
+    ],
+    "thumbnail": "/attached_assets/04 Silver Citrine Bracelet 17.50 ct_1760287936519.webp",
+    "description": "Premium sterling silver bracelet with 17.50 carats of golden citrine cushion-cut gemstones. Large stones create maximum impact and brilliance.",
+    "sku": "SBR-CIT-004",
+    "inStock": true,
+    "addedAt": "2024-01-04T00:00:00Z",
+    "details": {
+      "gemWeightCt": 17.5,
+      "length": "7.5 inches",
+      "certificate": "Premium Citrine Certificate"
+    },
+    "tags": ["bracelet", "citrine", "sterling-silver", "premium", "yellow"],
+    "isFeatured": true
+  },
+  {
+    "slug": "silver-amethyst-bracelet-emerald-cut",
+    "name": "Silver Amethyst Bracelet",
+    "price": 278,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Amethyst",
+    "style": "Luxury",
+    "images": [
+      "/attached_assets/05 Silver Amethyst Bracelet_1760287936519.webp"
+    ],
+    "thumbnail": "/attached_assets/05 Silver Amethyst Bracelet_1760287936519.webp",
+    "description": "Luxury sterling silver bracelet with exceptional citrine emerald-cut gemstones. The finest quality stones create stunning golden brilliance.",
+    "sku": "SBR-AME-005",
+    "inStock": true,
+    "addedAt": "2024-01-05T00:00:00Z",
+    "details": {
+      "gemWeightCt": 18.5,
+      "length": "7.5 inches",
+      "certificate": "Luxury Grade Certificate"
+    },
+    "tags": ["bracelet", "citrine", "sterling-silver", "luxury", "yellow"],
+    "isFeatured": true
+  },
+  {
+    "slug": "silver-amethyst-16-60-ct-bracelet",
+    "name": "Silver Amethyst 16.60 ct Bracelet",
+    "price": 275,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Amethyst",
+    "style": "Premium",
+    "images": [
+      "/attached_assets/06 Silver Amethyst 16.60 ct Bracelet_1760287936519.webp"
+    ],
+    "thumbnail": "/attached_assets/06 Silver Amethyst 16.60 ct Bracelet_1760287936519.webp",
+    "description": "Premium sterling silver bracelet featuring 16.60 carats of high-quality amethyst oval gemstones. Exceptional color and clarity throughout with ornate metalwork.",
+    "sku": "SBR-AME-006",
+    "inStock": true,
+    "addedAt": "2024-01-06T00:00:00Z",
+    "details": {
+      "gemWeightCt": 16.6,
+      "length": "7.5 inches",
+      "certificate": "Premium Grade Certificate"
+    },
+    "tags": ["bracelet", "amethyst", "sterling-silver", "premium", "purple"],
+    "isFeatured": true
   },
   {
     "slug": "silver-citrine-bracelet-16-00-ct",
@@ -58,14 +152,13 @@
     "primaryGem": "Citrine",
     "style": "Classic",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_citrine_bracelet_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_citrine_bracelet_2.jpg"
+      "/attached_assets/07 Silver Citrine Bracelet 16.00 ct_1760287936520.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_citrine_bracelet_1.jpg",
-    "description": "Stunning sterling silver bracelet featuring 16.00 carats of golden citrine. The warm yellow tones complement the cool silver beautifully.",
-    "sku": "SBR-CIT-003",
+    "thumbnail": "/attached_assets/07 Silver Citrine Bracelet 16.00 ct_1760287936520.webp",
+    "description": "Stunning sterling silver bracelet featuring 16.00 carats of golden citrine oval gemstones. The warm yellow tones complement the cool silver beautifully.",
+    "sku": "SBR-CIT-007",
     "inStock": true,
-    "addedAt": "2024-01-25T00:00:00Z",
+    "addedAt": "2024-01-07T00:00:00Z",
     "details": {
       "gemWeightCt": 16.0,
       "length": "7 inches",
@@ -83,14 +176,13 @@
     "primaryGem": "Amethyst",
     "style": "Tennis",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_amethyst_tennis_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_amethyst_tennis_2.jpg"
+      "/attached_assets/08 Silver 16.00 ct Amethyst Bracelet_1760287936520.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_amethyst_tennis_1.jpg",
-    "description": "Elegant tennis-style sterling silver bracelet with 16.00 carats of purple amethyst. Each stone is carefully set for maximum brilliance.",
-    "sku": "SBR-AME-004",
+    "thumbnail": "/attached_assets/08 Silver 16.00 ct Amethyst Bracelet_1760287936520.webp",
+    "description": "Elegant multi-row sterling silver bracelet with 16.00 carats of purple amethyst oval gemstones. Each stone is carefully set for maximum brilliance with stunning floral design.",
+    "sku": "SBR-AME-008",
     "inStock": true,
-    "addedAt": "2024-02-01T00:00:00Z",
+    "addedAt": "2024-01-08T00:00:00Z",
     "details": {
       "gemWeightCt": 16.0,
       "length": "7.5 inches",
@@ -98,6 +190,78 @@
     },
     "tags": ["bracelet", "amethyst", "sterling-silver", "tennis", "purple"],
     "isFeatured": false
+  },
+  {
+    "slug": "silver-garnet-bracelet-princess-cut",
+    "name": "Silver Garnet Bracelet",
+    "price": 228,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "style": "Tennis",
+    "images": [
+      "/attached_assets/09 Silver Garnet Bracelet_1760287936520.webp"
+    ],
+    "thumbnail": "/attached_assets/09 Silver Garnet Bracelet_1760287936520.webp",
+    "description": "Premium tennis-style sterling silver bracelet with deep red garnet princess-cut gemstones. Each stone is precision-set for maximum beauty.",
+    "sku": "SBR-GAR-009",
+    "inStock": true,
+    "addedAt": "2024-01-09T00:00:00Z",
+    "details": {
+      "gemWeightCt": 15.2,
+      "length": "7.5 inches",
+      "certificate": "Gemological Authenticity"
+    },
+    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red"],
+    "isFeatured": false
+  },
+  {
+    "slug": "silver-peridot-14-00-ct-bracelet-unisex",
+    "name": "Silver Peridot 14.00 ct Bracelet (Unisex)",
+    "price": 224,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Peridot",
+    "style": "Tennis",
+    "images": [
+      "/attached_assets/10 Silver Peridot 14.00 ct Bracelet (Unisex)_1760287936520.webp"
+    ],
+    "thumbnail": "/attached_assets/10 Silver Peridot 14.00 ct Bracelet (Unisex)_1760287936520.webp",
+    "description": "Unisex tennis bracelet in sterling silver with 14.00 carats of vivid peridot oval gemstones. Designed for comfort and style with stunning lime green color.",
+    "sku": "SBR-PER-010",
+    "inStock": true,
+    "addedAt": "2024-01-10T00:00:00Z",
+    "details": {
+      "gemWeightCt": 14.0,
+      "length": "8 inches",
+      "certificate": "Gemological Authenticity"
+    },
+    "tags": ["bracelet", "peridot", "sterling-silver", "tennis", "green", "unisex"],
+    "isFeatured": true
+  },
+  {
+    "slug": "silver-garnet-17-80-ct-tennis-bracelet-unisex",
+    "name": "Silver Garnet 17.80 ct Tennis Bracelet (Unisex)",
+    "price": 216,
+    "currency": "USD",
+    "metal": "Sterling Silver",
+    "primaryGem": "Garnet",
+    "style": "Tennis",
+    "images": [
+      "/attached_assets/11 Silver Garnet 17.80 ct Tennis Bracelet (Unisex)_1760287936520.webp"
+    ],
+    "thumbnail": "/attached_assets/11 Silver Garnet 17.80 ct Tennis Bracelet (Unisex)_1760287936520.webp",
+    "description": "Unisex tennis bracelet in sterling silver featuring 17.80 carats of deep red garnet heart-shaped gemstones. Perfect for both men and women with romantic design.",
+    "sku": "SBR-GAR-011",
+    "inStock": true,
+    "addedAt": "2024-01-11T00:00:00Z",
+    "details": {
+      "gemWeightCt": 17.8,
+      "length": "8 inches",
+      "certificate": "Gemological Authenticity"
+    },
+    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red", "unisex"],
+    "isFeatured": true
   },
   {
     "slug": "silver-amethyst-13-00-ct-bracelet",
@@ -108,14 +272,13 @@
     "primaryGem": "Amethyst",
     "style": "Chain",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_amethyst_chain_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_amethyst_chain_2.jpg"
+      "/attached_assets/12 Silver Amethyst 13.00 ct Bracelet_1760287936521.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_amethyst_chain_1.jpg",
-    "description": "Sophisticated chain-style sterling silver bracelet featuring 13.00 carats of deep purple amethyst gemstones.",
-    "sku": "SBR-AME-005",
+    "thumbnail": "/attached_assets/12 Silver Amethyst 13.00 ct Bracelet_1760287936521.webp",
+    "description": "Sophisticated tennis-style sterling silver bracelet featuring 13.00 carats of deep purple amethyst emerald-cut gemstones with stunning clarity.",
+    "sku": "SBR-AME-012",
     "inStock": true,
-    "addedAt": "2024-02-05T00:00:00Z",
+    "addedAt": "2024-01-12T00:00:00Z",
     "details": {
       "gemWeightCt": 13.0,
       "length": "7 inches",
@@ -125,207 +288,31 @@
     "isFeatured": false
   },
   {
-    "slug": "silver-tennis-garnet-17-80-ct-bracelet-unisex",
-    "name": "Silver Garnet 17.80 ct Tennis Bracelet (Unisex)",
-    "price": 216,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Garnet",
-    "style": "Tennis",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_garnet_tennis_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_garnet_tennis_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_garnet_tennis_1.jpg",
-    "description": "Unisex tennis bracelet in sterling silver featuring 17.80 carats of deep red garnet. Perfect for both men and women.",
-    "sku": "SBR-GAR-006",
-    "inStock": true,
-    "addedAt": "2024-02-10T00:00:00Z",
-    "details": {
-      "gemWeightCt": 17.8,
-      "length": "8 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red", "unisex"],
-    "isFeatured": true
-  },
-  {
-    "slug": "silver-peridot-bracelet-1",
-    "name": "Silver Peridot Bracelet",
-    "price": 156,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Peridot",
-    "style": "Chain",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_peridot_chain_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_peridot_chain_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_peridot_chain_1.jpg",
-    "description": "Delicate sterling silver chain bracelet with vibrant peridot gemstones. The olive-green stones catch light beautifully.",
-    "sku": "SBR-PER-007",
-    "inStock": true,
-    "addedAt": "2024-02-15T00:00:00Z",
-    "details": {
-      "gemWeightCt": 6.5,
-      "length": "7 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "peridot", "sterling-silver", "chain", "green"],
-    "isFeatured": false
-  },
-  {
-    "slug": "silver-peridot-bracelet",
-    "name": "Silver Peridot Bracelet",
-    "price": 199,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Peridot",
-    "style": "Classic",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_peridot_classic_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_peridot_classic_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_peridot_classic_1.jpg",
-    "description": "Classic sterling silver bracelet featuring brilliant peridot stones. Each gem displays the signature olive-green color.",
-    "sku": "SBR-PER-008",
-    "inStock": true,
-    "addedAt": "2024-02-20T00:00:00Z",
-    "details": {
-      "gemWeightCt": 8.2,
-      "length": "7.5 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "peridot", "sterling-silver", "classic", "green"],
-    "isFeatured": false
-  },
-  {
-    "slug": "silver-peridot-14-00-ct-bracelet",
-    "name": "Silver Peridot 14.00 ct Bracelet (Unisex)",
-    "price": 224,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Peridot",
-    "style": "Tennis",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_peridot_tennis_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_peridot_tennis_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_peridot_tennis_1.jpg",
-    "description": "Unisex tennis bracelet in sterling silver with 14.00 carats of vivid peridot. Designed for comfort and style.",
-    "sku": "SBR-PER-009",
-    "inStock": true,
-    "addedAt": "2024-02-25T00:00:00Z",
-    "details": {
-      "gemWeightCt": 14.0,
-      "length": "8 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "peridot", "sterling-silver", "tennis", "green", "unisex"],
-    "isFeatured": true
-  },
-  {
-    "slug": "silver-sky-blue-topaz-mystic-quartz-bracelet",
-    "name": "Silver Sky Blue Topaz + Mystic Quartz Bracelet",
-    "price": 163,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Topaz",
-    "style": "Mixed",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_topaz_mixed_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_topaz_mixed_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_topaz_mixed_1.jpg",
-    "description": "Unique sterling silver bracelet combining sky blue topaz with mystic quartz. Creates a beautiful play of blue and rainbow colors.",
-    "sku": "SBR-TOP-010",
-    "inStock": true,
-    "addedAt": "2024-03-01T00:00:00Z",
-    "details": {
-      "gemWeightCt": 12.5,
-      "length": "7 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "topaz", "sterling-silver", "mixed", "blue"],
-    "isFeatured": false
-  },
-  {
-    "slug": "silver-amethyst-bracelet-2",
+    "slug": "silver-amethyst-bracelet-oval-tennis",
     "name": "Silver Amethyst Bracelet",
-    "price": 192,
+    "price": 210,
     "currency": "USD",
     "metal": "Sterling Silver",
     "primaryGem": "Amethyst",
-    "style": "Vintage",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_amethyst_vintage_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_amethyst_vintage_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_amethyst_vintage_1.jpg",
-    "description": "Vintage-inspired sterling silver bracelet with amethyst stones. Features intricate silver work and deep purple gems.",
-    "sku": "SBR-AME-011",
-    "inStock": true,
-    "addedAt": "2024-03-05T00:00:00Z",
-    "details": {
-      "gemWeightCt": 7.8,
-      "length": "7 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "amethyst", "sterling-silver", "vintage", "purple"],
-    "isFeatured": false
-  },
-  {
-    "slug": "silver-garnet-11-50-ct-bracelet",
-    "name": "Silver Garnet 11.50 ct Bracelet",
-    "price": 122,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Garnet",
     "style": "Classic",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_garnet_classic_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_garnet_classic_2.jpg"
+      "/attached_assets/13 Silver Amethyst Bracelet_1760287936521.jpg"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_garnet_classic_1.jpg",
-    "description": "Classic sterling silver bracelet featuring 11.50 carats of deep red garnet. Timeless design perfect for any occasion.",
-    "sku": "SBR-GAR-012",
+    "thumbnail": "/attached_assets/13 Silver Amethyst Bracelet_1760287936521.jpg",
+    "description": "Elegant sterling silver tennis bracelet featuring genuine amethyst oval gemstones with diamond accents. The purple hues create a stunning contrast against the polished silver setting.",
+    "sku": "SBR-AME-013",
     "inStock": true,
-    "addedAt": "2024-03-10T00:00:00Z",
+    "addedAt": "2024-01-13T00:00:00Z",
     "details": {
-      "gemWeightCt": 11.5,
+      "gemWeightCt": 8.5,
       "length": "7 inches",
       "certificate": "Gemological Authenticity"
     },
-    "tags": ["bracelet", "garnet", "sterling-silver", "classic", "red"],
-    "isFeatured": false
-  },
-  {
-    "slug": "silver-garnet-bracelet-2",
-    "name": "Silver Garnet 41.00 ct Bracelet (Unisex)",
-    "price": 417,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Garnet",
-    "style": "Statement",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_garnet_statement_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_garnet_statement_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_garnet_statement_1.jpg",
-    "description": "Bold statement bracelet in sterling silver with 41.00 carats of garnet. A stunning unisex piece that makes an impact.",
-    "sku": "SBR-GAR-013",
-    "inStock": true,
-    "addedAt": "2024-03-15T00:00:00Z",
-    "details": {
-      "gemWeightCt": 41.0,
-      "length": "8 inches",
-      "certificate": "Gemological Authenticity"
-    },
-    "tags": ["bracelet", "garnet", "sterling-silver", "statement", "red", "unisex"],
+    "tags": ["bracelet", "amethyst", "sterling-silver", "classic", "purple"],
     "isFeatured": true
   },
   {
-    "slug": "silver-garnet-bracelet-kopie",
+    "slug": "silver-garnet-bracelet-oval-elegant",
     "name": "Silver Garnet Bracelet",
     "price": 197,
     "currency": "USD",
@@ -333,14 +320,13 @@
     "primaryGem": "Garnet",
     "style": "Chain",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_garnet_chain_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_garnet_chain_2.jpg"
+      "/attached_assets/14 Silver Garnet Bracelet_1760287936521.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_garnet_chain_1.jpg",
-    "description": "Elegant chain-style sterling silver bracelet with rich red garnet stones. Perfect balance of sophistication and style.",
+    "thumbnail": "/attached_assets/14 Silver Garnet Bracelet_1760287936521.webp",
+    "description": "Elegant chain-style sterling silver bracelet with rich red garnet oval gemstones. Perfect balance of sophistication and style with graduated sizing.",
     "sku": "SBR-GAR-014",
     "inStock": true,
-    "addedAt": "2024-03-20T00:00:00Z",
+    "addedAt": "2024-01-14T00:00:00Z",
     "details": {
       "gemWeightCt": 9.3,
       "length": "7.5 inches",
@@ -350,32 +336,31 @@
     "isFeatured": false
   },
   {
-    "slug": "silver-garnet-bracelet-1",
-    "name": "Silver Garnet Bracelet",
-    "price": 228,
+    "slug": "silver-peridot-bracelet-tennis",
+    "name": "Silver Peridot Bracelet",
+    "price": 199,
     "currency": "USD",
     "metal": "Sterling Silver",
-    "primaryGem": "Garnet",
-    "style": "Tennis",
+    "primaryGem": "Peridot",
+    "style": "Classic",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_garnet_tennis_alt_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_garnet_tennis_alt_2.jpg"
+      "/attached_assets/15 Silver Peridot Bracelet_1760287936521.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_garnet_tennis_alt_1.jpg",
-    "description": "Premium tennis-style sterling silver bracelet with deep red garnets. Each stone is precision-set for maximum beauty.",
-    "sku": "SBR-GAR-015",
+    "thumbnail": "/attached_assets/15 Silver Peridot Bracelet_1760287936521.webp",
+    "description": "Classic sterling silver tennis bracelet featuring brilliant peridot oval stones. Each gem displays the signature olive-green color with excellent clarity.",
+    "sku": "SBR-PER-015",
     "inStock": true,
-    "addedAt": "2024-03-25T00:00:00Z",
+    "addedAt": "2024-01-15T00:00:00Z",
     "details": {
-      "gemWeightCt": 15.2,
+      "gemWeightCt": 8.2,
       "length": "7.5 inches",
       "certificate": "Gemological Authenticity"
     },
-    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red"],
+    "tags": ["bracelet", "peridot", "sterling-silver", "classic", "green"],
     "isFeatured": false
   },
   {
-    "slug": "silver-garnet-bracelet",
+    "slug": "silver-garnet-bracelet-adjustable",
     "name": "Silver Garnet Bracelet",
     "price": 196,
     "currency": "USD",
@@ -383,14 +368,13 @@
     "primaryGem": "Garnet",
     "style": "Classic",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_garnet_classic_alt_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_garnet_classic_alt_2.jpg"
+      "/attached_assets/16 Silver Garnet Bracelet_1760287936521.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_garnet_classic_alt_1.jpg",
-    "description": "Beautiful classic sterling silver bracelet showcasing the deep red beauty of garnet gemstones in an elegant setting.",
+    "thumbnail": "/attached_assets/16 Silver Garnet Bracelet_1760287936521.webp",
+    "description": "Beautiful classic sterling silver adjustable bracelet showcasing the deep red beauty of garnet gemstones with delicate filigree accents.",
     "sku": "SBR-GAR-016",
     "inStock": true,
-    "addedAt": "2024-04-01T00:00:00Z",
+    "addedAt": "2024-01-16T00:00:00Z",
     "details": {
       "gemWeightCt": 8.7,
       "length": "7 inches",
@@ -400,132 +384,31 @@
     "isFeatured": false
   },
   {
-    "slug": "silver-citrine-bracelet-12-00-ct",
-    "name": "Silver Citrine Bracelet 12.00 ct",
-    "price": 162,
+    "slug": "silver-amethyst-bracelet-emerald-tennis",
+    "name": "Silver Amethyst Bracelet",
+    "price": 192,
     "currency": "USD",
     "metal": "Sterling Silver",
-    "primaryGem": "Citrine",
-    "style": "Tennis",
+    "primaryGem": "Amethyst",
+    "style": "Vintage",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_citrine_tennis_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_citrine_tennis_2.jpg"
+      "/attached_assets/17 Silver Amethyst Bracelet_1760287936522.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_citrine_tennis_1.jpg",
-    "description": "Tennis-style sterling silver bracelet with 12.00 carats of sunny citrine. Bright yellow stones create a cheerful design.",
-    "sku": "SBR-CIT-017",
+    "thumbnail": "/attached_assets/17 Silver Amethyst Bracelet_1760287936522.webp",
+    "description": "Vintage-inspired sterling silver tennis bracelet with amethyst emerald-cut gemstones. Features intricate silver work and deep purple gems with bezel settings.",
+    "sku": "SBR-AME-017",
     "inStock": true,
-    "addedAt": "2024-04-05T00:00:00Z",
+    "addedAt": "2024-01-17T00:00:00Z",
     "details": {
-      "gemWeightCt": 12.0,
+      "gemWeightCt": 7.8,
       "length": "7 inches",
       "certificate": "Gemological Authenticity"
     },
-    "tags": ["bracelet", "citrine", "sterling-silver", "tennis", "yellow"],
+    "tags": ["bracelet", "amethyst", "sterling-silver", "vintage", "purple"],
     "isFeatured": false
   },
   {
-    "slug": "silver-amethyst-bracelet-1",
-    "name": "Silver Amethyst 16.60 ct Bracelet",
-    "price": 275,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Amethyst",
-    "style": "Premium",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_amethyst_premium_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_amethyst_premium_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_amethyst_premium_1.jpg",
-    "description": "Premium sterling silver bracelet featuring 16.60 carats of high-quality amethyst. Exceptional color and clarity throughout.",
-    "sku": "SBR-AME-018",
-    "inStock": true,
-    "addedAt": "2024-04-10T00:00:00Z",
-    "details": {
-      "gemWeightCt": 16.6,
-      "length": "7.5 inches",
-      "certificate": "Premium Grade Certificate"
-    },
-    "tags": ["bracelet", "amethyst", "sterling-silver", "premium", "purple"],
-    "isFeatured": true
-  },
-  {
-    "slug": "silver-amethyst-bracelet-3",
-    "name": "Silver Amethyst Bracelet",
-    "price": 278,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Amethyst",
-    "style": "Luxury",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_amethyst_luxury_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_amethyst_luxury_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_amethyst_luxury_1.jpg",
-    "description": "Luxury sterling silver bracelet with exceptional amethyst gemstones. The finest quality stones create stunning purple brilliance.",
-    "sku": "SBR-AME-019",
-    "inStock": true,
-    "addedAt": "2024-04-15T00:00:00Z",
-    "details": {
-      "gemWeightCt": 18.5,
-      "length": "7.5 inches",
-      "certificate": "Luxury Grade Certificate"
-    },
-    "tags": ["bracelet", "amethyst", "sterling-silver", "luxury", "purple"],
-    "isFeatured": true
-  },
-  {
-    "slug": "mens-silver-bracelet-with-london-blue-topaz-13-42-ct",
-    "name": "Men's Silver Bracelet with London Blue Topaz 13.42 ct",
-    "price": 935,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Topaz",
-    "style": "Men's",
-    "images": [
-      "/images/jewelry/silver-bracelets/mens_silver_topaz_1.jpg",
-      "/images/jewelry/silver-bracelets/mens_silver_topaz_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/mens_silver_topaz_1.jpg",
-    "description": "Masculine sterling silver bracelet designed for men with 13.42 carats of London blue topaz. Bold and sophisticated design.",
-    "sku": "SBR-TOP-020",
-    "inStock": true,
-    "addedAt": "2024-04-20T00:00:00Z",
-    "details": {
-      "gemWeightCt": 13.42,
-      "length": "8.5 inches",
-      "certificate": "London Blue Topaz Certificate"
-    },
-    "tags": ["bracelet", "topaz", "sterling-silver", "mens", "blue"],
-    "isFeatured": true
-  },
-  {
-    "slug": "mens-silver-bracelet-with-london-blue-topaz-14-55-ct",
-    "name": "Men's Silver Bracelet with London Blue Topaz 14.55 ct",
-    "price": 950,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Topaz",
-    "style": "Men's",
-    "images": [
-      "/images/jewelry/silver-bracelets/mens_silver_topaz_alt_1.jpg",
-      "/images/jewelry/silver-bracelets/mens_silver_topaz_alt_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/mens_silver_topaz_alt_1.jpg",
-    "description": "Premium men's sterling silver bracelet featuring 14.55 carats of London blue topaz. Exceptional quality and craftsmanship.",
-    "sku": "SBR-TOP-021",
-    "inStock": true,
-    "addedAt": "2024-04-25T00:00:00Z",
-    "details": {
-      "gemWeightCt": 14.55,
-      "length": "8.5 inches",
-      "certificate": "London Blue Topaz Certificate"
-    },
-    "tags": ["bracelet", "topaz", "sterling-silver", "mens", "blue"],
-    "isFeatured": true
-  },
-  {
-    "slug": "copy-of-silver-sky-blue-topaz-bracelet-1",
+    "slug": "silver-sky-blue-topaz-mystic-quartz-bracelet",
     "name": "Silver Sky Blue Topaz 12.64 ct + Mystic Quartz 10.32 ct Bracelet",
     "price": 188,
     "currency": "USD",
@@ -533,14 +416,13 @@
     "primaryGem": "Topaz",
     "style": "Mixed",
     "images": [
-      "/images/jewelry/silver-bracelets/silver_mixed_topaz_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_mixed_topaz_2.jpg"
+      "/attached_assets/18 Silver Sky Blue Topaz 12.64 ct + Mystic Quartz 10.32 ct Bracelet_1760287936522.webp"
     ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_mixed_topaz_1.jpg",
-    "description": "Unique sterling silver bracelet combining 12.64ct sky blue topaz with 10.32ct mystic quartz. Creates beautiful color play.",
-    "sku": "SBR-TOP-022",
+    "thumbnail": "/attached_assets/18 Silver Sky Blue Topaz 12.64 ct + Mystic Quartz 10.32 ct Bracelet_1760287936522.webp",
+    "description": "Unique sterling silver bracelet combining 12.64ct sky blue topaz with 10.32ct mystic quartz. Creates beautiful color play with ornate scroll design.",
+    "sku": "SBR-TOP-018",
     "inStock": true,
-    "addedAt": "2024-05-01T00:00:00Z",
+    "addedAt": "2024-01-18T00:00:00Z",
     "details": {
       "gemWeightCt": 22.96,
       "length": "7.5 inches",
@@ -548,30 +430,5 @@
     },
     "tags": ["bracelet", "topaz", "sterling-silver", "mixed", "blue"],
     "isFeatured": false
-  },
-  {
-    "slug": "copy-of-silver-citrine-bracelet",
-    "name": "Silver Citrine Bracelet 17.50 ct",
-    "price": 305,
-    "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Citrine",
-    "style": "Premium",
-    "images": [
-      "/images/jewelry/silver-bracelets/silver_citrine_premium_1.jpg",
-      "/images/jewelry/silver-bracelets/silver_citrine_premium_2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-bracelets/silver_citrine_premium_1.jpg",
-    "description": "Premium sterling silver bracelet with 17.50 carats of golden citrine. Large stones create maximum impact and brilliance.",
-    "sku": "SBR-CIT-023",
-    "inStock": true,
-    "addedAt": "2024-05-05T00:00:00Z",
-    "details": {
-      "gemWeightCt": 17.5,
-      "length": "7.5 inches",
-      "certificate": "Premium Citrine Certificate"
-    },
-    "tags": ["bracelet", "citrine", "sterling-silver", "premium", "yellow"],
-    "isFeatured": true
   }
 ]
