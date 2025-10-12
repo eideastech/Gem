@@ -261,12 +261,12 @@ export default function SilverBracelets() {
   });
 
   const gemstoneCategories = [
-    { name: 'Amethyst Bracelets', image: '/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg' },
-    { name: 'Citrine Bracelets', image: '/images/jewelry/silver-pendants/sterling_silver_citr_65e79c22.jpg' },
-    { name: 'Garnet Bracelets', image: '/images/jewelry/silver-pendants/sterling_silver_garn_2fe9e0db.jpg' },
-    { name: 'Peridot Bracelets', image: '/images/jewelry/silver-pendants/sterling_silver_peri_5f3ea904.jpg' },
-    { name: 'Sapphire Bracelets', image: '/images/jewelry/silver-pendants/sterling_silver_sapp_4537b889.jpg' },
-    { name: 'Topaz Bracelets', image: '/images/jewelry/silver-pendants/sterling_silver_topa_b4193cc7.jpg' }
+    { name: 'Amethyst Bracelets', image: '/images/jewelry/silver-bracelets/Amethyst Bracelets_1760282928817.webp' },
+    { name: 'Citrine Bracelets', image: '/images/jewelry/silver-bracelets/Citrine Bracelets_1760282928818.webp' },
+    { name: 'Garnet Bracelets', image: '/images/jewelry/silver-bracelets/Garnet Bracelets_1760282928818.webp' },
+    { name: 'Peridot Bracelets', image: '/images/jewelry/silver-bracelets/Peridot Bracelets_1760282928818.webp' },
+    { name: 'Sapphire Bracelets', image: '/images/jewelry/silver-bracelets/Sapphire Bracelets_1760282928818.webp' },
+    { name: 'Topaz Bracelets', image: '/images/jewelry/silver-bracelets/Topaz Bracelets_1760282928819.webp' }
   ];
 
   if (isLoading) {
