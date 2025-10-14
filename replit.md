@@ -49,6 +49,7 @@ Completed gemstone jewelry collections with real product images and data:
 - **Green Gemstone Jewelry**: 9 products - Architect-approved
 - **Blue Gemstone Jewelry**: 15 numbered products (01-15) - Architect-approved
 - **Pink Gemstone Jewelry**: 16 products featuring Pink Sapphire, Morganite, Pink Tourmaline, and Rose Quartz - Architect-approved
+- **Purple Gemstone Jewelry**: 15 products featuring Purple Sapphire, Tanzanite, Amethyst, and Iolite - Architect-approved
 
 All collections feature:
 - Real product images with proper permissions (644)
