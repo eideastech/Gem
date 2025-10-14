@@ -2,346 +2,181 @@
   {
     "slug": "sterling-silver-amethyst-solitaire-earrings",
     "name": "Sterling Silver Amethyst Solitaire Earrings",
-    "price": 74,
+    "price": 89,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Amethyst",
-    "style": "Solitaire",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg",
-    "description": "Elegant sterling silver earrings featuring brilliant purple amethyst gemstones in classic solitaire settings.",
-    "inStock": true,
-    "details": {
-      "weight": "2.4g",
-      "dimensions": "8mm x 6mm",
-      "caratWeight": "1.50ct total",
-      "setting": "Prong",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "amethyst", "solitaire", "studs", "purple"]
+    "metal": "Sterling Silver 925",
+    "style": "Solitaire Drop",
+    "description": "Elegant oval amethyst solitaire earrings set in sterling silver with contemporary drop design.",
+    "images": ["/images/jewelry/silver-earrings/01 Sterling Silver Amethyst Solitaire Earrings_1760421848329.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-citrine-drop-earrings",
     "name": "Sterling Silver Citrine Drop Earrings",
-    "price": 89,
+    "price": 75,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Citrine",
+    "metal": "Sterling Silver 925",
     "style": "Drop",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_citrine_earrings_063b78fa.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_citrine_earrings_063b78fa.jpg",
-    "description": "Beautiful sterling silver drop earrings showcasing vibrant golden citrine gemstones for timeless elegance.",
-    "inStock": true,
-    "details": {
-      "weight": "3.2g",
-      "dimensions": "12mm x 8mm",
-      "caratWeight": "2.00ct total",
-      "setting": "Bezel",
-      "backing": "Hook"
-    },
-    "tags": ["sterling silver", "citrine", "drop", "yellow", "elegant"]
+    "description": "Radiant emerald-cut citrine drop earrings in sterling silver with French wire hooks.",
+    "images": ["/images/jewelry/silver-earrings/02 Sterling Silver Citrine Drop Earrings_1760421848329.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-garnet-heart-earrings",
     "name": "Sterling Silver Garnet Heart Earrings",
-    "price": 81,
+    "price": 82,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Garnet",
-    "style": "Heart",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_garnet_earrings_c45796eb.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_garnet_earrings_c45796eb.jpg",
-    "description": "Romantic sterling silver earrings featuring deep red garnet gemstones cut in charming heart shapes.",
-    "inStock": true,
-    "details": {
-      "weight": "2.8g",
-      "dimensions": "7mm x 7mm",
-      "caratWeight": "1.75ct total",
-      "setting": "Prong",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "garnet", "heart", "red", "romantic"]
+    "metal": "Sterling Silver 925",
+    "style": "Heart Dangle",
+    "description": "Romantic heart-shaped garnet earrings with secure lever-back clasps in sterling silver.",
+    "images": ["/images/jewelry/silver-earrings/03 Sterling Silver Garnet Heart Earrings_1760421848329.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-chrome-diopside-oval-earrings",
     "name": "Sterling Silver Chrome Diopside Oval Earrings",
-    "price": 119,
+    "price": 95,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Chrome Diopside",
-    "style": "Oval",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg",
-    "description": "Stunning sterling silver earrings featuring vibrant green chrome diopside in elegant oval cuts.",
-    "inStock": true,
-    "details": {
-      "weight": "3.5g",
-      "dimensions": "10mm x 8mm",
-      "caratWeight": "3.11ct total",
-      "setting": "Prong",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "chrome diopside", "oval", "green", "brilliant"]
+    "metal": "Sterling Silver 925",
+    "style": "Dangle",
+    "description": "Vibrant chrome diopside oval gemstones with decorative heart accents on lever-back earrings.",
+    "images": ["/images/jewelry/silver-earrings/04 Sterling Silver Chrome Diopside Oval Earrings_1760421848330.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-ruby-stud-earrings",
     "name": "Sterling Silver Ruby Stud Earrings",
-    "price": 199,
+    "price": 125,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Ruby",
-    "style": "Stud",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_ruby_earrings_1c2b5af0.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_ruby_earrings_1c2b5af0.jpg",
-    "description": "Classic sterling silver stud earrings featuring genuine ruby gemstones with exceptional clarity and color.",
-    "inStock": true,
-    "details": {
-      "weight": "2.1g",
-      "dimensions": "6mm x 6mm",
-      "caratWeight": "2.30ct total",
-      "setting": "Prong",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "ruby", "stud", "red", "classic"]
+    "metal": "Sterling Silver 925",
+    "style": "Halo Stud",
+    "description": "Cushion-cut ruby stud earrings surrounded by brilliant white topaz halo in sterling silver.",
+    "images": ["/images/jewelry/silver-earrings/05 Sterling Silver Ruby Stud Earrings_1760421848330.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-sapphire-cushion-earrings",
     "name": "Sterling Silver Sapphire Cushion Earrings",
-    "price": 156,
+    "price": 185,
     "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Sapphire",
-    "style": "Cushion",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_sapphire_earrings_d45a9de8.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_sapphire_earrings_d45a9de8.jpg",
-    "description": "Sophisticated sterling silver earrings showcasing brilliant blue sapphire in modern cushion cuts.",
-    "inStock": true,
-    "details": {
-      "weight": "3.0g",
-      "dimensions": "8mm x 8mm",
-      "caratWeight": "2.85ct total",
-      "setting": "Halo",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "sapphire", "cushion", "blue", "sophisticated"]
+    "primaryGem": "Blue Sapphire",
+    "metal": "Sterling Silver 925",
+    "style": "Drop",
+    "description": "Luxurious cushion-cut blue sapphire drop earrings with diamond accents and emerald-cut toppers.",
+    "images": ["/images/jewelry/silver-earrings/06 Sterling Silver Sapphire Cushion Earrings_1760421848330.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-tanzanite-oval-earrings",
     "name": "Sterling Silver Tanzanite Oval Earrings",
-    "price": 129,
+    "price": 98,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Tanzanite",
-    "style": "Oval",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_tanzanite_earrings_c7e5c684.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_tanzanite_earrings_c7e5c684.jpg",
-    "description": "Exquisite sterling silver earrings featuring rare tanzanite gemstones with beautiful violet-blue hues.",
-    "inStock": true,
-    "details": {
-      "weight": "2.7g",
-      "dimensions": "9mm x 7mm",
-      "caratWeight": "2.00ct total",
-      "setting": "Prong",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "tanzanite", "oval", "violet", "rare"]
+    "metal": "Sterling Silver 925",
+    "style": "Stud",
+    "description": "Beautiful oval tanzanite stud earrings in classic prong setting with push-back closures.",
+    "images": ["/images/jewelry/silver-earrings/07 Sterling Silver Tanzanite Oval Earrings_1760421848330.webp"],
+    "inStock": true
   },
   {
-    "slug": "sterling-silver-topaz-round-earrings",
+    "slug": "sterling-silver-london-blue-topaz-earrings",
     "name": "Sterling Silver London Blue Topaz Round Earrings",
-    "price": 117,
+    "price": 88,
     "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Topaz",
-    "style": "Round",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_topaz_earrings_5686c233.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_topaz_earrings_5686c233.jpg",
-    "description": "Brilliant sterling silver earrings featuring London blue topaz in perfectly cut round gemstones.",
-    "inStock": true,
-    "details": {
-      "weight": "2.9g",
-      "dimensions": "7mm diameter",
-      "caratWeight": "2.50ct total",
-      "setting": "Bezel",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "topaz", "round", "blue", "brilliant"]
+    "primaryGem": "London Blue Topaz",
+    "metal": "Sterling Silver 925",
+    "style": "Drop",
+    "description": "Stunning London blue topaz round stones with white topaz accents on lever-back earrings.",
+    "images": ["/images/jewelry/silver-earrings/08 Sterling Silver London Blue Topaz Round Earrings_1760421848330.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-black-spinel-drop-earrings",
     "name": "Sterling Silver Black Spinel Drop Earrings",
-    "price": 69,
+    "price": 72,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Black Spinel",
+    "metal": "Sterling Silver 925",
     "style": "Drop",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_spinel_earrings_c54a07a6.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_spinel_earrings_c54a07a6.jpg",
-    "description": "Sophisticated sterling silver drop earrings featuring lustrous black spinel gemstones for modern elegance.",
-    "inStock": true,
-    "details": {
-      "weight": "2.6g",
-      "dimensions": "10mm x 6mm",
-      "caratWeight": "0.60ct total",
-      "setting": "Prong",
-      "backing": "Hook"
-    },
-    "tags": ["sterling silver", "black spinel", "drop", "black", "modern"]
+    "description": "Elegant oval black spinel drop earrings with ornate sterling silver design and French hooks.",
+    "images": ["/images/jewelry/silver-earrings/09 Sterling Silver Black Spinel Drop Earrings_1760421848330.webp"],
+    "inStock": true
   },
   {
-    "slug": "sterling-silver-mixed-gemstone-collection",
-    "name": "Sterling Silver Mixed Gemstone Collection",
-    "price": 245,
+    "slug": "sterling-silver-mixed-gemstone-earrings",
+    "name": "Sterling Silver Mixed Gemstone Collection Earrings",
+    "price": 65,
     "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Mixed",
-    "style": "Collection",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg",
-    "description": "Complete sterling silver earrings collection featuring multiple gemstone varieties for versatile styling.",
-    "inStock": true,
-    "details": {
-      "weight": "15.2g total",
-      "dimensions": "Various",
-      "caratWeight": "12.50ct total",
-      "setting": "Mixed",
-      "backing": "Various"
-    },
-    "tags": ["sterling silver", "collection", "mixed gemstones", "versatile", "complete"]
+    "primaryGem": "Multi-Gemstone",
+    "metal": "Sterling Silver 925",
+    "style": "Drop",
+    "description": "Charming graduated three-stone drop earrings featuring garnet, blue topaz, and peridot.",
+    "images": ["/images/jewelry/silver-earrings/10 Sterling Silver Mixed Gemstone Collection earrings_1760421848331.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-amethyst-halo-earrings",
     "name": "Sterling Silver Amethyst Halo Earrings",
-    "price": 179,
+    "price": 78,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Amethyst",
-    "style": "Halo",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg",
-    "description": "Luxurious sterling silver halo earrings with central amethyst surrounded by sparkling accents.",
-    "inStock": true,
-    "details": {
-      "weight": "4.1g",
-      "dimensions": "12mm x 10mm",
-      "caratWeight": "5.45ct total",
-      "setting": "Halo",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "amethyst", "halo", "purple", "luxurious"]
+    "metal": "Sterling Silver 925",
+    "style": "Stud",
+    "description": "Round amethyst stud earrings in classic prong setting with secure push-back closures.",
+    "images": ["/images/jewelry/silver-earrings/11 Sterling Silver Amethyst Halo Earrings_1760421848331.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-citrine-stud-earrings",
     "name": "Sterling Silver Citrine Stud Earrings",
-    "price": 64,
+    "price": 92,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Citrine",
+    "metal": "Sterling Silver 925",
     "style": "Stud",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_citrine_earrings_063b78fa.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_citrine_earrings_063b78fa.jpg",
-    "description": "Classic sterling silver stud earrings featuring warm golden citrine gemstones for everyday elegance.",
-    "inStock": true,
-    "details": {
-      "weight": "1.8g",
-      "dimensions": "6mm x 6mm",
-      "caratWeight": "2.00ct total",
-      "setting": "Prong",
-      "backing": "Post and Butterfly"
-    },
-    "tags": ["sterling silver", "citrine", "stud", "golden", "everyday"]
+    "description": "Princess-cut citrine stud earrings in secure four-prong setting with push-back closures.",
+    "images": ["/images/jewelry/silver-earrings/12 Sterling Silver Citrine Stud Earrings_1760421848331.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-garnet-vintage-earrings",
     "name": "Sterling Silver Garnet Vintage Earrings",
-    "price": 138,
+    "price": 85,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Garnet",
-    "style": "Vintage",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_garnet_earrings_c45796eb.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_garnet_earrings_c45796eb.jpg",
-    "description": "Vintage-inspired sterling silver earrings featuring rich red garnet gemstones in antique settings.",
-    "inStock": true,
-    "details": {
-      "weight": "4.5g",
-      "dimensions": "14mm x 10mm",
-      "caratWeight": "6.00ct total",
-      "setting": "Vintage Bezel",
-      "backing": "Hook"
-    },
-    "tags": ["sterling silver", "garnet", "vintage", "red", "antique"]
+    "metal": "Sterling Silver 925",
+    "style": "Drop",
+    "description": "Vintage-inspired pear-shaped garnet drop earrings with decorative bezel setting and lever backs.",
+    "images": ["/images/jewelry/silver-earrings/13 Sterling Silver Garnet Vintage Earrings_1760421848331.webp"],
+    "inStock": true
   },
   {
     "slug": "sterling-silver-chrome-diopside-teardrop-earrings",
     "name": "Sterling Silver Chrome Diopside Teardrop Earrings",
-    "price": 177,
+    "price": 105,
     "currency": "USD",
-    "metal": "Sterling Silver",
     "primaryGem": "Chrome Diopside",
-    "style": "Teardrop",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg",
-    "description": "Elegant sterling silver teardrop earrings showcasing brilliant chrome diopside with exceptional clarity.",
-    "inStock": true,
-    "details": {
-      "weight": "3.8g",
-      "dimensions": "15mm x 8mm",
-      "caratWeight": "5.45ct total",
-      "setting": "Prong",
-      "backing": "Hook"
-    },
-    "tags": ["sterling silver", "chrome diopside", "teardrop", "green", "elegant"]
+    "metal": "Sterling Silver 925",
+    "style": "Drop",
+    "description": "Large teardrop chrome diopside earrings with scalloped bezel in sterling silver with French hooks.",
+    "images": ["/images/jewelry/silver-earrings/14 Sterling Silver Chrome Diopside Teardrop Earrings_1760421848331.webp"],
+    "inStock": true
   },
   {
-    "slug": "sterling-silver-complete-gemstone-set",
+    "slug": "sterling-silver-complete-gemstone-earrings-set",
     "name": "Sterling Silver Complete Gemstone Earrings Set",
-    "price": 625,
+    "price": 245,
     "currency": "USD",
-    "metal": "Sterling Silver",
-    "primaryGem": "Mixed",
-    "style": "Complete Set",
-    "images": [
-      "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg"
-    ],
-    "thumbnail": "/images/jewelry/silver-earrings/sterling_silver_earrings_30d0cc9f.jpg",
-    "description": "Complete sterling silver earrings collection featuring all gemstone varieties for the ultimate jewelry collection.",
-    "inStock": true,
-    "details": {
-      "weight": "35.8g total",
-      "dimensions": "Various sizes",
-      "caratWeight": "23.92ct total",
-      "setting": "Mixed settings",
-      "backing": "Various"
-    },
-    "tags": ["sterling silver", "complete set", "all gemstones", "collection", "ultimate"]
+    "primaryGem": "Amethyst",
+    "metal": "Sterling Silver 925",
+    "style": "Variety Set",
+    "description": "Complete amethyst earring collection featuring three pairs: halo studs, drop earrings, and huggie hoops.",
+    "images": ["/images/jewelry/silver-earrings/15 Sterling Silver Complete Gemstone Earrings Set_1760421848331.webp"],
+    "inStock": true
   }
 ]
