@@ -349,7 +349,7 @@ export default function SilverBracelets() {
                 size="sm"
                 onClick={() => setViewMode('list')}
                 className="p-2"
-                data-testid="view-list-button"
+                data-testid="view-list-button-mobile"
               >
                 <List className="h-4 w-4" />
               </Button>
@@ -358,7 +358,7 @@ export default function SilverBracelets() {
                 size="sm"
                 onClick={() => setViewMode('grid')}
                 className="p-2"
-                data-testid="view-grid-button"
+                data-testid="view-grid-button-mobile"
               >
                 <Grid className="h-4 w-4" />
               </Button>
