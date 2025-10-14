@@ -1,407 +1,236 @@
 [
   {
-    "slug": "tsavorite-diamond-flower-earrings-18k-white-gold",
-    "name": "Tsavorite 19.80ct & Diamond 1.05ct Flower Earrings - 18K White Gold",
-    "price": 9850,
-    "currency": "USD",
-    "metal": "18K White Gold",
-    "primaryGem": "Tsavorite",
-    "type": "Earrings",
-    "style": "Flower",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/tsavorite_green_garn_92f5bfcb.jpg",
-      "/images/jewelry/green-gemstone/stock/tsavorite_green_garn_9be7e506.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/tsavorite_green_garn_92f5bfcb.jpg",
-    "description": "Stunning 18K white gold flower earrings featuring 19.80 carats of brilliant tsavorite garnets complemented by 1.05 carats of sparkling diamonds in an invisible setting design.",
-    "sku": "TSV-FL-EAR-001",
-    "inStock": true,
-    "addedAt": "2024-12-24T08:00:00Z",
-    "details": {
-      "gemWeightCt": 19.80,
-      "length": "2.5 cm",
-      "certificate": "Tsavorite Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Tsavorite", "Diamond", "White Gold", "18k", "Green", "Earrings", "Flower", "Invisible Setting"],
-    "isFeatured": true
-  },
-  {
-    "slug": "emerald-bracelet-18k-white-gold-diamond-10-82ct",
-    "name": "18Kt White Gold 10.82 ct Emerald Bracelet with Natural Diamond",
-    "price": 9445,
-    "currency": "USD",
-    "metal": "18K White Gold",
-    "primaryGem": "Emerald",
-    "type": "Bracelets",
-    "style": "Tennis",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_669c8aa4.jpg",
-      "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_efbf29c7.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_669c8aa4.jpg",
-    "description": "Exquisite 18K white gold tennis bracelet featuring 10.82 carats of premium emeralds complemented by natural diamonds. Perfect for luxury occasions and investment collections.",
-    "sku": "EMR-BR-WG-002",
-    "inStock": true,
-    "addedAt": "2024-12-24T08:15:00Z",
-    "details": {
-      "gemWeightCt": 10.82,
-      "length": "7.5 inches",
-      "certificate": "Emerald Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Emerald", "Diamond", "White Gold", "18k", "Green", "Bracelets", "Tennis", "Unisex"],
-    "isFeatured": true
-  },
-  {
-    "slug": "emerald-pendant-18k-white-gold-diamond-4-50ct",
-    "name": "18Kt White Gold Diamonds 4.50 ct Emerald Pendant",
-    "price": 8570,
-    "currency": "USD",
-    "metal": "18K White Gold",
-    "primaryGem": "Emerald",
-    "type": "Pendants",
+    "slug": "14kt-gold-green-sapphire-2-50-ct-ring",
+    "name": "14Kt Gold Green Sapphire 2.50 ct Ring",
+    "price": 3850,
+    "currency": "EUR",
+    "metal": "14Kt Yellow Gold",
+    "primaryGem": "Green Sapphire",
+    "type": "Rings",
     "style": "Halo",
     "images": [
-      "/images/jewelry/green-gemstone/stock/emerald_pendant_luxu_ec692c7c.jpg",
-      "/images/jewelry/green-gemstone/stock/emerald_pendant_luxu_505ad8e8.jpg"
+      "/images/jewelry/green-gemstone/14Kt Gold Green Sapphire 2.50 ct Ring_1760440477473.webp"
     ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/emerald_pendant_luxu_ec692c7c.jpg",
-    "description": "Magnificent 18K white gold pendant featuring a 4.50 carat emerald surrounded by brilliant diamonds. Unisex design perfect for sophisticated elegance.",
-    "sku": "EMR-PD-WG-003",
+    "thumbnail": "/images/jewelry/green-gemstone/14Kt Gold Green Sapphire 2.50 ct Ring_1760440477473.webp",
+    "description": "Stunning 14Kt yellow gold ring featuring a 2.50 carat pear-shaped green sapphire surrounded by brilliant diamonds in a classic halo setting.",
+    "sku": "GG-RING-001",
     "inStock": true,
-    "addedAt": "2024-12-24T08:30:00Z",
-    "details": {
-      "gemWeightCt": 4.50,
-      "length": "3.0 cm",
-      "certificate": "Emerald Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Emerald", "Diamond", "White Gold", "18k", "Green", "Pendants", "Halo", "Unisex"],
-    "isFeatured": true
-  },
-  {
-    "slug": "emerald-bracelet-18k-white-gold-7-61ct-diamonds",
-    "name": "18Kt White Gold 7.61 ct Emerald Bracelet with Diamonds",
-    "price": 7499,
-    "currency": "USD",
-    "metal": "18K White Gold",
-    "primaryGem": "Emerald",
-    "type": "Bracelets",
-    "style": "Tennis",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_40259bcd.jpg",
-      "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_efbf29c7.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_40259bcd.jpg",
-    "description": "Elegant 18K white gold bracelet featuring 7.61 carats of natural emeralds with complementary diamonds. Unisex design suitable for any occasion.",
-    "sku": "EMR-BR-WG-004",
-    "inStock": true,
-    "addedAt": "2024-12-24T08:45:00Z",
-    "details": {
-      "gemWeightCt": 7.61,
-      "length": "7.0 inches",
-      "certificate": "Emerald Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Emerald", "Diamond", "White Gold", "18k", "Green", "Bracelets", "Tennis", "Unisex"],
-    "isFeatured": false
-  },
-  {
-    "slug": "emerald-pendant-18k-yellow-gold-2-36ct-diamond",
-    "name": "18Kt Yellow Gold Diamond & 2.36 ct Emerald Pendant",
-    "price": 7210,
-    "currency": "USD",
-    "metal": "18K Yellow Gold",
-    "primaryGem": "Emerald",
-    "type": "Pendants",
-    "style": "Classic",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/emerald_pendant_luxu_010d1527.jpg",
-      "/images/jewelry/green-gemstone/stock/emerald_pendant_luxu_505ad8e8.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/emerald_pendant_luxu_010d1527.jpg",
-    "description": "Classic 18K yellow gold pendant featuring a 2.36 carat emerald enhanced with brilliant diamonds. Timeless elegance for discerning collectors.",
-    "sku": "EMR-PD-YG-005",
-    "inStock": true,
-    "addedAt": "2024-12-24T09:00:00Z",
-    "details": {
-      "gemWeightCt": 2.36,
-      "length": "2.8 cm",
-      "certificate": "Emerald Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Emerald", "Diamond", "Yellow Gold", "18k", "Green", "Pendants", "Classic"],
-    "isFeatured": false
-  },
-  {
-    "slug": "emerald-ring-14k-gold-diamond-2-50ct",
-    "name": "14Kt Gold Diamond 2.50 ct Emerald Ring",
-    "price": 7195,
-    "currency": "USD",
-    "metal": "14K Gold",
-    "primaryGem": "Emerald",
-    "type": "Rings",
-    "style": "Solitaire",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/emerald_ring_gold_di_a79a7773.jpg",
-      "/images/jewelry/green-gemstone/stock/emerald_ring_gold_di_38db7745.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/emerald_ring_gold_di_a79a7773.jpg",
-    "description": "Stunning 14K gold ring featuring a 2.50 carat emerald with diamond accents. Perfect engagement or cocktail ring for emerald enthusiasts.",
-    "sku": "EMR-RG-14K-006",
-    "inStock": true,
-    "addedAt": "2024-12-24T09:15:00Z",
+    "addedAt": "2025-10-14",
     "details": {
       "gemWeightCt": 2.50,
-      "length": "Size 7 (Adjustable)",
-      "certificate": "Emerald Certificate",
+      "length": "Ring Size 7 (Adjustable)",
+      "certificate": "Green Sapphire Certificate",
       "purity": "14k"
     },
-    "tags": ["Emerald", "Diamond", "Yellow Gold", "14k", "Green", "Rings", "Solitaire"],
-    "isFeatured": false
+    "tags": ["Green", "Diamond", "Yellow Gold", "14k", "Rings", "Halo"],
+    "isFeatured": true
   },
   {
-    "slug": "emerald-bracelet-18k-yellow-gold-8-00ct-diamond",
-    "name": "18Kt Yellow Gold 8.00 ct Emerald Bracelet with Natural Diamond",
-    "price": 6502,
-    "currency": "USD",
-    "metal": "18K Yellow Gold",
-    "primaryGem": "Emerald",
-    "type": "Bracelets",
-    "style": "Tennis",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_efbf29c7.jpg",
-      "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_669c8aa4.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/luxury_emerald_brace_efbf29c7.jpg",
-    "description": "Magnificent 18K yellow gold tennis bracelet showcasing 8.00 carats of natural emeralds with diamond enhancement. Investment-quality craftsmanship.",
-    "sku": "EMR-BR-YG-007",
-    "inStock": true,
-    "addedAt": "2024-12-24T09:30:00Z",
-    "details": {
-      "gemWeightCt": 8.00,
-      "length": "7.5 inches",
-      "certificate": "Emerald Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Emerald", "Diamond", "Yellow Gold", "18k", "Green", "Bracelets", "Tennis"],
-    "isFeatured": false
-  },
-  {
-    "slug": "emerald-ring-14k-gold-diamond-3-56ct",
-    "name": "14Kt Gold Diamond 3.56 ct Emerald Ring",
-    "price": 6295,
-    "currency": "USD",
-    "metal": "14K Gold",
-    "primaryGem": "Emerald",
+    "slug": "14kt-gold-green-sapphire-3-56-ct-ring",
+    "name": "14Kt Gold Green Sapphire 3.56 ct Ring",
+    "price": 4650,
+    "currency": "EUR",
+    "metal": "14Kt Yellow Gold",
+    "primaryGem": "Green Sapphire",
     "type": "Rings",
     "style": "Halo",
     "images": [
-      "/images/jewelry/green-gemstone/stock/emerald_ring_gold_di_c77372ad.jpg",
-      "/images/jewelry/green-gemstone/stock/emerald_ring_gold_di_38db7745.jpg"
+      "/images/jewelry/green-gemstone/14Kt Gold Green Sapphire 3.56 ct Ring_1760440477474.webp"
     ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/emerald_ring_gold_di_c77372ad.jpg",
-    "description": "Exquisite 14K gold halo ring featuring a 3.56 carat emerald surrounded by brilliant diamonds. Statement piece with exceptional fire and brilliance.",
-    "sku": "EMR-RG-14K-008",
+    "thumbnail": "/images/jewelry/green-gemstone/14Kt Gold Green Sapphire 3.56 ct Ring_1760440477474.webp",
+    "description": "Elegant 14Kt yellow gold ring showcasing a 3.56 carat oval green sapphire with a diamond halo and accented band.",
+    "sku": "GG-RING-002",
     "inStock": true,
-    "addedAt": "2024-12-24T09:45:00Z",
+    "addedAt": "2025-10-14",
     "details": {
       "gemWeightCt": 3.56,
-      "length": "Size 7 (Adjustable)",
-      "certificate": "Emerald Certificate",
+      "length": "Ring Size 7 (Adjustable)",
+      "certificate": "Green Sapphire Certificate",
       "purity": "14k"
     },
-    "tags": ["Emerald", "Diamond", "Yellow Gold", "14k", "Green", "Rings", "Halo"],
+    "tags": ["Green", "Diamond", "Yellow Gold", "14k", "Rings", "Halo"],
+    "isFeatured": true
+  },
+  {
+    "slug": "14kt-rose-gold-2-85ct-green-sapphire-with-diamond",
+    "name": "14Kt Rose Gold 2.85ct Green Sapphire with Diamond",
+    "price": 4200,
+    "currency": "EUR",
+    "metal": "14Kt Rose Gold",
+    "primaryGem": "Green Sapphire",
+    "type": "Rings",
+    "style": "Contemporary",
+    "images": [
+      "/images/jewelry/green-gemstone/14Kt Rose Gold 2.85ct Green Sapphire with Diamond_1760440477474.webp"
+    ],
+    "thumbnail": "/images/jewelry/green-gemstone/14Kt Rose Gold 2.85ct Green Sapphire with Diamond_1760440477474.webp",
+    "description": "Contemporary 14Kt rose gold ring featuring a 2.85 carat oval green sapphire with elegant diamond detailing and split shank design.",
+    "sku": "GG-RING-003",
+    "inStock": true,
+    "addedAt": "2025-10-14",
+    "details": {
+      "gemWeightCt": 2.85,
+      "length": "Ring Size 7 (Adjustable)",
+      "certificate": "Green Sapphire Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Green", "Diamond", "Rose Gold", "14k", "Rings", "Contemporary"],
     "isFeatured": false
   },
   {
-    "slug": "emerald-earrings-18k-white-gold-2-02ct-diamonds",
+    "slug": "14kt-white-gold-5-60ct-peridot-vintage-earrings",
+    "name": "14Kt White Gold 5.60ct Peridot Vintage Earrings",
+    "price": 1850,
+    "currency": "EUR",
+    "metal": "14Kt White Gold",
+    "primaryGem": "Peridot",
+    "type": "Earrings",
+    "style": "Vintage",
+    "images": [
+      "/images/jewelry/green-gemstone/14Kt White Gold 5.60ct Peridot Vintage Earrings_1760440477475.webp"
+    ],
+    "thumbnail": "/images/jewelry/green-gemstone/14Kt White Gold 5.60ct Peridot Vintage Earrings_1760440477475.webp",
+    "description": "Charming vintage-style 14Kt white gold earrings with 5.60 carats of vibrant peridot gemstones.",
+    "sku": "GG-EARR-001",
+    "inStock": true,
+    "addedAt": "2025-10-14",
+    "details": {
+      "gemWeightCt": 5.60,
+      "length": "2.5 cm",
+      "certificate": "Peridot Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Green", "Peridot", "White Gold", "14k", "Earrings", "Vintage"],
+    "isFeatured": false
+  },
+  {
+    "slug": "14kt-yellow-gold-6-40ct-green-tourmaline-bracelet",
+    "name": "14Kt Yellow Gold 6.40ct Green Tourmaline Bracelet",
+    "price": 2950,
+    "currency": "EUR",
+    "metal": "14Kt Yellow Gold",
+    "primaryGem": "Green Tourmaline",
+    "type": "Bracelets",
+    "style": "Eternity Band",
+    "images": [
+      "/images/jewelry/green-gemstone/14Kt Yellow Gold 6.40ct Green Tourmaline Bracelet_1760440477475.webp"
+    ],
+    "thumbnail": "/images/jewelry/green-gemstone/14Kt Yellow Gold 6.40ct Green Tourmaline Bracelet_1760440477475.webp",
+    "description": "Exquisite 14Kt yellow gold eternity-style bracelet featuring 6.40 carats of vibrant green tourmaline gemstones.",
+    "sku": "GG-BRAC-001",
+    "inStock": true,
+    "addedAt": "2025-10-14",
+    "details": {
+      "gemWeightCt": 6.40,
+      "length": "7.0 inches",
+      "certificate": "Green Tourmaline Certificate",
+      "purity": "14k"
+    },
+    "tags": ["Green", "Tourmaline", "Yellow Gold", "14k", "Bracelets", "Eternity"],
+    "isFeatured": false
+  },
+  {
+    "slug": "18kt-rose-gold-1-55ct-green-zircon-bracelet-with-diamonds",
+    "name": "18Kt Rose Gold 1.55ct green Zircon Bracelet with Diamonds",
+    "price": 3200,
+    "currency": "EUR",
+    "metal": "18Kt Rose Gold",
+    "primaryGem": "Green Zircon",
+    "type": "Bracelets",
+    "style": "Tennis",
+    "images": [
+      "/images/jewelry/green-gemstone/18Kt Rose Gold 1.55ct green Zircon Bracelet with Diamonds_1760440477475.webp"
+    ],
+    "thumbnail": "/images/jewelry/green-gemstone/18Kt Rose Gold 1.55ct green Zircon Bracelet with Diamonds_1760440477475.webp",
+    "description": "Sophisticated 18Kt rose gold tennis bracelet featuring 1.55 carats of green zircon alternating with brilliant diamonds.",
+    "sku": "GG-BRAC-002",
+    "inStock": true,
+    "addedAt": "2025-10-14",
+    "details": {
+      "gemWeightCt": 1.55,
+      "length": "7.0 inches",
+      "certificate": "Green Zircon Certificate",
+      "purity": "18k"
+    },
+    "tags": ["Green", "Zircon", "Diamond", "Rose Gold", "18k", "Bracelets", "Tennis"],
+    "isFeatured": true
+  },
+  {
+    "slug": "18kt-white-gold-2-02ct-emerald-earrings-with-diamonds",
     "name": "18Kt White Gold 2.02ct Emerald Earrings with Diamonds",
-    "price": 4772,
-    "currency": "USD",
-    "metal": "18K White Gold",
+    "price": 5850,
+    "currency": "EUR",
+    "metal": "18Kt White Gold",
     "primaryGem": "Emerald",
     "type": "Earrings",
-    "style": "Drop",
+    "style": "Halo Drop",
     "images": [
-      "/images/jewelry/green-gemstone/stock/emerald_earrings_lux_c867ef40.jpg",
-      "/images/jewelry/green-gemstone/stock/emerald_earrings_lux_af815fcc.jpg"
+      "/images/jewelry/green-gemstone/18Kt White Gold 2.02ct Emerald Earrings with Diamonds_1760440477475.webp"
     ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/emerald_earrings_lux_c867ef40.jpg",
-    "description": "Elegant 18K white gold drop earrings featuring 2.02 carats of natural emeralds with diamond accents. Perfect for formal occasions and evening wear.",
-    "sku": "EMR-ER-WG-009",
+    "thumbnail": "/images/jewelry/green-gemstone/18Kt White Gold 2.02ct Emerald Earrings with Diamonds_1760440477475.webp",
+    "description": "Luxurious 18Kt white gold drop earrings showcasing 2.02 carats of pear-shaped emeralds surrounded by brilliant diamonds.",
+    "sku": "GG-EARR-002",
     "inStock": true,
-    "addedAt": "2024-12-24T10:00:00Z",
+    "addedAt": "2025-10-14",
     "details": {
       "gemWeightCt": 2.02,
       "length": "3.5 cm",
       "certificate": "Emerald Certificate",
       "purity": "18k"
     },
-    "tags": ["Emerald", "Diamond", "White Gold", "18k", "Green", "Earrings", "Drop"],
-    "isFeatured": false
+    "tags": ["Green", "Emerald", "Diamond", "White Gold", "18k", "Earrings", "Drop"],
+    "isFeatured": true
   },
   {
-    "slug": "tsavorite-bracelet-18k-rose-gold-1-55ct-diamonds",
-    "name": "18Kt Rose Gold 1.55ct Tsavorite Bracelet with Diamonds",
-    "price": 5630,
-    "currency": "USD",
-    "metal": "18K Rose Gold",
-    "primaryGem": "Tsavorite",
-    "type": "Bracelets",
-    "style": "Tennis",
+    "slug": "18kt-white-gold-4-80ct-chrome-diopside-earrings",
+    "name": "18Kt White Gold 4.80ct Chrome Diopside Earrings",
+    "price": 3450,
+    "currency": "EUR",
+    "metal": "18Kt White Gold",
+    "primaryGem": "Chrome Diopside",
+    "type": "Earrings",
+    "style": "Art Deco",
     "images": [
-      "/images/jewelry/green-gemstone/stock/tsavorite_green_garn_7ae14c30.jpg",
-      "/images/jewelry/green-gemstone/stock/tsavorite_green_garn_9be7e506.jpg"
+      "/images/jewelry/green-gemstone/18Kt White Gold 4.80ct Chrome Diopside Earrings_1760440477475.webp"
     ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/tsavorite_green_garn_7ae14c30.jpg",
-    "description": "Stunning 18K rose gold tennis bracelet featuring 1.55 carats of vibrant tsavorite garnets enhanced with diamonds. Rare and collectible piece.",
-    "sku": "TSV-BR-RG-010",
+    "thumbnail": "/images/jewelry/green-gemstone/18Kt White Gold 4.80ct Chrome Diopside Earrings_1760440477475.webp",
+    "description": "Striking Art Deco-inspired 18Kt white gold earrings featuring 4.80 carats of vivid chrome diopside with diamond accents.",
+    "sku": "GG-EARR-003",
     "inStock": true,
-    "addedAt": "2024-12-24T10:15:00Z",
+    "addedAt": "2025-10-14",
     "details": {
-      "gemWeightCt": 1.55,
-      "length": "7.0 inches",
-      "certificate": "Tsavorite Certificate",
+      "gemWeightCt": 4.80,
+      "length": "2.8 cm",
+      "certificate": "Chrome Diopside Certificate",
       "purity": "18k"
     },
-    "tags": ["Tsavorite", "Diamond", "Rose Gold", "18k", "Green", "Bracelets", "Tennis"],
+    "tags": ["Green", "Chrome Diopside", "White Gold", "18k", "Earrings", "Art Deco"],
     "isFeatured": false
   },
   {
-    "slug": "peridot-pendant-18k-yellow-gold-chain",
+    "slug": "18kt-yellow-gold-3-20ct-peridot-pendant-with-chain",
     "name": "18Kt Yellow Gold 3.20ct Peridot Pendant with Chain",
-    "price": 3850,
-    "currency": "USD",
-    "metal": "18K Yellow Gold",
+    "price": 2650,
+    "currency": "EUR",
+    "metal": "18Kt Yellow Gold",
     "primaryGem": "Peridot",
     "type": "Pendants",
-    "style": "Classic",
+    "style": "Contemporary",
     "images": [
-      "/images/jewelry/green-gemstone/stock/peridot_pendant_neck_2cb23bec.jpg",
-      "/images/jewelry/green-gemstone/stock/peridot_pendant_neck_78aa400e.jpg"
+      "/images/jewelry/green-gemstone/18Kt Yellow Gold 3.20ct Peridot Pendant with Chain_1760440477476.webp"
     ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/peridot_pendant_neck_2cb23bec.jpg",
-    "description": "Beautiful 18K yellow gold pendant featuring a 3.20 carat peridot gemstone. Classic design perfect for everyday elegance and special occasions.",
-    "sku": "PER-PD-YG-011",
+    "thumbnail": "/images/jewelry/green-gemstone/18Kt Yellow Gold 3.20ct Peridot Pendant with Chain_1760440477476.webp",
+    "description": "Beautiful 18Kt yellow gold pendant featuring a 3.20 carat oval peridot with diamond accents, complete with matching chain.",
+    "sku": "GG-PEND-001",
     "inStock": true,
-    "addedAt": "2024-12-24T10:30:00Z",
+    "addedAt": "2025-10-14",
     "details": {
       "gemWeightCt": 3.20,
       "length": "2.5 cm with 18 inch chain",
       "certificate": "Peridot Certificate",
       "purity": "18k"
     },
-    "tags": ["Peridot", "Yellow Gold", "18k", "Green", "Pendants", "Classic", "Chain"],
-    "isFeatured": false
-  },
-  {
-    "slug": "chrome-diopside-earrings-18k-white-gold",
-    "name": "18Kt White Gold 4.80ct Chrome Diopside Earrings",
-    "price": 3250,
-    "currency": "USD",
-    "metal": "18K White Gold",
-    "primaryGem": "Chrome Diopside",
-    "type": "Earrings",
-    "style": "Stud",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/chrome_diopside_gree_a6375af6.jpg",
-      "/images/jewelry/green-gemstone/stock/chrome_diopside_gree_7092c7a2.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/chrome_diopside_gree_a6375af6.jpg",
-    "description": "Vibrant 18K white gold stud earrings featuring 4.80 carats of chrome diopside. Intense green color and exceptional brilliance make these truly special.",
-    "sku": "CHR-ER-WG-012",
-    "inStock": true,
-    "addedAt": "2024-12-24T10:45:00Z",
-    "details": {
-      "gemWeightCt": 4.80,
-      "length": "1.5 cm",
-      "certificate": "Chrome Diopside Certificate",
-      "purity": "18k"
-    },
-    "tags": ["Chrome Diopside", "White Gold", "18k", "Green", "Earrings", "Stud"],
-    "isFeatured": false
-  },
-  {
-    "slug": "green-tourmaline-bracelet-14k-yellow-gold",
-    "name": "14Kt Yellow Gold 6.40ct Green Tourmaline Bracelet",
-    "price": 2890,
-    "currency": "USD",
-    "metal": "14K Yellow Gold",
-    "primaryGem": "Green Tourmaline",
-    "type": "Bracelets",
-    "style": "Link",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/green_tourmaline_bra_5cd7b2d5.jpg",
-      "/images/jewelry/green-gemstone/stock/green_tourmaline_bra_e08a7ce3.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/green_tourmaline_bra_5cd7b2d5.jpg",
-    "description": "Exquisite 14K yellow gold link bracelet featuring 6.40 carats of green tourmaline. Beautiful color variation and natural crystal clarity.",
-    "sku": "TRM-BR-YG-013",
-    "inStock": true,
-    "addedAt": "2024-12-24T11:00:00Z",
-    "details": {
-      "gemWeightCt": 6.40,
-      "length": "7.5 inches",
-      "certificate": "Tourmaline Certificate",
-      "purity": "14k"
-    },
-    "tags": ["Tourmaline", "Yellow Gold", "14k", "Green", "Bracelets", "Link"],
-    "isFeatured": false
-  },
-  {
-    "slug": "peridot-earrings-14k-white-gold-vintage",
-    "name": "14Kt White Gold 5.60ct Peridot Vintage Earrings",
-    "price": 2450,
-    "currency": "USD",
-    "metal": "14K White Gold",
-    "primaryGem": "Peridot",
-    "type": "Earrings",
-    "style": "Vintage",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/peridot_pendant_neck_2512edbc.jpg",
-      "/images/jewelry/green-gemstone/stock/peridot_pendant_neck_78aa400e.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/peridot_pendant_neck_2512edbc.jpg",
-    "description": "Vintage-inspired 14K white gold earrings featuring 5.60 carats of peridot. Art deco design with modern craftsmanship and timeless appeal.",
-    "sku": "PER-ER-WG-014",
-    "inStock": false,
-    "addedAt": "2024-12-24T11:15:00Z",
-    "details": {
-      "gemWeightCt": 5.60,
-      "length": "2.8 cm",
-      "certificate": "Peridot Certificate",
-      "purity": "14k"
-    },
-    "tags": ["Peridot", "White Gold", "14k", "Green", "Earrings", "Vintage"],
-    "isFeatured": false
-  },
-  {
-    "slug": "emerald-earrings-14k-rose-gold-diamond",
-    "name": "14Kt Rose Gold 2.85ct Emerald Earrings with Diamond",
-    "price": 4180,
-    "currency": "USD",
-    "metal": "14K Rose Gold",
-    "primaryGem": "Emerald",
-    "type": "Earrings",
-    "style": "Halo",
-    "images": [
-      "/images/jewelry/green-gemstone/stock/emerald_earrings_lux_29af2e0d.jpg",
-      "/images/jewelry/green-gemstone/stock/emerald_earrings_lux_af815fcc.jpg"
-    ],
-    "thumbnail": "/images/jewelry/green-gemstone/stock/emerald_earrings_lux_29af2e0d.jpg",
-    "description": "Romantic 14K rose gold halo earrings featuring 2.85 carats of emeralds surrounded by diamonds. Perfect blend of classic elegance and modern romance.",
-    "sku": "EMR-ER-RG-015",
-    "inStock": true,
-    "addedAt": "2024-12-24T11:30:00Z",
-    "details": {
-      "gemWeightCt": 2.85,
-      "length": "2.2 cm",
-      "certificate": "Emerald Certificate",
-      "purity": "14k"
-    },
-    "tags": ["Emerald", "Diamond", "Rose Gold", "14k", "Green", "Earrings", "Halo"],
+    "tags": ["Green", "Peridot", "Yellow Gold", "18k", "Pendants", "Contemporary"],
     "isFeatured": false
   }
 ]
