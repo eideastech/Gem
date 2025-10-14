@@ -49,7 +49,7 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
         >
           <img 
             src={displayImage}
-            alt={ring.name}
+            alt={(ring as any).altText || ring.name}
             className="w-full h-full object-cover transition-opacity duration-300"
             data-testid={`${productPrefix}-image-${ring.slug}`}
             loading="lazy"

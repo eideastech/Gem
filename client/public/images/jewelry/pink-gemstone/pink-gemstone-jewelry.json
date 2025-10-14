@@ -1,6 +1,6 @@
 [
   {
-    "slug": "pink-sapphire-halo-ring-platinum",
+    "slug": "pink-sapphire-halo-ring-platinum-01",
     "name": "Pink Sapphire Halo Ring - Platinum",
     "type": "Ring",
     "price": 15950,
@@ -31,7 +31,7 @@
     "altText": "Luxury Pink Sapphire Halo Ring - Platinum"
   },
   {
-    "slug": "pink-sapphire-diamond-ring-18k-rose-gold",
+    "slug": "pink-sapphire-diamond-ring-18k-rose-gold-02",
     "name": "Pink Sapphire Diamond Ring - 18K Rose Gold",
     "type": "Ring",
     "price": 12850,
@@ -63,7 +63,7 @@
     "altText": "Luxury Pink Sapphire Diamond Ring - 18K Rose Gold"
   },
   {
-    "slug": "pink-tourmaline-bypass-ring-platinum",
+    "slug": "pink-tourmaline-bypass-ring-platinum-03",
     "name": "Pink Tourmaline Bypass Ring - Platinum",
     "type": "Ring",
     "price": 8950,
@@ -94,7 +94,7 @@
     "altText": "Luxury Pink Tourmaline Bypass Ring - Platinum"
   },
   {
-    "slug": "morganite-diamond-earrings-18k-rose-gold",
+    "slug": "morganite-diamond-earrings-18k-rose-gold-04",
     "name": "Morganite Diamond Earrings - 18K Rose Gold",
     "type": "Earrings",
     "price": 7850,
@@ -126,7 +126,7 @@
     "altText": "Luxury Morganite Diamond Earrings - 18K Rose Gold"
   },
   {
-    "slug": "pink-sapphire-eternity-band-18k-white-gold",
+    "slug": "pink-sapphire-eternity-band-18k-white-gold-05",
     "name": "Pink Sapphire Eternity Band - 18K White Gold",
     "type": "Jewelry",
     "price": 9450,
@@ -156,7 +156,7 @@
     "altText": "Luxury Pink Sapphire Eternity Band - 18K White Gold"
   },
   {
-    "slug": "pink-sapphire-stud-earrings-18k-white-gold",
+    "slug": "pink-sapphire-stud-earrings-18k-white-gold-06",
     "name": "Pink Sapphire Stud Earrings - 18K White Gold",
     "type": "Earrings",
     "price": 5950,
@@ -187,7 +187,7 @@
     "altText": "Luxury Pink Sapphire Stud Earrings - 18K White Gold"
   },
   {
-    "slug": "pink-tourmaline-cluster-ring-18k-rose-gold",
+    "slug": "pink-tourmaline-cluster-ring-18k-rose-gold-07",
     "name": "Pink Tourmaline Cluster Ring - 18K Rose Gold",
     "type": "Ring",
     "price": 6750,
@@ -218,7 +218,7 @@
     "altText": "Luxury Pink Tourmaline Cluster Ring - 18K Rose Gold"
   },
   {
-    "slug": "pink-tourmaline-tennis-bracelet-14k-white-gold",
+    "slug": "pink-tourmaline-tennis-bracelet-14k-white-gold-08",
     "name": "Pink Tourmaline Tennis Bracelet - 14K White Gold",
     "type": "Bracelet",
     "price": 5850,
@@ -249,7 +249,7 @@
     "altText": "Luxury Pink Tourmaline Tennis Bracelet - 14K White Gold"
   },
   {
-    "slug": "morganite-cocktail-ring-14k-rose-gold",
+    "slug": "morganite-cocktail-ring-14k-rose-gold-09",
     "name": "Morganite Cocktail Ring - 14K Rose Gold",
     "type": "Ring",
     "price": 4950,
@@ -280,7 +280,7 @@
     "altText": "Luxury Morganite Cocktail Ring - 14K Rose Gold"
   },
   {
-    "slug": "morganite-station-necklace-14k-rose-gold",
+    "slug": "morganite-station-necklace-14k-rose-gold-10",
     "name": "Morganite Station Necklace - 14K Rose Gold",
     "type": "Pendant",
     "price": 3850,
@@ -311,7 +311,7 @@
     "altText": "Luxury Morganite Station Necklace - 14K Rose Gold"
   },
   {
-    "slug": "pink-tourmaline-drop-earrings-18k-yellow-gold",
+    "slug": "pink-tourmaline-drop-earrings-18k-yellow-gold-11",
     "name": "Pink Tourmaline Drop Earrings - 18K Yellow Gold",
     "type": "Earrings",
     "price": 4650,
@@ -342,7 +342,7 @@
     "altText": "Luxury Pink Tourmaline Drop Earrings - 18K Yellow Gold"
   },
   {
-    "slug": "morganite-pendant-necklace-14k-white-gold",
+    "slug": "morganite-pendant-necklace-14k-white-gold-12",
     "name": "Morganite Pendant Necklace - 14K White Gold",
     "type": "Pendant",
     "price": 2950,
@@ -373,7 +373,7 @@
     "altText": "Luxury Morganite Pendant Necklace - 14K White Gold"
   },
   {
-    "slug": "morganite-pendant-necklace-14k-white-gold",
+    "slug": "morganite-pendant-necklace-14k-white-gold-13",
     "name": "Morganite Pendant Necklace - 14K White Gold",
     "type": "Pendant",
     "price": 2850,
@@ -404,7 +404,7 @@
     "altText": "Luxury Morganite Pendant Necklace - 14K White Gold"
   },
   {
-    "slug": "rose-quartz-pendant-with-chain-18k-yellow-gold",
+    "slug": "rose-quartz-pendant-with-chain-18k-yellow-gold-14",
     "name": "Rose Quartz Pendant with Chain - 18K Yellow Gold",
     "type": "Pendant",
     "price": 1950,
@@ -435,7 +435,7 @@
     "altText": "Luxury Rose Quartz Pendant with Chain - 18K Yellow Gold"
   },
   {
-    "slug": "rose-quartz-chandelier-earrings-14k-yellow-gold",
+    "slug": "rose-quartz-chandelier-earrings-14k-yellow-gold-15",
     "name": "Rose Quartz Chandelier Earrings - 14K Yellow Gold",
     "type": "Earrings",
     "price": 2650,
@@ -466,7 +466,7 @@
     "altText": "Luxury Rose Quartz Chandelier Earrings - 14K Yellow Gold"
   },
   {
-    "slug": "rose-quartz-beaded-bracelet-14k-rose-gold",
+    "slug": "rose-quartz-beaded-bracelet-14k-rose-gold-16",
     "name": "Rose Quartz Beaded Bracelet - 14K Rose Gold",
     "type": "Bracelet",
     "price": 1750,
