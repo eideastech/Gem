@@ -59,7 +59,7 @@ export default function SilverEarringsPage() {
   const [sortBy, setSortBy] = useState(params.get("sort") || "featured");
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 12;
+  const itemsPerPage = 15;
 
   // Fetch silver earrings data
   const { data: earrings = [], isLoading, error } = useQuery<Ring[]>({
