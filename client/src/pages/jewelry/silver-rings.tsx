@@ -68,7 +68,7 @@ export default function SilverRingsPage() {
   const [sortBy, setSortBy] = useState(params.get("sort") || "featured");
   const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
   const [currentPage, setCurrentPage] = useState(1);
-  const itemsPerPage = 12;
+  const itemsPerPage = 15;
 
   // Fetch silver rings data
   const { data: rings = [], isLoading, error } = useQuery<Ring[]>({
