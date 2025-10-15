@@ -52,11 +52,13 @@ Completed gemstone jewelry collections with real product images and data:
 - **Purple Gemstone Jewelry**: 15 products featuring Purple Sapphire, Tanzanite, Amethyst, and Iolite - Architect-approved
 - **Yellow Gemstone Jewelry**: 15 products featuring Yellow Sapphire, Citrine, Yellow Topaz, Canary Diamond, and Yellow Zircon - Architect-approved
 - **Brown Gemstone Jewelry**: 9 products featuring Smoky Quartz, Brown Tourmaline, Hessonite Garnet, Tiger's Eye, Chocolate Moonstone, Brown Zircon, and Bronze Pearl - Architect-approved
+- **Ruby Jewelry**: 8 products featuring Vintage Ruby Cocktail Ring, Thai Ruby Tennis Necklace, Ruby Diamond Bracelet, Star Ruby Pendant, Ruby Drop Earrings, Ruby Eternity Band, Ruby Flower Brooch, and Ruby Cufflinks - Architect-approved
 
 All collections feature:
 - Real product images with proper permissions (644)
 - SEO-optimized alt text (format: "Luxury [Product Name]" or custom lowercase format)
 - Unique slugs with number suffixes to prevent React key collisions
+- Complete detail fields (caratWeight, cut, color, clarity, origin)
 - Filtering by gem type, color, metal, type, and price
 - Sorting capabilities (featured, price, alphabetical, date)
 - Responsive grid and list view modes
