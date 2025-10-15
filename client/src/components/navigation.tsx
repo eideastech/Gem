@@ -70,9 +70,12 @@ export default function Navigation() {
           {/* Logo */}
           <div className="flex items-center">
             <Link href="/" className="no-underline">
-              <h1 className="text-2xl brand-title text-charcoal">
-                <span className="text-gold">Manidara</span>
-              </h1>
+              <img 
+                src="/images/manidara-logo.png" 
+                alt="Manidara - Sri Lanka Gems & Jewelry" 
+                className="h-12 w-auto object-contain"
+                data-testid="brand-logo"
+              />
             </Link>
             <Link href="/admin/inventory" className="ml-4 text-sm text-gray-600 hover:text-blue-600 transition-colors">
               Admin
