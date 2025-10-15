@@ -16,10 +16,12 @@
     "images": ["/images/jewelry/ruby-jewelry/vintage-ruby-cocktail-ring.webp"],
     "description": "Stunning vintage cocktail ring featuring a vibrant ruby centerstone with elegant gold setting and accent stones.",
     "details": {
-      "gemstone": "Natural Ruby",
+      "caratWeight": "2.5 ct",
+      "cut": "Oval",
+      "color": "Pigeon Blood Red",
       "clarity": "Eye Clean",
-      "setting": "Prong",
-      "finish": "Polished"
+      "origin": "Myanmar (Burma)",
+      "setting": "Prong"
     },
     "tags": ["ruby", "cocktail ring", "vintage", "gold", "statement ring"],
     "altText": "Luxury Vintage Ruby Cocktail Ring"
@@ -41,10 +43,13 @@
     "images": ["/images/jewelry/ruby-jewelry/thai-ruby-tennis-necklace.webp"],
     "description": "Elegant tennis necklace showcasing Thai rubies surrounded by brilliant diamonds in white gold.",
     "details": {
-      "gemstone": "Thai Ruby",
+      "caratWeight": "3.2 ct total",
+      "cut": "Oval",
+      "color": "Deep Red",
       "clarity": "Eye Clean",
+      "origin": "Thailand",
       "setting": "Halo",
-      "finish": "Polished"
+      "length": "16 inches"
     },
     "tags": ["ruby", "tennis necklace", "thai ruby", "white gold", "diamonds"],
     "altText": "Luxury Thai Ruby Tennis Necklace"
@@ -66,10 +71,13 @@
     "images": ["/images/jewelry/ruby-jewelry/ruby-diamond-bracelet.webp"],
     "description": "Exquisite tennis bracelet featuring oval rubies encircled by brilliant diamonds in white gold.",
     "details": {
-      "gemstone": "Natural Ruby",
+      "caratWeight": "8.5 ct total",
+      "cut": "Oval",
+      "color": "Rich Red",
       "clarity": "VS",
+      "origin": "Mozambique",
       "setting": "Halo",
-      "finish": "Polished"
+      "length": "7.5 inches"
     },
     "tags": ["ruby", "diamond", "bracelet", "tennis bracelet", "white gold"],
     "altText": "Luxury Ruby Diamond Bracelet"
@@ -91,10 +99,12 @@
     "images": ["/images/jewelry/ruby-jewelry/star-ruby-pendant.webp"],
     "description": "Rare star ruby pendant showcasing the mesmerizing asterism effect in elegant yellow gold setting.",
     "details": {
-      "gemstone": "Star Ruby",
+      "caratWeight": "6.8 ct",
+      "cut": "Cabochon",
+      "color": "Deep Red with Star",
       "clarity": "Translucent",
-      "setting": "Bezel",
-      "finish": "Polished"
+      "origin": "Sri Lanka",
+      "setting": "Bezel"
     },
     "tags": ["star ruby", "pendant", "yellow gold", "rare", "asterism"],
     "altText": "Luxury Star Ruby Pendant"
@@ -116,10 +126,12 @@
     "images": ["/images/jewelry/ruby-jewelry/ruby-drop-earrings.webp"],
     "description": "Sophisticated drop earrings featuring oval rubies surrounded by diamonds with elegant leverback closures.",
     "details": {
-      "gemstone": "Natural Ruby",
+      "caratWeight": "1.4 ct total",
+      "cut": "Oval",
+      "color": "Vivid Red",
       "clarity": "Eye Clean",
-      "setting": "Halo",
-      "finish": "Polished"
+      "origin": "Myanmar (Burma)",
+      "setting": "Halo"
     },
     "tags": ["ruby", "drop earrings", "white gold", "diamonds", "leverback"],
     "altText": "Luxury Ruby Drop Earrings"
@@ -141,10 +153,12 @@
     "images": ["/images/jewelry/ruby-jewelry/ruby-eternity-band.webp"],
     "description": "Timeless eternity band alternating brilliant rubies and diamonds in white gold setting.",
     "details": {
-      "gemstone": "Natural Ruby",
+      "caratWeight": "0.9 ct total",
+      "cut": "Round",
+      "color": "Bright Red",
       "clarity": "Eye Clean",
-      "setting": "Shared Prong",
-      "finish": "Polished"
+      "origin": "Thailand",
+      "setting": "Shared Prong"
     },
     "tags": ["ruby", "eternity band", "white gold", "diamonds", "wedding band"],
     "altText": "Luxury Ruby Eternity Band"
@@ -166,10 +180,13 @@
     "images": ["/images/jewelry/ruby-jewelry/ruby-flower-brooch.webp"],
     "description": "Magnificent vintage floral brooch with cushion-cut rubies and brilliant diamonds in intricate white gold design.",
     "details": {
-      "gemstone": "Natural Ruby",
+      "caratWeight": "12.5 ct total",
+      "cut": "Cushion",
+      "color": "Pigeon Blood Red",
       "clarity": "VS",
+      "origin": "Myanmar (Burma)",
       "setting": "Prong",
-      "finish": "Polished"
+      "certification": "GIA Certified"
     },
     "tags": ["ruby", "brooch", "flower", "vintage", "white gold", "diamonds"],
     "altText": "Luxury Ruby Flower Brooch"
@@ -191,10 +208,12 @@
     "images": ["/images/jewelry/ruby-jewelry/ruby-cufflinks.webp"],
     "description": "Luxurious cufflinks featuring square-cut rubies surrounded by brilliant diamonds in white gold.",
     "details": {
-      "gemstone": "Natural Ruby",
+      "caratWeight": "2.8 ct total",
+      "cut": "Princess",
+      "color": "Deep Red",
       "clarity": "VS",
-      "setting": "Halo",
-      "finish": "Polished"
+      "origin": "Mozambique",
+      "setting": "Halo"
     },
     "tags": ["ruby", "cufflinks", "white gold", "diamonds", "men's jewelry"],
     "altText": "Luxury Ruby Cufflinks"

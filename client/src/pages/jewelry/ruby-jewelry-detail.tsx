@@ -35,7 +35,7 @@ export default function RubyJewelryDetailPage() {
   const { slug } = useParams();
 
   const { data: jewelry = [], isLoading } = useQuery<RubyJewelry[]>({
-    queryKey: ['/images/jewelry/ruby/ruby-jewelry.json'],
+    queryKey: ['/images/jewelry/ruby-jewelry/ruby-jewelry.json'],
     enabled: true,
   });
 
