@@ -48,7 +48,6 @@ import yellowGemstoneJewelryImage from "@assets/Yellow Gemstone Jewelry Collecti
 import brownGemstoneJewelryImage from "@assets/Elegant Brown Gemstone Jewelry Collection_1756058099891.png";
 import rubyJewelryImage from "@assets/Radiant Ruby and Diamond Elegance_1756082470018.png";
 import sapphireJewelryImage from "@assets/Sapphire Elegance with Diamond Halo_1756089768812.png";
-import tanzaniteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756090114959.png";
 import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_1756090474173.png";
 import emeraldJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_27_20 AM_1756090650527.png";
 import tsavoriteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756091063355.png";
@@ -641,14 +640,6 @@ export default function Navigation() {
                           />
                           <span>Sapphire Jewelry</span>
                         </Link>
-                        <Link href="/tanzanite-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-purple-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-tanzanite-jewelry">
-                          <img loading="lazy" 
-                            src={tanzaniteJewelryImage} 
-                            alt="Tanzanite Jewelry" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Tanzanite Jewelry</span>
-                        </Link>
                         <Link href="/garnet-jewelry" className="flex items-center space-x-2 text-charcoal hover:text-red-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-garnet-jewelry">
                           <img loading="lazy" 
                             src={garnetJewelryImage} 
@@ -786,7 +777,6 @@ export default function Navigation() {
                 <p className="mobile-nav px-4 py-1 text-navy mt-2">By Gemstone</p>
                 <Link href="/ruby-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-ruby" data-testid="mobile-nav-ruby-jewelry">Ruby Jewelry</Link>
                 <Link href="/sapphire-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-sapphire" data-testid="mobile-nav-sapphire-jewelry">Sapphire Jewelry</Link>
-                <Link href="/tanzanite-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-purple-700" data-testid="mobile-nav-tanzanite-jewelry">Tanzanite Jewelry</Link>
                 <Link href="/garnet-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-red-700" data-testid="mobile-nav-garnet-jewelry">Garnet Jewelry</Link>
                 <a href="#emerald-jewelry" className="block px-6 py-1 text-sm text-navy hover:text-emerald" data-testid="mobile-nav-emerald-jewelry">Emerald Jewelry</a>
               </div>

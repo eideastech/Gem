@@ -77,8 +77,6 @@ import RubyJewelryPage from "@/pages/ruby-jewelry";
 import RubyJewelryDetailPage from "@/pages/jewelry/ruby-jewelry-detail";
 import SapphireJewelryPage from "@/pages/sapphire-jewelry";
 import SapphireJewelryDetailPage from "@/pages/jewelry/sapphire-jewelry-detail";
-import TanzaniteJewelryPage from "@/pages/tanzanite-jewelry";
-import TanzaniteJewelryDetailPage from "@/pages/jewelry/tanzanite-jewelry-detail";
 import GarnetJewelryPage from "@/pages/garnet-jewelry";
 import GarnetJewelryDetailPage from "@/pages/jewelry/garnet-jewelry-detail";
 import JewelryPage from "@/pages/jewelry/index";
@@ -161,8 +159,6 @@ function Router() {
       <Route path="/jewelry/ruby-jewelry/:slug" component={RubyJewelryDetailPage}/>
       <Route path="/sapphire-jewelry" component={SapphireJewelryPage}/>
       <Route path="/jewelry/sapphire-jewelry/:slug" component={SapphireJewelryDetailPage}/>
-      <Route path="/tanzanite-jewelry" component={TanzaniteJewelryPage}/>
-      <Route path="/jewelry/tanzanite-jewelry/:slug" component={TanzaniteJewelryDetailPage}/>
       <Route path="/garnet-jewelry" component={GarnetJewelryPage}/>
       <Route path="/jewelry/garnet-jewelry/:slug" component={GarnetJewelryDetailPage}/>
       <Route path="/about" component={About}/>
