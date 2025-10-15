@@ -14,7 +14,7 @@ const slides = [
     buttonColor: "bg-gold hover:bg-gold-dark"
   },
   {
-    image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
+    image: "/images/jewelry-model-showcase.webp",
     alt: "Handcrafted Ceylon Gem Jewelry",
     title: "Handcrafted Excellence",
     subtitle: "Bespoke jewelry masterpieces featuring the finest Ceylon gemstones",
