@@ -54,6 +54,7 @@ Completed gemstone jewelry collections with real product images and data:
 - **Brown Gemstone Jewelry**: 9 products featuring Smoky Quartz, Brown Tourmaline, Hessonite Garnet, Tiger's Eye, Chocolate Moonstone, Brown Zircon, and Bronze Pearl - Architect-approved
 - **Ruby Jewelry**: 8 products featuring Vintage Ruby Cocktail Ring, Thai Ruby Tennis Necklace, Ruby Diamond Bracelet, Star Ruby Pendant, Ruby Drop Earrings, Ruby Eternity Band, Ruby Flower Brooch, and Ruby Cufflinks - Architect-approved
 - **Sapphire Jewelry**: 12 products featuring Ceylon Blue Sapphire Engagement Ring, Kashmir Sapphire Tennis Necklace, Padparadscha Sapphire Cocktail Ring, Yellow Sapphire Stud Earrings, Star Sapphire Cabochon Ring, Pink Sapphire Eternity Band, Blue Sapphire Three-Stone Ring, White Sapphire Bridal Set, Orange Sapphire Pendant Necklace, Teal Sapphire Vintage Ring, Multi-Color Sapphire Bracelet, and Cornflower Blue Sapphire Earrings - Architect-approved
+- **Garnet Jewelry**: 12 products featuring Bohemian Garnet Engagement Ring, Spessartine Garnet Cocktail Ring, Rhodolite Garnet Drop Earrings, Almandine Garnet Tennis Necklace, Pyrope Garnet Solitaire Pendant, Demantoid Garnet Eternity Band, Tsavorite Garnet Three-Stone Ring, Garnet Stud Earrings, Garnet Vintage Brooch, Garnet Halo Ring, Garnet Tennis Bracelet, and Garnet Chandelier Earrings - Architect-approved
 
 All collections feature:
 - Real product images with proper permissions (644)
