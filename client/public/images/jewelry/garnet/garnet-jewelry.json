@@ -8,10 +8,9 @@
     "primaryGem": "Bohemian Garnet",
     "type": "Engagement Ring",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_4e643221.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_9e51432c.jpg"
+      "/images/jewelry/garnet/bohemian-garnet-engagement-ring.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_4e643221.jpg",
+    "thumbnail": "/images/jewelry/garnet/bohemian-garnet-engagement-ring.webp",
     "description": "Exquisite Bohemian garnet engagement ring featuring a 2.8ct oval-cut pyrope garnet in a vintage-inspired setting with diamond accents.",
     "details": {
       "caratWeight": "2.8ct",
@@ -22,7 +21,13 @@
       "setting": "Vintage Halo Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Red", "Engagement", "Bohemian", "Oval", "Vintage"],
+    "tags": [
+      "Red",
+      "Engagement",
+      "Bohemian",
+      "Oval",
+      "Vintage"
+    ],
     "inStock": true,
     "isFeatured": true,
     "style": "Engagement Ring",
@@ -37,10 +42,9 @@
     "primaryGem": "Spessartine Garnet",
     "type": "Cocktail Ring",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_7a7940e8.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_c9338687.jpg"
+      "/images/jewelry/garnet/spessartine-garnet-cocktail-ring.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_7a7940e8.jpg",
+    "thumbnail": "/images/jewelry/garnet/spessartine-garnet-cocktail-ring.webp",
     "description": "Stunning spessartine garnet cocktail ring showcasing exceptional mandarin orange color in a modern geometric setting.",
     "details": {
       "caratWeight": "4.2ct",
@@ -51,7 +55,13 @@
       "setting": "Geometric Halo",
       "certification": "GIA Certified"
     },
-    "tags": ["Orange", "Red", "Cocktail Ring", "Emerald Cut", "Modern"],
+    "tags": [
+      "Orange",
+      "Red",
+      "Cocktail Ring",
+      "Emerald Cut",
+      "Modern"
+    ],
     "inStock": true,
     "isFeatured": true,
     "style": "Cocktail Ring",
@@ -66,10 +76,9 @@
     "primaryGem": "Rhodolite Garnet",
     "type": "Drop Earrings",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_8e5ad8c1.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_a0d777cb.jpg"
+      "/images/jewelry/garnet/rhodolite-garnet-drop-earrings.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_8e5ad8c1.jpg",
+    "thumbnail": "/images/jewelry/garnet/rhodolite-garnet-drop-earrings.webp",
     "description": "Elegant rhodolite garnet drop earrings featuring matched 3.1ct pear-shaped stones in delicate lever-back settings.",
     "details": {
       "caratWeight": "6.2ct total",
@@ -80,7 +89,13 @@
       "setting": "Lever-Back Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Red", "Purple", "Drop Earrings", "Pear", "Classic"],
+    "tags": [
+      "Red",
+      "Purple",
+      "Drop Earrings",
+      "Pear",
+      "Classic"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Drop Earrings",
@@ -95,10 +110,9 @@
     "primaryGem": "Almandine Garnet",
     "type": "Tennis Necklace",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_25c8d18f.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_ebcb462f.jpg"
+      "/images/jewelry/garnet/almandine-garnet-tennis-necklace.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_25c8d18f.jpg",
+    "thumbnail": "/images/jewelry/garnet/almandine-garnet-tennis-necklace.webp",
     "description": "Magnificent almandine garnet tennis necklace with 38 perfectly matched round garnets totaling 15.2 carats in platinum setting.",
     "details": {
       "caratWeight": "15.2ct total",
@@ -109,7 +123,12 @@
       "setting": "Secure Prong Setting",
       "certification": "Multiple GIA Certificates"
     },
-    "tags": ["Red", "Tennis Necklace", "Round", "Investment"],
+    "tags": [
+      "Red",
+      "Tennis Necklace",
+      "Round",
+      "Investment"
+    ],
     "inStock": true,
     "isFeatured": true,
     "style": "Tennis Necklace",
@@ -124,10 +143,9 @@
     "primaryGem": "Pyrope Garnet",
     "type": "Pendant Necklace",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_286bdb6d.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_eb4abba7.jpg"
+      "/images/jewelry/garnet/pyrope-garnet-solitaire-pendant.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_286bdb6d.jpg",
+    "thumbnail": "/images/jewelry/garnet/pyrope-garnet-solitaire-pendant.webp",
     "description": "Timeless pyrope garnet solitaire pendant displaying exceptional clarity and deep red color in elegant four-prong setting.",
     "details": {
       "caratWeight": "3.5ct",
@@ -138,7 +156,12 @@
       "setting": "Four-Prong Solitaire",
       "certification": "GIA Certified"
     },
-    "tags": ["Red", "Pendant", "Round", "Solitaire"],
+    "tags": [
+      "Red",
+      "Pendant",
+      "Round",
+      "Solitaire"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Pendant Necklace",
@@ -153,10 +176,9 @@
     "primaryGem": "Demantoid Garnet",
     "type": "Eternity Band",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_4e643221.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_9e51432c.jpg"
+      "/images/jewelry/garnet/demantoid-garnet-eternity-band.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_9e51432c.jpg",
+    "thumbnail": "/images/jewelry/garnet/demantoid-garnet-eternity-band.webp",
     "description": "Luxurious demantoid garnet eternity band featuring 16 princess-cut demantoid garnets in seamless channel setting.",
     "details": {
       "caratWeight": "4.8ct total",
@@ -167,7 +189,13 @@
       "setting": "Channel Setting",
       "certification": "Multiple Certificates"
     },
-    "tags": ["Green", "Red", "Eternity Band", "Princess", "Rare"],
+    "tags": [
+      "Green",
+      "Red",
+      "Eternity Band",
+      "Princess",
+      "Rare"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Eternity Band",
@@ -182,10 +210,9 @@
     "primaryGem": "Tsavorite Garnet",
     "type": "Three-Stone Ring",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_7a7940e8.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_c9338687.jpg"
+      "/images/jewelry/garnet/tsavorite-garnet-three-stone-ring.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_c9338687.jpg",
+    "thumbnail": "/images/jewelry/garnet/tsavorite-garnet-three-stone-ring.webp",
     "description": "Classic three-stone ring featuring a 2.2ct center tsavorite garnet flanked by matching 1.1ct stones in platinum mounting.",
     "details": {
       "caratWeight": "4.4ct total",
@@ -196,7 +223,12 @@
       "setting": "Three-Stone Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Green", "Three-Stone", "Oval", "Classic"],
+    "tags": [
+      "Green",
+      "Three-Stone",
+      "Oval",
+      "Classic"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Three-Stone Ring",
@@ -211,10 +243,9 @@
     "primaryGem": "Garnet",
     "type": "Stud Earrings",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_8e5ad8c1.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_a0d777cb.jpg"
+      "/images/jewelry/garnet/garnet-stud-earrings.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_a0d777cb.jpg",
+    "thumbnail": "/images/jewelry/garnet/garnet-stud-earrings.webp",
     "description": "Classic garnet stud earrings featuring perfectly matched 2.5ct stones in secure bezel settings.",
     "details": {
       "caratWeight": "5.0ct total",
@@ -225,7 +256,12 @@
       "setting": "Bezel Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Red", "Stud Earrings", "Round", "Classic"],
+    "tags": [
+      "Red",
+      "Stud Earrings",
+      "Round",
+      "Classic"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Stud Earrings",
@@ -240,10 +276,9 @@
     "primaryGem": "Garnet",
     "type": "Vintage Brooch",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_25c8d18f.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_ebcb462f.jpg"
+      "/images/jewelry/garnet/garnet-vintage-brooch.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_ebcb462f.jpg",
+    "thumbnail": "/images/jewelry/garnet/garnet-vintage-brooch.webp",
     "description": "Magnificent vintage-inspired garnet brooch featuring intricate filigree work and graduated garnet arrangement.",
     "details": {
       "caratWeight": "12.6ct total",
@@ -254,7 +289,12 @@
       "setting": "Vintage Filigree",
       "certification": "Multiple Certificates"
     },
-    "tags": ["Red", "Brooch", "Vintage", "Filigree"],
+    "tags": [
+      "Red",
+      "Brooch",
+      "Vintage",
+      "Filigree"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Vintage Brooch",
@@ -269,10 +309,9 @@
     "primaryGem": "Garnet",
     "type": "Halo Ring",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_286bdb6d.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_eb4abba7.jpg"
+      "/images/jewelry/garnet/garnet-halo-ring.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_eb4abba7.jpg",
+    "thumbnail": "/images/jewelry/garnet/garnet-halo-ring.webp",
     "description": "Elegant garnet halo ring with brilliant diamond surround enhancing the center stone's exceptional red color.",
     "details": {
       "caratWeight": "3.1ct center",
@@ -283,7 +322,12 @@
       "setting": "Diamond Halo",
       "certification": "GIA Certified"
     },
-    "tags": ["Red", "Halo Ring", "Cushion", "Diamond"],
+    "tags": [
+      "Red",
+      "Halo Ring",
+      "Cushion",
+      "Diamond"
+    ],
     "inStock": true,
     "isFeatured": false,
     "style": "Halo Ring",
@@ -298,10 +342,9 @@
     "primaryGem": "Garnet",
     "type": "Tennis Bracelet",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_4e643221.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_9e51432c.jpg"
+      "/images/jewelry/garnet/garnet-tennis-bracelet.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_4e643221.jpg",
+    "thumbnail": "/images/jewelry/garnet/garnet-tennis-bracelet.webp",
     "description": "Stunning garnet tennis bracelet featuring 24 emerald-cut garnets in graduated sizes with secure clasp.",
     "details": {
       "caratWeight": "8.4ct total",
@@ -312,7 +355,12 @@
       "setting": "Prong Setting",
       "certification": "Multiple Certificates"
     },
-    "tags": ["Red", "Tennis Bracelet", "Emerald Cut", "Statement"],
+    "tags": [
+      "Red",
+      "Tennis Bracelet",
+      "Emerald Cut",
+      "Statement"
+    ],
     "inStock": true,
     "isFeatured": true,
     "style": "Tennis Bracelet",
@@ -327,10 +375,9 @@
     "primaryGem": "Garnet",
     "type": "Chandelier Earrings",
     "images": [
-      "/attached_assets/stock_images/luxury_garnet_jewelr_7a7940e8.jpg",
-      "/attached_assets/stock_images/luxury_garnet_jewelr_c9338687.jpg"
+      "/images/jewelry/garnet/garnet-chandelier-earrings.webp"
     ],
-    "thumbnail": "/attached_assets/stock_images/luxury_garnet_jewelr_7a7940e8.jpg",
+    "thumbnail": "/images/jewelry/garnet/garnet-chandelier-earrings.webp",
     "description": "Spectacular garnet chandelier earrings with cascading design showcasing multiple cuts and exceptional color saturation.",
     "details": {
       "caratWeight": "18.9ct total",
@@ -341,7 +388,12 @@
       "setting": "Chandelier Design",
       "certification": "Multiple GIA Certificates"
     },
-    "tags": ["Red", "Chandelier Earrings", "Mixed", "Statement"],
+    "tags": [
+      "Red",
+      "Chandelier Earrings",
+      "Mixed",
+      "Statement"
+    ],
     "inStock": true,
     "isFeatured": true,
     "style": "Chandelier Earrings",
