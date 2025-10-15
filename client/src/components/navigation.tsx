@@ -73,7 +73,7 @@ export default function Navigation() {
               <img 
                 src="/images/manidara-logo.png" 
                 alt="Manidara - Sri Lanka Gems & Jewelry" 
-                className="h-12 w-auto object-contain"
+                className="h-16 md:h-20 w-auto object-contain py-2 px-3 bg-gradient-to-r from-gray-50 to-white rounded-lg shadow-sm hover:shadow-md transition-all duration-300"
                 data-testid="brand-logo"
               />
             </Link>
