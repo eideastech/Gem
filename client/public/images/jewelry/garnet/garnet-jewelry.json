@@ -8,6 +8,7 @@
     "primaryGem": "Bohemian Garnet",
     "type": "Engagement Ring",
     "images": [
+      "/images/jewelry/garnet/bohemian-garnet-engagement-ring.webp",
       "/images/jewelry/garnet/bohemian-garnet-engagement-ring.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/bohemian-garnet-engagement-ring.webp",
@@ -42,6 +43,7 @@
     "primaryGem": "Spessartine Garnet",
     "type": "Cocktail Ring",
     "images": [
+      "/images/jewelry/garnet/spessartine-garnet-cocktail-ring.webp",
       "/images/jewelry/garnet/spessartine-garnet-cocktail-ring.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/spessartine-garnet-cocktail-ring.webp",
@@ -76,6 +78,7 @@
     "primaryGem": "Rhodolite Garnet",
     "type": "Drop Earrings",
     "images": [
+      "/images/jewelry/garnet/rhodolite-garnet-drop-earrings.webp",
       "/images/jewelry/garnet/rhodolite-garnet-drop-earrings.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/rhodolite-garnet-drop-earrings.webp",
@@ -110,6 +113,7 @@
     "primaryGem": "Almandine Garnet",
     "type": "Tennis Necklace",
     "images": [
+      "/images/jewelry/garnet/almandine-garnet-tennis-necklace.webp",
       "/images/jewelry/garnet/almandine-garnet-tennis-necklace.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/almandine-garnet-tennis-necklace.webp",
@@ -143,6 +147,7 @@
     "primaryGem": "Pyrope Garnet",
     "type": "Pendant Necklace",
     "images": [
+      "/images/jewelry/garnet/pyrope-garnet-solitaire-pendant.webp",
       "/images/jewelry/garnet/pyrope-garnet-solitaire-pendant.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/pyrope-garnet-solitaire-pendant.webp",
@@ -176,6 +181,7 @@
     "primaryGem": "Demantoid Garnet",
     "type": "Eternity Band",
     "images": [
+      "/images/jewelry/garnet/demantoid-garnet-eternity-band.webp",
       "/images/jewelry/garnet/demantoid-garnet-eternity-band.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/demantoid-garnet-eternity-band.webp",
@@ -210,6 +216,7 @@
     "primaryGem": "Tsavorite Garnet",
     "type": "Three-Stone Ring",
     "images": [
+      "/images/jewelry/garnet/tsavorite-garnet-three-stone-ring.webp",
       "/images/jewelry/garnet/tsavorite-garnet-three-stone-ring.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/tsavorite-garnet-three-stone-ring.webp",
@@ -243,6 +250,7 @@
     "primaryGem": "Garnet",
     "type": "Stud Earrings",
     "images": [
+      "/images/jewelry/garnet/garnet-stud-earrings.webp",
       "/images/jewelry/garnet/garnet-stud-earrings.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/garnet-stud-earrings.webp",
@@ -276,6 +284,7 @@
     "primaryGem": "Garnet",
     "type": "Vintage Brooch",
     "images": [
+      "/images/jewelry/garnet/garnet-vintage-brooch.webp",
       "/images/jewelry/garnet/garnet-vintage-brooch.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/garnet-vintage-brooch.webp",
@@ -309,6 +318,7 @@
     "primaryGem": "Garnet",
     "type": "Halo Ring",
     "images": [
+      "/images/jewelry/garnet/garnet-halo-ring.webp",
       "/images/jewelry/garnet/garnet-halo-ring.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/garnet-halo-ring.webp",
@@ -342,6 +352,7 @@
     "primaryGem": "Garnet",
     "type": "Tennis Bracelet",
     "images": [
+      "/images/jewelry/garnet/garnet-tennis-bracelet.webp",
       "/images/jewelry/garnet/garnet-tennis-bracelet.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/garnet-tennis-bracelet.webp",
@@ -375,6 +386,7 @@
     "primaryGem": "Garnet",
     "type": "Chandelier Earrings",
     "images": [
+      "/images/jewelry/garnet/garnet-chandelier-earrings.webp",
       "/images/jewelry/garnet/garnet-chandelier-earrings.webp"
     ],
     "thumbnail": "/images/jewelry/garnet/garnet-chandelier-earrings.webp",
