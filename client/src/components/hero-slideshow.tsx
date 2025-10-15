@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import emeraldImage1 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799700065.png";
 import emeraldImage2 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png";
 import ceylonGemsHero from "@assets/Gemini_Generated_Image_vq8eo4vq8eo4vq8e_1759682337883.png";
+import jewelryModelShowcase from "@assets/Gemini_Generated_Image_t9hb9ft9hb9ft9hb_1760528572701.webp";
 
 const slides = [
   {
@@ -14,7 +15,7 @@ const slides = [
     buttonColor: "bg-gold hover:bg-gold-dark"
   },
   {
-    image: "/images/jewelry-model-showcase.webp",
+    image: jewelryModelShowcase,
     alt: "Handcrafted Ceylon Gem Jewelry",
     title: "Handcrafted Excellence",
     subtitle: "Bespoke jewelry masterpieces featuring the finest Ceylon gemstones",
