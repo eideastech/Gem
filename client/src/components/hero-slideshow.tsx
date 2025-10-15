@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import luxuryGemstoneJewelry from "@assets/main 2_1760529534956.webp";
+import luxuryGemstoneJewelry from "@assets/main image1_1760540320314.webp";
 import emeraldImage2 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png";
 import ceylonGemsHero from "@assets/main image 2web_1760534125421.webp";
 import jewelryModelShowcase from "@assets/Gemini_Generated_Image_t9hb9ft9hb9ft9hb_1760528572701.webp";
