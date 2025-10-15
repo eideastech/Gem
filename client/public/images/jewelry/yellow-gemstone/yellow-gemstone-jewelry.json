@@ -2,196 +2,465 @@
   {
     "slug": "citrine-diamond-ring-18k-yellow-gold-01",
     "name": "Citrine Diamond Ring - 18K Yellow Gold",
-    "price": 3850,
-    "image": "/images/jewelry/yellow-gemstone/01 Citrine Diamond Ring - 18K Yellow Gold_1760509891391.webp",
-    "altText": "Luxury Citrine Diamond Ring - 18K Yellow Gold",
-    "description": "Exquisite citrine ring crafted in 18k yellow gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Citrine",
-    "metal": "18K Yellow Gold",
     "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 3450,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Citrine",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/01 Citrine Diamond Ring - 18K Yellow Gold_1760509891391.webp",
+    "inStock": true,
+    "addedAt": "2024-10-01",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/01 Citrine Diamond Ring - 18K Yellow Gold_1760509891391.webp"
+    ],
+    "description": "Exquisite citrine diamond ring - 18k yellow gold featuring premium citrine gemstones in 18K Yellow Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "4.3 ct",
+      "cut": "Round",
+      "metal": "18K Yellow Gold",
+      "size": "Size 7 (Resizable)"
+    },
+    "tags": [
+      "Ring",
+      "Citrine",
+      "18K Yellow Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Citrine Diamond Ring - 18K Yellow Gold"
   },
   {
     "slug": "yellow-sapphire-drop-earrings-18k-gold-02",
     "name": "Yellow Sapphire Drop Earrings - 18K Gold",
-    "price": 4850,
-    "image": "/images/jewelry/yellow-gemstone/02 Yellow Sapphire Drop Earrings - 18K Gold_1760509891392.webp",
-    "altText": "Luxury Yellow Sapphire Drop Earrings - 18K Gold",
-    "description": "Exquisite yellow sapphire ring crafted in 18k gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
+    "type": "Earrings",
+    "price": 6050,
+    "currency": "USD",
     "metal": "18K Gold",
-    "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "primaryGem": "Yellow Sapphire",
+    "style": "Drop",
+    "thumbnail": "/images/jewelry/yellow-gemstone/02 Yellow Sapphire Drop Earrings - 18K Gold_1760509891392.webp",
+    "inStock": true,
+    "addedAt": "2024-10-02",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/02 Yellow Sapphire Drop Earrings - 18K Gold_1760509891392.webp"
+    ],
+    "description": "Exquisite yellow sapphire drop earrings - 18k gold featuring premium yellow sapphire gemstones in 18K Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "4.3 ct total",
+      "cut": "Cushion",
+      "metal": "18K Gold",
+      "drop": "1.2 inches"
+    },
+    "tags": [
+      "Earrings",
+      "Yellow Sapphire",
+      "18K Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Sapphire Drop Earrings - 18K Gold"
   },
   {
     "slug": "yellow-zircon-engagement-ring-platinum-03",
     "name": "Yellow Zircon engagement ring - platinum",
-    "price": 4950,
-    "image": "/images/jewelry/yellow-gemstone/03 - Yellow Zircon engagement ring - platinum_1760509891393.webp",
-    "altText": "Luxury Yellow Zircon engagement ring - platinum",
-    "description": "Exquisite yellow zircon ring crafted in platinum. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Zircon",
-    "metal": "Platinum",
     "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 4000,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Yellow Zircon",
+    "style": "Engagement",
+    "thumbnail": "/images/jewelry/yellow-gemstone/03 - Yellow Zircon engagement ring - platinum_1760509891393.webp",
+    "inStock": true,
+    "addedAt": "2024-10-03",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/03 - Yellow Zircon engagement ring - platinum_1760509891393.webp"
+    ],
+    "description": "Exquisite yellow zircon engagement ring - platinum featuring premium yellow zircon gemstones in Platinum. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "3.1 ct",
+      "cut": "Round",
+      "metal": "Platinum",
+      "size": "Size 7 (Resizable)"
+    },
+    "tags": [
+      "Ring",
+      "Yellow Zircon",
+      "Platinum",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Zircon engagement ring - platinum"
   },
   {
     "slug": "yellow-sapphire-necklace-platinum-04",
     "name": "Yellow Sapphire Necklace - Platinum",
-    "price": 3800,
-    "image": "/images/jewelry/yellow-gemstone/04 Yellow Sapphire Necklace - Platinum_1760509891393.webp",
-    "altText": "Luxury Yellow Sapphire Necklace - Platinum",
-    "description": "Exquisite yellow sapphire pendant crafted in platinum. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
-    "metal": "Platinum",
     "type": "Pendant",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 4750,
+    "currency": "USD",
+    "metal": "Platinum",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/04 Yellow Sapphire Necklace - Platinum_1760509891393.webp",
+    "inStock": true,
+    "addedAt": "2024-10-04",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/04 Yellow Sapphire Necklace - Platinum_1760509891393.webp"
+    ],
+    "description": "Exquisite yellow sapphire necklace - platinum featuring premium yellow sapphire gemstones in Platinum. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "3.7 ct",
+      "cut": "Round",
+      "metal": "Platinum",
+      "chainLength": "18 inches"
+    },
+    "tags": [
+      "Pendant",
+      "Yellow Sapphire",
+      "Platinum",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Sapphire Necklace - Platinum"
   },
   {
     "slug": "canary-diamond-halo-pendant-yellow-gold-05",
     "name": "Canary Diamond Halo Pendant - Yellow Gold",
-    "price": 7050,
-    "image": "/images/jewelry/yellow-gemstone/05 Canary Diamond Halo Pendant - Yellow Gold_1760509891394.webp",
-    "altText": "Luxury Canary Diamond Halo Pendant - Yellow Gold",
-    "description": "Exquisite canary diamond pendant crafted in 18k yellow gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Canary Diamond",
-    "metal": "18K Yellow Gold",
     "type": "Pendant",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 5200,
+    "currency": "USD",
+    "metal": "18K Yellow Gold",
+    "primaryGem": "Canary Diamond",
+    "style": "Halo",
+    "thumbnail": "/images/jewelry/yellow-gemstone/05 Canary Diamond Halo Pendant - Yellow Gold_1760509891394.webp",
+    "inStock": true,
+    "addedAt": "2024-10-05",
+    "isFeatured": true,
+    "images": [
+      "/images/jewelry/yellow-gemstone/05 Canary Diamond Halo Pendant - Yellow Gold_1760509891394.webp"
+    ],
+    "description": "Exquisite canary diamond halo pendant - yellow gold featuring premium canary diamond gemstones in 18K Yellow Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "2.7 ct",
+      "cut": "Cushion",
+      "metal": "18K Yellow Gold",
+      "chainLength": "18 inches"
+    },
+    "tags": [
+      "Pendant",
+      "Canary Diamond",
+      "18K Yellow Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Canary Diamond Halo Pendant - Yellow Gold"
   },
   {
     "slug": "yellow-sapphire-pendant-18k-gold-chain-06",
     "name": "Yellow Sapphire Pendant - 18K Gold Chain",
-    "price": 5600,
-    "image": "/images/jewelry/yellow-gemstone/06 Yellow Sapphire Pendant - 18K Gold Chain_1760509891394.webp",
-    "altText": "Luxury Yellow Sapphire Pendant - 18K Gold Chain",
-    "description": "Exquisite yellow sapphire pendant crafted in 18k gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
-    "metal": "18K Gold",
     "type": "Pendant",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 4250,
+    "currency": "USD",
+    "metal": "18K Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Classic",
+    "thumbnail": "/images/jewelry/yellow-gemstone/06 Yellow Sapphire Pendant - 18K Gold Chain_1760509891394.webp",
+    "inStock": true,
+    "addedAt": "2024-10-06",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/06 Yellow Sapphire Pendant - 18K Gold Chain_1760509891394.webp"
+    ],
+    "description": "Exquisite yellow sapphire pendant - 18k gold chain featuring premium yellow sapphire gemstones in 18K Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "2.8 ct",
+      "cut": "Oval",
+      "metal": "18K Gold",
+      "chainLength": "18 inches"
+    },
+    "tags": [
+      "Pendant",
+      "Yellow Sapphire",
+      "18K Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Sapphire Pendant - 18K Gold Chain"
   },
   {
     "slug": "yellow-topaz-tennis-bracelet-14k-gold-07",
     "name": "Yellow Topaz Tennis Bracelet - 14K Gold",
-    "price": 5000,
-    "image": "/images/jewelry/yellow-gemstone/07 Yellow Topaz Tennis Bracelet - 14K Gold_1760509891394.webp",
-    "altText": "Luxury Yellow Topaz Tennis Bracelet - 14K Gold",
-    "description": "Exquisite yellow topaz bracelet crafted in 14k gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Topaz",
-    "metal": "14K Gold",
     "type": "Bracelet",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 6800,
+    "currency": "USD",
+    "metal": "14K Gold",
+    "primaryGem": "Yellow Topaz",
+    "style": "Tennis",
+    "thumbnail": "/images/jewelry/yellow-gemstone/07 Yellow Topaz Tennis Bracelet - 14K Gold_1760509891394.webp",
+    "inStock": true,
+    "addedAt": "2024-10-07",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/07 Yellow Topaz Tennis Bracelet - 14K Gold_1760509891394.webp"
+    ],
+    "description": "Exquisite yellow topaz tennis bracelet - 14k gold featuring premium yellow topaz gemstones in 14K Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "15.9 ct total",
+      "cut": "Emerald",
+      "metal": "14K Gold",
+      "length": "7.5 inches"
+    },
+    "tags": [
+      "Bracelet",
+      "Yellow Topaz",
+      "14K Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Topaz Tennis Bracelet - 14K Gold"
   },
   {
     "slug": "yellow-sapphire-vintage-earrings-14k-gold-08",
     "name": "Yellow sapphire Vintage Earrings - 14K Gold",
-    "price": 4100,
-    "image": "/images/jewelry/yellow-gemstone/08 Yellow sapphire Vintage Earrings - 14K Gold_1760509891394.webp",
-    "altText": "Luxury Yellow sapphire Vintage Earrings - 14K Gold",
-    "description": "Exquisite yellow sapphire ring crafted in 14k gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
+    "type": "Earrings",
+    "price": 5550,
+    "currency": "USD",
     "metal": "14K Gold",
-    "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "primaryGem": "Yellow Sapphire",
+    "style": "Vintage",
+    "thumbnail": "/images/jewelry/yellow-gemstone/08 Yellow sapphire Vintage Earrings - 14K Gold_1760509891394.webp",
+    "inStock": true,
+    "addedAt": "2024-10-08",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/08 Yellow sapphire Vintage Earrings - 14K Gold_1760509891394.webp"
+    ],
+    "description": "Exquisite yellow sapphire vintage earrings - 14k gold featuring premium yellow sapphire gemstones in 14K Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "4.4 ct total",
+      "cut": "Cushion",
+      "metal": "14K Gold",
+      "drop": "1.1 inches"
+    },
+    "tags": [
+      "Earrings",
+      "Yellow Sapphire",
+      "14K Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow sapphire Vintage Earrings - 14K Gold"
   },
   {
     "slug": "citrine-cluster-cocktail-ring-rose-gold-09",
     "name": "Citrine Cluster Cocktail Ring - Rose Gold",
-    "price": 3250,
-    "image": "/images/jewelry/yellow-gemstone/09 Citrine Cluster Cocktail Ring - Rose Gold_1760509891395.webp",
-    "altText": "Luxury Citrine Cluster Cocktail Ring - Rose Gold",
-    "description": "Exquisite citrine ring crafted in 14k rose gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Citrine",
-    "metal": "14K Rose Gold",
     "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 2750,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Citrine",
+    "style": "Cocktail",
+    "thumbnail": "/images/jewelry/yellow-gemstone/09 Citrine Cluster Cocktail Ring - Rose Gold_1760509891395.webp",
+    "inStock": true,
+    "addedAt": "2024-10-09",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/09 Citrine Cluster Cocktail Ring - Rose Gold_1760509891395.webp"
+    ],
+    "description": "Exquisite citrine cluster cocktail ring - rose gold featuring premium citrine gemstones in 14K Rose Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "3.3 ct",
+      "cut": "Oval",
+      "metal": "14K Rose Gold",
+      "size": "Size 7 (Resizable)"
+    },
+    "tags": [
+      "Ring",
+      "Citrine",
+      "14K Rose Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Citrine Cluster Cocktail Ring - Rose Gold"
   },
   {
     "slug": "yellow-sapphire-halo-stud-earrings-white-gold-10",
     "name": "Yellow Sapphire Halo Stud Earrings - White Gold",
-    "price": 4700,
-    "image": "/images/jewelry/yellow-gemstone/10 Yellow Sapphire Halo Stud Earrings - White Gold_1760509891395.webp",
-    "altText": "Luxury Yellow Sapphire Halo Stud Earrings - White Gold",
-    "description": "Exquisite yellow sapphire ring crafted in 14k white gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
+    "type": "Earrings",
+    "price": 7200,
+    "currency": "USD",
     "metal": "14K White Gold",
-    "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "primaryGem": "Yellow Sapphire",
+    "style": "Halo",
+    "thumbnail": "/images/jewelry/yellow-gemstone/10 Yellow Sapphire Halo Stud Earrings - White Gold_1760509891395.webp",
+    "inStock": true,
+    "addedAt": "2024-10-10",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/10 Yellow Sapphire Halo Stud Earrings - White Gold_1760509891395.webp"
+    ],
+    "description": "Exquisite yellow sapphire halo stud earrings - white gold featuring premium yellow sapphire gemstones in 14K White Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "5.4 ct total",
+      "cut": "Round",
+      "metal": "14K White Gold",
+      "drop": "2.2 inches"
+    },
+    "tags": [
+      "Earrings",
+      "Yellow Sapphire",
+      "14K White Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Sapphire Halo Stud Earrings - White Gold"
   },
   {
     "slug": "yellow-topaz-statement-cuff-bracelet-gold-11",
     "name": "Yellow Topaz Statement Cuff Bracelet - Gold",
-    "price": 6350,
-    "image": "/images/jewelry/yellow-gemstone/11 Yellow Topaz Statement Cuff Bracelet - Gold_1760509891395.webp",
-    "altText": "Luxury Yellow Topaz Statement Cuff Bracelet - Gold",
-    "description": "Exquisite yellow topaz bracelet crafted in gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Topaz",
-    "metal": "Gold",
     "type": "Bracelet",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 5600,
+    "currency": "USD",
+    "metal": "Gold",
+    "primaryGem": "Yellow Topaz",
+    "style": "Statement",
+    "thumbnail": "/images/jewelry/yellow-gemstone/11 Yellow Topaz Statement Cuff Bracelet - Gold_1760509891395.webp",
+    "inStock": true,
+    "addedAt": "2024-10-11",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/11 Yellow Topaz Statement Cuff Bracelet - Gold_1760509891395.webp"
+    ],
+    "description": "Exquisite yellow topaz statement cuff bracelet - gold featuring premium yellow topaz gemstones in Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "13.4 ct total",
+      "cut": "Emerald",
+      "metal": "Gold",
+      "length": "7.5 inches"
+    },
+    "tags": [
+      "Bracelet",
+      "Yellow Topaz",
+      "Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Topaz Statement Cuff Bracelet - Gold"
   },
   {
-    "slug": "yellow-shpperchandelier-earrings-gold-12",
-    "name": "yellow shpperChandelier Earrings - Gold",
-    "price": 5950,
-    "image": "/images/jewelry/yellow-gemstone/12 yellow shpperChandelier Earrings - Gold_1760509891395.webp",
-    "altText": "Luxury yellow shpperChandelier Earrings - Gold",
-    "description": "Exquisite yellow sapphire ring crafted in gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
+    "slug": "yellow-sapphirechandelier-earrings-gold-12",
+    "name": "yellow SapphireChandelier Earrings - Gold",
+    "type": "Earrings",
+    "price": 6900,
+    "currency": "USD",
     "metal": "Gold",
-    "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "primaryGem": "Yellow Sapphire",
+    "style": "Chandelier",
+    "thumbnail": "/images/jewelry/yellow-gemstone/12 yellow shpperChandelier Earrings - Gold_1760509891395.webp",
+    "inStock": true,
+    "addedAt": "2024-10-12",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/12 yellow shpperChandelier Earrings - Gold_1760509891395.webp"
+    ],
+    "description": "Exquisite yellow sapphirechandelier earrings - gold featuring premium yellow sapphire gemstones in Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "6.5 ct total",
+      "cut": "Pear",
+      "metal": "Gold",
+      "drop": "1.3 inches"
+    },
+    "tags": [
+      "Earrings",
+      "Yellow Sapphire",
+      "Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury yellow SapphireChandelier Earrings - Gold"
   },
   {
     "slug": "citrine-vintage-brooch-pin-antique-gold-13",
     "name": "Citrine Vintage Brooch Pin - Antique Gold",
-    "price": 4200,
-    "image": "/images/jewelry/yellow-gemstone/13 Citrine Vintage Brooch Pin - Antique Gold_1760509891396.webp",
-    "altText": "Luxury Citrine Vintage Brooch Pin - Antique Gold",
-    "description": "Exquisite citrine brooch crafted in antique gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Citrine",
-    "metal": "Antique Gold",
     "type": "Brooch",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 5100,
+    "currency": "USD",
+    "metal": "Antique Gold",
+    "primaryGem": "Citrine",
+    "style": "Vintage",
+    "thumbnail": "/images/jewelry/yellow-gemstone/13 Citrine Vintage Brooch Pin - Antique Gold_1760509891396.webp",
+    "inStock": true,
+    "addedAt": "2024-10-13",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/13 Citrine Vintage Brooch Pin - Antique Gold_1760509891396.webp"
+    ],
+    "description": "Exquisite citrine vintage brooch pin - antique gold featuring premium citrine gemstones in Antique Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "11.5 ct total",
+      "cut": "Pear",
+      "metal": "Antique Gold"
+    },
+    "tags": [
+      "Brooch",
+      "Citrine",
+      "Antique Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Citrine Vintage Brooch Pin - Antique Gold"
   },
   {
     "slug": "yellow-topaz-three-stone-ring-white-gold-14",
     "name": "Yellow Topaz Three Stone Ring - White Gold",
-    "price": 2950,
-    "image": "/images/jewelry/yellow-gemstone/14 Yellow Topaz Three Stone Ring - White Gold_1760509891396.webp",
-    "altText": "Luxury Yellow Topaz Three Stone Ring - White Gold",
-    "description": "Exquisite yellow topaz ring crafted in 14k white gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Topaz",
-    "metal": "14K White Gold",
     "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 3950,
+    "currency": "USD",
+    "metal": "14K White Gold",
+    "primaryGem": "Yellow Topaz",
+    "style": "Three Stone",
+    "thumbnail": "/images/jewelry/yellow-gemstone/14 Yellow Topaz Three Stone Ring - White Gold_1760509891396.webp",
+    "inStock": true,
+    "addedAt": "2024-10-14",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/14 Yellow Topaz Three Stone Ring - White Gold_1760509891396.webp"
+    ],
+    "description": "Exquisite yellow topaz three stone ring - white gold featuring premium yellow topaz gemstones in 14K White Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "4.3 ct",
+      "cut": "Pear",
+      "metal": "14K White Gold",
+      "size": "Size 7 (Resizable)"
+    },
+    "tags": [
+      "Ring",
+      "Yellow Topaz",
+      "14K White Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury Yellow Topaz Three Stone Ring - White Gold"
   },
   {
-    "slug": "yellow-shppher-modern-bypass-ring-rose-gold-15",
-    "name": "yellow shppher Modern Bypass Ring - Rose Gold",
-    "price": 5500,
-    "image": "/images/jewelry/yellow-gemstone/15 yellow shppher Modern Bypass Ring - Rose Gold_1760509891396.webp",
-    "altText": "Luxury yellow shppher Modern Bypass Ring - Rose Gold",
-    "description": "Exquisite yellow sapphire ring crafted in 14k rose gold. A stunning piece from our yellow gemstone collection.",
-    "primaryGem": "Yellow Sapphire",
-    "metal": "14K Rose Gold",
+    "slug": "yellow-sapphire-modern-bypass-ring-rose-gold-15",
+    "name": "yellow Sapphire Modern Bypass Ring - Rose Gold",
     "type": "Ring",
-    "color": "Yellow",
-    "style": "Classic"
+    "price": 6100,
+    "currency": "USD",
+    "metal": "14K Rose Gold",
+    "primaryGem": "Yellow Sapphire",
+    "style": "Bypass",
+    "thumbnail": "/images/jewelry/yellow-gemstone/15 yellow shppher Modern Bypass Ring - Rose Gold_1760509891396.webp",
+    "inStock": true,
+    "addedAt": "2024-10-15",
+    "isFeatured": false,
+    "images": [
+      "/images/jewelry/yellow-gemstone/15 yellow shppher Modern Bypass Ring - Rose Gold_1760509891396.webp"
+    ],
+    "description": "Exquisite yellow sapphire modern bypass ring - rose gold featuring premium yellow sapphire gemstones in 14K Rose Gold. Perfect for luxury occasions and investment collections.",
+    "details": {
+      "caratWeight": "3.5 ct",
+      "cut": "Round",
+      "metal": "14K Rose Gold",
+      "size": "Size 7 (Resizable)"
+    },
+    "tags": [
+      "Ring",
+      "Yellow Sapphire",
+      "14K Rose Gold",
+      "Yellow"
+    ],
+    "altText": "Luxury yellow Sapphire Modern Bypass Ring - Rose Gold"
   }
 ]
