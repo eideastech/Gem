@@ -50,16 +50,13 @@ export default function About() {
             </div>
           </div>
           
-          <div className="grid grid-cols-2 gap-3">
-            <div className="relative overflow-hidden rounded-xl shadow-md group">
+          <div className="grid grid-cols-1 gap-3">
+            <div className="relative overflow-hidden rounded-xl shadow-md group bg-white p-4">
               <img 
                 src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
-                alt="Ceylon Blue Sapphire Collection" 
-                className="w-full h-48 object-cover transform transition-transform duration-300 group-hover:scale-110"
+                alt="Ceylon Gemstone Collection" 
+                className="w-full h-auto object-contain transform transition-transform duration-300 group-hover:scale-105 rounded-lg"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-sapphire/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Royal Blue Sapphire</p>
-              </div>
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group">
               <img 

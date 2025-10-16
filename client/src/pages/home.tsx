@@ -78,15 +78,15 @@ export default function Home() {
             </div>
             
             <div className="space-y-6">
-              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
+              <div className="bg-white rounded-2xl shadow-luxury p-6 group">
                 <div className="text-center">
                   <img 
                     src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
                     alt="Ceylon Blue Sapphire - Investment Grade" 
-                    className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
+                    className="w-full h-auto object-contain mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105 rounded-lg"
                     data-testid="investment-sapphire-image"
                   />
-                  <p className="text-base font-semibold text-sapphire">Ceylon Blue Sapphire</p>
+                  <p className="text-base font-semibold text-sapphire">Ceylon Gemstone Collection</p>
                 </div>
               </div>
               
