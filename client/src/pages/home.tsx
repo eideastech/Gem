@@ -22,98 +22,101 @@ export default function Home() {
       <JewelryShowcase />
       
       {/* Investment Gemstones Section */}
-      <section id="investment" className="pt-4 pb-20 bg-white">
+      <section id="investment" className="pt-4 pb-20 bg-gradient-to-b from-white to-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <span className="text-emerald font-semibold tracking-wide uppercase" data-testid="investment-category">
-                Investment Gemstones
-              </span>
-              <h2 className="sosna-education-heading text-2xl md:text-3xl font-bold text-gray-900 mt-4 mb-6" data-testid="investment-title">
-                Ceylon Sapphire, Ruby & Padparadscha
-              </h2>
-              <p className="sosna-education-content text-gray-700 mb-8 leading-relaxed text-justify" data-testid="investment-description">
-                Investment gemstones offer a <strong>unique way to preserve wealth</strong>, maintaining and 
-                <strong>steadily increasing in value over time</strong>. Among the <strong>most sought-after investment stones</strong> are 
-                <strong>Ceylon sapphire, ruby, and padparadscha</strong> – all prized for their beauty, rarity, and lasting worth 
-                from the legendary Island of Gems.
-              </p>
-              
-              <div className="sosna-education-content space-y-4 mb-8">
-                <div className="flex items-start">
-                  <div className="w-2 h-2 bg-sapphire rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                  <div className="text-gray-700 text-justify">
-                    <strong className="text-gray-900">Ceylon Blue Sapphire</strong> – A symbol of royal elegance, valued for its 
-                    <strong>exceptional hardness and legendary cornflower blue color</strong>. Rare specimens fetch record prices at international auctions.
-                  </div>
-                </div>
-                <div className="flex items-start">
-                  <div className="w-2 h-2 bg-ruby rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                  <div className="text-gray-700 text-justify">
-                    <strong className="text-gray-900">Ceylon Ruby</strong> – A gemstone of passion and luxury, its 
-                    <strong>pristine clarity and vibrant red hue</strong> make it a highly desirable investment from the Island of Gems.
-                  </div>
-                </div>
-                <div className="flex items-start">
-                  <div className="w-2 h-2 bg-gold rounded-full mt-2 mr-4 flex-shrink-0"></div>
-                  <div className="text-gray-700 text-justify">
-                    <strong className="text-gray-900">Padparadscha Sapphire</strong> – The <strong>rarest of all sapphires</strong>, 
-                    its unique lotus blossom color and Ceylon origin make it the <strong>crown jewel of collectors worldwide</strong>.
-                  </div>
-                </div>
+          {/* Section Header */}
+          <div className="text-center mb-12">
+            <span className="text-emerald font-semibold tracking-wide uppercase text-sm" data-testid="investment-category">
+              Investment Gemstones
+            </span>
+            <h2 className="sosna-education-heading text-3xl md:text-4xl font-bold text-gray-900 mt-3 mb-6" data-testid="investment-title">
+              Ceylon Sapphire, Ruby & Padparadscha
+            </h2>
+            <p className="sosna-education-content text-gray-600 max-w-3xl mx-auto leading-relaxed" data-testid="investment-description">
+              Investment gemstones offer a <strong>unique way to preserve wealth</strong>, maintaining and 
+              <strong className="text-gray-900"> steadily increasing in value over time</strong>. Among the <strong>most sought-after investment stones</strong> are 
+              <strong className="text-gray-900"> Ceylon sapphire, ruby, and padparadscha</strong> – all prized for their beauty, rarity, and lasting worth 
+              from the legendary Island of Gems.
+            </p>
+          </div>
+
+          {/* Main Content Grid */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+            {/* Ceylon Blue Sapphire */}
+            <div className="bg-white rounded-2xl shadow-luxury p-6 hover:shadow-2xl transition-shadow duration-300 group">
+              <div className="flex items-center mb-4">
+                <div className="w-3 h-3 bg-sapphire rounded-full mr-3"></div>
+                <h3 className="text-xl font-bold text-sapphire">Ceylon Blue Sapphire</h3>
               </div>
-              
-              <p className="sosna-education-content text-gray-700 mb-8 text-justify">
-                Each of these gemstones is a <strong>unique natural treasure</strong> from Sri Lanka's ancient gem-bearing gravels, 
-                combining unmatched beauty with <strong>long-term investment security</strong> and European market appreciation.
+              <p className="text-gray-600 text-sm mb-4 leading-relaxed">
+                A symbol of royal elegance, valued for its <strong>exceptional hardness and legendary cornflower blue color</strong>. 
+                Rare specimens fetch record prices at international auctions.
               </p>
-              
-              <a 
-                href="#contact" 
-                className="inline-block bg-emerald hover:bg-green-700 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-gem"
-                data-testid="investment-cta"
-              >
-                Shop Investment Gemstones
-              </a>
+              <div className="flex justify-center">
+                <img 
+                  src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
+                  alt="Ceylon Blue Sapphire Collection" 
+                  className="w-full h-48 object-cover rounded-lg transform transition-transform duration-300 group-hover:scale-105"
+                  data-testid="investment-sapphire-image"
+                />
+              </div>
             </div>
+
+            {/* Ceylon Ruby */}
+            <div className="bg-white rounded-2xl shadow-luxury p-6 hover:shadow-2xl transition-shadow duration-300 group">
+              <div className="flex items-center mb-4">
+                <div className="w-3 h-3 bg-ruby rounded-full mr-3"></div>
+                <h3 className="text-xl font-bold text-ruby">Ceylon Ruby</h3>
+              </div>
+              <p className="text-gray-600 text-sm mb-4 leading-relaxed">
+                A gemstone of passion and luxury, its <strong>pristine clarity and vibrant red hue</strong> make it a highly 
+                desirable investment from the Island of Gems.
+              </p>
+              <div className="flex justify-center">
+                <img 
+                  src="/attached_assets/Cornflower Blue shppier_1759932121599.webp" 
+                  alt="Ceylon Ruby - Investment Grade" 
+                  className="w-full h-48 object-cover rounded-lg transform transition-transform duration-300 group-hover:scale-105"
+                  data-testid="investment-ruby-image"
+                />
+              </div>
+            </div>
+
+            {/* Padparadscha Sapphire */}
+            <div className="bg-white rounded-2xl shadow-luxury p-6 hover:shadow-2xl transition-shadow duration-300 group">
+              <div className="flex items-center mb-4">
+                <div className="w-3 h-3 bg-gold rounded-full mr-3"></div>
+                <h3 className="text-xl font-bold text-gold">Padparadscha Sapphire</h3>
+              </div>
+              <p className="text-gray-600 text-sm mb-4 leading-relaxed">
+                The <strong>rarest of all sapphires</strong>, its unique lotus blossom color and Ceylon origin make it the 
+                <strong> crown jewel of collectors worldwide</strong>.
+              </p>
+              <div className="flex justify-center">
+                <img 
+                  src="/attached_assets/Blue_shppier_1759932121599.webp" 
+                  alt="Padparadscha Sapphire - Investment Grade" 
+                  className="w-full h-48 object-cover rounded-lg transform transition-transform duration-300 group-hover:scale-105"
+                  data-testid="investment-padparadscha-image"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Description and CTA */}
+          <div className="text-center max-w-4xl mx-auto">
+            <p className="sosna-education-content text-gray-700 mb-8 leading-relaxed">
+              Each of these gemstones is a <strong>unique natural treasure</strong> from Sri Lanka's ancient gem-bearing gravels, 
+              combining unmatched beauty with <strong>long-term investment security</strong> and European market appreciation.
+            </p>
             
-            <div className="space-y-6">
-              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
-                <div className="text-center">
-                  <img 
-                    src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
-                    alt="Ceylon Gemstone Collection" 
-                    className="w-64 h-64 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105 rounded-lg"
-                    data-testid="investment-sapphire-image"
-                  />
-                  <p className="text-base font-semibold text-sapphire">Ceylon Gemstone Collection</p>
-                </div>
-              </div>
-              
-              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
-                <div className="text-center">
-                  <img 
-                    src="/attached_assets/Cornflower Blue shppier_1759932121599.webp" 
-                    alt="Ceylon Ruby - Investment Grade" 
-                    className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
-                    data-testid="investment-ruby-image"
-                  />
-                  <p className="text-base font-semibold text-ruby">Ceylon Ruby</p>
-                </div>
-              </div>
-              
-              <div className="bg-white rounded-2xl shadow-luxury p-6 flex items-center justify-center group">
-                <div className="text-center">
-                  <img 
-                    src="/attached_assets/Blue_shppier_1759932121599.webp" 
-                    alt="Padparadscha Sapphire - Investment Grade" 
-                    className="w-48 h-48 object-cover mx-auto mb-4 transform transition-transform duration-300 group-hover:scale-105"
-                    data-testid="investment-padparadscha-image"
-                  />
-                  <p className="text-base font-semibold text-gold">Padparadscha Sapphire</p>
-                </div>
-              </div>
-            </div>
+            <a 
+              href="#contact" 
+              className="inline-block bg-emerald hover:bg-green-700 text-white px-10 py-4 rounded-full font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-xl hover:shadow-2xl"
+              data-testid="investment-cta"
+            >
+              Shop Investment Gemstones
+            </a>
           </div>
         </div>
       </section>
