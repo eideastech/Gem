@@ -3,6 +3,7 @@ import type { Gem, JewelryPiece } from "@shared/schema";
 import HeroSlideshow from "@/components/hero-slideshow";
 import JewelryShowcase from "@/components/jewelry-showcase";
 import CeylonGemsCabinet from "@/components/ceylon-gems-cabinet";
+import GemstoneShowcase from "@/components/gemstone-showcase";
 import ContactForm from "@/components/contact-form";
 import { ArrowRight, Tag, Shield, Award, Truck, Facebook, Instagram, Linkedin } from "lucide-react";
 
@@ -18,6 +19,7 @@ export default function Home() {
   return (
     <div>
       <HeroSlideshow />
+      <GemstoneShowcase />
       <CeylonGemsCabinet />
       <JewelryShowcase />
       
