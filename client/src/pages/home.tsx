@@ -55,7 +55,7 @@ export default function Home() {
               <div className="flex justify-center">
                 <img 
                   src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
-                  alt="Ceylon Blue Sapphire Collection" 
+                  alt="Ceylon Blue Sapphire — exquisite cornflower blue gemstone jewelry from Sri Lanka" 
                   className="w-full h-48 object-cover rounded-lg transform transition-transform duration-300 group-hover:scale-105"
                   data-testid="investment-sapphire-image"
                 />
