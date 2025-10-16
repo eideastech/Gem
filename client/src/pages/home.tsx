@@ -75,7 +75,7 @@ export default function Home() {
               <div className="flex justify-center">
                 <img 
                   src="/attached_assets/Cornflower Blue shppier_1759932121599.webp" 
-                  alt="Ceylon Ruby - Investment Grade" 
+                  alt="Ceylon Ruby — vibrant red gemstone with luxury jewelry setting" 
                   className="w-full h-48 object-cover rounded-lg transform transition-transform duration-300 group-hover:scale-105"
                   data-testid="investment-ruby-image"
                 />
