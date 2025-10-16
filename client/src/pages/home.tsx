@@ -95,7 +95,7 @@ export default function Home() {
               <div className="flex justify-center">
                 <img 
                   src="/attached_assets/Blue_shppier_1759932121599.webp" 
-                  alt="Padparadscha Sapphire - Investment Grade" 
+                  alt="Padparadscha Sapphire — rare lotus blossom colored gemstone jewelry from Sri Lanka" 
                   className="w-full h-48 object-cover rounded-lg transform transition-transform duration-300 group-hover:scale-105"
                   data-testid="investment-padparadscha-image"
                 />
