@@ -51,11 +51,11 @@ export default function About() {
           </div>
           
           <div className="grid grid-cols-1 gap-3">
-            <div className="relative overflow-hidden rounded-xl shadow-md group bg-white p-4">
+            <div className="relative overflow-hidden rounded-xl shadow-md group bg-white p-6 flex items-center justify-center">
               <img 
                 src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
                 alt="Ceylon Gemstone Collection" 
-                className="w-full h-auto object-contain transform transition-transform duration-300 group-hover:scale-105 rounded-lg"
+                className="w-80 h-80 object-cover transform transition-transform duration-300 group-hover:scale-105 rounded-lg mx-auto"
               />
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group">
