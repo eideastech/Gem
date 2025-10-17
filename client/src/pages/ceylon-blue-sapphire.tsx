@@ -149,21 +149,7 @@ export default function CeylonBlueSapphire() {
                 alt="Ceylon Blue Sapphire - 2.50 - 15.00 ct"
                 style={{ width: '100%', maxWidth: '500px', borderRadius: '10px', marginBottom: '20px' }}
               />
-              {/* Specifications Box */}
-              <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-4">
-                <h3 className="text-lg font-semibold text-blue-900 mb-3">Specifications</h3>
-                <div className="space-y-2">
-                  <div className="flex justify-between">
-                    <span className="text-gray-700 font-medium">Weight Range:</span>
-                    <span className="text-blue-900 font-semibold">2.50 - 15.00 ct</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span className="text-gray-700 font-medium">Origin:</span>
-                    <span className="text-blue-900 font-semibold">Ratnapura, Sri Lanka</span>
-                  </div>
-                </div>
-              </div>
-              <div className="space-y-4">
+              <div className="space-y-4 mt-4">
                 <p className="text-gray-700 leading-relaxed text-justify">
                   The island nation of Sri Lanka, historically known as Ceylon, has been the world's premier source of fine sapphires for over 2,500 years. Located in the Indian Ocean, this tropical paradise sits atop some of the richest gemstone deposits on Earth, yielding sapphires of unparalleled beauty and exceptional quality.
                 </p>
