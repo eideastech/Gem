@@ -16,11 +16,12 @@ import cornflowerBlueTileImage from "@assets/2_1756258759696.jpg";
 import peacockSapphireTileImage from "@assets/7_1756258808062.jpg";
 import tealSapphireTileImage from "@assets/15_1756258808062.jpg";
 import deepBlueTileImage from "@assets/25_1756258808062.jpg";
-import newCeylonSapphire from "@assets/2_1756262879295.jpg";
-import ceylonSapphire312 from "@assets/1_1756264596817.jpg";
-import ceylonSapphire187 from "@assets/17_1756264633843.jpg";
-import ceylonSapphire423 from "@assets/25_1756264666907.jpg";
-import ceylonPinkSapphire from "@assets/pink spapier_1756292656874.webp";
+import ceylonRuby215 from "@assets/ceylon-ruby-2.15ct.webp";
+import ceylonRuby342 from "@assets/ceylon-ruby-3.42ct.webp";
+import ceylonRuby197 from "@assets/ceylon-ruby-1.97ct.webp";
+import ceylonRuby483 from "@assets/ceylon-ruby-4.83ct.webp";
+import ceylonRuby278 from "@assets/ceylon-ruby-2.78ct.webp";
+import ceylonRuby512 from "@assets/ceylon-ruby-5.12ct.webp";
 import newCeylonRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 12_30_06 PM_1756364489658.webp";
 import burmeseRubyImage from "@assets/ChatGPT Image Aug 28, 2025, 12_48_58 PM_1756365577435.webp";
 import mozambiqueRubyImage from "@assets/Elegant Faceted Mozambican Ruby_1756365832194.webp";
@@ -31,12 +32,12 @@ import starRubyImage2 from "@assets/ChatGPT Image Aug 28, 2025, 02_03_35 PM_1756
 
 // Sample Ceylon Ruby variants
 const ceylonRubies = [
-  { id: 1, name: "Ceylon Ruby - 2.15 cts", carat: "2.15", image: newCeylonSapphire, price: "$15,234.50" },
-  { id: 2, name: "Ceylon Ruby - 3.42 cts", carat: "3.42", image: ceylonSapphire312, price: "$28,950.75" },
-  { id: 3, name: "Ceylon Ruby - 1.97 cts", carat: "1.97", image: ceylonSapphire187, price: "$22,156.40" },
-  { id: 4, name: "Ceylon Ruby - 4.83 cts", carat: "4.83", image: ceylonSapphire423, price: "$35,670.90" },
-  { id: 5, name: "Ceylon Ruby - 2.78 cts", carat: "2.78", image: ceylonPinkSapphire, price: "Ask for Price" },
-  { id: 6, name: "Ceylon Ruby - 5.12 cts", carat: "5.12", image: royalBlueTileImage, price: "Ask for Price" },
+  { id: 1, name: "Ceylon Ruby - 2.15 cts", carat: "2.15", image: ceylonRuby215, price: "$15,234.50", altText: "Ceylon ruby 2.15 cts – oval cut" },
+  { id: 2, name: "Ceylon Ruby - 3.42 cts", carat: "3.42", image: ceylonRuby342, price: "$28,950.75", altText: "Ceylon ruby 3.42 cts – cushion cut" },
+  { id: 3, name: "Ceylon Ruby - 1.97 cts", carat: "1.97", image: ceylonRuby197, price: "$22,156.40", altText: "Ceylon ruby 1.97 cts – heart cut" },
+  { id: 4, name: "Ceylon Ruby - 4.83 cts", carat: "4.83", image: ceylonRuby483, price: "$35,670.90", altText: "Ceylon ruby 4.83 cts – oval brilliant" },
+  { id: 5, name: "Ceylon Ruby - 2.78 cts", carat: "2.78", image: ceylonRuby278, price: "Ask for Price", altText: "Ceylon ruby 2.78 cts – oval" },
+  { id: 6, name: "Ceylon Ruby - 5.12 cts", carat: "5.12", image: ceylonRuby512, price: "Ask for Price", altText: "Ceylon ruby 5.12 cts – cushion brilliant" },
 ];
 
 export default function CeylonRuby() {
@@ -292,7 +293,7 @@ export default function CeylonRuby() {
                     <div className="gem-tile-image-container">
                       <img 
                         src={ruby.image} 
-                        alt={ruby.name}
+                        alt={ruby.altText}
                         className="gem-tile-image"
                       />
                     </div>
@@ -340,7 +341,7 @@ export default function CeylonRuby() {
                     <div className="gem-tile-image-container-list">
                       <img 
                         src={ruby.image} 
-                        alt={ruby.name}
+                        alt={ruby.altText}
                         className="gem-tile-image-list"
                       />
                     </div>
