@@ -66,21 +66,21 @@ export default function Navigation() {
   return (
     <nav className="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-28 md:h-52">
+        <div className="flex justify-between items-center h-24 md:h-32">
           {/* Logo */}
-          <div className="flex items-center py-2">
+          <div className="flex items-center">
             <Link href="/" className="no-underline">
               <img 
                 src="/images/manidara-logo.png" 
                 alt="Manidara - Sri Lanka Gems & Jewelry" 
-                className="h-[100px] md:h-[200px] w-auto object-contain transition-all duration-300 hover:scale-105"
+                className="h-20 md:h-28 w-auto object-contain transition-all duration-300 hover:scale-105"
                 data-testid="brand-logo"
               />
             </Link>
           </div>
           
           {/* Main Navigation */}
-          <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
+          <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
             <LanguageSwitcher />
             <div 
               className="relative group"
