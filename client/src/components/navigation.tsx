@@ -68,12 +68,13 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24 md:h-32">
           {/* Logo */}
-          <div className="flex items-center">
-            <Link href="/" className="no-underline">
+          <div className="flex items-center justify-center">
+            <Link href="/" className="no-underline flex items-center justify-center">
               <img 
-                src="/images/manidara-logo.png" 
+                src="/images/manidara-logo.webp" 
                 alt="Manidara - Sri Lanka Gems & Jewelry" 
-                className="h-20 md:h-28 w-auto object-contain transition-all duration-300 hover:scale-105"
+                className="w-auto h-auto object-contain transition-all duration-300 hover:scale-105"
+                style={{ maxWidth: '150px', maxHeight: '90px' }}
                 data-testid="brand-logo"
               />
             </Link>
