@@ -126,7 +126,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div>
             <img 
-              src="/attached_assets/ChatGPT Image Oct 1, 2025, 05_25_30 AM_1759276566806.webp" 
+              src="/attached_assets/island-of-gems-heritage.webp" 
               alt="The Island of Gems Heritage - Ceylon Gemstones Collection" 
               className="w-full rounded-2xl shadow-luxury"
               data-testid="heritage-image"
