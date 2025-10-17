@@ -4,49 +4,49 @@ const gemstones = [
   {
     name: "BLUE SAPPHIRE",
     category: "Precious Gemstones",
-    image: "/attached_assets/royal-blue-sapphire_1759932121600.webp",
+    image: "/attached_assets/01 bluesha_1760682900438.webp",
     link: "/ceylon-blue-sapphire"
   },
   {
     name: "RUBY",
     category: "Precious Gemstones",
-    image: "/attached_assets/Cornflower Blue shppier_1759932121599.webp",
+    image: "/attached_assets/02 ruby2nd_1760682900439.webp",
     link: "/ceylon-ruby"
   },
   {
     name: "YELLOW SAPPHIRE",
     category: "Precious Gemstones",
-    image: "/attached_assets/08 Yellow sapphire Vintage Earrings - 14K Gold_1760509891394.webp",
+    image: "/attached_assets/03 Yellow shpper_1760682900439.webp",
     link: "/ceylon-yellow-sapphire"
   },
   {
     name: "PINK SAPPHIRE",
     category: "Precious Gemstones",
-    image: "/attached_assets/01 Pink Sapphire Halo Ring - Platinum_1760459959119.webp",
+    image: "/attached_assets/04 pinksh_1760682900439.webp",
     link: "/ceylon-pink-sapphire"
   },
   {
     name: "WHITE SAPPHIRE",
     category: "Precious Gemstones",
-    image: "/attached_assets/01 Ceylon Blue Sapphire Engagement Ring_1760520135499.webp",
+    image: "/attached_assets/05 white sh_1760682900440.webp",
     link: "/ceylon-white-sapphire"
   },
   {
     name: "PADPARADSCHA",
     category: "Precious Gemstones",
-    image: "/attached_assets/Blue_shppier_1759932121599.webp",
+    image: "/attached_assets/06 pa_1760682900440.png",
     link: "/ceylon-padparadscha-sapphire"
   },
   {
     name: "STAR SAPPHIRE",
     category: "Precious Gemstones",
-    image: "/attached_assets/ceylon_star_sapphire_equal_1755997508717.webp",
+    image: "/attached_assets/07 ceylon_star_sapphire_equal_1755997508717_1760682900440.webp",
     link: "/ceylon-star-sapphire"
   },
   {
     name: "PURPLE SAPPHIRE",
     category: "Precious Gemstones",
-    image: "/attached_assets/01 Purple Sapphire Cocktail Ring - Platinum_1760463189897.webp",
+    image: "/attached_assets/08 per_1760682900440.webp",
     link: "/ceylon-purple-sapphire"
   }
 ];
@@ -81,7 +81,7 @@ export default function GemstoneShowcase() {
                 <div className="relative aspect-[4/3] overflow-hidden bg-gray-50">
                   <img 
                     src={gemstone.image}
-                    alt={`${gemstone.name} - Ceylon precious gemstone`}
+                    alt={`${gemstone.name} — authentic Ceylon gemstone, Sri Lanka`}
                     className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
                     loading="lazy"
                   />
