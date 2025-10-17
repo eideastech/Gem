@@ -27,10 +27,10 @@ export default function LanguageSwitcher() {
         className="flex items-center space-x-2 text-charcoal hover:text-sapphire transition-colors duration-200 px-3 py-2 rounded-md"
         data-testid="language-switcher"
       >
-        <Globe className="h-4 w-4" />
-        <span className="hidden sm:inline">{currentLanguage.flag}</span>
-        <span className="hidden md:inline text-sm font-medium">{currentLanguage.name}</span>
-        <ChevronDown className="h-3 w-3" />
+        <Globe className="h-5 w-5" />
+        <span className="hidden sm:inline text-lg">{currentLanguage.flag}</span>
+        <span className="hidden md:inline text-base lg:text-lg font-medium">{currentLanguage.name}</span>
+        <ChevronDown className="h-4 w-4" />
       </button>
 
       {isOpen && (

@@ -66,9 +66,9 @@ export default function Navigation() {
   return (
     <nav className="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-28 md:h-56">
+        <div className="flex justify-between items-center h-28 md:h-52">
           {/* Logo */}
-          <div className="flex items-center">
+          <div className="flex items-center py-2">
             <Link href="/" className="no-underline">
               <img 
                 src="/images/manidara-logo.png" 
@@ -80,7 +80,7 @@ export default function Navigation() {
           </div>
           
           {/* Main Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
             <LanguageSwitcher />
             <div 
               className="relative group"
@@ -88,7 +88,7 @@ export default function Navigation() {
               onMouseLeave={() => setIsCeylonGemsDropdownOpen(false)}
             >
               <button 
-                className="text-charcoal hover:text-emerald font-medium transition-colors duration-200 flex items-center"
+                className="text-charcoal hover:text-emerald font-medium text-base lg:text-lg transition-colors duration-200 flex items-center"
                 data-testid="nav-ceylon-gems"
               >
                 {t('nav.ceylonGems')} <ChevronDown className="ml-1 h-4 w-4" />
@@ -427,7 +427,7 @@ export default function Navigation() {
               onMouseLeave={() => setIsJewelryDropdownOpen(false)}
             >
               <button 
-                className="menu-item text-charcoal hover:text-gold transition-colors duration-200 flex items-center"
+                className="menu-item text-charcoal hover:text-gold font-medium text-base lg:text-lg transition-colors duration-200 flex items-center"
                 data-testid="nav-jewelry"
               >
                 Jewelry <ChevronDown className="ml-1 h-4 w-4" />
@@ -656,9 +656,9 @@ export default function Navigation() {
               </div>
               )}
             </div>
-            <a href="#investment" className="menu-item text-charcoal hover:text-emerald transition-colors duration-200" data-testid="nav-investment">Investment</a>
-            <Link href="/about" className="menu-item text-charcoal hover:text-ruby transition-colors duration-200" data-testid="nav-about">About</Link>
-            <Link href="/contact" className="bg-gold hover:bg-gold-dark text-white px-6 py-2 rounded-full menu-item transition-all duration-200 transform hover:scale-105" data-testid="nav-contact">Contact</Link>
+            <a href="#investment" className="menu-item text-charcoal hover:text-emerald font-medium text-base lg:text-lg transition-colors duration-200" data-testid="nav-investment">Investment</a>
+            <Link href="/about" className="menu-item text-charcoal hover:text-ruby font-medium text-base lg:text-lg transition-colors duration-200" data-testid="nav-about">About</Link>
+            <Link href="/contact" className="bg-gold hover:bg-gold-dark text-white px-6 py-2.5 rounded-full menu-item font-medium text-base lg:text-lg transition-all duration-200 transform hover:scale-105" data-testid="nav-contact">Contact</Link>
           </div>
           
           {/* Mobile menu button */}
