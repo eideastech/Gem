@@ -71,7 +71,7 @@ export default function Navigation() {
           <div className="flex items-center justify-center py-2">
             <Link href="/" className="no-underline flex items-center justify-center">
               <img 
-                src="/images/manidara-logo.png" 
+                src="/images/manidara-logo.webp" 
                 alt="Manidara - Sri Lanka Gems & Jewelry" 
                 className="w-auto h-auto object-contain transition-all duration-300 hover:scale-105"
                 data-testid="brand-logo"
