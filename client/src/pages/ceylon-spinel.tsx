@@ -14,6 +14,20 @@ import rareBlueSpinelImage from "@assets/Gemini_Generated_Image_enlz7enlz7enlz7e
 import classicPinkSpinelImage from "@assets/Gemini_Generated_Image_5bqyba5bqyba5bqy_1757174244017.webp";
 import premiumRedSpinelImage from "@assets/Gemini_Generated_Image_qk3dc2qk3dc2qk3d_1757174370360.webp";
 
+// Product Images
+import spinel267 from "@assets/ceylon-spinel-2.67ct.webp";
+import spinel297 from "@assets/ceylon-spinel-2.97ct.webp";
+import spinel193 from "@assets/ceylon-spinel-1.93ct.webp";
+import spinel363 from "@assets/ceylon-spinel-3.63ct.webp";
+
+// Sample Ceylon Spinel variants
+const ceylonSpinels = [
+  { id: 1, name: "Ceylon Spinel - 2.67 cts", carat: "2.67", image: spinel267, price: "$18,500.00" },
+  { id: 2, name: "Ceylon Spinel - 2.97 cts", carat: "2.97", image: spinel297, price: "$21,750.00" },
+  { id: 3, name: "Ceylon Spinel - 1.93 cts", carat: "1.93", image: spinel193, price: "$14,200.00" },
+  { id: 4, name: "Ceylon Spinel - 3.63 cts", carat: "3.63", image: spinel363, price: "$26,900.00" },
+];
+
 export default function CeylonSpinel() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -250,21 +264,25 @@ export default function CeylonSpinel() {
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
+          {/* Spinel Collection */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Spinel {item}</span>
+            {ceylonSpinels.map((spinel) => (
+              <div key={spinel.id} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid={`gem-card-${spinel.id}`}>
+                <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                  <img 
+                    src={spinel.image} 
+                    alt={spinel.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Spinel - {(Math.random() * 4 + 1).toFixed(2)} cts</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">{spinel.name}</h3>
                   <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
                   <div className="flex justify-between items-center">
                     <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 18000 + 8000).toLocaleString()}
+                      {spinel.price}
                     </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
+                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid={`buy-now-${spinel.id}`}>
                       {t('common.buyNow')}
                     </button>
                   </div>
