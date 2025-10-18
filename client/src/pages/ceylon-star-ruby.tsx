@@ -14,6 +14,20 @@ import premiumStarRubyImage from "@assets/ChatGPT Image Sep 6, 2025, 08_59_31 PM
 import classicStarRubyImage from "@assets/ChatGPT Image Sep 6, 2025, 09_02_36 PM_1757172813723.webp";
 import rareStarRubyImage from "@assets/ChatGPT Image Sep 6, 2025, 09_05_23 PM_1757172971778.webp";
 
+// Product Images
+import starRuby248 from "@assets/ceylon-star-ruby-2.48ct.webp";
+import starRuby732 from "@assets/ceylon-star-ruby-7.32ct.webp";
+import starRuby610 from "@assets/ceylon-star-ruby-6.10ct.webp";
+import starRuby651 from "@assets/ceylon-star-ruby-6.51ct.webp";
+
+// Sample Ceylon Star Ruby variants
+const ceylonStarRubies = [
+  { id: 1, name: "Ceylon Star Ruby - 2.48 cts", carat: "2.48", image: starRuby248, price: "$22,500.00" },
+  { id: 2, name: "Ceylon Star Ruby - 7.32 cts", carat: "7.32", image: starRuby732, price: "$45,800.00" },
+  { id: 3, name: "Ceylon Star Ruby - 6.10 cts", carat: "6.10", image: starRuby610, price: "$38,750.00" },
+  { id: 4, name: "Ceylon Star Ruby - 6.51 cts", carat: "6.51", image: starRuby651, price: "$41,200.00" },
+];
+
 export default function CeylonStarRuby() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -253,21 +267,25 @@ export default function CeylonStarRuby() {
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
+          {/* Star Ruby Collection */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Star Ruby {item}</span>
+            {ceylonStarRubies.map((ruby) => (
+              <div key={ruby.id} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid={`gem-card-${ruby.id}`}>
+                <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                  <img 
+                    src={ruby.image} 
+                    alt={ruby.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Star Ruby - {(Math.random() * 6 + 2).toFixed(2)} cts</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">{ruby.name}</h3>
                   <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
                   <div className="flex justify-between items-center">
                     <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 25000 + 15000).toLocaleString()}
+                      {ruby.price}
                     </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
+                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid={`buy-now-${ruby.id}`}>
                       {t('common.buyNow')}
                     </button>
                   </div>
