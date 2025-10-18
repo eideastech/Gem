@@ -9,6 +9,20 @@ import deepRoyalBlueStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_34_50 
 import silveryGrayStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_41_29 PM_1757171582404.webp";
 import violetStarImage from "@assets/ChatGPT Image Sep 6, 2025, 08_44_40 PM_1757171788372.webp";
 
+// Product Images
+import starSapphire785 from "@assets/ceylon-star-sapphire-7.85ct.jpg";
+import starSapphire837 from "@assets/ceylon-star-sapphire-8.37ct.webp";
+import starSapphire429 from "@assets/ceylon-star-sapphire-4.29ct.webp";
+import starSapphire520 from "@assets/ceylon-star-sapphire-5.20ct.webp";
+
+// Sample Ceylon Star Sapphire variants
+const ceylonStarSapphires = [
+  { id: 1, name: "Ceylon Star Sapphire - 7.85 cts", carat: "7.85", image: starSapphire785, price: "$8,450.00" },
+  { id: 2, name: "Ceylon Star Sapphire - 8.37 cts", carat: "8.37", image: starSapphire837, price: "$9,200.00" },
+  { id: 3, name: "Ceylon Star Sapphire - 4.29 cts", carat: "4.29", image: starSapphire429, price: "$5,150.00" },
+  { id: 4, name: "Ceylon Star Sapphire - 5.20 cts", carat: "5.20", image: starSapphire520, price: "$6,300.00" },
+];
+
 export default function CeylonStarSapphire() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -225,21 +239,25 @@ export default function CeylonStarSapphire() {
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
+          {/* Star Sapphire Collection */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Star Sapphire {item}</span>
+            {ceylonStarSapphires.map((sapphire) => (
+              <div key={sapphire.id} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid={`gem-card-${sapphire.id}`}>
+                <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                  <img 
+                    src={sapphire.image} 
+                    alt={sapphire.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Star Sapphire - {(Math.random() * 8 + 3).toFixed(2)} cts</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">{sapphire.name}</h3>
                   <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
                   <div className="flex justify-between items-center">
                     <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 12000 + 6000).toLocaleString()}
+                      {sapphire.price}
                     </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
+                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid={`buy-now-${sapphire.id}`}>
                       {t('common.buyNow')}
                     </button>
                   </div>
