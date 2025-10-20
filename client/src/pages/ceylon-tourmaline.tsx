@@ -15,25 +15,25 @@ import classicPinkTourmalineImage from "@assets/Gemini_Generated_Image_97f24997f
 import rareWatermelonTourmalineImage from "@assets/Gemini_Generated_Image_rst6f1rst6f1rst6_1757175485831.webp";
 
 // Product Images
-import tourmaline250 from "@assets/ceylon-tourmaline-2.50ct.png";
-import tourmaline124 from "@assets/ceylon-tourmaline-1.24ct.webp";
-import tourmaline174 from "@assets/ceylon-tourmaline-1.74ct.webp";
-import tourmaline101 from "@assets/ceylon-tourmaline-1.01ct.webp";
-import tourmaline105 from "@assets/ceylon-tourmaline-1.05ct.webp";
-import tourmaline319 from "@assets/ceylon-tourmaline-3.19ct.webp";
-import tourmaline248 from "@assets/ceylon-tourmaline-2.48ct.webp";
-import tourmaline223 from "@assets/ceylon-tourmaline-2.23ct.png";
+import tourmaline347 from "@assets/ceylon-tourmaline-3.47ct.webp";
+import tourmaline340 from "@assets/ceylon-tourmaline-3.40ct.webp";
+import tourmaline343 from "@assets/ceylon-tourmaline-3.43ct.webp";
+import tourmaline267 from "@assets/ceylon-tourmaline-2.67ct.webp";
+import tourmaline281 from "@assets/ceylon-tourmaline-2.81ct.webp";
+import tourmaline308 from "@assets/ceylon-tourmaline-3.08ct.webp";
+import tourmaline103 from "@assets/ceylon-tourmaline-1.03ct.webp";
+import tourmaline155 from "@assets/ceylon-tourmaline-1.55ct.webp";
 
 // Sample Ceylon Tourmaline variants
 const ceylonTourmalines = [
-  { id: 1, name: "Ceylon Tourmaline - 2.50 cts", carat: "2.50", image: tourmaline250, price: "$8,750.00" },
-  { id: 2, name: "Ceylon Tourmaline - 1.24 cts", carat: "1.24", image: tourmaline124, price: "$4,350.00" },
-  { id: 3, name: "Ceylon Tourmaline - 1.74 cts", carat: "1.74", image: tourmaline174, price: "$6,100.00" },
-  { id: 4, name: "Ceylon Tourmaline - 1.01 cts", carat: "1.01", image: tourmaline101, price: "$3,550.00" },
-  { id: 5, name: "Ceylon Tourmaline - 1.05 cts", carat: "1.05", image: tourmaline105, price: "$3,680.00" },
-  { id: 6, name: "Ceylon Tourmaline - 3.19 cts", carat: "3.19", image: tourmaline319, price: "$11,165.00" },
-  { id: 7, name: "Ceylon Tourmaline - 2.48 cts", carat: "2.48", image: tourmaline248, price: "$8,680.00" },
-  { id: 8, name: "Ceylon Tourmaline - 2.23 cts", carat: "2.23", image: tourmaline223, price: "$7,805.00" },
+  { id: 1, name: "Ceylon Tourmaline - 3.47 cts", carat: "3.47", image: tourmaline347, price: "$12,145.00" },
+  { id: 2, name: "Ceylon Tourmaline - 3.40 cts", carat: "3.40", image: tourmaline340, price: "$11,900.00" },
+  { id: 3, name: "Ceylon Tourmaline - 3.43 cts", carat: "3.43", image: tourmaline343, price: "$12,005.00" },
+  { id: 4, name: "Ceylon Tourmaline - 2.67 cts", carat: "2.67", image: tourmaline267, price: "$9,345.00" },
+  { id: 5, name: "Ceylon Tourmaline - 2.81 cts", carat: "2.81", image: tourmaline281, price: "$9,835.00" },
+  { id: 6, name: "Ceylon Tourmaline - 3.08 cts", carat: "3.08", image: tourmaline308, price: "$10,780.00" },
+  { id: 7, name: "Ceylon Tourmaline - 1.03 cts", carat: "1.03", image: tourmaline103, price: "$3,605.00" },
+  { id: 8, name: "Ceylon Tourmaline - 1.55 cts", carat: "1.55", image: tourmaline155, price: "$5,425.00" },
 ];
 
 export default function CeylonTourmaline() {
