@@ -14,6 +14,28 @@ import premiumGreenTourmalineImage from "@assets/Gemini_Generated_Image_nfdxfqnf
 import classicPinkTourmalineImage from "@assets/Gemini_Generated_Image_97f24997f24997f2_1757175355657.webp";
 import rareWatermelonTourmalineImage from "@assets/Gemini_Generated_Image_rst6f1rst6f1rst6_1757175485831.webp";
 
+// Product Images
+import tourmaline250 from "@assets/ceylon-tourmaline-2.50ct.png";
+import tourmaline124 from "@assets/ceylon-tourmaline-1.24ct.webp";
+import tourmaline174 from "@assets/ceylon-tourmaline-1.74ct.webp";
+import tourmaline101 from "@assets/ceylon-tourmaline-1.01ct.webp";
+import tourmaline105 from "@assets/ceylon-tourmaline-1.05ct.webp";
+import tourmaline319 from "@assets/ceylon-tourmaline-3.19ct.webp";
+import tourmaline248 from "@assets/ceylon-tourmaline-2.48ct.webp";
+import tourmaline223 from "@assets/ceylon-tourmaline-2.23ct.png";
+
+// Sample Ceylon Tourmaline variants
+const ceylonTourmalines = [
+  { id: 1, name: "Ceylon Tourmaline - 2.50 cts", carat: "2.50", image: tourmaline250, price: "$8,750.00" },
+  { id: 2, name: "Ceylon Tourmaline - 1.24 cts", carat: "1.24", image: tourmaline124, price: "$4,350.00" },
+  { id: 3, name: "Ceylon Tourmaline - 1.74 cts", carat: "1.74", image: tourmaline174, price: "$6,100.00" },
+  { id: 4, name: "Ceylon Tourmaline - 1.01 cts", carat: "1.01", image: tourmaline101, price: "$3,550.00" },
+  { id: 5, name: "Ceylon Tourmaline - 1.05 cts", carat: "1.05", image: tourmaline105, price: "$3,680.00" },
+  { id: 6, name: "Ceylon Tourmaline - 3.19 cts", carat: "3.19", image: tourmaline319, price: "$11,165.00" },
+  { id: 7, name: "Ceylon Tourmaline - 2.48 cts", carat: "2.48", image: tourmaline248, price: "$8,680.00" },
+  { id: 8, name: "Ceylon Tourmaline - 2.23 cts", carat: "2.23", image: tourmaline223, price: "$7,805.00" },
+];
+
 export default function CeylonTourmaline() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -250,21 +272,25 @@ export default function CeylonTourmaline() {
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
+          {/* Tourmaline Collection */}
           <div className="grid grid-cols-4 xl:grid-cols-4 lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-2 gap-3">
-            {[1, 2, 3, 4, 5, 6, 7, 8].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-xs text-gray-500">Tourmaline {item}</span>
+            {ceylonTourmalines.map((tourmaline) => (
+              <div key={tourmaline.id} className="bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow transition-shadow" data-testid={`gem-card-${tourmaline.id}`}>
+                <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                  <img 
+                    src={tourmaline.image} 
+                    alt={tourmaline.name}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <div className="p-3">
-                  <h3 className="font-semibold text-gray-900 mb-1 text-sm">Ceylon Tourmaline - {(Math.random() * 3 + 1).toFixed(2)} cts</h3>
+                  <h3 className="font-semibold text-gray-900 mb-1 text-sm">{tourmaline.name}</h3>
                   <p className="text-xs text-gray-600 mb-2">Natural Ceylon</p>
                   <div className="flex justify-between items-center">
                     <span className="text-sm font-bold text-gray-900">
-                      ${(Math.random() * 8000 + 2000).toLocaleString()}
+                      {tourmaline.price}
                     </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-2 py-1 rounded text-xs">
+                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-2 py-1 rounded text-xs" data-testid={`buy-now-${tourmaline.id}`}>
                       {t('common.buyNow')}
                     </button>
                   </div>
