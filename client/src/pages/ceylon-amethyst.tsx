@@ -14,6 +14,12 @@ import premiumDeepPurpleAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 0
 import classicLavenderAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 04_49_10 PM_1757244011792.webp";
 import rareRoyalPurpleAmethystImage from "@assets/ChatGPT Image Sep 7, 2025, 04_53_17 PM_1757244257461.webp";
 
+// Ceylon Amethyst Collection Images
+import amethyst1 from "@assets/1st Amethysts_1760950007210.webp";
+import amethyst2 from "@assets/3rd Amethysts_1760950007213.webp";
+import amethyst3 from "@assets/7 amethyst-_1760950007214.webp";
+import amethyst4 from "@assets/8 amethyst-_1760950007214.webp";
+
 export default function CeylonAmethyst() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -250,27 +256,99 @@ export default function CeylonAmethyst() {
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
+          {/* Ceylon Amethyst Collection */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Amethyst {item}</span>
-                </div>
-                <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Amethyst - {(Math.random() * 4 + 2).toFixed(2)} cts</h3>
-                  <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
-                  <div className="flex justify-between items-center">
-                    <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 2000 + 500).toLocaleString()}
-                    </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
-                      {t('common.buyNow')}
-                    </button>
-                  </div>
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-amethyst-1">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={amethyst1} 
+                  alt="Ceylon Amethyst - 5.22 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-amethyst-1"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-1">Ceylon Amethyst - 5.22 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-1">
+                    $1,450
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-1">
+                    {t('common.buyNow')}
+                  </button>
                 </div>
               </div>
-            ))}
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-amethyst-2">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={amethyst2} 
+                  alt="Ceylon Amethyst - 2.84 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-amethyst-2"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-2">Ceylon Amethyst - 2.84 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-2">
+                    $850
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-2">
+                    {t('common.buyNow')}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-amethyst-3">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={amethyst3} 
+                  alt="Ceylon Amethyst - 4.31 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-amethyst-3"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-3">Ceylon Amethyst - 4.31 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-3">
+                    $1,250
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-3">
+                    {t('common.buyNow')}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-amethyst-4">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={amethyst4} 
+                  alt="Ceylon Amethyst - 3.49 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-amethyst-4"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-4">Ceylon Amethyst - 3.49 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-4">
+                    $1,050
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-4">
+                    {t('common.buyNow')}
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Load More Button */}
