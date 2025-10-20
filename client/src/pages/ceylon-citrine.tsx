@@ -14,16 +14,26 @@ import premiumGoldenCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_58_
 import classicYellowCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 11_26_10 AM (1)_1757399598672.webp";
 import rareAmberCitrineImage from "@assets/ChatGPT Image Sep 9, 2025, 12_04_40 PM (1)_1757399782773.webp";
 
+// Ceylon Citrine Collection Images
+import citrine1 from "@assets/1st_1760959054876.webp";
+import citrine2 from "@assets/2nd citrine_1760959054876.webp";
+import citrine3 from "@assets/3td cit_1760959054877.webp";
+import citrine4 from "@assets/4 cit5255_1760959054877.webp";
+import citrine5 from "@assets/5 cet0002_1760959054877.jpg";
+import citrine6 from "@assets/6 cit0225_1760959054877.webp";
+import citrine7 from "@assets/7 cit6777_1760959054878.webp";
+import citrine8 from "@assets/8 cip78945_1760959054878.webp";
+
 // Sample Ceylon Citrine variants
 const ceylonCitrines = [
-  { id: 1, name: "Ceylon Citrine - 8.05 cts", carat: "8.05", image: citrineImage, price: "$2,850.00" },
-  { id: 2, name: "Ceylon Citrine - 12.30 cts", carat: "12.30", image: citrineImage, price: "$4,920.00" },
-  { id: 3, name: "Ceylon Citrine - 6.75 cts", carat: "6.75", image: citrineImage, price: "$2,430.00" },
-  { id: 4, name: "Ceylon Citrine - 15.60 cts", carat: "15.60", image: citrineImage, price: "$6,240.00" },
-  { id: 5, name: "Ceylon Citrine - 9.85 cts", carat: "9.85", image: citrineImage, price: "Ask for Price" },
-  { id: 6, name: "Ceylon Citrine - 22.40 cts", carat: "22.40", image: citrineImage, price: "Ask for Price" },
-  { id: 7, name: "Ceylon Citrine - 5.90 cts", carat: "5.90", image: citrineImage, price: "$2,124.00" },
-  { id: 8, name: "Ceylon Citrine - 18.75 cts", carat: "18.75", image: citrineImage, price: "Ask for Price" },
+  { id: 1, name: "Ceylon Citrine - 8.05 cts", carat: "8.05", image: citrine1, price: "$2,850.00" },
+  { id: 2, name: "Ceylon Citrine - 12.30 cts", carat: "12.30", image: citrine2, price: "$4,920.00" },
+  { id: 3, name: "Ceylon Citrine - 6.75 cts", carat: "6.75", image: citrine3, price: "$2,430.00" },
+  { id: 4, name: "Ceylon Citrine - 15.60 cts", carat: "15.60", image: citrine4, price: "$6,240.00" },
+  { id: 5, name: "Ceylon Citrine - 9.85 cts", carat: "9.85", image: citrine5, price: "Ask for Price" },
+  { id: 6, name: "Ceylon Citrine - 22.40 cts", carat: "22.40", image: citrine6, price: "Ask for Price" },
+  { id: 7, name: "Ceylon Citrine - 5.90 cts", carat: "5.90", image: citrine7, price: "$2,124.00" },
+  { id: 8, name: "Ceylon Citrine - 18.75 cts", carat: "18.75", image: citrine8, price: "Ask for Price" },
 ];
 
 export default function CeylonCitrine() {
