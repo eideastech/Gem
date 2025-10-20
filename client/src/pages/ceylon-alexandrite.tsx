@@ -13,18 +13,27 @@ import collectorsAlexandriteImage from "@assets/Gemini_Generated_Image_4l5iwx4l5
 import rareAlexandriteImage from "@assets/Gemini_Generated_Image_5kuyz75kuyz75kuy_1756571165536.webp";
 import naturalAlexandriteImage from "@assets/Gemini_Generated_Image_ttlib1ttlib1ttli_1756571310577.webp";
 import classicAlexandriteImage from "@assets/Gemini_Generated_Image_9wk2lz9wk2lz9wk2_1756572043932.webp";
-import alexandrite215ctsImage from "@assets/Gemini_Generated_Image_33rywt33rywt33ry_1756572599307.webp";
+
+// Product Images
+import alexandrite215 from "@assets/ceylon-alexandrite-2.15ct.webp";
+import alexandrite184 from "@assets/ceylon-alexandrite-1.84ct.webp";
+import alexandrite302 from "@assets/ceylon-alexandrite-3.02ct.webp";
+import alexandrite167 from "@assets/ceylon-alexandrite-1.67ct.webp";
+import alexandrite298 from "@assets/ceylon-alexandrite-2.98ct.webp";
+import alexandrite412 from "@assets/ceylon-alexandrite-4.12ct.webp";
+import alexandrite195 from "@assets/ceylon-alexandrite-1.95ct.webp";
+import alexandrite345 from "@assets/ceylon-alexandrite-3.45ct.webp";
 
 // Sample Ceylon Alexandrite variants
 const ceylonAlexandrites = [
-  { id: 1, name: "Ceylon Alexandrite - 2.15 cts", carat: "2.15", image: alexandrite215ctsImage, price: "$52,750.00" },
-  { id: 2, name: "Ceylon Alexandrite - 1.84 cts", carat: "1.84", image: alexandriteImage, price: "$48,900.00" },
-  { id: 3, name: "Ceylon Alexandrite - 3.02 cts", carat: "3.02", image: alexandriteImage, price: "$78,450.00" },
-  { id: 4, name: "Ceylon Alexandrite - 1.67 cts", carat: "1.67", image: alexandriteImage, price: "$41,200.00" },
-  { id: 5, name: "Ceylon Alexandrite - 2.98 cts", carat: "2.98", image: alexandriteImage, price: "Ask for Price" },
-  { id: 6, name: "Ceylon Alexandrite - 4.12 cts", carat: "4.12", image: alexandriteImage, price: "Ask for Price" },
-  { id: 7, name: "Ceylon Alexandrite - 1.95 cts", carat: "1.95", image: alexandriteImage, price: "$49,850.00" },
-  { id: 8, name: "Ceylon Alexandrite - 3.45 cts", carat: "3.45", image: alexandriteImage, price: "Ask for Price" },
+  { id: 1, name: "Ceylon Alexandrite - 2.15 cts", carat: "2.15", image: alexandrite215, price: "$52,750.00" },
+  { id: 2, name: "Ceylon Alexandrite - 1.84 cts", carat: "1.84", image: alexandrite184, price: "$48,900.00" },
+  { id: 3, name: "Ceylon Alexandrite - 3.02 cts", carat: "3.02", image: alexandrite302, price: "$78,450.00" },
+  { id: 4, name: "Ceylon Alexandrite - 1.67 cts", carat: "1.67", image: alexandrite167, price: "$41,200.00" },
+  { id: 5, name: "Ceylon Alexandrite - 2.98 cts", carat: "2.98", image: alexandrite298, price: "Ask for Price" },
+  { id: 6, name: "Ceylon Alexandrite - 4.12 cts", carat: "4.12", image: alexandrite412, price: "Ask for Price" },
+  { id: 7, name: "Ceylon Alexandrite - 1.95 cts", carat: "1.95", image: alexandrite195, price: "$49,850.00" },
+  { id: 8, name: "Ceylon Alexandrite - 3.45 cts", carat: "3.45", image: alexandrite345, price: "Ask for Price" },
 ];
 
 export default function CeylonAlexandrite() {
