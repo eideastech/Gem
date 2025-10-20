@@ -14,6 +14,12 @@ import premiumLightBlueAquamarineImage from "@assets/Gemini_Generated_Image_1xr0
 import classicDeepBlueAquamarineImage from "@assets/Gemini_Generated_Image_h55pp7h55pp7h55p_1757337418319.webp";
 import rareBlueGreenAquamarineImage from "@assets/Gemini_Generated_Image_7srj0k7srj0k7srj_1757337582816.webp";
 
+// Ceylon Aquamarine Collection Images
+import aquamarine1 from "@assets/1st Gemini_Generated_Image_6z37fq6z37fq6z37_1760951355922.webp";
+import aquamarine2 from "@assets/2nd aqua_1760951355923.webp";
+import aquamarine3 from "@assets/3rd Gemini_Generated_Image_kw2fykw2fykw2fyk_1760951355923.webp";
+import aquamarine4 from "@assets/4th aqva_1760951355924.webp";
+
 export default function CeylonAquamarine() {
   const { t } = useTranslation();
   const [sortBy, setSortBy] = useState("featured");
@@ -250,27 +256,99 @@ export default function CeylonAquamarine() {
             </div>
           </div>
 
-          {/* Placeholder for gem collection */}
+          {/* Ceylon Aquamarine Collection */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((item) => (
-              <div key={item} className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow">
-                <div className="aspect-square bg-gray-100 flex items-center justify-center">
-                  <span className="text-gray-500">Aquamarine {item}</span>
-                </div>
-                <div className="p-4">
-                  <h3 className="font-semibold text-gray-900 mb-2">Ceylon Aquamarine - {(Math.random() * 5 + 2).toFixed(2)} cts</h3>
-                  <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
-                  <div className="flex justify-between items-center">
-                    <span className="text-lg font-bold text-gray-900">
-                      ${(Math.random() * 3000 + 800).toLocaleString()}
-                    </span>
-                    <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm">
-                      {t('common.buyNow')}
-                    </button>
-                  </div>
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-aquamarine-1">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={aquamarine1} 
+                  alt="Ceylon Aquamarine - 6.89 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-aquamarine-1"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-1">Ceylon Aquamarine - 6.89 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-1">
+                    $2,150
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-1">
+                    {t('common.buyNow')}
+                  </button>
                 </div>
               </div>
-            ))}
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-aquamarine-2">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={aquamarine2} 
+                  alt="Ceylon Aquamarine - 3.89 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-aquamarine-2"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-2">Ceylon Aquamarine - 3.89 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-2">
+                    $1,320
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-2">
+                    {t('common.buyNow')}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-aquamarine-3">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={aquamarine3} 
+                  alt="Ceylon Aquamarine - 2.15 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-aquamarine-3"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-3">Ceylon Aquamarine - 2.15 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-3">
+                    $850
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-3">
+                    {t('common.buyNow')}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow" data-testid="card-aquamarine-4">
+              <div className="aspect-square bg-gray-100 flex items-center justify-center overflow-hidden">
+                <img 
+                  src={aquamarine4} 
+                  alt="Ceylon Aquamarine - 4.17 cts" 
+                  className="w-full h-full object-cover"
+                  data-testid="img-aquamarine-4"
+                />
+              </div>
+              <div className="p-4">
+                <h3 className="font-semibold text-gray-900 mb-2" data-testid="text-title-4">Ceylon Aquamarine - 4.17 cts</h3>
+                <p className="text-sm text-gray-600 mb-3">Natural Ceylon</p>
+                <div className="flex justify-between items-center">
+                  <span className="text-lg font-bold text-gray-900" data-testid="text-price-4">
+                    $1,450
+                  </span>
+                  <button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded text-sm" data-testid="button-buy-4">
+                    {t('common.buyNow')}
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
 
           {/* Load More Button */}
