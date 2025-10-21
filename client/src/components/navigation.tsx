@@ -5,7 +5,6 @@ import { useTranslation } from "react-i18next";
 import LanguageSwitcher from "./language-switcher";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import ceylonRubyImage from "@assets/Obrazek_04.12.2022_v_21.06_1755801197669.webp";
-import ceylonEmeraldImage from "@assets/Obrazek_04.12.2022_v_21.15_1755801353646.webp";
 import padparadschaImage from "@assets/sapphire_converted_1755801607506.webp";
 import ceylonAlexandriteImage from "@assets/ceylon_alexandrite_equal_1755968020895.webp";
 import ceylonCatsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
@@ -118,14 +117,6 @@ export default function Navigation() {
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>{t('nav.ceylonRuby')}</span>
-                        </a>
-                        <a href="/ceylon-emerald" className="flex items-center space-x-2 text-charcoal hover:text-emerald hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-selected-emeralds">
-                          <img loading="lazy" 
-                            src={ceylonEmeraldImage} 
-                            alt="Ceylon Emerald" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>{t('nav.ceylonEmerald')}</span>
                         </a>
                         <a href="/padparadscha-sapphire" className="flex items-center space-x-2 text-charcoal hover:text-orange-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-padparadscha">
                           <img loading="lazy" 
