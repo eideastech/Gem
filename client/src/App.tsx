@@ -28,10 +28,7 @@ import CeylonChrysoberyl from "@/pages/ceylon-chrysoberyl";
 import CeylonSapphirine from "@/pages/ceylon-sapphirine";
 import CeylonScapolite from "@/pages/ceylon-scapolite";
 import CeylonZircon from "@/pages/ceylon-zircon";
-import CeylonKornerupine from "@/pages/ceylon-kornerupine";
 import CeylonSinhalite from "@/pages/ceylon-sinhalite";
-import CeylonDiopside from "@/pages/ceylon-diopside";
-import CeylonKyanite from "@/pages/ceylon-kyanite";
 import AdminInventory from "@/pages/admin-inventory";
 import RingsPage from "@/pages/jewelry/rings";
 import RingDetailPage from "@/pages/jewelry/ring-detail";
@@ -105,10 +102,7 @@ function Router() {
       <Route path="/ceylon-sapphirine" component={CeylonSapphirine}/>
       <Route path="/ceylon-scapolite" component={CeylonScapolite}/>
       <Route path="/ceylon-zircon" component={CeylonZircon}/>
-      <Route path="/ceylon-kornerupine" component={CeylonKornerupine}/>
       <Route path="/ceylon-sinhalite" component={CeylonSinhalite}/>
-      <Route path="/ceylon-diopside" component={CeylonDiopside}/>
-      <Route path="/ceylon-kyanite" component={CeylonKyanite}/>
       <Route path="/admin/inventory" component={AdminInventory}/>
       <Route path="/jewelry" component={JewelryPage}/>
       <Route path="/jewelry/rings" component={RingsPage}/>

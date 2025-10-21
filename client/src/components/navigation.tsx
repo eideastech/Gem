@@ -23,7 +23,6 @@ import ceylonTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.we
 import ceylonChrysoberylImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
 import ceylonSapphirineImage from "@assets/ceylon_sapphirine_menu_1755999695511.webp";
 import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
-import ceylonKornerupineImage from "@assets/ceylon_kornerupine_menu_resized_1756000267995.webp";
 import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_1756001500787.webp";
 import ceylonScapoliteImage from "@assets/ceylon_scapolite_menu_1756001363832.webp";
 import ringsImage from "@assets/IMG_8753_1756050526831.webp";
@@ -51,8 +50,6 @@ import garnetJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_24_24 AM_
 import emeraldJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 08_27_20 AM_1756090650527.png";
 import tsavoriteJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 05_58_02 AM_1756091063355.png";
 import chromeDiopsideJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 10_10_35 AM_1756096847945.png";
-import ceylonDiopsideImage from "@assets/ChatGPT Image Aug 25, 2025, 11_45_55 AM_1756102588132.png";
-import ceylonKyaniteImage from "@assets/Gemini_Generated_Image_3gyrjn3gyrjn3gyr (1)_1756102637350.png";
 import peridotJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 11_56_45 AM_1756103308502.webp";
 
 export default function Navigation() {
@@ -363,14 +360,6 @@ export default function Navigation() {
                           />
                           <span>Ceylon Zircon</span>
                         </a>
-                        <a href="/ceylon-kornerupine" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kornerupine">
-                          <img loading="lazy" 
-                            src={ceylonKornerupineImage} 
-                            alt="Ceylon Kornerupine" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Ceylon Kornerupine</span>
-                        </a>
                         <a href="/ceylon-sinhalite" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sinhalite">
                           <img loading="lazy" 
                             src={ceylonSinhaliteImage} 
@@ -378,22 +367,6 @@ export default function Navigation() {
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Sinhalite</span>
-                        </a>
-                        <a href="/ceylon-diopside" className="flex items-center space-x-2 text-charcoal hover:text-green-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-diopside">
-                          <img loading="lazy" 
-                            src={ceylonDiopsideImage} 
-                            alt="Ceylon Diopside" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Ceylon Diopside</span>
-                        </a>
-                        <a href="/ceylon-kyanite" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-kyanite">
-                          <img loading="lazy" 
-                            src={ceylonKyaniteImage} 
-                            alt="Ceylon Kyanite" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Ceylon Kyanite</span>
                         </a>
                       </div>
                     </div>
