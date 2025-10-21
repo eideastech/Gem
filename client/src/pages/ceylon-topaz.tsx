@@ -23,16 +23,26 @@ import blueTopazImage from "@assets/ChatGPT Image Sep 10, 2025, 11_31_56 PM_1757
 import whiteTopazImage from "@assets/ChatGPT Image Sep 10, 2025, 11_34_39 PM_1757527517897.webp";
 import mysticTopazImage from "@assets/ChatGPT Image Sep 10, 2025, 11_43_50 PM_1757528282612.webp";
 
+// Ceylon Topaz Collection Images
+import topaz1 from "@assets/1 blutopz_1761067621992.webp";
+import topaz2 from "@assets/2 topaz_1761067621994.webp";
+import topaz3 from "@assets/3 topz_1761067621995.webp";
+import topaz4 from "@assets/4 topz_1761067621995.webp";
+import topaz5 from "@assets/5 topz_1761067621996.webp";
+import topaz6 from "@assets/6 topz_1761067621996.webp";
+import topaz7 from "@assets/7 topz_1761067621997.webp";
+import topaz8 from "@assets/8 topz_1761067621997.webp";
+
 // Sample Ceylon Topaz variants
 const ceylonTopaz = [
-  { id: 1, name: "Ceylon Topaz - 3.45 cts", carat: "3.45", image: topazHeroImage, price: "$2,175.80" },
-  { id: 2, name: "Ceylon Topaz - 5.12 cts", carat: "5.12", image: topazHeroImage, price: "$4,892.40" },
-  { id: 3, name: "Ceylon Topaz - 2.87 cts", carat: "2.87", image: topazHeroImage, price: "$3,156.90" },
-  { id: 4, name: "Ceylon Topaz - 7.23 cts", carat: "7.23", image: topazHeroImage, price: "$6,845.70" },
-  { id: 5, name: "Ceylon Topaz - 4.98 cts", carat: "4.98", image: topazHeroImage, price: "Ask for Price" },
-  { id: 6, name: "Ceylon Topaz - 6.67 cts", carat: "6.67", image: topazHeroImage, price: "Ask for Price" },
-  { id: 7, name: "Ceylon Topaz - 2.55 cts", carat: "2.55", image: topazHeroImage, price: "$4,164.25" },
-  { id: 8, name: "Ceylon Topaz - 8.45 cts", carat: "8.45", image: topazHeroImage, price: "Ask for Price" },
+  { id: 1, name: "Ceylon Topaz - 3.45 cts", carat: "3.45", image: topaz1, price: "$2,175.80" },
+  { id: 2, name: "Ceylon Topaz - 5.12 cts", carat: "5.12", image: topaz2, price: "$4,892.40" },
+  { id: 3, name: "Ceylon Topaz - 2.87 cts", carat: "2.87", image: topaz3, price: "$3,156.90" },
+  { id: 4, name: "Ceylon Topaz - 7.23 cts", carat: "7.23", image: topaz4, price: "$6,845.70" },
+  { id: 5, name: "Ceylon Topaz - 4.98 cts", carat: "4.98", image: topaz5, price: "Ask for Price" },
+  { id: 6, name: "Ceylon Topaz - 6.67 cts", carat: "6.67", image: topaz6, price: "Ask for Price" },
+  { id: 7, name: "Ceylon Topaz - 2.55 cts", carat: "2.55", image: topaz7, price: "$4,164.25" },
+  { id: 8, name: "Ceylon Topaz - 8.45 cts", carat: "8.45", image: topaz8, price: "Ask for Price" },
 ];
 
 export default function CeylonTopaz() {
