@@ -20,7 +20,6 @@ import ceylonGarnetImage from "@assets/ceylon_garnet_menu_1755998665738.webp";
 import ceylonMoonstoneImage from "@assets/ceylon_moonstone_menu_1755998782078.webp";
 import ceylonPeridotImage from "@assets/ceylon_peridot_menu_resized_1755999274851.webp";
 import ceylonTopazImage from "@assets/ceylon_topaz_menu_resized_1755999404353.webp";
-import ceylonChrysoberylImage from "@assets/ceylon_chrysoberyl_menu_final_1755999833806.webp";
 import ceylonSapphirineImage from "@assets/ceylon_sapphirine_menu_1755999695511.webp";
 import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
 import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_1756001500787.webp";
@@ -327,14 +326,6 @@ export default function Navigation() {
                     <div>
                       <h3 className="text-lg font-semibold text-charcoal mb-4 border-b border-gray-100 pb-2">Rare & Collector's Ceylon Gems</h3>
                       <div className="space-y-1">
-                        <a href="/ceylon-chrysoberyl" className="flex items-center space-x-2 text-charcoal hover:text-yellow-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-chrysoberyl">
-                          <img loading="lazy" 
-                            src={ceylonChrysoberylImage} 
-                            alt="Ceylon Chrysoberyl" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Ceylon Chrysoberyl</span>
-                        </a>
                         <a href="/ceylon-sapphirine" className="flex items-center space-x-2 text-charcoal hover:text-blue-600 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-sapphirine">
                           <img loading="lazy" 
                             src={ceylonSapphirineImage} 

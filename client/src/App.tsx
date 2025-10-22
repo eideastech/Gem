@@ -24,7 +24,6 @@ import CeylonGarnet from "@/pages/ceylon-garnet";
 import CeylonMoonstone from "@/pages/ceylon-moonstone";
 import CeylonPeridot from "@/pages/ceylon-peridot";
 import CeylonTopaz from "@/pages/ceylon-topaz";
-import CeylonChrysoberyl from "@/pages/ceylon-chrysoberyl";
 import CeylonSapphirine from "@/pages/ceylon-sapphirine";
 import CeylonZircon from "@/pages/ceylon-zircon";
 import CeylonSinhalite from "@/pages/ceylon-sinhalite";
@@ -97,7 +96,6 @@ function Router() {
       <Route path="/ceylon-moonstone" component={CeylonMoonstone}/>
       <Route path="/ceylon-peridot" component={CeylonPeridot}/>
       <Route path="/ceylon-topaz" component={CeylonTopaz}/>
-      <Route path="/ceylon-chrysoberyl" component={CeylonChrysoberyl}/>
       <Route path="/ceylon-sapphirine" component={CeylonSapphirine}/>
       <Route path="/ceylon-zircon" component={CeylonZircon}/>
       <Route path="/ceylon-sinhalite" component={CeylonSinhalite}/>
