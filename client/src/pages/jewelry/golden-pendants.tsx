@@ -239,7 +239,7 @@ export default function GoldenPendantsPage() {
               <Link href="/jewelry/golden-pendants?gem=Emerald" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg"
+                    src="/images/jewelry/golden-pendants/emerald-pendant.webp"
                     alt="Emerald Golden Pendant"
                     className="w-full h-full object-cover"
                   />
@@ -251,7 +251,7 @@ export default function GoldenPendantsPage() {
               <Link href="/jewelry/golden-pendants?gem=Ruby" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-pendants/professional_golden__9c2ade1c.jpg"
+                    src="/images/jewelry/golden-pendants/ruby-pendant.webp"
                     alt="Ruby Golden Pendant"
                     className="w-full h-full object-cover"
                   />
@@ -263,7 +263,7 @@ export default function GoldenPendantsPage() {
               <Link href="/jewelry/golden-pendants?gem=Sapphire" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-pendants/professional_golden__64318ab8.jpg"
+                    src="/images/jewelry/golden-pendants/sapphire-pendant.webp"
                     alt="Sapphire Golden Necklace"
                     className="w-full h-full object-cover"
                   />
@@ -275,7 +275,7 @@ export default function GoldenPendantsPage() {
               <Link href="/jewelry/golden-pendants?gem=Tanzanite" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-pendants/professional_golden__bd120656.jpg"
+                    src="/images/jewelry/golden-pendants/tanzanite-pendant.webp"
                     alt="Tanzanite Golden Pendant"
                     className="w-full h-full object-cover"
                   />
@@ -287,7 +287,7 @@ export default function GoldenPendantsPage() {
               <Link href="/jewelry/golden-pendants?gem=Tsavorite" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-pendants/professional_golden__a5536115.jpg"
+                    src="/images/jewelry/golden-pendants/tsavorite-pendant.webp"
                     alt="Tsavorite Gold Pendant"
                     className="w-full h-full object-cover"
                   />
@@ -299,7 +299,7 @@ export default function GoldenPendantsPage() {
               <Link href="/jewelry/golden-pendants?gem=Tourmaline" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-pendants/professional_golden__3fbfcbe9.jpg"
+                    src="/images/jewelry/golden-pendants/tourmaline-pendant.webp"
                     alt="Tourmaline Golden Pendant"
                     className="w-full h-full object-cover"
                   />
