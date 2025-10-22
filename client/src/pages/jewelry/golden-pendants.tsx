@@ -190,49 +190,13 @@ export default function GoldenPendantsPage() {
         </div>
 
         {/* Selection by Gemstone Section */}
-        <div className="bg-gray-50 py-16">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center mb-12">
-              <h2 className="text-2xl font-medium text-gray-900 mb-4">Selection by Gemstone</h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
-                Choose from our curated collection of pendant styles featuring the world's most coveted gemstones
-              </p>
-            </div>
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-              {[
-                { name: "Emerald Pendants", image: "/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg", gemstone: "Emerald" },
-                { name: "Ruby Pendants", image: "/images/jewelry/golden-pendants/professional_golden__9c2ade1c.jpg", gemstone: "Ruby" },
-                { name: "Sapphire Pendants", image: "/images/jewelry/golden-pendants/professional_golden__64318ab8.jpg", gemstone: "Sapphire" },
-                { name: "Tanzanite Pendants", image: "/images/jewelry/golden-pendants/professional_golden__bd120656.jpg", gemstone: "Tanzanite" },
-                { name: "Tsavorite Pendants", image: "/images/jewelry/golden-pendants/professional_golden__a5536115.jpg", gemstone: "Tsavorite" },
-                { name: "Tourmaline Pendants", image: "/images/jewelry/golden-pendants/professional_golden__3fbfcbe9.jpg", gemstone: "Tourmaline" }
-              ].map((category, index) => (
-                <div 
-                  key={index} 
-                  className="group cursor-pointer"
-                  onClick={() => setFilters(prev => ({ ...prev, primaryGem: category.gemstone }))}
-                >
-                  <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-all duration-200 group-hover:scale-105">
-                    <img
-                      src={category.image}
-                      alt={category.name}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h3 className="mt-3 text-sm font-medium text-gray-900 text-center group-hover:text-blue-600 transition-colors">
-                    {category.name}
-                  </h3>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        {/* Selection by Gemstone Section */}
         <div className="py-16 bg-gray-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-medium text-gray-900 mb-4">SELECTION BY GEMSTONE</h2>
+              <p className="text-gray-600 max-w-2xl mx-auto">
+                Choose from our curated collection of pendant styles featuring the world's most coveted gemstones
+              </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
               {/* Emerald Pendants */}
