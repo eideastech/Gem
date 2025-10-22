@@ -1,6 +1,7 @@
 import { Gem, Award, Globe, Heart, Shield, Sparkles, Users, Eye, Palette, Check } from "lucide-react";
 import sriLankanCraftsmanship from "@assets/Gemini_Generated_Image_i0jlkri0jlkri0jl_1761157377387.webp";
 import sriLankaIsland from "@assets/Gemini_Generated_Image_st9du0st9du0st9d_1761156584171.webp";
+import customDesignProcess from "@assets/stock_images/jewelry_designer_ske_fdc1650c.jpg";
 
 export default function About() {
   return (
@@ -213,6 +214,19 @@ export default function About() {
               We understand that jewelry is deeply personal. That's why Manidara offers custom gem and jewelry design services — 
               where customers can request unique creations crafted by our skilled Sri Lankan makers to match their personal taste and occasion.
             </p>
+            
+            {/* Featured Custom Design Image */}
+            <div className="relative overflow-hidden rounded-lg shadow-md mb-4 group">
+              <img 
+                src={customDesignProcess}
+                alt="Custom Jewelry Design Process" 
+                className="w-full h-48 object-cover transform transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-sapphire/80 via-sapphire/20 to-transparent flex items-end p-4">
+                <p className="text-white text-sm font-semibold">Bespoke Design Services</p>
+              </div>
+            </div>
+            
             <div className="grid grid-cols-2 gap-3">
               <img 
                 src="/attached_assets/IMG_8753_1756050526831.webp" 
