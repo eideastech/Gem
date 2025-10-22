@@ -10,14 +10,14 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Filter, Grid, List } from "lucide-react";
-import emeraldEarringsImage from "@assets/01 Emerald Earrings_1761142471576.webp";
-import rubyEarringsImage from "@assets/2n dRuby Earrings_1761142471576.webp";
-import sapphireEarringsImage from "@assets/3rd Sapphire Earrings_1761142471577.webp";
-import tanzaniteEarringsImage from "@assets/4th Tanzanite Earrings_1761142471577.webp";
-import tsavoriteEarringsImage from "@assets/5 th Tsavorite Earrings_1761142471578.webp";
-import tourmalineEarringsImage from "@assets/6th Tourmaline Earrings_1761142471578.webp";
-import citrineEarringsImage from "@assets/7th Citrine Earrings_1761142471579.webp";
-import amethystEarringsImage from "@assets/8 th Amethyst_1761142471579.webp";
+import emeraldEarringsImage from "@assets/01 18K Yellow Gold 2.80 ct Emerald Stud Earrings_1761145368086.webp";
+import rubyEarringsImage from "@assets/2nd 18K White Gold 3.40 ct Ruby Drop Earrings_1761145368087.jpg";
+import sapphireEarringsImage from "@assets/3 rd 18K Rose Gold 2.95 ct Sapphire Halo Earrings_1761145368087.webp";
+import tanzaniteEarringsImage from "@assets/4th 18K Yellow Gold 1.85 ct Emerald Huggie Earrings_1761145368087.webp";
+import tsavoriteEarringsImage from "@assets/5 th 18K White Gold 3.60 ct Tsavorite Cluster Earrings_1761145368087.webp";
+import tourmalineEarringsImage from "@assets/6th 18K Rose Gold 2.75 ct Tourmaline Vintage Earrings_1761145368087.webp";
+import citrineEarringsImage from "@assets/7 th 18K Yellow Gold 4.50 ct Citrine Geometric_1761145368088.webp";
+import amethystEarringsImage from "@assets/8th 18K White Gold 3.85 ct Amethyst Teardrop_1761145368088.webp";
 
 // Error Boundary to catch React errors
 class ErrorBoundary extends Component<
