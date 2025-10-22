@@ -1,6 +1,6 @@
 import { Gem, Award, Globe, Heart, Shield, Sparkles, Users, Eye, Palette, Check } from "lucide-react";
 import sriLankanCraftsmanship from "@assets/stock_images/sri_lankan_gemstone__e7a3061f.jpg";
-import sriLankaIsland from "@assets/stock_images/sri_lanka_island_gem_d1f6b263.jpg";
+import sriLankaIsland from "@assets/Gemini_Generated_Image_st9du0st9du0st9d_1761156584171.webp";
 
 export default function About() {
   return (
