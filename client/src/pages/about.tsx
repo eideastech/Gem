@@ -342,8 +342,8 @@ export default function About() {
         {/* Our Promise Section */}
         <div className="relative overflow-hidden rounded-xl shadow-md mb-12">
           <img 
-            src="/attached_assets/Blog_Banner_2-764-400_1761160229201.webp" 
-            alt="How to Buy Genuine Gemstones - Manidara" 
+            src="/attached_assets/download_1761161139496.jpg" 
+            alt="Colorful Gemstone Collection - Manidara" 
             className="w-full h-80 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-navy/90 to-charcoal/95 flex items-center">
