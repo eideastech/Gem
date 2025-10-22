@@ -1,7 +1,9 @@
 import { Gem, Award, Globe, Heart, Shield, Sparkles, Users, Eye, Palette, Check } from "lucide-react";
 import sriLankanCraftsmanship from "@assets/Gemini_Generated_Image_i0jlkri0jlkri0jl_1761157377387.webp";
 import sriLankaIsland from "@assets/Gemini_Generated_Image_st9du0st9du0st9d_1761156584171.webp";
-import customDesignProcess from "@assets/stock_images/jewelry_designer_ske_fdc1650c.jpg";
+import customSapphireJewelry from "@assets/Gemini_Generated_Image_yqrqegyqrqegyqrq-new_1761159755934.webp";
+import customRubyJewelry from "@assets/rubyfor home_1761160118512.webp";
+import customBirthstoneRings from "@assets/Personalized_rings_with_birthstones_and_lab-grown_diamonds_in_yellow_gold._1761160127613.webp";
 import manidaraShop from "@assets/manidaraShop_1761159188937.webp";
 import worldwideDelivery from "@assets/stock_images/world_map_global_shi_64e40493.jpg";
 
@@ -220,24 +222,24 @@ export default function About() {
             {/* Featured Custom Design Image */}
             <div className="relative overflow-hidden rounded-lg shadow-md mb-4 group">
               <img 
-                src={customDesignProcess}
-                alt="Custom Jewelry Design Process" 
+                src={customSapphireJewelry}
+                alt="Custom Blue Sapphire Jewelry Collection" 
                 className="w-full h-48 object-cover transform transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-sapphire/80 via-sapphire/20 to-transparent flex items-end p-4">
-                <p className="text-white text-sm font-semibold">Bespoke Design Services</p>
+                <p className="text-white text-sm font-semibold">Bespoke Ceylon Sapphire Designs</p>
               </div>
             </div>
             
             <div className="grid grid-cols-2 gap-3">
               <img 
-                src="/attached_assets/IMG_8753_1756050526831.webp" 
-                alt="Custom Ring Design" 
+                src={customRubyJewelry}
+                alt="Custom Ruby Jewelry" 
                 className="w-full h-28 object-cover rounded-lg shadow-sm"
               />
               <img 
-                src="/attached_assets/Royal Blue Sparkle Pendant_1756051806792.png" 
-                alt="Custom Pendant Design" 
+                src={customBirthstoneRings}
+                alt="Personalized Birthstone Rings" 
                 className="w-full h-28 object-cover rounded-lg shadow-sm"
               />
             </div>
