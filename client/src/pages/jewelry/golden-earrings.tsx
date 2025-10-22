@@ -10,6 +10,14 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Filter, Grid, List } from "lucide-react";
+import emeraldEarringsImage from "@assets/01 Emerald Earrings_1761142471576.webp";
+import rubyEarringsImage from "@assets/2n dRuby Earrings_1761142471576.webp";
+import sapphireEarringsImage from "@assets/3rd Sapphire Earrings_1761142471577.webp";
+import tanzaniteEarringsImage from "@assets/4th Tanzanite Earrings_1761142471577.webp";
+import tsavoriteEarringsImage from "@assets/5 th Tsavorite Earrings_1761142471578.webp";
+import tourmalineEarringsImage from "@assets/6th Tourmaline Earrings_1761142471578.webp";
+import citrineEarringsImage from "@assets/7th Citrine Earrings_1761142471579.webp";
+import amethystEarringsImage from "@assets/8 th Amethyst_1761142471579.webp";
 
 // Error Boundary to catch React errors
 class ErrorBoundary extends Component<
@@ -187,7 +195,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Emerald" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg"
+                    src={emeraldEarringsImage}
                     alt="Emerald Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -199,7 +207,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Ruby" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_aaec2c74.jpg"
+                    src={rubyEarringsImage}
                     alt="Ruby Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -211,7 +219,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Sapphire" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_78993c0d.jpg"
+                    src={sapphireEarringsImage}
                     alt="Sapphire Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -223,7 +231,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Tanzanite" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_a9b2b1e5.jpg"
+                    src={tanzaniteEarringsImage}
                     alt="Tanzanite Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -235,7 +243,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Tsavorite" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_415436c1.jpg"
+                    src={tsavoriteEarringsImage}
                     alt="Tsavorite Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -247,7 +255,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Tourmaline" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_b6165fd2.jpg"
+                    src={tourmalineEarringsImage}
                     alt="Tourmaline Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -259,7 +267,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Citrine" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_7d1a7631.jpg"
+                    src={citrineEarringsImage}
                     alt="Citrine Golden Earrings"
                     className="w-full h-full object-cover"
                   />
@@ -271,7 +279,7 @@ export default function GoldenEarringsPage() {
               <Link href="/jewelry/golden-earrings?gem=Amethyst" className="group text-center">
                 <div className="aspect-square bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group-hover:scale-105 mb-4">
                   <img
-                    src="/images/jewelry/golden-earrings/luxury_golden_earrin_1b1c9f96.jpg"
+                    src={amethystEarringsImage}
                     alt="Amethyst Golden Earrings"
                     className="w-full h-full object-cover"
                   />
