@@ -6,7 +6,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useInventoryWebSocket } from "@/hooks/use-inventory-websocket";
 import { Badge } from "@/components/ui/badge";
 import type { Gem } from "@shared/schema";
-import catsEyeImage from "@assets/ceylon_cats_eye_1755861222796.webp";
+const catsEyeImage = "/images/gems/cats-eye/cats-eye-chrysoberyl.webp";
 
 // Cat's Eye Hue Variations for Slider
 import goldenGreenCatsEyeImage from "@assets/golden_green_ceylon_cats_eye_1756876776917.webp";
@@ -15,14 +15,14 @@ import brownishGreenCatsEyeImage from "../assets/brownish-green-cats-eye.webp";
 
 // Sample Ceylon Cat's Eye variants
 const ceylonCatsEyes = [
-  { id: 1, name: "Ceylon Cat's Eye - 3.15 cts", carat: "3.15", image: catsEyeImage, price: "$8,950.00" },
-  { id: 2, name: "Ceylon Cat's Eye - 2.84 cts", carat: "2.84", image: catsEyeImage, price: "$7,200.00" },
-  { id: 3, name: "Ceylon Cat's Eye - 5.12 cts", carat: "5.12", image: catsEyeImage, price: "$15,400.00" },
-  { id: 4, name: "Ceylon Cat's Eye - 1.97 cts", carat: "1.97", image: catsEyeImage, price: "$4,850.00" },
-  { id: 5, name: "Ceylon Cat's Eye - 4.23 cts", carat: "4.23", image: catsEyeImage, price: "Ask for Price" },
-  { id: 6, name: "Ceylon Cat's Eye - 6.78 cts", carat: "6.78", image: catsEyeImage, price: "Ask for Price" },
-  { id: 7, name: "Ceylon Cat's Eye - 2.45 cts", carat: "2.45", image: catsEyeImage, price: "$6,200.00" },
-  { id: 8, name: "Ceylon Cat's Eye - 3.89 cts", carat: "3.89", image: catsEyeImage, price: "Ask for Price" },
+  { id: 1, name: "Ceylon Cat's Eye - 3.15 cts", carat: "3.15", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "$8,950.00" },
+  { id: 2, name: "Ceylon Cat's Eye - 2.84 cts", carat: "2.84", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "$7,200.00" },
+  { id: 3, name: "Ceylon Cat's Eye - 5.12 cts", carat: "5.12", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "$15,400.00" },
+  { id: 4, name: "Ceylon Cat's Eye - 1.97 cts", carat: "1.97", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "$4,850.00" },
+  { id: 5, name: "Ceylon Cat's Eye - 4.23 cts", carat: "4.23", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "Ask for Price" },
+  { id: 6, name: "Ceylon Cat's Eye - 6.78 cts", carat: "6.78", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "Ask for Price" },
+  { id: 7, name: "Ceylon Cat's Eye - 2.45 cts", carat: "2.45", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "$6,200.00" },
+  { id: 8, name: "Ceylon Cat's Eye - 3.89 cts", carat: "3.89", image: "/images/gems/cats-eye/cats-eye-chrysoberyl.webp", price: "Ask for Price" },
 ];
 
 export default function CeylonCatsEye() {
@@ -364,7 +364,7 @@ export default function CeylonCatsEye() {
                     {/* Large Image Section */}
                     <div className="gem-tile-image-container relative">
                       <img 
-                        src={isRealGem ? displayGem.imageUrl || catsEyeImage : displayGem.image} 
+                        src={isRealGem ? catsEyeImage : displayGem.image} 
                         alt={displayGem.name}
                         className="gem-tile-image"
                       />
@@ -435,7 +435,7 @@ export default function CeylonCatsEye() {
                   <>
                     <div className="gem-tile-image-container-list relative">
                       <img 
-                        src={isRealGem ? displayGem.imageUrl || catsEyeImage : displayGem.image} 
+                        src={isRealGem ? catsEyeImage : displayGem.image} 
                         alt={displayGem.name}
                         className="gem-tile-image-list"
                       />
