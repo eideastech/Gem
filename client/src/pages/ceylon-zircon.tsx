@@ -6,19 +6,19 @@ import { ObjectUploader } from "@/components/ObjectUploader";
 import type { UploadResult } from "@uppy/core";
 import { useToast } from "@/hooks/use-toast";
 
-// Zircon images - using existing zircon image for hero and placeholders for others
+// Zircon images - using existing zircon image for hero and individual product images
 import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
 
 // Sample Ceylon Zircon variants
 const ceylonZircons = [
-  { id: 1, name: "Ceylon Blue Zircon - 3.15 cts", carat: "3.15", image: ceylonZirconImage, price: "$4,725.50", quality: "Investment Grade" },
-  { id: 2, name: "Ceylon Colorless Zircon - 2.87 cts", carat: "2.87", image: ceylonZirconImage, price: "$3,892.15", quality: "Museum Quality" },
-  { id: 3, name: "Ceylon Golden Zircon - 4.23 cts", carat: "4.23", image: ceylonZirconImage, price: "$5,245.75", quality: "Collector Grade" },
-  { id: 4, name: "Ceylon Blue Zircon - 1.98 cts", carat: "1.98", image: ceylonZirconImage, price: "$2,156.30", quality: "Investment Grade" },
-  { id: 5, name: "Ceylon Yellow Zircon - 3.45 cts", carat: "3.45", image: ceylonZirconImage, price: "$4,180.25", quality: "Museum Quality" },
-  { id: 6, name: "Ceylon Colorless Zircon - 5.12 cts", carat: "5.12", image: ceylonZirconImage, price: "$6,890.40", quality: "Investment Grade" },
-  { id: 7, name: "Ceylon Brown Zircon - 2.76 cts", carat: "2.76", image: ceylonZirconImage, price: "$3,245.80", quality: "Collector Grade" },
-  { id: 8, name: "Ceylon Blue Zircon - 4.87 cts", carat: "4.87", image: ceylonZirconImage, price: "$7,125.90", quality: "Museum Quality" },
+  { id: 1, name: "Ceylon Blue Zircon - 3.15 cts", carat: "3.15", image: "/images/gems/zircon/blue-zircon-3.15.webp", price: "$4,725.50", quality: "Investment Grade" },
+  { id: 2, name: "Ceylon Colorless Zircon - 2.87 cts", carat: "2.87", image: "/images/gems/zircon/colorless-zircon-2.87.webp", price: "$3,892.15", quality: "Museum Quality" },
+  { id: 3, name: "Ceylon Golden Zircon - 4.23 cts", carat: "4.23", image: "/images/gems/zircon/golden-zircon-4.23.webp", price: "$5,245.75", quality: "Collector Grade" },
+  { id: 4, name: "Ceylon Blue Zircon - 1.98 cts", carat: "1.98", image: "/images/gems/zircon/blue-zircon-1.98.webp", price: "$2,156.30", quality: "Investment Grade" },
+  { id: 5, name: "Ceylon Yellow Zircon - 3.45 cts", carat: "3.45", image: "/images/gems/zircon/yellow-zircon-3.45.webp", price: "$4,180.25", quality: "Museum Quality" },
+  { id: 6, name: "Ceylon Colorless Zircon - 5.12 cts", carat: "5.12", image: "/images/gems/zircon/colorless-zircon-5.12.webp", price: "$6,890.40", quality: "Investment Grade" },
+  { id: 7, name: "Ceylon Brown Zircon - 2.76 cts", carat: "2.76", image: "/images/gems/zircon/brown-zircon-2.76.webp", price: "$3,245.80", quality: "Collector Grade" },
+  { id: 8, name: "Ceylon Blue Zircon - 4.87 cts", carat: "4.87", image: "/images/gems/zircon/blue-zircon-4.87.webp", price: "$7,125.90", quality: "Museum Quality" },
 ];
 
 export default function CeylonZircon() {
