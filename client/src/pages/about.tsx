@@ -2,7 +2,7 @@ import { Gem, Award, Globe, Heart, Shield, Sparkles, Users, Eye, Palette, Check 
 import sriLankanCraftsmanship from "@assets/Gemini_Generated_Image_i0jlkri0jlkri0jl_1761157377387.webp";
 import sriLankaIsland from "@assets/Gemini_Generated_Image_st9du0st9du0st9d_1761156584171.webp";
 import customDesignProcess from "@assets/stock_images/jewelry_designer_ske_fdc1650c.jpg";
-import globalMarketplace from "@assets/stock_images/european_luxury_jewe_b16813c9.jpg";
+import manidaraShop from "@assets/manidaraShop_1761159188937.webp";
 import worldwideDelivery from "@assets/stock_images/world_map_global_shi_64e40493.jpg";
 
 export default function About() {
@@ -203,7 +203,7 @@ export default function About() {
 
         {/* Customized Creations & Market Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-12">
-          <div className="bg-gradient-to-br from-sapphire/10 to-emerald/10 p-6 rounded-xl shadow-sm border border-sapphire/20">
+          <div className="bg-gradient-to-br from-sapphire/10 to-emerald/10 p-6 rounded-xl shadow-sm border border-sapphire/20 flex flex-col">
             <div className="flex items-center mb-4">
               <div className="w-10 h-10 bg-sapphire rounded-full flex items-center justify-center mr-3">
                 <Sparkles className="w-5 h-5 text-white" />
@@ -243,7 +243,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="bg-gradient-to-br from-emerald/10 to-gold/10 p-6 rounded-xl shadow-sm border border-emerald/20">
+          <div className="bg-gradient-to-br from-emerald/10 to-gold/10 p-6 rounded-xl shadow-sm border border-emerald/20 flex flex-col">
             <div className="flex items-center mb-4">
               <div className="w-10 h-10 bg-emerald rounded-full flex items-center justify-center mr-3">
                 <Globe className="w-5 h-5 text-white" />
@@ -259,12 +259,12 @@ export default function About() {
             {/* Featured Market Image */}
             <div className="relative overflow-hidden rounded-lg shadow-md mb-4 group">
               <img 
-                src={globalMarketplace}
-                alt="European Luxury Market" 
+                src={manidaraShop}
+                alt="Manidara Jewelry Boutique" 
                 className="w-full h-48 object-cover transform transition-transform duration-500 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-emerald/80 via-emerald/20 to-transparent flex items-end p-4">
-                <p className="text-white text-sm font-semibold">Serving Global Clients</p>
+                <p className="text-white text-sm font-semibold">Manidara Luxury Boutique</p>
               </div>
             </div>
             
