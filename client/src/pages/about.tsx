@@ -342,8 +342,8 @@ export default function About() {
         {/* Our Promise Section */}
         <div className="relative overflow-hidden rounded-xl shadow-md mb-12">
           <img 
-            src="/attached_assets/Gemini_Generated_Image_vq8eo4vq8eo4vq8e_1759682337883.png" 
-            alt="Our Promise - Manidara Ceylon Gems" 
+            src="/attached_assets/Blog_Banner_2-764-400_1761160229201.webp" 
+            alt="How to Buy Genuine Gemstones - Manidara" 
             className="w-full h-80 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-navy/90 to-charcoal/95 flex items-center">
