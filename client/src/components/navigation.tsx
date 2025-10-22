@@ -24,7 +24,6 @@ import ceylonChrysoberylImage from "@assets/ceylon_chrysoberyl_menu_final_175599
 import ceylonSapphirineImage from "@assets/ceylon_sapphirine_menu_1755999695511.webp";
 import ceylonZirconImage from "@assets/ceylon_zircon_menu_1755999968402.webp";
 import ceylonSinhaliteImage from "@assets/ceylon_sinhalite_menu_resized_1756001500787.webp";
-import ceylonScapoliteImage from "@assets/ceylon_scapolite_menu_1756001363832.webp";
 import ringsImage from "@assets/IMG_8753_1756050526831.webp";
 import earringsImage from "@assets/ChatGPT Image Aug 24, 2025, 09_34_22 PM_1756051471705.png";
 import pendantsImage from "@assets/Royal Blue Sparkle Pendant_1756051806792.png";
@@ -343,14 +342,6 @@ export default function Navigation() {
                             className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
                           />
                           <span>Ceylon Sapphirine</span>
-                        </a>
-                        <a href="/ceylon-scapolite" className="flex items-center space-x-2 text-charcoal hover:text-yellow-500 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-scapolite">
-                          <img loading="lazy" 
-                            src={ceylonScapoliteImage} 
-                            alt="Ceylon Scapolite" 
-                            className="w-12 h-8 object-cover rounded shadow-sm group-hover:scale-105 transition-transform duration-200"
-                          />
-                          <span>Ceylon Scapolite</span>
                         </a>
                         <a href="/ceylon-zircon" className="flex items-center space-x-2 text-charcoal hover:text-blue-700 hover:bg-ivory rounded-md py-1 px-2 transition-colors group" data-testid="nav-ceylon-zircon">
                           <img loading="lazy" 
