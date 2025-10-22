@@ -2,6 +2,8 @@ import { Gem, Award, Globe, Heart, Shield, Sparkles, Users, Eye, Palette, Check 
 import sriLankanCraftsmanship from "@assets/Gemini_Generated_Image_i0jlkri0jlkri0jl_1761157377387.webp";
 import sriLankaIsland from "@assets/Gemini_Generated_Image_st9du0st9du0st9d_1761156584171.webp";
 import customDesignProcess from "@assets/stock_images/jewelry_designer_ske_fdc1650c.jpg";
+import globalMarketplace from "@assets/stock_images/european_luxury_jewe_b16813c9.jpg";
+import worldwideDelivery from "@assets/stock_images/world_map_global_shi_64e40493.jpg";
 
 export default function About() {
   return (
@@ -253,9 +255,34 @@ export default function About() {
             <p className="text-base text-navy leading-relaxed mb-4" data-testid="about-market-description">
               Manidara proudly serves clients worldwide, focusing mainly on the European market and other international regions that value authenticity, luxury, and craftsmanship.
             </p>
-            <p className="text-base text-navy leading-relaxed">
+            
+            {/* Featured Market Image */}
+            <div className="relative overflow-hidden rounded-lg shadow-md mb-4 group">
+              <img 
+                src={globalMarketplace}
+                alt="European Luxury Market" 
+                className="w-full h-48 object-cover transform transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-emerald/80 via-emerald/20 to-transparent flex items-end p-4">
+                <p className="text-white text-sm font-semibold">Serving Global Clients</p>
+              </div>
+            </div>
+            
+            <p className="text-base text-navy leading-relaxed mb-4">
               From classic blue sapphires to rare padparadscha and handcrafted gold pieces, we deliver Sri Lanka's finest gems to your doorstep — with transparency, trust, and care.
             </p>
+            
+            {/* Worldwide Delivery Image */}
+            <div className="relative overflow-hidden rounded-lg shadow-sm group">
+              <img 
+                src={worldwideDelivery}
+                alt="Worldwide Delivery" 
+                className="w-full h-24 object-cover transform transition-transform duration-500 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-r from-gold/80 via-gold/40 to-transparent flex items-center p-4">
+                <p className="text-white text-sm font-semibold">Secure Worldwide Shipping</p>
+              </div>
+            </div>
           </div>
         </div>
 
