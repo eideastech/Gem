@@ -1,4 +1,6 @@
 import { Gem, Award, Globe, Heart, Shield, Sparkles, Users, Eye, Palette, Check } from "lucide-react";
+import sriLankanCraftsmanship from "@assets/stock_images/sri_lankan_gemstone__e7a3061f.jpg";
+import sriLankaIsland from "@assets/stock_images/sri_lanka_island_gem_d1f6b263.jpg";
 
 export default function About() {
   return (
@@ -25,57 +27,80 @@ export default function About() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Who We Are Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
           <div>
-            <h2 className="text-3xl font-bold text-charcoal mb-4" data-testid="about-who-we-are-title">
+            <div className="w-12 h-12 bg-gradient-to-br from-gold to-emerald rounded-full flex items-center justify-center mb-4">
+              <Users className="w-6 h-6 text-white" />
+            </div>
+            <h2 className="text-4xl font-bold text-charcoal mb-6" data-testid="about-who-we-are-title">
               Who We Are
             </h2>
-            <p className="text-base text-navy mb-4 leading-relaxed" data-testid="about-who-we-are-description1">
+            <p className="text-lg text-navy mb-5 leading-relaxed" data-testid="about-who-we-are-description1">
               <strong className="text-gold">Manidara</strong> is a proud brand under <strong>Luminous Nexus (Pvt) Ltd</strong>, based in Sri Lanka — the island world-famous for its natural gemstones and fine craftsmanship.
             </p>
-            <p className="text-base text-navy mb-4 leading-relaxed" data-testid="about-who-we-are-description2">
+            <p className="text-lg text-navy mb-6 leading-relaxed" data-testid="about-who-we-are-description2">
               We are dedicated to bringing the rich heritage of Sri Lankan gems and jewelry to global customers with honesty, passion, and elegance.
             </p>
-            <div className="flex items-start space-x-3 mb-3">
-              <Check className="w-5 h-5 text-emerald mt-0.5 flex-shrink-0" />
-              <p className="text-navy text-sm">Authentic Sri Lankan gemstones from the Island of Gems</p>
-            </div>
-            <div className="flex items-start space-x-3 mb-3">
-              <Check className="w-5 h-5 text-emerald mt-0.5 flex-shrink-0" />
-              <p className="text-navy text-sm">Expert craftsmanship passed down through generations</p>
-            </div>
-            <div className="flex items-start space-x-3">
-              <Check className="w-5 h-5 text-emerald mt-0.5 flex-shrink-0" />
-              <p className="text-navy text-sm">Direct sourcing ensuring fair prices and quality</p>
+            
+            <div className="space-y-4 bg-gradient-to-br from-ivory via-white to-pearl p-6 rounded-xl">
+              <div className="flex items-start space-x-4">
+                <div className="w-8 h-8 bg-emerald rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <Check className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-charcoal mb-1">Authentic Sri Lankan Gemstones</h3>
+                  <p className="text-navy text-sm">Direct from the legendary Island of Gems</p>
+                </div>
+              </div>
+              <div className="flex items-start space-x-4">
+                <div className="w-8 h-8 bg-sapphire rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <Check className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-charcoal mb-1">Expert Craftsmanship</h3>
+                  <p className="text-navy text-sm">Passed down through generations of skilled artisans</p>
+                </div>
+              </div>
+              <div className="flex items-start space-x-4">
+                <div className="w-8 h-8 bg-gold rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                  <Check className="w-5 h-5 text-white" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-charcoal mb-1">Direct Sourcing</h3>
+                  <p className="text-navy text-sm">Ensuring fair prices and exceptional quality</p>
+                </div>
+              </div>
             </div>
           </div>
           
-          <div className="grid grid-cols-1 gap-3">
-            <div className="relative overflow-hidden rounded-xl shadow-md group bg-white p-6 flex items-center justify-center">
+          <div className="grid grid-cols-2 gap-4">
+            <div className="col-span-2 relative overflow-hidden rounded-xl shadow-lg group">
               <img 
-                src="/attached_assets/royal-blue-sapphire_1759932121600.webp" 
-                alt="Ceylon Gemstone Collection" 
-                className="w-80 h-80 object-cover transform transition-transform duration-300 group-hover:scale-105 rounded-lg mx-auto"
+                src={sriLankaIsland}
+                alt="Sri Lanka - The Island of Gems" 
+                className="w-full h-64 object-cover transform transition-transform duration-500 group-hover:scale-110"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/40 to-transparent flex items-end p-6">
+                <div>
+                  <h3 className="text-white font-bold text-xl mb-2">Sri Lanka</h3>
+                  <p className="text-white/95 text-sm">The Island of Gems - Our Heritage Home</p>
+                </div>
+              </div>
             </div>
             <div className="relative overflow-hidden rounded-xl shadow-md group">
               <img 
-                src="/attached_assets/Cornflower Blue shppier_1759932121599.webp" 
-                alt="Cornflower Blue Sapphire Collection" 
-                className="w-full h-48 object-cover transform transition-transform duration-300 group-hover:scale-110"
+                src={sriLankanCraftsmanship}
+                alt="Sri Lankan Gemstone Craftsmanship" 
+                className="w-full h-48 object-cover transform transition-transform duration-500 group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-ruby/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Cornflower Blue</p>
+              <div className="absolute inset-0 bg-gradient-to-t from-emerald/80 to-transparent flex items-end p-4">
+                <p className="text-white text-sm font-semibold">Traditional Mining</p>
               </div>
             </div>
-            <div className="relative overflow-hidden rounded-xl shadow-md group col-span-2">
-              <img 
-                src="/attached_assets/Blue_shppier_1759932121599.webp" 
-                alt="Premium Ceylon Blue Sapphire" 
-                className="w-full h-40 object-cover transform transition-transform duration-300 group-hover:scale-110"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-gold/80 to-transparent flex items-end p-3">
-                <p className="text-white text-sm font-semibold">Premium Ceylon Sapphire</p>
+            <div className="relative overflow-hidden rounded-xl shadow-md group bg-gradient-to-br from-sapphire/20 to-emerald/20 flex items-center justify-center p-6">
+              <div className="text-center">
+                <div className="text-5xl font-bold text-charcoal mb-2">2,500+</div>
+                <p className="text-navy font-medium">Years of Gemstone Heritage</p>
               </div>
             </div>
           </div>
