@@ -222,17 +222,17 @@ export default function Home() {
             {/* Company Info */}
             <div className="lg:col-span-2">
               <h3 className="text-2xl font-serif font-bold mb-4" data-testid="footer-logo">
-                Ceylon Crown <span className="text-gold">Jewels</span>
+                <span className="text-gold">Manidara</span>
               </h3>
               <p className="text-gray-300 mb-6 leading-relaxed" data-testid="footer-description">
                 Authentic Sri Lankan gemstones and luxury jewelry for discerning European collectors. 
                 From the legendary Island of Gems to your collection.
               </p>
               <div className="flex space-x-4">
-                <a href="#" className="text-gray-400 hover:text-gold transition-colors duration-200" data-testid="social-facebook">
+                <a href="https://www.facebook.com/profile.php?id=61578767701038" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gold transition-colors duration-200" data-testid="social-facebook">
                   <Facebook className="h-6 w-6" />
                 </a>
-                <a href="#" className="text-gray-400 hover:text-gold transition-colors duration-200" data-testid="social-instagram">
+                <a href="https://www.instagram.com/manidara.official/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gold transition-colors duration-200" data-testid="social-instagram">
                   <Instagram className="h-6 w-6" />
                 </a>
                 <a href="#" className="text-gray-400 hover:text-gold transition-colors duration-200" data-testid="social-linkedin">
