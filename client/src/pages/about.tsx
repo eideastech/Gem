@@ -342,8 +342,8 @@ export default function About() {
         {/* Our Promise Section */}
         <div className="relative overflow-hidden rounded-xl shadow-md mb-12">
           <img 
-            src="/attached_assets/Quiet_Luxury_in_Lab_Grown_Diamonds_1761162084416.webp" 
-            alt="Quiet Luxury Jewelry - Manidara" 
+            src="/attached_assets/manidarajwlary_1761215939359.webp" 
+            alt="Manidara Luxury Jewelry Collection" 
             className="w-full h-80 object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-navy/90 to-charcoal/95 flex items-center">
