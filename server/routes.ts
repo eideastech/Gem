@@ -8,6 +8,7 @@ import {
   ObjectStorageService,
   ObjectNotFoundError,
 } from "./objectStorage";
+import { sendConsultationEmail } from "./email";
 
 export async function registerRoutes(app: Express): Promise<Server> {
   // Get all gems
@@ -71,6 +72,12 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const validatedData = insertConsultationSchema.parse(req.body);
       const consultation = await storage.createConsultationRequest(validatedData);
+      
+      // Send email notification asynchronously (fire and forget)
+      sendConsultationEmail(validatedData).catch(emailError => {
+        console.error('Failed to send consultation email:', emailError);
+      });
+      
       res.status(201).json({ 
         message: "Consultation request submitted successfully",
         id: consultation.id 

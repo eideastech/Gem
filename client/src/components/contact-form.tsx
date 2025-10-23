@@ -192,7 +192,7 @@ export default function ContactForm() {
                   render={({ field }) => (
                     <FormItem className="mb-6">
                       <FormLabel className="text-charcoal font-medium">Country</FormLabel>
-                      <Select onValueChange={field.onChange} defaultValue={field.value}>
+                      <Select onValueChange={field.onChange} value={field.value}>
                         <FormControl>
                           <SelectTrigger data-testid="select-country" className="focus:ring-2 focus:ring-sapphire focus:border-transparent">
                             <SelectValue placeholder="Select your country" />
@@ -219,7 +219,7 @@ export default function ContactForm() {
                   render={({ field }) => (
                     <FormItem className="mb-6">
                       <FormLabel className="text-charcoal font-medium">Interest</FormLabel>
-                      <Select onValueChange={field.onChange} defaultValue={field.value}>
+                      <Select onValueChange={field.onChange} value={field.value}>
                         <FormControl>
                           <SelectTrigger data-testid="select-interest" className="focus:ring-2 focus:ring-sapphire focus:border-transparent">
                             <SelectValue placeholder="Select your interest" />
