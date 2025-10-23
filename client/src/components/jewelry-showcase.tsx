@@ -162,18 +162,18 @@ export default function JewelryShowcase() {
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 max-w-6xl mx-auto my-12">
             <Link href="/jewelry/rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/R_rims_1759420588470.webp" 
-                alt="Rings" 
+                src="/attached_assets/Sterling Silver 1.2 ct shappier Ring_1761216478094.webp" 
+                alt="Silver Rings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-3">
-                <span className="text-white font-semibold text-sm">Rings</span>
+                <span className="text-white font-semibold text-sm">Silver Rings</span>
               </div>
             </Link>
             
             <Link href="/jewelry/earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/E_ring_1759420629189.webp" 
+                src="/attached_assets/E_ring2_1761216304368.webp" 
                 alt="Earrings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -184,7 +184,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/Pendent_01_1759420645062.webp" 
+                src="/attached_assets/2nd Ruby Pendants_1761216321630.webp" 
                 alt="Pendants" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -195,7 +195,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/bracelets" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/Beslert_main_1759420666355.webp" 
+                src="/attached_assets/02 Men's Silver Bracelet with London Blue Topaz_1761216335089.webp" 
                 alt="Bracelets" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -206,7 +206,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/golden-rings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/Gold_ring_1759420679284.webp" 
+                src="/attached_assets/Gold_ring_1761216368617.webp" 
                 alt="Golden Rings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -217,7 +217,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/golden-pendants" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/Gold_pendent_1759420697634.webp" 
+                src="/attached_assets/Gold_pendent_1761216392231.webp" 
                 alt="Golden Pendants" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -228,7 +228,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/golden-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/GoldenEarring_1759420712370.webp" 
+                src="/attached_assets/06 Rhodolite Garnet Drop Earrings_1761216411793.webp" 
                 alt="Golden Earrings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
@@ -250,7 +250,7 @@ export default function JewelryShowcase() {
             
             <Link href="/jewelry/silver-earrings" className="group relative overflow-hidden rounded-xl shadow-md hover:shadow-xl transition-all duration-300">
               <img 
-                src="/attached_assets/SiliverEreRin_1759420740605.webp" 
+                src="/attached_assets/tanzanite silver earrings_1761216492272.webp" 
                 alt="Silver Earrings" 
                 className="w-full h-32 object-cover group-hover:scale-110 transition-transform duration-300"
               />
