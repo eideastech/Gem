@@ -75,6 +75,7 @@ import GarnetJewelryDetailPage from "@/pages/jewelry/garnet-jewelry-detail";
 import JewelryPage from "@/pages/jewelry/index";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
+import GemDetailPage from "@/pages/gems/gem-detail";
 
 function Router() {
   return (
@@ -99,6 +100,7 @@ function Router() {
       <Route path="/ceylon-sapphirine" component={CeylonSapphirine}/>
       <Route path="/ceylon-zircon" component={CeylonZircon}/>
       <Route path="/ceylon-sinhalite" component={CeylonSinhalite}/>
+      <Route path="/gems/:type/:slug" component={GemDetailPage}/>
       <Route path="/admin/inventory" component={AdminInventory}/>
       <Route path="/jewelry" component={JewelryPage}/>
       <Route path="/jewelry/rings" component={RingsPage}/>
