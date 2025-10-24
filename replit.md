@@ -6,9 +6,21 @@ Manidara (operated by Luminous Nexus Pvt Ltd) is a luxury e-commerce platform de
 
 ## Recent Changes (October 2025)
 
-### Interactive Image Viewer (October 24, 2025)
+### Product Image Magnifier on Detail Pages (October 24, 2025)
+Implemented interactive image magnifier for jewelry detail pages with in-place zoom and pan capabilities:
+- **Desktop**: Hover over product images to activate magnified lens view with smooth zoom/pan
+- **Scroll Zoom**: Mouse wheel adjusts magnification from 1.5x to 4x
+- **Pan Support**: Click and drag or hover movement to navigate magnified areas
+- **Mobile**: Tap product image to toggle magnifier, tap outside or press Escape to close
+- **Features**: High-resolution image preloading, stable layout (no page jumps), zoom level indicator
+- **Smart Cleanup**: Global mouseup/leave handlers ensure panning always resets properly
+- **Keyboard Support**: Escape key exits zoom mode
+- **Pages**: Integrated on Ring, Earring, Pendant, and Bracelet detail pages
+- **Component**: `ProductImageMagnifier.tsx` - Separate from collection page ImageViewer
+
+### Interactive Image Viewer on Collection Pages (October 24, 2025)
 Implemented interactive image viewer across all product collection pages:
-- **Desktop**: Hover over product images for 300ms to open zoom viewer with pan/drag support
+- **Desktop**: Hover over product images for 300ms to open enlarged viewer with pan/drag support
 - **Mobile**: Tap product images to open fullscreen viewer
 - **Features**: Mouse wheel zoom (1x-4x), click-and-drag panning, keyboard navigation (arrows, Escape)
 - **Smart Positioning**: Fixed viewport positioning with collision detection, auto-adapts to viewport size
