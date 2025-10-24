@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
-import { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import { ImageViewer } from "@/components/ImageViewer";
+import { useImageViewer } from "@/hooks/use-image-viewer";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
@@ -46,47 +47,30 @@ export default function CeylonRuby() {
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
   const [hoveredProduct, setHoveredProduct] = useState<number | null>(null);
-  const [hoveredElement, setHoveredElement] = useState<HTMLElement | null>(null);
-  const [isMobile, setIsMobile] = useState(false);
-  const hoverTimerRef = useRef<NodeJS.Timeout | null>(null);
+  
+  const { 
+    showViewer, 
+    hoveredElement, 
+    isMobile, 
+    handleHover, 
+    handleLeave, 
+    handleClick, 
+    closeViewer 
+  } = useImageViewer();
 
-  // Detect mobile devices
-  useEffect(() => {
-    const checkMobile = () => {
-      setIsMobile(window.innerWidth < 768);
-    };
-    checkMobile();
-    window.addEventListener("resize", checkMobile);
-    return () => window.removeEventListener("resize", checkMobile);
-  }, []);
-
-  const handleProductHover = (productId: number, element: HTMLElement) => {
-    if (isMobile) return;
-    
-    if (hoverTimerRef.current) {
-      clearTimeout(hoverTimerRef.current);
-    }
-    
-    hoverTimerRef.current = setTimeout(() => {
-      setHoveredProduct(productId);
-      setHoveredElement(element);
-    }, 300);
+  const onProductHover = (productId: number, element: HTMLElement) => {
+    setHoveredProduct(productId);
+    handleHover(element);
   };
 
-  const handleProductLeave = () => {
-    if (hoverTimerRef.current) {
-      clearTimeout(hoverTimerRef.current);
-    }
+  const onProductLeave = () => {
     setHoveredProduct(null);
-    setHoveredElement(null);
+    handleLeave();
   };
 
-  const handleProductClick = (e: React.MouseEvent, productId: number, element: HTMLElement) => {
-    if (isMobile) {
-      e.preventDefault();
-      setHoveredProduct(productId);
-      setHoveredElement(element);
-    }
+  const onProductClick = (e: React.MouseEvent, productId: number, element: HTMLElement) => {
+    setHoveredProduct(productId);
+    handleClick(e, element);
   };
 
   return (
@@ -330,7 +314,7 @@ export default function CeylonRuby() {
                 href={`/gems/ruby/ceylon-ruby-${ruby.carat.replace('.', '-')}-cts`}
                 className={`gem-tile ${viewMode === "list" ? "flex" : ""} block hover:shadow-xl transition-shadow duration-200 cursor-pointer`}
                 data-testid={`gem-card-${ruby.id}`}
-                onClick={(e) => handleProductClick(e, ruby.id, e.currentTarget)}
+                onClick={(e) => onProductClick(e, ruby.id, e.currentTarget)}
               >
                 {viewMode === "grid" ? (
                   // Grid View - Large Image Display Layout
@@ -338,8 +322,8 @@ export default function CeylonRuby() {
                     {/* Large Image Section */}
                     <div 
                       className="gem-tile-image-container"
-                      onMouseEnter={(e) => handleProductHover(ruby.id, e.currentTarget)}
-                      onMouseLeave={handleProductLeave}
+                      onMouseEnter={(e) => onProductHover(ruby.id, e.currentTarget)}
+                      onMouseLeave={onProductLeave}
                       data-testid={`gem-image-container-${ruby.id}`}
                     >
                       <img 
@@ -391,8 +375,8 @@ export default function CeylonRuby() {
                   <>
                     <div 
                       className="gem-tile-image-container-list"
-                      onMouseEnter={(e) => handleProductHover(ruby.id, e.currentTarget)}
-                      onMouseLeave={handleProductLeave}
+                      onMouseEnter={(e) => onProductHover(ruby.id, e.currentTarget)}
+                      onMouseLeave={onProductLeave}
                       data-testid={`gem-image-container-${ruby.id}`}
                     >
                       <img 
@@ -469,13 +453,13 @@ export default function CeylonRuby() {
       </div>
 
       {/* Image Viewer */}
-      {hoveredProduct !== null && hoveredElement && (
+      {showViewer && hoveredProduct !== null && hoveredElement && (
         <ImageViewer
           images={[ceylonRubies.find(r => r.id === hoveredProduct)?.image || ""]}
           initialIndex={0}
           onClose={() => {
             setHoveredProduct(null);
-            setHoveredElement(null);
+            closeViewer();
           }}
           triggerElement={hoveredElement}
           isMobile={isMobile}

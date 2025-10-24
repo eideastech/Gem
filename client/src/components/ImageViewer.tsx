@@ -28,35 +28,67 @@ export function ImageViewer({
   const containerRef = useRef<HTMLDivElement>(null);
   const imageRef = useRef<HTMLImageElement>(null);
 
-  // Calculate viewer position based on trigger element
+  // Calculate viewer position with collision detection
   useEffect(() => {
     if (triggerElement && !isMobile) {
       const rect = triggerElement.getBoundingClientRect();
       const viewerWidth = 500;
-      const viewerHeight = 600;
+      const viewerHeight = Math.min(600, window.innerHeight - 40); // Cap height to viewport
       const spacing = 20;
 
       let left = rect.right + spacing;
       let top = rect.top;
 
-      // If not enough space on the right, show on the left
+      // Horizontal positioning with collision detection
       if (left + viewerWidth > window.innerWidth - spacing) {
+        // Try left side
         left = rect.left - viewerWidth - spacing;
       }
 
-      // If not enough space on the left either, center it
+      // If still not enough space, center it horizontally
       if (left < spacing) {
         left = Math.max(spacing, (window.innerWidth - viewerWidth) / 2);
       }
 
-      // Ensure viewer stays within viewport vertically
-      if (top + viewerHeight > window.innerHeight - spacing) {
-        top = Math.max(spacing, window.innerHeight - viewerHeight - spacing);
+      // Vertical positioning with collision detection
+      // Try to center vertically with the trigger element
+      const preferredTop = rect.top + (rect.height / 2) - (viewerHeight / 2);
+      
+      // Check if it fits
+      if (preferredTop >= spacing && preferredTop + viewerHeight <= window.innerHeight - spacing) {
+        top = preferredTop;
+      } else if (preferredTop < spacing) {
+        // Too high, align to top
+        top = spacing;
+      } else {
+        // Too low, align to bottom
+        top = window.innerHeight - viewerHeight - spacing;
       }
+
+      // Final clamp to ensure it's always within viewport
+      top = Math.max(spacing, Math.min(top, window.innerHeight - viewerHeight - spacing));
+      left = Math.max(spacing, Math.min(left, window.innerWidth - viewerWidth - spacing));
 
       setViewerPosition({ top, left });
     }
   }, [triggerElement, isMobile]);
+
+  // Navigation functions
+  const navigateToNext = useCallback(() => {
+    if (currentIndex < images.length - 1) {
+      setCurrentIndex((prev) => prev + 1);
+      setZoom(1);
+      setPosition({ x: 0, y: 0 });
+    }
+  }, [currentIndex, images.length]);
+
+  const navigateToPrevious = useCallback(() => {
+    if (currentIndex > 0) {
+      setCurrentIndex((prev) => prev - 1);
+      setZoom(1);
+      setPosition({ x: 0, y: 0 });
+    }
+  }, [currentIndex]);
 
   // Preload adjacent images
   useEffect(() => {
@@ -73,7 +105,7 @@ export function ImageViewer({
     }
   }, [currentIndex, images]);
 
-  // Handle keyboard events
+  // Handle keyboard events with cleanup
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -86,10 +118,12 @@ export function ImageViewer({
     };
 
     window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [currentIndex, images.length, onClose]);
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [currentIndex, images.length, onClose, navigateToPrevious, navigateToNext]);
 
-  // Handle scroll zoom
+  // Handle scroll zoom with proper cleanup
   useEffect(() => {
     const handleWheel = (e: WheelEvent) => {
       if (containerRef.current?.contains(e.target as Node)) {
@@ -100,24 +134,10 @@ export function ImageViewer({
     };
 
     window.addEventListener("wheel", handleWheel, { passive: false });
-    return () => window.removeEventListener("wheel", handleWheel);
+    return () => {
+      window.removeEventListener("wheel", handleWheel);
+    };
   }, []);
-
-  const navigateToNext = useCallback(() => {
-    if (currentIndex < images.length - 1) {
-      setCurrentIndex((prev) => prev + 1);
-      setZoom(1);
-      setPosition({ x: 0, y: 0 });
-    }
-  }, [currentIndex, images.length]);
-
-  const navigateToPrevious = useCallback(() => {
-    if (currentIndex > 0) {
-      setCurrentIndex((prev) => prev - 1);
-      setZoom(1);
-      setPosition({ x: 0, y: 0 });
-    }
-  }, [currentIndex]);
 
   const handleMouseDown = (e: React.MouseEvent) => {
     if (zoom > 1) {
@@ -210,6 +230,9 @@ export function ImageViewer({
         }`}
         onMouseLeave={!isMobile ? onClose : undefined}
         data-testid="image-viewer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Product image viewer"
       >
         {/* Header */}
         <div className="flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700">
