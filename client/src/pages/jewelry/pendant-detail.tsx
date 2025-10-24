@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
 
 export default function PendantDetailPage() {
   const [match, params] = useRoute('/jewelry/pendants/:slug');
@@ -139,12 +140,11 @@ export default function PendantDetailPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Image Gallery */}
           <div>
-            <div className="aspect-square mb-4 bg-gray-50 rounded-lg overflow-hidden">
-              <img
+            <div className="aspect-square mb-4 bg-gray-50 rounded-lg">
+              <ProductImageMagnifier
                 src={pendant.images[selectedImageIndex] || pendant.thumbnail}
                 alt={pendant.name}
-                className="w-full h-full object-cover"
-                data-testid="pendant-main-image"
+                className="aspect-square rounded-lg"
               />
             </div>
             

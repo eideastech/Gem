@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
 
 export default function RingDetailPage() {
   const [match, params] = useRoute('/jewelry/rings/:slug');
@@ -151,13 +152,12 @@ export default function RingDetailPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Image Gallery */}
           <div className="space-y-4">
-            {/* Main Image */}
-            <div className="aspect-square overflow-hidden rounded-xl bg-white shadow-lg">
-              <img
+            {/* Main Image with Magnifier */}
+            <div className="aspect-square rounded-xl bg-white shadow-lg">
+              <ProductImageMagnifier
                 src={ring.images[selectedImageIndex]}
                 alt={ring.name}
-                className="w-full h-full object-cover"
-                data-testid="ring-main-image"
+                className="aspect-square rounded-xl"
               />
             </div>
             

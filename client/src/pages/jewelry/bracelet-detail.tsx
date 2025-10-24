@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
 
 export default function BraceletDetailPage() {
   const [match, params] = useRoute('/jewelry/bracelets/:slug');
@@ -152,13 +153,12 @@ export default function BraceletDetailPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Images */}
           <div>
-            {/* Main Image */}
-            <div className="aspect-square bg-gray-50 rounded-lg overflow-hidden mb-4">
-              <img 
+            {/* Main Image with Magnifier */}
+            <div className="aspect-square bg-gray-50 rounded-lg mb-4">
+              <ProductImageMagnifier
                 src={bracelet.images[selectedImageIndex] || bracelet.thumbnail}
                 alt={bracelet.name}
-                className="w-full h-full object-cover"
-                data-testid="bracelet-main-image"
+                className="aspect-square rounded-lg"
               />
             </div>
             
