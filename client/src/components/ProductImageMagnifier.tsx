@@ -44,6 +44,46 @@ export function ProductImageMagnifier({ src, alt, className = "" }: ProductImage
     return () => window.removeEventListener("wheel", handleWheel);
   }, [isZoomed]);
 
+  // Handle Escape key to exit zoom
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && isZoomed) {
+        setIsZoomed(false);
+        setIsPanning(false);
+        setZoom(2);
+        setPosition({ x: 0, y: 0 });
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [isZoomed]);
+
+  // Global mouseup/leave cleanup for panning
+  useEffect(() => {
+    if (!isPanning) return;
+
+    const handleGlobalMouseUp = () => {
+      setIsPanning(false);
+    };
+
+    const handleGlobalMouseLeave = (e: MouseEvent) => {
+      // Reset panning if mouse leaves the viewport
+      if (e.clientY <= 0 || e.clientX <= 0 || 
+          e.clientX >= window.innerWidth || e.clientY >= window.innerHeight) {
+        setIsPanning(false);
+      }
+    };
+
+    window.addEventListener("mouseup", handleGlobalMouseUp);
+    window.addEventListener("mouseleave", handleGlobalMouseLeave as EventListener);
+    
+    return () => {
+      window.removeEventListener("mouseup", handleGlobalMouseUp);
+      window.removeEventListener("mouseleave", handleGlobalMouseLeave as EventListener);
+    };
+  }, [isPanning]);
+
   const handleMouseMove = (e: MouseEvent<HTMLDivElement>) => {
     if (!containerRef.current || isMobile) return;
 
