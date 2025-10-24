@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
+import { ImageViewer } from "@/components/ImageViewer";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
@@ -44,6 +45,49 @@ export default function CeylonRuby() {
   const [sortBy, setSortBy] = useState("featured");
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
+  const [hoveredProduct, setHoveredProduct] = useState<number | null>(null);
+  const [hoveredElement, setHoveredElement] = useState<HTMLElement | null>(null);
+  const [isMobile, setIsMobile] = useState(false);
+  const hoverTimerRef = useRef<NodeJS.Timeout | null>(null);
+
+  // Detect mobile devices
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    checkMobile();
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
+
+  const handleProductHover = (productId: number, element: HTMLElement) => {
+    if (isMobile) return;
+    
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+    }
+    
+    hoverTimerRef.current = setTimeout(() => {
+      setHoveredProduct(productId);
+      setHoveredElement(element);
+    }, 300);
+  };
+
+  const handleProductLeave = () => {
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+    }
+    setHoveredProduct(null);
+    setHoveredElement(null);
+  };
+
+  const handleProductClick = (e: React.MouseEvent, productId: number, element: HTMLElement) => {
+    if (isMobile) {
+      e.preventDefault();
+      setHoveredProduct(productId);
+      setHoveredElement(element);
+    }
+  };
 
   return (
     <div className="min-h-screen bg-white">
@@ -286,12 +330,18 @@ export default function CeylonRuby() {
                 href={`/gems/ruby/ceylon-ruby-${ruby.carat.replace('.', '-')}-cts`}
                 className={`gem-tile ${viewMode === "list" ? "flex" : ""} block hover:shadow-xl transition-shadow duration-200 cursor-pointer`}
                 data-testid={`gem-card-${ruby.id}`}
+                onClick={(e) => handleProductClick(e, ruby.id, e.currentTarget)}
               >
                 {viewMode === "grid" ? (
                   // Grid View - Large Image Display Layout
                   <>
                     {/* Large Image Section */}
-                    <div className="gem-tile-image-container">
+                    <div 
+                      className="gem-tile-image-container"
+                      onMouseEnter={(e) => handleProductHover(ruby.id, e.currentTarget)}
+                      onMouseLeave={handleProductLeave}
+                      data-testid={`gem-image-container-${ruby.id}`}
+                    >
                       <img 
                         src={ruby.image} 
                         alt={ruby.altText}
@@ -339,7 +389,12 @@ export default function CeylonRuby() {
                 ) : (
                   // List View - Horizontal Layout with Large Image
                   <>
-                    <div className="gem-tile-image-container-list">
+                    <div 
+                      className="gem-tile-image-container-list"
+                      onMouseEnter={(e) => handleProductHover(ruby.id, e.currentTarget)}
+                      onMouseLeave={handleProductLeave}
+                      data-testid={`gem-image-container-${ruby.id}`}
+                    >
                       <img 
                         src={ruby.image} 
                         alt={ruby.altText}
@@ -412,6 +467,20 @@ export default function CeylonRuby() {
           </div>
         </div>
       </div>
+
+      {/* Image Viewer */}
+      {hoveredProduct !== null && hoveredElement && (
+        <ImageViewer
+          images={[ceylonRubies.find(r => r.id === hoveredProduct)?.image || ""]}
+          initialIndex={0}
+          onClose={() => {
+            setHoveredProduct(null);
+            setHoveredElement(null);
+          }}
+          triggerElement={hoveredElement}
+          isMobile={isMobile}
+        />
+      )}
     </div>
   );
 }

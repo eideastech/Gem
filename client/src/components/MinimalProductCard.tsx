@@ -1,6 +1,7 @@
 import { Link } from "wouter";
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import type { Ring, Earring, Pendant, Bracelet } from "@shared/schema";
+import { ImageViewer } from "@/components/ImageViewer";
 
 interface MinimalProductCardProps {
   ring: Ring | Earring | Pendant | Bracelet;
@@ -9,6 +10,21 @@ interface MinimalProductCardProps {
 
 export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [showViewer, setShowViewer] = useState(false);
+  const [hoveredElement, setHoveredElement] = useState<HTMLElement | null>(null);
+  const [isMobile, setIsMobile] = useState(false);
+  const hoverTimerRef = useRef<NodeJS.Timeout | null>(null);
+  const imageContainerRef = useRef<HTMLDivElement>(null);
+
+  // Detect mobile devices
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    checkMobile();
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
   
   const formatPrice = (price: number, currency: string) => {
     // Display price with currency symbol
@@ -20,31 +36,67 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
 
   const hasMultipleImages = ring.images && ring.images.length > 1;
   const displayImage = ring.images && ring.images[currentImageIndex] ? ring.images[currentImageIndex] : ring.thumbnail;
+  const allImages = ring.images && ring.images.length > 0 ? ring.images : [ring.thumbnail];
   
   // Generate appropriate route and test IDs based on product type
   const baseRoute = `/jewelry/${productType}`;
   const productPrefix = productType === 'earrings' ? 'earring' : productType === 'pendants' ? 'pendant' : productType === 'bracelets' ? 'bracelet' : productType === 'golden-rings' ? 'ring' : productType === 'golden-pendants' ? 'pendant' : productType === 'golden-earrings' ? 'earring' : productType === 'golden-bracelets' ? 'bracelet' : productType === 'silver-rings' ? 'ring' : productType === 'silver-earrings' ? 'earring' : productType === 'silver-pendants' ? 'pendant' : productType === 'silver-bracelets' ? 'bracelet' : productType === 'red-gemstone-jewelry' ? 'jewelry' : productType === 'green-gemstone-jewelry' ? 'jewelry' : productType === 'blue-gemstone-jewelry' ? 'jewelry' : productType === 'pink-gemstone-jewelry' ? 'jewelry' : productType === 'purple-gemstone-jewelry' ? 'jewelry' : productType === 'yellow-gemstone-jewelry' ? 'jewelry' : productType === 'brown-gemstone-jewelry' ? 'jewelry' : productType === 'ruby-jewelry' ? 'jewelry' : productType === 'sapphire-jewelry' ? 'jewelry' : productType === 'tanzanite-jewelry' ? 'jewelry' : productType === 'garnet-jewelry' ? 'jewelry' : 'ring';
 
+  const handleImageHover = (element: HTMLElement) => {
+    if (isMobile) return;
+    
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+    }
+    
+    hoverTimerRef.current = setTimeout(() => {
+      setShowViewer(true);
+      setHoveredElement(element);
+    }, 300);
+  };
+
+  const handleImageLeave = () => {
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+    }
+    if (hasMultipleImages) {
+      setCurrentImageIndex(0);
+    }
+  };
+
+  const handleCardClick = (e: React.MouseEvent) => {
+    if (isMobile && imageContainerRef.current?.contains(e.target as Node)) {
+      e.preventDefault();
+      setShowViewer(true);
+      setHoveredElement(imageContainerRef.current);
+    }
+  };
+
   return (
+    <>
     <Link 
       href={`${baseRoute}/${ring.slug}`}
       className="group block"
       data-testid={`${productPrefix}-card-${ring.slug}`}
+      onClick={handleCardClick}
     >
       <div className="bg-white border border-gray-200 rounded-lg overflow-hidden hover:shadow-md transition-shadow duration-200">
         {/* Image Container */}
         <div 
+          ref={imageContainerRef}
           className="relative aspect-square overflow-hidden bg-gray-50"
-          onMouseEnter={() => {
+          onMouseEnter={(e) => {
             if (hasMultipleImages) {
               setCurrentImageIndex(1);
             }
+            handleImageHover(e.currentTarget);
           }}
           onMouseLeave={() => {
-            if (hasMultipleImages) {
-              setCurrentImageIndex(0);
-            }
+            handleImageLeave();
+            setShowViewer(false);
+            setHoveredElement(null);
           }}
+          data-testid={`${productPrefix}-image-container-${ring.slug}`}
         >
           <img 
             src={displayImage}
@@ -90,5 +142,20 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
         </div>
       </div>
     </Link>
+
+    {/* Image Viewer */}
+    {showViewer && hoveredElement && (
+      <ImageViewer
+        images={allImages}
+        initialIndex={currentImageIndex}
+        onClose={() => {
+          setShowViewer(false);
+          setHoveredElement(null);
+        }}
+        triggerElement={hoveredElement}
+        isMobile={isMobile}
+      />
+    )}
+  </>
   );
 }
