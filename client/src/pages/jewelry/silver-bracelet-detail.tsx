@@ -86,6 +86,13 @@ export default function SilverBraceletDetail() {
   }
 
   const formatPrice = (price: number, currency: string) => {
+    if (currency === "USD") {
+      return `$${price.toLocaleString()}`;
+    }
+    return `${currency} ${price.toLocaleString()}`;
+  };
+      return `$${price.toLocaleString()}`;
+    }
     if (currency === "LKR") {
       const usdPrice = Math.round(price / 300);
       return `$${usdPrice.toLocaleString()}`;

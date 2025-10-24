@@ -36,6 +36,9 @@ export default function RingDetailPage() {
   }, [ring]);
 
   const formatPrice = (price: number, currency: string) => {
+    if (currency === "USD") {
+      return `$${price.toLocaleString()}`;
+    }
     return `${currency} ${price.toLocaleString()}`;
   };
 

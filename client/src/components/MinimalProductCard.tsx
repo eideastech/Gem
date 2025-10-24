@@ -11,10 +11,9 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   
   const formatPrice = (price: number, currency: string) => {
-    // Convert LKR to USD for display (approximate conversion)
-    if (currency === "LKR") {
-      const usdPrice = Math.round(price / 300); // Rough conversion rate
-      return `$${usdPrice.toLocaleString()}`;
+    // Display price with currency symbol
+    if (currency === "USD") {
+      return `$${price.toLocaleString()}`;
     }
     return `${currency} ${price.toLocaleString()}`;
   };

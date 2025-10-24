@@ -111,7 +111,7 @@ export const ringSchema = z.object({
   slug: z.string(),
   name: z.string(),
   price: z.number().positive(),
-  currency: z.string().default("LKR"),
+  currency: z.string().default("USD"),
   metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold"
   primaryGem: z.string(), // e.g., "Blue Sapphire", "Ruby", "Emerald"
   style: z.string(), // e.g., "Solitaire", "Halo", "Three-Stone", "Vintage"
@@ -137,7 +137,7 @@ export const earringSchema = z.object({
   slug: z.string(),
   name: z.string(),
   price: z.number().positive(),
-  currency: z.string().default("LKR"),
+  currency: z.string().default("USD"),
   metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold"
   primaryGem: z.string(), // e.g., "Blue Sapphire", "Ruby", "Emerald"
   style: z.string(), // e.g., "Stud", "Drop", "Hoop", "Chandelier", "Huggie"
@@ -163,7 +163,7 @@ export const pendantSchema = z.object({
   slug: z.string(),
   name: z.string(),
   price: z.number().positive(),
-  currency: z.string().default("LKR"),
+  currency: z.string().default("USD"),
   metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold"
   primaryGem: z.string(), // e.g., "Blue Sapphire", "Ruby", "Emerald"
   style: z.string(), // e.g., "Solitaire", "Halo", "Drop", "Geometric", "Vintage"
@@ -189,7 +189,7 @@ export const braceletSchema = z.object({
   slug: z.string(),
   name: z.string(),
   price: z.number().positive(),
-  currency: z.string().default("LKR"),
+  currency: z.string().default("USD"),
   metal: z.string(), // e.g., "18K White Gold", "Platinum", "18K Yellow Gold", "Silver"
   primaryGem: z.string(), // e.g., "Diamond", "Blue Sapphire", "Ruby", "Emerald", "Tanzanite"
   style: z.string(), // e.g., "Tennis", "Chain", "Bangle", "Charm", "Cuff"

@@ -60,6 +60,13 @@ export default function RedGemstoneJewelryDetailPage() {
   }, [item]);
 
   const formatPrice = (price: number, currency: string) => {
+    if (currency === "USD") {
+      return `$${price.toLocaleString()}`;
+    }
+    return `${currency} ${price.toLocaleString()}`;
+  };
+      return `$${price.toLocaleString()}`;
+    }
     return `${currency} ${price.toLocaleString()}`;
   };
 
