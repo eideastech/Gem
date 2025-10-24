@@ -281,9 +281,10 @@ export default function CeylonRuby() {
         <div className="py-6">
           <div className={`grid ${viewMode === "grid" ? "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" : "grid-cols-1"} gap-4`}>
             {ceylonRubies.map((ruby) => (
-              <div 
-                key={ruby.id} 
-                className={`gem-tile ${viewMode === "list" ? "flex" : ""}`}
+              <Link 
+                key={ruby.id}
+                href={`/gems/ruby/ceylon-ruby-${ruby.carat.replace('.', '-')}-cts`}
+                className={`gem-tile ${viewMode === "list" ? "flex" : ""} block hover:shadow-xl transition-shadow duration-200 cursor-pointer`}
                 data-testid={`gem-card-${ruby.id}`}
               >
                 {viewMode === "grid" ? (
@@ -377,7 +378,7 @@ export default function CeylonRuby() {
                     </div>
                   </>
                 )}
-              </div>
+              </Link>
             ))}
           </div>
         </div>

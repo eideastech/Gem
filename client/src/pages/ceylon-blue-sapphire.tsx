@@ -424,9 +424,10 @@ export default function CeylonBlueSapphire() {
         <div className="py-6">
           <div className={`grid ${viewMode === "grid" ? "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" : "grid-cols-1"} gap-4`}>
             {ceylonSapphires.map((sapphire) => (
-              <div 
-                key={sapphire.id} 
-                className={`gem-tile ${viewMode === "list" ? "flex" : ""}`}
+              <Link 
+                key={sapphire.id}
+                href={`/gems/blue-sapphire/ceylon-blue-sapphire-${sapphire.carat.replace('.', '-')}-cts`}
+                className={`gem-tile ${viewMode === "list" ? "flex" : ""} block hover:shadow-xl transition-shadow duration-200 cursor-pointer`}
                 data-testid={`gem-card-${sapphire.id}`}
               >
                 {viewMode === "grid" ? (
@@ -520,7 +521,7 @@ export default function CeylonBlueSapphire() {
                     </div>
                   </>
                 )}
-              </div>
+              </Link>
             ))}
           </div>
         </div>
