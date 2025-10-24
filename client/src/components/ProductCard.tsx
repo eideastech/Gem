@@ -7,6 +7,9 @@ interface ProductCardProps {
 
 export default function ProductCard({ ring }: ProductCardProps) {
   const formatPrice = (price: number, currency: string) => {
+    if (currency === "USD") {
+      return `$${price.toLocaleString()}`;
+    }
     return `${currency} ${price.toLocaleString()}`;
   };
 

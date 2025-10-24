@@ -55,6 +55,13 @@ const metalColors: Record<string, string> = {
   'Sterling Silver': 'bg-gray-100 text-gray-800'
 }
 
+const formatPrice = (price: number, currency: string) => {
+  if (currency === "USD") {
+    return `$${price.toLocaleString()}`;
+  }
+  return `${currency} ${price.toLocaleString()}`;
+};
+
 function SilverPendantDetailPageContent() {
   const [, params] = useRoute('/jewelry/silver-pendants/:slug')
   const [selectedImageIndex, setSelectedImageIndex] = useState(0)
@@ -85,7 +92,7 @@ function SilverPendantDetailPageContent() {
       const metaDescription = document.querySelector('meta[name="description"]') ||
         document.createElement('meta')
       metaDescription.setAttribute('name', 'description')
-      metaDescription.setAttribute('content', `${pendant.description} Sterling silver pendant with ${pendant.primaryGem}. $${pendant.price} ${pendant.currency}.`)
+      metaDescription.setAttribute('content', `${pendant.description} Sterling silver pendant with ${pendant.primaryGem}. ${formatPrice(pendant.price, pendant.currency)}.`)
       if (!document.querySelector('meta[name="description"]')) {
         document.head.appendChild(metaDescription)
       }
@@ -222,7 +229,7 @@ function SilverPendantDetailPageContent() {
                 {pendant.name}
               </h1>
               <p className="text-2xl font-bold text-gray-900" data-testid="pendant-price">
-                ${pendant.price} {pendant.currency}
+                {formatPrice(pendant.price, pendant.currency)}
               </p>
             </div>
 

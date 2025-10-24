@@ -2,8 +2,8 @@
   {
     "slug": "emerald-yellow-gold-ring",
     "name": "18Kt Yellow Gold 2.50 ct Emerald Ring with Diamonds",
-    "price": 485000,
-    "currency": "LKR",
+    "price": 1617,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Emerald",
     "style": "Solitaire",
@@ -16,7 +16,12 @@
     "sku": "GR-EM-001",
     "inStock": true,
     "addedAt": "2024-01-15T00:00:00Z",
-    "tags": ["emerald", "yellow gold", "diamonds", "luxury"],
+    "tags": [
+      "emerald",
+      "yellow gold",
+      "diamonds",
+      "luxury"
+    ],
     "details": {
       "gemWeightCt": 2.5,
       "ringSize": "US 7",
@@ -27,8 +32,8 @@
   {
     "slug": "vintage-yellow-sapphire-gold-ring",
     "name": "14Kt Yellow Gold 3.25 ct Yellow Sapphire Ring",
-    "price": 425000,
-    "currency": "LKR",
+    "price": 1417,
+    "currency": "USD",
     "metal": "14K Yellow Gold",
     "primaryGem": "Yellow Sapphire",
     "style": "Vintage",
@@ -41,7 +46,12 @@
     "sku": "GR-YS-002",
     "inStock": true,
     "addedAt": "2024-01-20T00:00:00Z",
-    "tags": ["yellow sapphire", "vintage", "yellow gold", "classic"],
+    "tags": [
+      "yellow sapphire",
+      "vintage",
+      "yellow gold",
+      "classic"
+    ],
     "details": {
       "gemWeightCt": 3.25,
       "ringSize": "US 6.5",
@@ -52,8 +62,8 @@
   {
     "slug": "padparadscha-sapphire-gold-ring",
     "name": "18Kt Rose Gold 2.85 ct Padparadscha Sapphire Ring",
-    "price": 685000,
-    "currency": "LKR",
+    "price": 2283,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Padparadscha Sapphire",
     "style": "Halo",
@@ -66,7 +76,12 @@
     "sku": "GR-PS-003",
     "inStock": true,
     "addedAt": "2024-01-25T00:00:00Z",
-    "tags": ["padparadscha", "rose gold", "rare", "halo"],
+    "tags": [
+      "padparadscha",
+      "rose gold",
+      "rare",
+      "halo"
+    ],
     "details": {
       "gemWeightCt": 2.85,
       "ringSize": "US 7",
@@ -77,8 +92,8 @@
   {
     "slug": "pink-sapphire-vintage-gold-ring",
     "name": "14Kt Yellow Gold 2.15 ct Pink Sapphire Ring",
-    "price": 365000,
-    "currency": "LKR",
+    "price": 1217,
+    "currency": "USD",
     "metal": "14K Yellow Gold",
     "primaryGem": "Pink Sapphire",
     "style": "Vintage",
@@ -91,7 +106,12 @@
     "sku": "GR-PKS-004",
     "inStock": true,
     "addedAt": "2024-02-01T00:00:00Z",
-    "tags": ["pink sapphire", "vintage", "yellow gold", "feminine"],
+    "tags": [
+      "pink sapphire",
+      "vintage",
+      "yellow gold",
+      "feminine"
+    ],
     "details": {
       "gemWeightCt": 2.15,
       "ringSize": "US 6",
@@ -102,8 +122,8 @@
   {
     "slug": "ruby-halo-gold-ring",
     "name": "18Kt Yellow Gold 3.10 ct Ruby Ring with Diamond Halo",
-    "price": 565000,
-    "currency": "LKR",
+    "price": 1883,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Ruby",
     "style": "Halo",
@@ -116,7 +136,12 @@
     "sku": "GR-RU-005",
     "inStock": true,
     "addedAt": "2024-02-05T00:00:00Z",
-    "tags": ["ruby", "halo", "diamonds", "yellow gold"],
+    "tags": [
+      "ruby",
+      "halo",
+      "diamonds",
+      "yellow gold"
+    ],
     "details": {
       "gemWeightCt": 3.1,
       "ringSize": "US 7.5",
@@ -127,8 +152,8 @@
   {
     "slug": "blue-sapphire-gold-three-stone",
     "name": "14Kt Yellow Gold 2.75 ct Blue Sapphire Three-Stone Ring",
-    "price": 425000,
-    "currency": "LKR",
+    "price": 1417,
+    "currency": "USD",
     "metal": "14K Yellow Gold",
     "primaryGem": "Blue Sapphire",
     "style": "Three-Stone",
@@ -141,7 +166,12 @@
     "sku": "GR-BS-006",
     "inStock": true,
     "addedAt": "2024-02-10T00:00:00Z",
-    "tags": ["blue sapphire", "three-stone", "yellow gold", "classic"],
+    "tags": [
+      "blue sapphire",
+      "three-stone",
+      "yellow gold",
+      "classic"
+    ],
     "details": {
       "gemWeightCt": 2.75,
       "ringSize": "US 6.5",
@@ -152,8 +182,8 @@
   {
     "slug": "citrine-gold-cocktail-ring",
     "name": "18Kt Yellow Gold 4.50 ct Citrine Cocktail Ring",
-    "price": 285000,
-    "currency": "LKR",
+    "price": 950,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Citrine",
     "style": "Cocktail",
@@ -166,7 +196,12 @@
     "sku": "GR-CT-007",
     "inStock": true,
     "addedAt": "2024-02-15T00:00:00Z",
-    "tags": ["citrine", "cocktail", "yellow gold", "bold"],
+    "tags": [
+      "citrine",
+      "cocktail",
+      "yellow gold",
+      "bold"
+    ],
     "details": {
       "gemWeightCt": 4.5,
       "ringSize": "US 7",
@@ -177,8 +212,8 @@
   {
     "slug": "diamond-solitaire-gold-engagement",
     "name": "18Kt Yellow Gold 1.25 ct Diamond Solitaire Engagement Ring",
-    "price": 485000,
-    "currency": "LKR",
+    "price": 1617,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Diamond",
     "style": "Solitaire",
@@ -191,7 +226,12 @@
     "sku": "GR-DM-008",
     "inStock": true,
     "addedAt": "2024-02-20T00:00:00Z",
-    "tags": ["diamond", "solitaire", "engagement", "yellow gold"],
+    "tags": [
+      "diamond",
+      "solitaire",
+      "engagement",
+      "yellow gold"
+    ],
     "details": {
       "gemWeightCt": 1.25,
       "ringSize": "US 6",
@@ -202,8 +242,8 @@
   {
     "slug": "tourmaline-gold-vintage-ring",
     "name": "14Kt Rose Gold 3.85 ct Tourmaline Vintage Ring",
-    "price": 385000,
-    "currency": "LKR",
+    "price": 1283,
+    "currency": "USD",
     "metal": "14K Rose Gold",
     "primaryGem": "Tourmaline",
     "style": "Vintage",
@@ -216,7 +256,12 @@
     "sku": "GR-TM-009",
     "inStock": false,
     "addedAt": "2024-02-25T00:00:00Z",
-    "tags": ["tourmaline", "vintage", "rose gold", "unique"],
+    "tags": [
+      "tourmaline",
+      "vintage",
+      "rose gold",
+      "unique"
+    ],
     "details": {
       "gemWeightCt": 3.85,
       "ringSize": "US 7.5",
@@ -227,8 +272,8 @@
   {
     "slug": "peridot-gold-art-deco-ring",
     "name": "18Kt Yellow Gold 2.95 ct Peridot Art Deco Ring",
-    "price": 325000,
-    "currency": "LKR",
+    "price": 1083,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Peridot",
     "style": "Art Deco",
@@ -241,7 +286,12 @@
     "sku": "GR-PR-010",
     "inStock": true,
     "addedAt": "2024-03-01T00:00:00Z",
-    "tags": ["peridot", "art deco", "yellow gold", "geometric"],
+    "tags": [
+      "peridot",
+      "art deco",
+      "yellow gold",
+      "geometric"
+    ],
     "details": {
       "gemWeightCt": 2.95,
       "ringSize": "US 6.5",

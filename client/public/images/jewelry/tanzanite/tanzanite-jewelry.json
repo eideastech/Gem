@@ -22,7 +22,14 @@
       "setting": "Vintage Halo Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Blue", "Engagement", "Merelani", "Cushion", "Premium"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Engagement",
+      "Merelani",
+      "Cushion",
+      "Premium"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -49,7 +56,13 @@
       "setting": "Secure Prong Setting",
       "certification": "Multiple GIA Certificates"
     },
-    "tags": ["Purple", "Blue", "Tennis Necklace", "Oval", "Investment"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Tennis Necklace",
+      "Oval",
+      "Investment"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -76,7 +89,13 @@
       "setting": "Art Nouveau Halo",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Violet", "Cocktail Ring", "Emerald Cut", "Rare"],
+    "tags": [
+      "Purple",
+      "Violet",
+      "Cocktail Ring",
+      "Emerald Cut",
+      "Rare"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -103,7 +122,13 @@
       "setting": "Lever-Back Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Blue", "Drop Earrings", "Pear", "Classic"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Drop Earrings",
+      "Pear",
+      "Classic"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -130,7 +155,13 @@
       "setting": "Four-Prong Solitaire",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Blue", "Pendant", "Round", "Solitaire"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Pendant",
+      "Round",
+      "Solitaire"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -157,7 +188,13 @@
       "setting": "Channel Setting",
       "certification": "Multiple Certificates"
     },
-    "tags": ["Purple", "Blue", "Eternity Band", "Princess", "Anniversary"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Eternity Band",
+      "Princess",
+      "Anniversary"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -184,7 +221,13 @@
       "setting": "Three-Stone Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Blue", "Three-Stone", "Oval", "Classic"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Three-Stone",
+      "Oval",
+      "Classic"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -211,7 +254,13 @@
       "setting": "Bezel Setting",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Blue", "Stud Earrings", "Round", "Classic"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Stud Earrings",
+      "Round",
+      "Classic"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -238,7 +287,13 @@
       "setting": "Vintage Filigree",
       "certification": "Multiple Certificates"
     },
-    "tags": ["Purple", "Blue", "Brooch", "Vintage", "Filigree"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Brooch",
+      "Vintage",
+      "Filigree"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -265,7 +320,13 @@
       "setting": "Diamond Halo",
       "certification": "GIA Certified"
     },
-    "tags": ["Purple", "Blue", "Halo Ring", "Cushion", "Diamond"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Halo Ring",
+      "Cushion",
+      "Diamond"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -292,7 +353,13 @@
       "setting": "Prong Setting",
       "certification": "Multiple Certificates"
     },
-    "tags": ["Purple", "Blue", "Tennis Bracelet", "Emerald Cut", "Statement"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Tennis Bracelet",
+      "Emerald Cut",
+      "Statement"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -319,7 +386,13 @@
       "setting": "Chandelier Design",
       "certification": "Multiple GIA Certificates"
     },
-    "tags": ["Purple", "Blue", "Chandelier Earrings", "Mixed", "Museum Quality"],
+    "tags": [
+      "Purple",
+      "Blue",
+      "Chandelier Earrings",
+      "Mixed",
+      "Museum Quality"
+    ],
     "inStock": true,
     "isFeatured": true
   }

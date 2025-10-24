@@ -2,19 +2,26 @@
   {
     "slug": "emerald-pendant-18k-white-gold",
     "name": "18K White Gold 4.50 ct Emerald Pendant",
-    "price": 2285000,
-    "currency": "LKR",
+    "price": 7617,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Emerald",
     "style": "Solitaire with Diamond Accents",
-    "images": ["/images/jewelry/golden-pendants/emerald-pendant-18k-white-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/emerald-pendant-18k-white-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/emerald-pendant-18k-white-gold.webp",
     "description": "Stunning 18K white gold pendant featuring a magnificent 4.50-carat emerald in classic emerald cut. Enhanced with sparkling diamond accents for exceptional brilliance.",
     "inStock": true,
     "addedAt": "2024-01-15T00:00:00Z",
     "isFeatured": true,
     "sku": "GP-EM-18KW-001",
-    "tags": ["emerald", "white-gold", "luxury", "diamond-accents"],
+    "tags": [
+      "emerald",
+      "white-gold",
+      "luxury",
+      "diamond-accents"
+    ],
     "details": {
       "gemWeightCt": "4.50",
       "cut": "Emerald Cut",
@@ -30,19 +37,26 @@
   {
     "slug": "ruby-pendant-18k-yellow-gold",
     "name": "18K Yellow Gold 3.20 ct Ruby Pendant",
-    "price": 1850000,
-    "currency": "LKR",
+    "price": 6167,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Ruby",
     "style": "Halo Setting",
-    "images": ["/images/jewelry/golden-pendants/ruby-pendant-18k-yellow-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/ruby-pendant-18k-yellow-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/ruby-pendant-18k-yellow-gold.webp",
     "description": "Exquisite 18K yellow gold pendant showcasing a vibrant 3.20-carat oval ruby surrounded by a dazzling halo of diamonds.",
     "inStock": true,
     "addedAt": "2024-01-16T00:00:00Z",
     "isFeatured": true,
     "sku": "GP-RU-18KY-002",
-    "tags": ["ruby", "yellow-gold", "luxury", "halo"],
+    "tags": [
+      "ruby",
+      "yellow-gold",
+      "luxury",
+      "halo"
+    ],
     "details": {
       "gemWeightCt": "3.20",
       "cut": "Oval",
@@ -58,19 +72,26 @@
   {
     "slug": "tanzanite-pendant-18k-white-gold",
     "name": "18K White Gold 4.39 ct Tanzanite Pendant",
-    "price": 1135000,
-    "currency": "LKR",
+    "price": 3783,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Tanzanite",
     "style": "Cathedral Setting",
-    "images": ["/images/jewelry/golden-pendants/tanzanite-pendant-18k-white-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/tanzanite-pendant-18k-white-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/tanzanite-pendant-18k-white-gold.webp",
     "description": "Magnificent 18K white gold pendant featuring a rare 4.39-carat cushion-cut tanzanite with exceptional color saturation and diamond accents.",
     "inStock": true,
     "addedAt": "2024-01-17T00:00:00Z",
     "isFeatured": true,
     "sku": "GP-TZ-18KW-003",
-    "tags": ["tanzanite", "white-gold", "luxury", "rare"],
+    "tags": [
+      "tanzanite",
+      "white-gold",
+      "luxury",
+      "rare"
+    ],
     "details": {
       "gemWeightCt": "4.39",
       "cut": "Cushion",
@@ -86,19 +107,26 @@
   {
     "slug": "sapphire-pendant-18k-white-gold",
     "name": "18K White Gold 1.02 ct Sapphire Pendant",
-    "price": 1640000,
-    "currency": "LKR",
+    "price": 5467,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Sapphire",
     "style": "Halo Setting",
-    "images": ["/images/jewelry/golden-pendants/sapphire-pendant-18k-white-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/sapphire-pendant-18k-white-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/sapphire-pendant-18k-white-gold.webp",
     "description": "Elegant 18K white gold pendant featuring a brilliant 1.02-carat round sapphire surrounded by a sparkling diamond halo for maximum brilliance.",
     "inStock": true,
     "addedAt": "2024-01-18T00:00:00Z",
     "isFeatured": true,
     "sku": "GP-SA-18KW-004",
-    "tags": ["sapphire", "white-gold", "luxury", "halo"],
+    "tags": [
+      "sapphire",
+      "white-gold",
+      "luxury",
+      "halo"
+    ],
     "details": {
       "gemWeightCt": "1.02",
       "cut": "Round",
@@ -114,19 +142,26 @@
   {
     "slug": "emerald-pendant-18k-rose-gold",
     "name": "18K Rose Gold 1.80 ct Emerald Pendant",
-    "price": 1098000,
-    "currency": "LKR",
+    "price": 3660,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Emerald",
     "style": "Solitaire",
-    "images": ["/images/jewelry/golden-pendants/emerald-pendant-18k-rose-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/emerald-pendant-18k-rose-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/emerald-pendant-18k-rose-gold.webp",
     "description": "Beautiful 18K rose gold pendant featuring a stunning 1.80-carat pear-shaped emerald with complementary diamond accent for added elegance.",
     "inStock": true,
     "addedAt": "2024-01-19T00:00:00Z",
     "isFeatured": false,
     "sku": "GP-EM-18KR-005",
-    "tags": ["emerald", "rose-gold", "luxury", "pear-cut"],
+    "tags": [
+      "emerald",
+      "rose-gold",
+      "luxury",
+      "pear-cut"
+    ],
     "details": {
       "gemWeightCt": "1.80",
       "cut": "Pear",
@@ -142,19 +177,26 @@
   {
     "slug": "tourmaline-pendant-14k-yellow-gold",
     "name": "14K Yellow Gold 2.85 ct Tourmaline Pendant",
-    "price": 985000,
-    "currency": "LKR",
+    "price": 3283,
+    "currency": "USD",
     "metal": "14K Yellow Gold",
     "primaryGem": "Tourmaline",
     "style": "Bezel Setting",
-    "images": ["/images/jewelry/golden-pendants/tourmaline-pendant-14k-yellow-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/tourmaline-pendant-14k-yellow-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/tourmaline-pendant-14k-yellow-gold.webp",
     "description": "Vibrant 14K yellow gold pendant showcasing a magnificent 2.85-carat oval tourmaline in a secure bezel setting with rich color display.",
     "inStock": true,
     "addedAt": "2024-01-20T00:00:00Z",
     "isFeatured": false,
     "sku": "GP-TO-14KY-006",
-    "tags": ["tourmaline", "yellow-gold", "bezel", "vibrant"],
+    "tags": [
+      "tourmaline",
+      "yellow-gold",
+      "bezel",
+      "vibrant"
+    ],
     "details": {
       "gemWeightCt": "2.85",
       "cut": "Oval",
@@ -170,19 +212,26 @@
   {
     "slug": "tsavorite-pendant-18k-white-gold",
     "name": "18K White Gold 1.95 ct Tsavorite Pendant",
-    "price": 1475000,
-    "currency": "LKR",
+    "price": 4917,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Tsavorite",
     "style": "Halo Setting",
-    "images": ["/images/jewelry/golden-pendants/tsavorite-pendant-18k-white-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/tsavorite-pendant-18k-white-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/tsavorite-pendant-18k-white-gold.webp",
     "description": "Rare 18K white gold pendant featuring an exceptional 1.95-carat round tsavorite garnet surrounded by brilliant diamonds for maximum fire.",
     "inStock": true,
     "addedAt": "2024-01-21T00:00:00Z",
     "isFeatured": true,
     "sku": "GP-TS-18KW-007",
-    "tags": ["tsavorite", "white-gold", "luxury", "rare"],
+    "tags": [
+      "tsavorite",
+      "white-gold",
+      "luxury",
+      "rare"
+    ],
     "details": {
       "gemWeightCt": "1.95",
       "cut": "Round",
@@ -198,19 +247,26 @@
   {
     "slug": "ruby-pendant-14k-rose-gold",
     "name": "14K Rose Gold 2.42 ct Ruby Pendant",
-    "price": 1195000,
-    "currency": "LKR",
+    "price": 3983,
+    "currency": "USD",
     "metal": "14K Rose Gold",
     "primaryGem": "Ruby",
     "style": "Cathedral Setting",
-    "images": ["/images/jewelry/golden-pendants/ruby-pendant-14k-rose-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/ruby-pendant-14k-rose-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/ruby-pendant-14k-rose-gold.webp",
     "description": "Elegant 14K rose gold pendant featuring a stunning 2.42-carat cushion-cut ruby in a cathedral setting enhanced with side diamonds.",
     "inStock": true,
     "addedAt": "2024-01-22T00:00:00Z",
     "isFeatured": false,
     "sku": "GP-RU-14KR-008",
-    "tags": ["ruby", "rose-gold", "cathedral", "cushion-cut"],
+    "tags": [
+      "ruby",
+      "rose-gold",
+      "cathedral",
+      "cushion-cut"
+    ],
     "details": {
       "gemWeightCt": "2.42",
       "cut": "Cushion",
@@ -226,19 +282,26 @@
   {
     "slug": "tanzanite-pendant-14k-white-gold",
     "name": "14K White Gold 3.13 ct Tanzanite Pendant",
-    "price": 1082000,
-    "currency": "LKR",
+    "price": 3607,
+    "currency": "USD",
     "metal": "14K White Gold",
     "primaryGem": "Tanzanite",
     "style": "Solitaire with Accents",
-    "images": ["/images/jewelry/golden-pendants/tanzanite-pendant-14k-white-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/tanzanite-pendant-14k-white-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/tanzanite-pendant-14k-white-gold.webp",
     "description": "Magnificent 14K white gold pendant showcasing a rare 3.13-carat oval tanzanite with exceptional pleochroism and diamond accents.",
     "inStock": true,
     "addedAt": "2024-01-23T00:00:00Z",
     "isFeatured": false,
     "sku": "GP-TZ-14KW-009",
-    "tags": ["tanzanite", "white-gold", "oval-cut", "rare"],
+    "tags": [
+      "tanzanite",
+      "white-gold",
+      "oval-cut",
+      "rare"
+    ],
     "details": {
       "gemWeightCt": "3.13",
       "cut": "Oval",
@@ -254,19 +317,26 @@
   {
     "slug": "emerald-pendant-14k-yellow-gold",
     "name": "14K Yellow Gold 2.39 ct Emerald Pendant",
-    "price": 899000,
-    "currency": "LKR",
+    "price": 2997,
+    "currency": "USD",
     "metal": "14K Yellow Gold",
     "primaryGem": "Emerald",
     "style": "Step Setting",
-    "images": ["/images/jewelry/golden-pendants/emerald-pendant-14k-yellow-gold.webp"],
+    "images": [
+      "/images/jewelry/golden-pendants/emerald-pendant-14k-yellow-gold.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-pendants/emerald-pendant-14k-yellow-gold.webp",
     "description": "Classic 14K yellow gold pendant featuring a beautiful 2.39-carat emerald-cut emerald in traditional step setting with baguette diamond accents.",
     "inStock": true,
     "addedAt": "2024-01-24T00:00:00Z",
     "isFeatured": false,
     "sku": "GP-EM-14KY-010",
-    "tags": ["emerald", "yellow-gold", "step-setting", "classic"],
+    "tags": [
+      "emerald",
+      "yellow-gold",
+      "step-setting",
+      "classic"
+    ],
     "details": {
       "gemWeightCt": "2.39",
       "cut": "Emerald Cut",

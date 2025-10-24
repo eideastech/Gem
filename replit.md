@@ -1,8 +1,33 @@
-# Ceylon Crown Jewels
+# Manidara - Ceylon Gemstone E-Commerce
 
 ## Overview
 
-Ceylon Crown Jewels is a luxury e-commerce platform dedicated to authentic Sri Lankan gemstones and handcrafted jewelry. It targets European collectors and investors, offering premium Ceylon sapphires, rubies, padparadscha, and other gems. The platform emphasizes the investment value and authenticity of these gemstones, providing a sophisticated shopping experience complemented by consultation services. The project aims to establish itself as a premier destination for high-quality, ethically sourced Ceylon gemstones.
+Manidara (operated by Luminous Nexus Pvt Ltd) is a luxury e-commerce platform dedicated to authentic Sri Lankan gemstones and handcrafted jewelry. It targets European collectors and investors, offering premium Ceylon sapphires, rubies, padparadscha, and other gems. The platform emphasizes the investment value and authenticity of these gemstones, providing a sophisticated shopping experience complemented by consultation services.
+
+## Recent Changes (October 2025)
+
+### USD Currency Standardization (October 24, 2025)
+All product pricing standardized to USD format across the entire application:
+- **JSON Data Files**: Converted all 24 product data files from LKR to USD (~300:1 conversion ratio)
+- **Schema Updates**: Changed default currency from "LKR" to "USD" in shared/schema.ts for all product types
+- **Component Updates**: Updated formatPrice functions in all components (MinimalProductCard, ProductCard) and 16 detail pages to display clean USD format with "$" prefix
+- **Jewelry Showcase**: Updated all hardcoded prices from mixed currencies (EUR, LKR) to clean USD format
+- **Format Standard**: All prices display as "$X,XXX" (no currency code suffix)
+
+### Branding Updates
+- Replaced "Ceylon Crown Jewels" with "Manidara" throughout the site
+- Updated social media links:
+  - Instagram: https://www.instagram.com/manidara.official/
+  - Facebook: https://www.facebook.com/profile.php?id=61578767701038
+
+### Consultation Form
+- Implemented with PostgreSQL persistence
+- Email notifications sent to dmshan4u@gmail.com via Resend integration
+- Form includes: name, email, phone, gem type, budget, and message fields
+
+### Product Images
+- Replaced 8 jewelry collection showcase images (earrings, pendants, bracelets, golden/silver categories)
+- Updated About page "Our Promise" section with new Manidara jewelry collection photo
 
 ## User Preferences
 

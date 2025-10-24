@@ -91,14 +91,6 @@ export default function SilverBraceletDetail() {
     }
     return `${currency} ${price.toLocaleString()}`;
   };
-      return `$${price.toLocaleString()}`;
-    }
-    if (currency === "LKR") {
-      const usdPrice = Math.round(price / 300);
-      return `$${usdPrice.toLocaleString()}`;
-    }
-    return `${currency} ${price.toLocaleString()}`;
-  };
 
   const relatedBracelets = bracelets?.filter(b => 
     b.slug !== bracelet.slug && 

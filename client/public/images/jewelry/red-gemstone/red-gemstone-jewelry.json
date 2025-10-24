@@ -22,7 +22,14 @@
       "certificate": "GIA Certified",
       "purity": "18k"
     },
-    "tags": ["earrings", "ruby", "diamond", "18k-white-gold", "red", "halo"],
+    "tags": [
+      "earrings",
+      "ruby",
+      "diamond",
+      "18k-white-gold",
+      "red",
+      "halo"
+    ],
     "isFeatured": true
   },
   {
@@ -48,7 +55,13 @@
       "certificate": "Ruby Certificate",
       "purity": "18k"
     },
-    "tags": ["bracelets", "ruby", "18k-rose-gold", "red", "diamond"],
+    "tags": [
+      "bracelets",
+      "ruby",
+      "18k-rose-gold",
+      "red",
+      "diamond"
+    ],
     "isFeatured": true
   },
   {
@@ -74,7 +87,13 @@
       "certificate": "Tourmaline Certificate",
       "purity": "18k"
     },
-    "tags": ["rings", "tourmaline", "18k-rose-gold", "red", "diamond"],
+    "tags": [
+      "rings",
+      "tourmaline",
+      "18k-rose-gold",
+      "red",
+      "diamond"
+    ],
     "isFeatured": true
   },
   {
@@ -100,7 +119,14 @@
       "certificate": "Tourmaline Certificate",
       "purity": "14k"
     },
-    "tags": ["bracelets", "tourmaline", "14k-rose-gold", "red", "pink", "green"],
+    "tags": [
+      "bracelets",
+      "tourmaline",
+      "14k-rose-gold",
+      "red",
+      "pink",
+      "green"
+    ],
     "isFeatured": true
   },
   {
@@ -126,7 +152,13 @@
       "certificate": "Tourmaline & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["bracelets", "tourmaline", "18k-rose-gold", "red", "diamond"],
+    "tags": [
+      "bracelets",
+      "tourmaline",
+      "18k-rose-gold",
+      "red",
+      "diamond"
+    ],
     "isFeatured": false
   },
   {
@@ -152,7 +184,12 @@
       "certificate": "Tourmaline Certificate",
       "purity": "18k"
     },
-    "tags": ["rings", "tourmaline", "18k-rose-gold", "pink"],
+    "tags": [
+      "rings",
+      "tourmaline",
+      "18k-rose-gold",
+      "pink"
+    ],
     "isFeatured": false
   },
   {
@@ -178,7 +215,14 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "14k"
     },
-    "tags": ["rings", "ruby", "14k-rose-gold", "red", "diamond", "vintage"],
+    "tags": [
+      "rings",
+      "ruby",
+      "14k-rose-gold",
+      "red",
+      "diamond",
+      "vintage"
+    ],
     "isFeatured": true
   },
   {
@@ -204,7 +248,13 @@
       "certificate": "Tourmaline & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["bracelets", "tourmaline", "18k-rose-gold", "pink", "diamond"],
+    "tags": [
+      "bracelets",
+      "tourmaline",
+      "18k-rose-gold",
+      "pink",
+      "diamond"
+    ],
     "isFeatured": true
   },
   {
@@ -230,7 +280,13 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["bracelets", "ruby", "18k-rose-gold", "red", "diamond"],
+    "tags": [
+      "bracelets",
+      "ruby",
+      "18k-rose-gold",
+      "red",
+      "diamond"
+    ],
     "isFeatured": false
   },
   {
@@ -256,7 +312,13 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["rings", "ruby", "18k-yellow-gold", "red", "diamond"],
+    "tags": [
+      "rings",
+      "ruby",
+      "18k-yellow-gold",
+      "red",
+      "diamond"
+    ],
     "isFeatured": false
   },
   {
@@ -282,7 +344,13 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "14k"
     },
-    "tags": ["pendants", "ruby", "14k-yellow-gold", "red", "diamond"],
+    "tags": [
+      "pendants",
+      "ruby",
+      "14k-yellow-gold",
+      "red",
+      "diamond"
+    ],
     "isFeatured": true
   },
   {
@@ -308,7 +376,14 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "14k"
     },
-    "tags": ["rings", "ruby", "14k-rose-gold", "red", "diamond", "unisex"],
+    "tags": [
+      "rings",
+      "ruby",
+      "14k-rose-gold",
+      "red",
+      "diamond",
+      "unisex"
+    ],
     "isFeatured": false
   },
   {
@@ -334,7 +409,14 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["bracelets", "ruby", "18k-rose-gold", "red", "diamond", "minimalist"],
+    "tags": [
+      "bracelets",
+      "ruby",
+      "18k-rose-gold",
+      "red",
+      "diamond",
+      "minimalist"
+    ],
     "isFeatured": false
   },
   {
@@ -360,7 +442,14 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["pendants", "ruby", "18k-white-gold", "red", "diamond", "halo"],
+    "tags": [
+      "pendants",
+      "ruby",
+      "18k-white-gold",
+      "red",
+      "diamond",
+      "halo"
+    ],
     "isFeatured": true
   },
   {
@@ -386,7 +475,14 @@
       "certificate": "Tourmaline & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["bracelets", "tourmaline", "18k-rose-gold", "pink", "diamond", "bangle"],
+    "tags": [
+      "bracelets",
+      "tourmaline",
+      "18k-rose-gold",
+      "pink",
+      "diamond",
+      "bangle"
+    ],
     "isFeatured": false
   },
   {
@@ -412,7 +508,14 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "14k"
     },
-    "tags": ["rings", "ruby", "14k-rose-gold", "red", "diamond", "unisex"],
+    "tags": [
+      "rings",
+      "ruby",
+      "14k-rose-gold",
+      "red",
+      "diamond",
+      "unisex"
+    ],
     "isFeatured": true
   },
   {
@@ -438,7 +541,13 @@
       "certificate": "Ruby Certificate",
       "purity": "18k"
     },
-    "tags": ["pendants", "ruby", "18k-rose-gold", "red", "modern"],
+    "tags": [
+      "pendants",
+      "ruby",
+      "18k-rose-gold",
+      "red",
+      "modern"
+    ],
     "isFeatured": false
   },
   {
@@ -464,7 +573,14 @@
       "certificate": "Ruby & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["pendants", "ruby", "18k-white-gold", "red", "diamond", "statement"],
+    "tags": [
+      "pendants",
+      "ruby",
+      "18k-white-gold",
+      "red",
+      "diamond",
+      "statement"
+    ],
     "isFeatured": true
   },
   {
@@ -490,7 +606,13 @@
       "certificate": "Tourmaline & Diamond Certificate",
       "purity": "18k"
     },
-    "tags": ["rings", "tourmaline", "18k-rose-gold", "pink", "diamond"],
+    "tags": [
+      "rings",
+      "tourmaline",
+      "18k-rose-gold",
+      "pink",
+      "diamond"
+    ],
     "isFeatured": false
   },
   {
@@ -516,7 +638,13 @@
       "certificate": "Tourmaline Certificate",
       "purity": "18k"
     },
-    "tags": ["rings", "tourmaline", "18k-rose-gold", "pink", "bezel"],
+    "tags": [
+      "rings",
+      "tourmaline",
+      "18k-rose-gold",
+      "pink",
+      "bezel"
+    ],
     "isFeatured": false
   }
 ]

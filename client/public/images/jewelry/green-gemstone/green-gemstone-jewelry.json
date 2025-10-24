@@ -22,7 +22,14 @@
       "certificate": "Green Sapphire Certificate",
       "purity": "14k"
     },
-    "tags": ["Green", "Diamond", "Yellow Gold", "14k", "Rings", "Halo"],
+    "tags": [
+      "Green",
+      "Diamond",
+      "Yellow Gold",
+      "14k",
+      "Rings",
+      "Halo"
+    ],
     "isFeatured": true
   },
   {
@@ -48,7 +55,14 @@
       "certificate": "Green Sapphire Certificate",
       "purity": "14k"
     },
-    "tags": ["Green", "Diamond", "Yellow Gold", "14k", "Rings", "Halo"],
+    "tags": [
+      "Green",
+      "Diamond",
+      "Yellow Gold",
+      "14k",
+      "Rings",
+      "Halo"
+    ],
     "isFeatured": true
   },
   {
@@ -74,7 +88,14 @@
       "certificate": "Green Sapphire Certificate",
       "purity": "14k"
     },
-    "tags": ["Green", "Diamond", "Rose Gold", "14k", "Rings", "Contemporary"],
+    "tags": [
+      "Green",
+      "Diamond",
+      "Rose Gold",
+      "14k",
+      "Rings",
+      "Contemporary"
+    ],
     "isFeatured": false
   },
   {
@@ -100,7 +121,14 @@
       "certificate": "Peridot Certificate",
       "purity": "14k"
     },
-    "tags": ["Green", "Peridot", "White Gold", "14k", "Earrings", "Vintage"],
+    "tags": [
+      "Green",
+      "Peridot",
+      "White Gold",
+      "14k",
+      "Earrings",
+      "Vintage"
+    ],
     "isFeatured": false
   },
   {
@@ -126,7 +154,14 @@
       "certificate": "Green Tourmaline Certificate",
       "purity": "14k"
     },
-    "tags": ["Green", "Tourmaline", "Yellow Gold", "14k", "Bracelets", "Eternity"],
+    "tags": [
+      "Green",
+      "Tourmaline",
+      "Yellow Gold",
+      "14k",
+      "Bracelets",
+      "Eternity"
+    ],
     "isFeatured": false
   },
   {
@@ -152,7 +187,15 @@
       "certificate": "Green Zircon Certificate",
       "purity": "18k"
     },
-    "tags": ["Green", "Zircon", "Diamond", "Rose Gold", "18k", "Bracelets", "Tennis"],
+    "tags": [
+      "Green",
+      "Zircon",
+      "Diamond",
+      "Rose Gold",
+      "18k",
+      "Bracelets",
+      "Tennis"
+    ],
     "isFeatured": true
   },
   {
@@ -178,7 +221,15 @@
       "certificate": "Emerald Certificate",
       "purity": "18k"
     },
-    "tags": ["Green", "Emerald", "Diamond", "White Gold", "18k", "Earrings", "Drop"],
+    "tags": [
+      "Green",
+      "Emerald",
+      "Diamond",
+      "White Gold",
+      "18k",
+      "Earrings",
+      "Drop"
+    ],
     "isFeatured": true
   },
   {
@@ -204,7 +255,14 @@
       "certificate": "Chrome Diopside Certificate",
       "purity": "18k"
     },
-    "tags": ["Green", "Chrome Diopside", "White Gold", "18k", "Earrings", "Art Deco"],
+    "tags": [
+      "Green",
+      "Chrome Diopside",
+      "White Gold",
+      "18k",
+      "Earrings",
+      "Art Deco"
+    ],
     "isFeatured": false
   },
   {
@@ -230,7 +288,14 @@
       "certificate": "Peridot Certificate",
       "purity": "18k"
     },
-    "tags": ["Green", "Peridot", "Yellow Gold", "18k", "Pendants", "Contemporary"],
+    "tags": [
+      "Green",
+      "Peridot",
+      "Yellow Gold",
+      "18k",
+      "Pendants",
+      "Contemporary"
+    ],
     "isFeatured": false
   }
 ]

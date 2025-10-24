@@ -8,11 +8,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Elegant sterling silver pendant featuring oval London blue topaz with infinity design and white topaz accents. A sophisticated statement piece.",
-    "images": ["/images/jewelry/silver-pendants/01 Sterling Silver London Blue Topaz Collection Pendant_1760422981925.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/01 Sterling Silver London Blue Topaz Collection Pendant_1760422981925.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/01 Sterling Silver London Blue Topaz Collection Pendant_1760422981925.webp",
     "inStock": true,
     "addedAt": "2024-12-01T00:00:00Z",
-    "tags": ["pendant", "topaz", "sterling-silver", "designer", "blue"],
+    "tags": [
+      "pendant",
+      "topaz",
+      "sterling-silver",
+      "designer",
+      "blue"
+    ],
     "isFeatured": true,
     "sku": "SSP-TOP-001"
   },
@@ -25,11 +33,19 @@
     "metal": "Sterling Silver",
     "style": "Halo",
     "description": "Luxurious emerald-cut blue sapphire pendant surrounded by brilliant white topaz halo in sterling silver.",
-    "images": ["/images/jewelry/silver-pendants/02 Sterling Silver Sapphire Emerald Cut Pendant_1760422981925.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/02 Sterling Silver Sapphire Emerald Cut Pendant_1760422981925.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/02 Sterling Silver Sapphire Emerald Cut Pendant_1760422981925.webp",
     "inStock": true,
     "addedAt": "2024-12-02T00:00:00Z",
-    "tags": ["pendant", "sapphire", "sterling-silver", "halo", "blue"],
+    "tags": [
+      "pendant",
+      "sapphire",
+      "sterling-silver",
+      "halo",
+      "blue"
+    ],
     "isFeatured": true,
     "sku": "SSP-SAP-001"
   },
@@ -42,11 +58,19 @@
     "metal": "Sterling Silver",
     "style": "Halo",
     "description": "Stunning oval blue sapphire pendant with double halo of brilliant white topaz accents in sterling silver.",
-    "images": ["/images/jewelry/silver-pendants/03 Sterling Silver Sapphire Oval Pendant_1760422981925.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/03 Sterling Silver Sapphire Oval Pendant_1760422981925.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/03 Sterling Silver Sapphire Oval Pendant_1760422981925.webp",
     "inStock": true,
     "addedAt": "2024-12-03T00:00:00Z",
-    "tags": ["pendant", "sapphire", "sterling-silver", "halo", "blue"],
+    "tags": [
+      "pendant",
+      "sapphire",
+      "sterling-silver",
+      "halo",
+      "blue"
+    ],
     "isFeatured": false,
     "sku": "SSP-SAP-002"
   },
@@ -59,11 +83,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Exquisite cushion-cut green tourmaline pendant with ornate sterling silver setting and white topaz accents.",
-    "images": ["/images/jewelry/silver-pendants/04 Sterling Silver Tourmaline Cushion Pendant_1760422981926.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/04 Sterling Silver Tourmaline Cushion Pendant_1760422981926.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/04 Sterling Silver Tourmaline Cushion Pendant_1760422981926.webp",
     "inStock": true,
     "addedAt": "2024-12-04T00:00:00Z",
-    "tags": ["pendant", "tourmaline", "sterling-silver", "designer", "green"],
+    "tags": [
+      "pendant",
+      "tourmaline",
+      "sterling-silver",
+      "designer",
+      "green"
+    ],
     "isFeatured": false,
     "sku": "SSP-TOU-001"
   },
@@ -76,11 +108,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Beautiful cushion-cut blue sapphire pendant with decorative sterling silver setting and white topaz bail.",
-    "images": ["/images/jewelry/silver-pendants/05 Sterling Silver Sapphire Round Pendant_1760422981926.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/05 Sterling Silver Sapphire Round Pendant_1760422981926.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/05 Sterling Silver Sapphire Round Pendant_1760422981926.webp",
     "inStock": true,
     "addedAt": "2024-12-05T00:00:00Z",
-    "tags": ["pendant", "sapphire", "sterling-silver", "designer", "blue"],
+    "tags": [
+      "pendant",
+      "sapphire",
+      "sterling-silver",
+      "designer",
+      "blue"
+    ],
     "isFeatured": false,
     "sku": "SSP-SAP-003"
   },
@@ -93,11 +133,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Radiant emerald-cut citrine pendant with white topaz accents in sterling silver. Perfect for everyday elegance.",
-    "images": ["/images/jewelry/silver-pendants/06 Sterling Silver Citrine Emerald Cut Pendant_1760422981926.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/06 Sterling Silver Citrine Emerald Cut Pendant_1760422981926.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/06 Sterling Silver Citrine Emerald Cut Pendant_1760422981926.webp",
     "inStock": true,
     "addedAt": "2024-12-06T00:00:00Z",
-    "tags": ["pendant", "citrine", "sterling-silver", "classic", "yellow"],
+    "tags": [
+      "pendant",
+      "citrine",
+      "sterling-silver",
+      "classic",
+      "yellow"
+    ],
     "isFeatured": false,
     "sku": "SSP-CIT-001"
   },
@@ -110,11 +158,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Vibrant oval green tourmaline pendant with ornate sterling silver setting and white topaz bail.",
-    "images": ["/images/jewelry/silver-pendants/07 Sterling Silver Tourmaline Oval Pendant_1760422981926.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/07 Sterling Silver Tourmaline Oval Pendant_1760422981926.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/07 Sterling Silver Tourmaline Oval Pendant_1760422981926.webp",
     "inStock": true,
     "addedAt": "2024-12-07T00:00:00Z",
-    "tags": ["pendant", "tourmaline", "sterling-silver", "designer", "green"],
+    "tags": [
+      "pendant",
+      "tourmaline",
+      "sterling-silver",
+      "designer",
+      "green"
+    ],
     "isFeatured": false,
     "sku": "SSP-TOU-002"
   },
@@ -127,11 +183,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Brilliant cushion-cut peridot pendant with decorative sterling silver setting and white topaz accents.",
-    "images": ["/images/jewelry/silver-pendants/08 Sterling Silver Peridot Cushion Pendant_1760422981927.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/08 Sterling Silver Peridot Cushion Pendant_1760422981927.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/08 Sterling Silver Peridot Cushion Pendant_1760422981927.webp",
     "inStock": true,
     "addedAt": "2024-12-08T00:00:00Z",
-    "tags": ["pendant", "peridot", "sterling-silver", "designer", "green"],
+    "tags": [
+      "pendant",
+      "peridot",
+      "sterling-silver",
+      "designer",
+      "green"
+    ],
     "isFeatured": false,
     "sku": "SSP-PER-001"
   },
@@ -144,11 +208,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Elegant pear-shaped garnet pendant in sterling silver. Classic design with rich deep red color.",
-    "images": ["/images/jewelry/silver-pendants/09 Sterling Silver Garnet Pear Pendant_1760422981927.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/09 Sterling Silver Garnet Pear Pendant_1760422981927.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/09 Sterling Silver Garnet Pear Pendant_1760422981927.webp",
     "inStock": true,
     "addedAt": "2024-12-09T00:00:00Z",
-    "tags": ["pendant", "garnet", "sterling-silver", "classic", "red"],
+    "tags": [
+      "pendant",
+      "garnet",
+      "sterling-silver",
+      "classic",
+      "red"
+    ],
     "isFeatured": false,
     "sku": "SSP-GAR-001"
   },
@@ -161,11 +233,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Beautiful oval Swiss blue topaz pendant with white topaz accents in sterling silver. Brilliant sky blue color.",
-    "images": ["/images/jewelry/silver-pendants/10 Sterling Silver Swiss Blue Topaz Oval Pendant_1760422981927.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/10 Sterling Silver Swiss Blue Topaz Oval Pendant_1760422981927.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/10 Sterling Silver Swiss Blue Topaz Oval Pendant_1760422981927.webp",
     "inStock": true,
     "addedAt": "2024-12-10T00:00:00Z",
-    "tags": ["pendant", "topaz", "sterling-silver", "classic", "blue"],
+    "tags": [
+      "pendant",
+      "topaz",
+      "sterling-silver",
+      "classic",
+      "blue"
+    ],
     "isFeatured": false,
     "sku": "SSP-TOP-002"
   },
@@ -178,11 +258,19 @@
     "metal": "Sterling Silver",
     "style": "Vintage",
     "description": "Vintage-inspired oval amethyst pendant with intricate filigree sterling silver work and white topaz accents.",
-    "images": ["/images/jewelry/silver-pendants/11 Sterling Silver Amethyst Vintage Pendant_1760422981927.jpg"],
+    "images": [
+      "/images/jewelry/silver-pendants/11 Sterling Silver Amethyst Vintage Pendant_1760422981927.jpg"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/11 Sterling Silver Amethyst Vintage Pendant_1760422981927.jpg",
     "inStock": true,
     "addedAt": "2024-12-11T00:00:00Z",
-    "tags": ["pendant", "amethyst", "sterling-silver", "vintage", "purple"],
+    "tags": [
+      "pendant",
+      "amethyst",
+      "sterling-silver",
+      "vintage",
+      "purple"
+    ],
     "isFeatured": true,
     "sku": "SSP-AME-001"
   },
@@ -195,11 +283,19 @@
     "metal": "Sterling Silver",
     "style": "Modern",
     "description": "Modern cushion-cut citrine pendant with geometric sterling silver design. Contemporary and stylish.",
-    "images": ["/images/jewelry/silver-pendants/12 Sterling Silver Citrine Cushion Pendant_1760422981927.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/12 Sterling Silver Citrine Cushion Pendant_1760422981927.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/12 Sterling Silver Citrine Cushion Pendant_1760422981927.webp",
     "inStock": true,
     "addedAt": "2024-12-12T00:00:00Z",
-    "tags": ["pendant", "citrine", "sterling-silver", "modern", "yellow"],
+    "tags": [
+      "pendant",
+      "citrine",
+      "sterling-silver",
+      "modern",
+      "yellow"
+    ],
     "isFeatured": false,
     "sku": "SSP-CIT-002"
   },
@@ -212,11 +308,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Classic round garnet pendant with beaded bezel setting and white topaz accents in sterling silver.",
-    "images": ["/images/jewelry/silver-pendants/13 Sterling Silver Garnet Round Pendant_1760422981928.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/13 Sterling Silver Garnet Round Pendant_1760422981928.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/13 Sterling Silver Garnet Round Pendant_1760422981928.webp",
     "inStock": true,
     "addedAt": "2024-12-13T00:00:00Z",
-    "tags": ["pendant", "garnet", "sterling-silver", "classic", "red"],
+    "tags": [
+      "pendant",
+      "garnet",
+      "sterling-silver",
+      "classic",
+      "red"
+    ],
     "isFeatured": false,
     "sku": "SSP-GAR-002"
   },
@@ -229,11 +333,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Elegant pear-shaped amethyst pendant in sterling silver with clean lines and brilliant purple color.",
-    "images": ["/images/jewelry/silver-pendants/14 Sterling Silver Amethyst Teardrop Pendant_1760422981928.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/14 Sterling Silver Amethyst Teardrop Pendant_1760422981928.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/14 Sterling Silver Amethyst Teardrop Pendant_1760422981928.webp",
     "inStock": true,
     "addedAt": "2024-12-14T00:00:00Z",
-    "tags": ["pendant", "amethyst", "sterling-silver", "classic", "purple"],
+    "tags": [
+      "pendant",
+      "amethyst",
+      "sterling-silver",
+      "classic",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSP-AME-002"
   },
@@ -246,11 +358,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Brilliant round peridot pendant with white topaz accents in sterling silver. Vibrant lime green color.",
-    "images": ["/images/jewelry/silver-pendants/15 Sterling Silver Peridot Round Pendant_1760422981928.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/15 Sterling Silver Peridot Round Pendant_1760422981928.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/15 Sterling Silver Peridot Round Pendant_1760422981928.webp",
     "inStock": true,
     "addedAt": "2024-12-15T00:00:00Z",
-    "tags": ["pendant", "peridot", "sterling-silver", "classic", "green"],
+    "tags": [
+      "pendant",
+      "peridot",
+      "sterling-silver",
+      "classic",
+      "green"
+    ],
     "isFeatured": false,
     "sku": "SSP-PER-002"
   },
@@ -263,11 +383,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Classic round blue topaz pendant with white topaz accents in sterling silver. Brilliant sky blue gemstone.",
-    "images": ["/images/jewelry/silver-pendants/16 Sterling Silver Blue Topaz Round Pendant_1760422981928.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/16 Sterling Silver Blue Topaz Round Pendant_1760422981928.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/16 Sterling Silver Blue Topaz Round Pendant_1760422981928.webp",
     "inStock": true,
     "addedAt": "2024-12-16T00:00:00Z",
-    "tags": ["pendant", "topaz", "sterling-silver", "classic", "blue"],
+    "tags": [
+      "pendant",
+      "topaz",
+      "sterling-silver",
+      "classic",
+      "blue"
+    ],
     "isFeatured": false,
     "sku": "SSP-TOP-003"
   },
@@ -280,11 +408,19 @@
     "metal": "Sterling Silver",
     "style": "Classic",
     "description": "Beautiful oval amethyst pendant with white topaz accents in sterling silver. Deep purple gemstone with brilliant clarity.",
-    "images": ["/images/jewelry/silver-pendants/17 Sterling Silver Amethyst Oval Pendant_1760422981929.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/17 Sterling Silver Amethyst Oval Pendant_1760422981929.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/17 Sterling Silver Amethyst Oval Pendant_1760422981929.webp",
     "inStock": true,
     "addedAt": "2024-12-17T00:00:00Z",
-    "tags": ["pendant", "amethyst", "sterling-silver", "classic", "purple"],
+    "tags": [
+      "pendant",
+      "amethyst",
+      "sterling-silver",
+      "classic",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSP-AME-003"
   },
@@ -297,11 +433,19 @@
     "metal": "Sterling Silver",
     "style": "Minimalist",
     "description": "Simple oval garnet pendant in sterling silver with bezel setting. Clean, minimalist design with rich red color.",
-    "images": ["/images/jewelry/silver-pendants/18 Sterling Silver Garnet Oval Pendant_1760422981929.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/18 Sterling Silver Garnet Oval Pendant_1760422981929.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/18 Sterling Silver Garnet Oval Pendant_1760422981929.webp",
     "inStock": true,
     "addedAt": "2024-12-18T00:00:00Z",
-    "tags": ["pendant", "garnet", "sterling-silver", "minimalist", "red"],
+    "tags": [
+      "pendant",
+      "garnet",
+      "sterling-silver",
+      "minimalist",
+      "red"
+    ],
     "isFeatured": false,
     "sku": "SSP-GAR-003"
   },
@@ -314,11 +458,19 @@
     "metal": "Sterling Silver",
     "style": "Modern",
     "description": "Contemporary infinity design citrine pendant with white topaz accents in sterling silver. Modern and elegant.",
-    "images": ["/images/jewelry/silver-pendants/19 Sterling Silver Citrine Minimalist Pendant_1760422981929.webp"],
+    "images": [
+      "/images/jewelry/silver-pendants/19 Sterling Silver Citrine Minimalist Pendant_1760422981929.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-pendants/19 Sterling Silver Citrine Minimalist Pendant_1760422981929.webp",
     "inStock": true,
     "addedAt": "2024-12-19T00:00:00Z",
-    "tags": ["pendant", "citrine", "sterling-silver", "modern", "yellow"],
+    "tags": [
+      "pendant",
+      "citrine",
+      "sterling-silver",
+      "modern",
+      "yellow"
+    ],
     "isFeatured": false,
     "sku": "SSP-CIT-003"
   }

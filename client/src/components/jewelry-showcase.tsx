@@ -8,7 +8,7 @@ const jewelryCollections = [
     image: "/images/jewelry/rings/blue-sapphire-solitaire.png",
     gemstone: "Blue Sapphire",
     metal: "Platinum",
-    price: "€5,850",
+    price: "$6,450",
     link: "/jewelry/rings",
     color: "text-sapphire"
   },
@@ -19,7 +19,7 @@ const jewelryCollections = [
     image: "/images/jewelry/golden-earrings/luxury_golden_earrin_9b93bfa3.jpg",
     gemstone: "Ceylon Gems",
     metal: "18K Yellow Gold",
-    price: "LKR 2,850,000",
+    price: "$9,500",
     link: "/jewelry/golden-earrings",
     color: "text-gold"
   },
@@ -30,7 +30,7 @@ const jewelryCollections = [
     image: "/images/jewelry/silver-pendants/sterling_silver_amet_8ff96308.jpg",
     gemstone: "Amethyst",
     metal: "Sterling Silver",
-    price: "$125 USD",
+    price: "$125",
     link: "/jewelry/silver-pendants",
     color: "text-purple-600"
   },
@@ -41,7 +41,7 @@ const jewelryCollections = [
     image: "/images/jewelry/bracelets/elegant_diamond_tenn_91f53b33.jpg",
     gemstone: "Diamonds",
     metal: "18K White Gold",
-    price: "€8,950",
+    price: "$9,850",
     link: "/jewelry/bracelets",
     color: "text-gray-400"
   },
@@ -52,7 +52,7 @@ const jewelryCollections = [
     image: "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png",
     gemstone: "Emerald",
     metal: "18K Yellow Gold",
-    price: "€4,250",
+    price: "$4,675",
     link: "/jewelry/golden-rings",
     color: "text-emerald-600"
   },
@@ -63,7 +63,7 @@ const jewelryCollections = [
     image: "/images/jewelry/silver-earrings/sterling_silver_amethyst_earrings_f8d18865.jpg",
     gemstone: "Amethyst",
     metal: "Sterling Silver",
-    price: "$185 USD",
+    price: "$185",
     link: "/jewelry/silver-earrings",
     color: "text-purple-600"
   },
@@ -74,7 +74,7 @@ const jewelryCollections = [
     image: "/images/jewelry/golden-pendants/professional_golden__6e080a57.jpg",
     gemstone: "Rare Ceylon Gem",
     metal: "18K Yellow Gold",
-    price: "LKR 1,650,000",
+    price: "$5,500",
     link: "/jewelry/golden-pendants",
     color: "text-gold"
   },
@@ -85,7 +85,7 @@ const jewelryCollections = [
     image: "/images/jewelry/silver-rings/sterling_silver_ring_4deb4d33.jpg",
     gemstone: "Natural Gemstone",
     metal: "Sterling Silver",
-    price: "$295 USD",
+    price: "$295",
     link: "/jewelry/silver-rings",
     color: "text-sapphire"
   },
@@ -96,7 +96,7 @@ const jewelryCollections = [
     image: "/images/jewelry/earrings/blue-sapphire-stud.png",
     gemstone: "Blue Sapphire",
     metal: "Platinum",
-    price: "€3,450",
+    price: "$3,800",
     link: "/jewelry/earrings",
     color: "text-sapphire"
   },
@@ -107,7 +107,7 @@ const jewelryCollections = [
     image: "/images/jewelry/pendants/sapphire-pendant.png",
     gemstone: "Ceylon Sapphire",
     metal: "18K White Gold",
-    price: "€2,850",
+    price: "$3,150",
     link: "/jewelry/pendants",
     color: "text-sapphire"
   },
@@ -118,7 +118,7 @@ const jewelryCollections = [
     image: "/images/jewelry/silver-bracelets/sterling_silver_bracelet_with_sapphire_chain_01a8c0a1.jpg",
     gemstone: "Blue Sapphire",
     metal: "Sterling Silver",
-    price: "$425 USD",
+    price: "$425",
     link: "/silver-bracelet",
     color: "text-sapphire"
   },
@@ -129,7 +129,7 @@ const jewelryCollections = [
     image: "/images/jewelry/golden-earrings/18k_yellow_gold_ruby_c62ddf33.jpg",
     gemstone: "Ruby",
     metal: "18K Yellow Gold",
-    price: "LKR 2,350,000",
+    price: "$7,850",
     link: "/jewelry/golden-earrings",
     color: "text-ruby"
   }

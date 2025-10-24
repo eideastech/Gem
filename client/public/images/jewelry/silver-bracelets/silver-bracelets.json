@@ -8,11 +8,20 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Elegant men's sterling silver tennis bracelet featuring oval London blue topaz gemstones. A sophisticated piece with brilliant azure stones.",
-    "images": ["/images/jewelry/silver-bracelets/01 Men's Silver Bracelet with London Blue Topaz_1760430456372.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/01 Men's Silver Bracelet with London Blue Topaz_1760430456372.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/01 Men's Silver Bracelet with London Blue Topaz_1760430456372.webp",
     "inStock": true,
     "addedAt": "2024-12-01T00:00:00Z",
-    "tags": ["bracelet", "topaz", "sterling-silver", "tennis", "blue", "mens"],
+    "tags": [
+      "bracelet",
+      "topaz",
+      "sterling-silver",
+      "tennis",
+      "blue",
+      "mens"
+    ],
     "isFeatured": true,
     "sku": "SSB-TOP-001",
     "details": {
@@ -29,11 +38,20 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Premium men's sterling silver tennis bracelet with graduated round London blue topaz stones. Contemporary design with brilliant color.",
-    "images": ["/images/jewelry/silver-bracelets/02 Men's Silver Bracelet with London Blue Topaz_1760430456373.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/02 Men's Silver Bracelet with London Blue Topaz_1760430456373.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/02 Men's Silver Bracelet with London Blue Topaz_1760430456373.webp",
     "inStock": true,
     "addedAt": "2024-12-02T00:00:00Z",
-    "tags": ["bracelet", "topaz", "sterling-silver", "tennis", "blue", "mens"],
+    "tags": [
+      "bracelet",
+      "topaz",
+      "sterling-silver",
+      "tennis",
+      "blue",
+      "mens"
+    ],
     "isFeatured": true,
     "sku": "SSB-TOP-002",
     "details": {
@@ -50,11 +68,20 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Stunning unisex tennis bracelet featuring 41 carats of rich garnet gemstones in sterling silver. Bold statement piece with deep red color.",
-    "images": ["/images/jewelry/silver-bracelets/03 Silver Garnet 41.00 ct Bracelet (Unisex)_1760430456373.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/03 Silver Garnet 41.00 ct Bracelet (Unisex)_1760430456373.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/03 Silver Garnet 41.00 ct Bracelet (Unisex)_1760430456373.webp",
     "inStock": true,
     "addedAt": "2024-12-03T00:00:00Z",
-    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red", "unisex"],
+    "tags": [
+      "bracelet",
+      "garnet",
+      "sterling-silver",
+      "tennis",
+      "red",
+      "unisex"
+    ],
     "isFeatured": true,
     "sku": "SSB-GAR-001",
     "details": {
@@ -71,11 +98,19 @@
     "metal": "Sterling Silver",
     "style": "Modern",
     "description": "Modern sterling silver bracelet with 17.50 carats of cushion-cut citrine gemstones. Warm golden tones in a contemporary setting.",
-    "images": ["/images/jewelry/silver-bracelets/04 Silver Citrine Bracelet 17.50 ct_1760430456373.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/04 Silver Citrine Bracelet 17.50 ct_1760430456373.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/04 Silver Citrine Bracelet 17.50 ct_1760430456373.webp",
     "inStock": true,
     "addedAt": "2024-12-04T00:00:00Z",
-    "tags": ["bracelet", "citrine", "sterling-silver", "modern", "yellow"],
+    "tags": [
+      "bracelet",
+      "citrine",
+      "sterling-silver",
+      "modern",
+      "yellow"
+    ],
     "isFeatured": false,
     "sku": "SSB-CIT-001",
     "details": {
@@ -92,11 +127,19 @@
     "metal": "Sterling Silver",
     "style": "Modern",
     "description": "Elegant sterling silver bracelet with cushion-cut amethyst gemstones. Modern design with warm golden undertones and purple hues.",
-    "images": ["/images/jewelry/silver-bracelets/05 Silver Amethyst Bracelet_1760430456373.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/05 Silver Amethyst Bracelet_1760430456373.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/05 Silver Amethyst Bracelet_1760430456373.webp",
     "inStock": true,
     "addedAt": "2024-12-05T00:00:00Z",
-    "tags": ["bracelet", "amethyst", "sterling-silver", "modern", "purple"],
+    "tags": [
+      "bracelet",
+      "amethyst",
+      "sterling-silver",
+      "modern",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSB-AME-001",
     "details": {
@@ -113,11 +156,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Designer sterling silver bracelet featuring 16.60 carats of oval amethyst with intricate filigree work and white topaz accents.",
-    "images": ["/images/jewelry/silver-bracelets/06 Silver Amethyst 16.60 ct Bracelet_1760430456374.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/06 Silver Amethyst 16.60 ct Bracelet_1760430456374.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/06 Silver Amethyst 16.60 ct Bracelet_1760430456374.webp",
     "inStock": true,
     "addedAt": "2024-12-06T00:00:00Z",
-    "tags": ["bracelet", "amethyst", "sterling-silver", "designer", "purple"],
+    "tags": [
+      "bracelet",
+      "amethyst",
+      "sterling-silver",
+      "designer",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSB-AME-002",
     "details": {
@@ -134,11 +185,19 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Classic tennis bracelet with 16 carats of oval citrine gemstones in sterling silver. Brilliant golden-yellow stones with prong settings.",
-    "images": ["/images/jewelry/silver-bracelets/07 Silver Citrine Bracelet 16.00 ct_1760430456374.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/07 Silver Citrine Bracelet 16.00 ct_1760430456374.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/07 Silver Citrine Bracelet 16.00 ct_1760430456374.webp",
     "inStock": true,
     "addedAt": "2024-12-07T00:00:00Z",
-    "tags": ["bracelet", "citrine", "sterling-silver", "tennis", "yellow"],
+    "tags": [
+      "bracelet",
+      "citrine",
+      "sterling-silver",
+      "tennis",
+      "yellow"
+    ],
     "isFeatured": false,
     "sku": "SSB-CIT-002",
     "details": {
@@ -155,11 +214,19 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Luxurious designer bracelet with 16 carats of amethyst in an intricate floral pattern with white topaz accents. Statement piece.",
-    "images": ["/images/jewelry/silver-bracelets/08 Silver 16.00 ct Amethyst Bracelet_1760430456374.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/08 Silver 16.00 ct Amethyst Bracelet_1760430456374.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/08 Silver 16.00 ct Amethyst Bracelet_1760430456374.webp",
     "inStock": true,
     "addedAt": "2024-12-08T00:00:00Z",
-    "tags": ["bracelet", "amethyst", "sterling-silver", "designer", "purple"],
+    "tags": [
+      "bracelet",
+      "amethyst",
+      "sterling-silver",
+      "designer",
+      "purple"
+    ],
     "isFeatured": true,
     "sku": "SSB-AME-003",
     "details": {
@@ -176,11 +243,19 @@
     "metal": "Sterling Silver",
     "style": "Modern",
     "description": "Modern sterling silver bracelet with princess-cut garnet gemstones in bezel settings. Clean lines with rich red color.",
-    "images": ["/images/jewelry/silver-bracelets/09 Silver Garnet Bracelet_1760430456374.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/09 Silver Garnet Bracelet_1760430456374.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/09 Silver Garnet Bracelet_1760430456374.webp",
     "inStock": true,
     "addedAt": "2024-12-09T00:00:00Z",
-    "tags": ["bracelet", "garnet", "sterling-silver", "modern", "red"],
+    "tags": [
+      "bracelet",
+      "garnet",
+      "sterling-silver",
+      "modern",
+      "red"
+    ],
     "isFeatured": false,
     "sku": "SSB-GAR-002",
     "details": {
@@ -197,11 +272,20 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Unisex tennis bracelet with 14 carats of oval peridot gemstones. Vibrant lime-green color in a classic setting.",
-    "images": ["/images/jewelry/silver-bracelets/10 Silver Peridot 14.00 ct Bracelet (Unisex)_1760430456375.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/10 Silver Peridot 14.00 ct Bracelet (Unisex)_1760430456375.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/10 Silver Peridot 14.00 ct Bracelet (Unisex)_1760430456375.webp",
     "inStock": true,
     "addedAt": "2024-12-10T00:00:00Z",
-    "tags": ["bracelet", "peridot", "sterling-silver", "tennis", "green", "unisex"],
+    "tags": [
+      "bracelet",
+      "peridot",
+      "sterling-silver",
+      "tennis",
+      "green",
+      "unisex"
+    ],
     "isFeatured": false,
     "sku": "SSB-PER-001",
     "details": {
@@ -218,11 +302,20 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Classic unisex tennis bracelet featuring 17.80 carats of heart-shaped garnet gemstones. Romantic design with deep red stones.",
-    "images": ["/images/jewelry/silver-bracelets/11 Silver Garnet 17.80 ct Tennis Bracelet (Unisex)_1760430456375.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/11 Silver Garnet 17.80 ct Tennis Bracelet (Unisex)_1760430456375.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/11 Silver Garnet 17.80 ct Tennis Bracelet (Unisex)_1760430456375.webp",
     "inStock": true,
     "addedAt": "2024-12-11T00:00:00Z",
-    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red", "unisex"],
+    "tags": [
+      "bracelet",
+      "garnet",
+      "sterling-silver",
+      "tennis",
+      "red",
+      "unisex"
+    ],
     "isFeatured": true,
     "sku": "SSB-GAR-003",
     "details": {
@@ -239,11 +332,19 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Elegant tennis bracelet with 13 carats of emerald-cut amethyst gemstones. Classic design with brilliant purple stones.",
-    "images": ["/images/jewelry/silver-bracelets/12 Silver Amethyst 13.00 ct Bracelet_1760430456375.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/12 Silver Amethyst 13.00 ct Bracelet_1760430456375.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/12 Silver Amethyst 13.00 ct Bracelet_1760430456375.webp",
     "inStock": true,
     "addedAt": "2024-12-12T00:00:00Z",
-    "tags": ["bracelet", "amethyst", "sterling-silver", "tennis", "purple"],
+    "tags": [
+      "bracelet",
+      "amethyst",
+      "sterling-silver",
+      "tennis",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSB-AME-004",
     "details": {
@@ -260,11 +361,19 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Classic tennis bracelet with oval amethyst gemstones and white topaz accents. Elegant design with deep purple color.",
-    "images": ["/images/jewelry/silver-bracelets/13 Silver Amethyst Bracelet_1760430456375.jpg"],
+    "images": [
+      "/images/jewelry/silver-bracelets/13 Silver Amethyst Bracelet_1760430456375.jpg"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/13 Silver Amethyst Bracelet_1760430456375.jpg",
     "inStock": true,
     "addedAt": "2024-12-13T00:00:00Z",
-    "tags": ["bracelet", "amethyst", "sterling-silver", "tennis", "purple"],
+    "tags": [
+      "bracelet",
+      "amethyst",
+      "sterling-silver",
+      "tennis",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSB-AME-005",
     "details": {
@@ -281,11 +390,19 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Beautiful tennis bracelet with graduated oval garnet gemstones. Rich red color with brilliant clarity in sterling silver.",
-    "images": ["/images/jewelry/silver-bracelets/14 Silver Garnet Bracelet_1760430456375.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/14 Silver Garnet Bracelet_1760430456375.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/14 Silver Garnet Bracelet_1760430456375.webp",
     "inStock": true,
     "addedAt": "2024-12-14T00:00:00Z",
-    "tags": ["bracelet", "garnet", "sterling-silver", "tennis", "red"],
+    "tags": [
+      "bracelet",
+      "garnet",
+      "sterling-silver",
+      "tennis",
+      "red"
+    ],
     "isFeatured": false,
     "sku": "SSB-GAR-004",
     "details": {
@@ -302,11 +419,19 @@
     "metal": "Sterling Silver",
     "style": "Tennis",
     "description": "Classic tennis bracelet featuring oval peridot gemstones. Vibrant lime-green stones in a timeless sterling silver design.",
-    "images": ["/images/jewelry/silver-bracelets/15 Silver Peridot Bracelet_1760430456376.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/15 Silver Peridot Bracelet_1760430456376.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/15 Silver Peridot Bracelet_1760430456376.webp",
     "inStock": true,
     "addedAt": "2024-12-15T00:00:00Z",
-    "tags": ["bracelet", "peridot", "sterling-silver", "tennis", "green"],
+    "tags": [
+      "bracelet",
+      "peridot",
+      "sterling-silver",
+      "tennis",
+      "green"
+    ],
     "isFeatured": false,
     "sku": "SSB-PER-002",
     "details": {
@@ -323,11 +448,19 @@
     "metal": "Sterling Silver",
     "style": "Chain",
     "description": "Delicate chain bracelet with oval garnet gemstones and white topaz accents. Adjustable length with elegant design.",
-    "images": ["/images/jewelry/silver-bracelets/16 Silver Garnet Bracelet_1760430456376.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/16 Silver Garnet Bracelet_1760430456376.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/16 Silver Garnet Bracelet_1760430456376.webp",
     "inStock": true,
     "addedAt": "2024-12-16T00:00:00Z",
-    "tags": ["bracelet", "garnet", "sterling-silver", "chain", "red"],
+    "tags": [
+      "bracelet",
+      "garnet",
+      "sterling-silver",
+      "chain",
+      "red"
+    ],
     "isFeatured": false,
     "sku": "SSB-GAR-005",
     "details": {
@@ -344,11 +477,19 @@
     "metal": "Sterling Silver",
     "style": "Modern",
     "description": "Modern sterling silver bracelet with emerald-cut amethyst gemstones in bezel settings. Contemporary design with rich purple color.",
-    "images": ["/images/jewelry/silver-bracelets/17 Silver Amethyst Bracelet_1760430456376.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/17 Silver Amethyst Bracelet_1760430456376.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/17 Silver Amethyst Bracelet_1760430456376.webp",
     "inStock": true,
     "addedAt": "2024-12-17T00:00:00Z",
-    "tags": ["bracelet", "amethyst", "sterling-silver", "modern", "purple"],
+    "tags": [
+      "bracelet",
+      "amethyst",
+      "sterling-silver",
+      "modern",
+      "purple"
+    ],
     "isFeatured": false,
     "sku": "SSB-AME-006",
     "details": {
@@ -365,11 +506,20 @@
     "metal": "Sterling Silver",
     "style": "Designer",
     "description": "Exquisite designer bracelet featuring 12.64 carats of sky blue topaz and 10.32 carats of mystic quartz. Unique two-tone design with intricate scrollwork.",
-    "images": ["/images/jewelry/silver-bracelets/18 Silver Sky Blue Topaz 12.64 ct + Mystic Quartz 10.32 ct Bracelet_1760430456376.webp"],
+    "images": [
+      "/images/jewelry/silver-bracelets/18 Silver Sky Blue Topaz 12.64 ct + Mystic Quartz 10.32 ct Bracelet_1760430456376.webp"
+    ],
     "thumbnail": "/images/jewelry/silver-bracelets/18 Silver Sky Blue Topaz 12.64 ct + Mystic Quartz 10.32 ct Bracelet_1760430456376.webp",
     "inStock": true,
     "addedAt": "2024-12-18T00:00:00Z",
-    "tags": ["bracelet", "topaz", "quartz", "sterling-silver", "designer", "blue"],
+    "tags": [
+      "bracelet",
+      "topaz",
+      "quartz",
+      "sterling-silver",
+      "designer",
+      "blue"
+    ],
     "isFeatured": true,
     "sku": "SSB-MIX-001",
     "details": {

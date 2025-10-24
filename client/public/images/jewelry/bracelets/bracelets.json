@@ -2,8 +2,8 @@
   {
     "slug": "classic-diamond-tennis-bracelet",
     "name": "Classic Diamond Tennis Bracelet - 18K White Gold",
-    "price": 850000,
-    "currency": "LKR",
+    "price": 2833,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Diamond",
     "style": "Tennis",
@@ -16,7 +16,12 @@
     "sku": "BTB-DT-001",
     "inStock": true,
     "addedAt": "2024-01-15T00:00:00Z",
-    "tags": ["diamond", "tennis", "classic", "formal"],
+    "tags": [
+      "diamond",
+      "tennis",
+      "classic",
+      "formal"
+    ],
     "details": {
       "gemWeightCt": 2.5,
       "length": "7 inches",
@@ -28,8 +33,8 @@
   {
     "slug": "luxury-diamond-tennis-premium",
     "name": "Luxury Diamond Tennis Bracelet - Premium Collection",
-    "price": 1200000,
-    "currency": "LKR",
+    "price": 4000,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Diamond",
     "style": "Tennis",
@@ -42,7 +47,12 @@
     "sku": "BTB-DTP-002",
     "inStock": true,
     "addedAt": "2024-01-20T00:00:00Z",
-    "tags": ["diamond", "tennis", "premium", "luxury"],
+    "tags": [
+      "diamond",
+      "tennis",
+      "premium",
+      "luxury"
+    ],
     "details": {
       "gemWeightCt": 3.2,
       "length": "7.5 inches",
@@ -54,8 +64,8 @@
   {
     "slug": "emerald-gold-bracelet-elegant",
     "name": "Elegant Emerald Bracelet - 18K Yellow Gold",
-    "price": 680000,
-    "currency": "LKR",
+    "price": 2267,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Emerald",
     "style": "Chain",
@@ -68,7 +78,12 @@
     "sku": "BTB-EM-003",
     "inStock": true,
     "addedAt": "2024-01-25T00:00:00Z",
-    "tags": ["emerald", "gold", "elegant", "colored"],
+    "tags": [
+      "emerald",
+      "gold",
+      "elegant",
+      "colored"
+    ],
     "details": {
       "gemWeightCt": 4.8,
       "length": "7 inches",
@@ -80,8 +95,8 @@
   {
     "slug": "ceylon-emerald-bracelet-luxury",
     "name": "Ceylon Emerald Luxury Bracelet - 18K White Gold",
-    "price": 920000,
-    "currency": "LKR",
+    "price": 3067,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Emerald",
     "style": "Chain",
@@ -94,7 +109,12 @@
     "sku": "BTB-CEM-004",
     "inStock": true,
     "addedAt": "2024-02-01T00:00:00Z",
-    "tags": ["ceylon", "emerald", "luxury", "premium"],
+    "tags": [
+      "ceylon",
+      "emerald",
+      "luxury",
+      "premium"
+    ],
     "details": {
       "gemWeightCt": 5.2,
       "length": "7.5 inches",
@@ -106,8 +126,8 @@
   {
     "slug": "gold-gemstone-bracelet-multicolor",
     "name": "Multi-Gemstone Bracelet - 18K Rose Gold",
-    "price": 720000,
-    "currency": "LKR",
+    "price": 2400,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Mixed Gemstones",
     "style": "Chain",
@@ -120,7 +140,12 @@
     "sku": "BTB-MG-005",
     "inStock": true,
     "addedAt": "2024-02-05T00:00:00Z",
-    "tags": ["multicolor", "gemstones", "rose gold", "colorful"],
+    "tags": [
+      "multicolor",
+      "gemstones",
+      "rose gold",
+      "colorful"
+    ],
     "details": {
       "gemWeightCt": 6.1,
       "length": "7 inches",
@@ -132,8 +157,8 @@
   {
     "slug": "ceylon-sapphire-tennis-bracelet",
     "name": "Ceylon Blue Sapphire Tennis Bracelet - 18K White Gold",
-    "price": 980000,
-    "currency": "LKR",
+    "price": 3267,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Blue Sapphire",
     "style": "Tennis",
@@ -146,7 +171,12 @@
     "sku": "BTB-CBS-006",
     "inStock": true,
     "addedAt": "2024-02-10T00:00:00Z",
-    "tags": ["ceylon", "sapphire", "tennis", "blue"],
+    "tags": [
+      "ceylon",
+      "sapphire",
+      "tennis",
+      "blue"
+    ],
     "details": {
       "gemWeightCt": 8.5,
       "length": "7 inches",
@@ -158,8 +188,8 @@
   {
     "slug": "royal-sapphire-bracelet-elegant",
     "name": "Royal Sapphire Bracelet - 18K White Gold",
-    "price": 820000,
-    "currency": "LKR",
+    "price": 2733,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Blue Sapphire",
     "style": "Tennis",
@@ -172,7 +202,12 @@
     "sku": "BTB-RSB-007",
     "inStock": true,
     "addedAt": "2024-02-15T00:00:00Z",
-    "tags": ["royal", "sapphire", "elegant", "tennis"],
+    "tags": [
+      "royal",
+      "sapphire",
+      "elegant",
+      "tennis"
+    ],
     "details": {
       "gemWeightCt": 7.2,
       "length": "7.5 inches",
@@ -184,8 +219,8 @@
   {
     "slug": "ceylon-ruby-bracelet-vintage",
     "name": "Ceylon Ruby Vintage Bracelet - 18K Yellow Gold",
-    "price": 890000,
-    "currency": "LKR",
+    "price": 2967,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Ruby",
     "style": "Chain",
@@ -198,7 +233,12 @@
     "sku": "BTB-CRV-008",
     "inStock": true,
     "addedAt": "2024-02-20T00:00:00Z",
-    "tags": ["ceylon", "ruby", "vintage", "red"],
+    "tags": [
+      "ceylon",
+      "ruby",
+      "vintage",
+      "red"
+    ],
     "details": {
       "gemWeightCt": 6.8,
       "length": "7 inches",
@@ -210,8 +250,8 @@
   {
     "slug": "luxury-ruby-tennis-bracelet",
     "name": "Luxury Ruby Tennis Bracelet - 18K Rose Gold",
-    "price": 1050000,
-    "currency": "LKR",
+    "price": 3500,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Ruby",
     "style": "Tennis",
@@ -224,7 +264,12 @@
     "sku": "BTB-LRT-009",
     "inStock": true,
     "addedAt": "2024-02-25T00:00:00Z",
-    "tags": ["luxury", "ruby", "tennis", "rose gold"],
+    "tags": [
+      "luxury",
+      "ruby",
+      "tennis",
+      "rose gold"
+    ],
     "details": {
       "gemWeightCt": 9.1,
       "length": "7.5 inches",
@@ -236,8 +281,8 @@
   {
     "slug": "premium-gold-bracelet-mixed",
     "name": "Premium Mixed Gemstone Bracelet - 18K Gold",
-    "price": 760000,
-    "currency": "LKR",
+    "price": 2533,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Mixed Gemstones",
     "style": "Bangle",
@@ -250,7 +295,12 @@
     "sku": "BTB-PMG-010",
     "inStock": false,
     "addedAt": "2024-03-01T00:00:00Z",
-    "tags": ["premium", "mixed", "bangle", "statement"],
+    "tags": [
+      "premium",
+      "mixed",
+      "bangle",
+      "statement"
+    ],
     "details": {
       "gemWeightCt": 7.5,
       "length": "8 inches",

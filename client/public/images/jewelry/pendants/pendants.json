@@ -2,8 +2,8 @@
   {
     "slug": "classic-emerald-halo-pendant",
     "name": "Classic Emerald Halo Pendant",
-    "price": 285000,
-    "currency": "LKR",
+    "price": 950,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Emerald",
     "style": "Halo",
@@ -15,7 +15,12 @@
     "sku": "CEP-EH-001",
     "inStock": true,
     "addedAt": "2024-12-20T10:00:00Z",
-    "tags": ["emerald", "halo", "diamonds", "luxury"],
+    "tags": [
+      "emerald",
+      "halo",
+      "diamonds",
+      "luxury"
+    ],
     "details": {
       "gemWeightCt": 2.5,
       "chainLength": "18 inches",
@@ -26,8 +31,8 @@
   {
     "slug": "elegant-sapphire-drop-pendant",
     "name": "Elegant Blue Sapphire Drop Pendant",
-    "price": 195000,
-    "currency": "LKR",
+    "price": 650,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Blue Sapphire",
     "style": "Drop",
@@ -39,7 +44,12 @@
     "sku": "CEP-SD-002",
     "inStock": true,
     "addedAt": "2024-12-19T15:30:00Z",
-    "tags": ["sapphire", "drop", "elegant", "ceylon"],
+    "tags": [
+      "sapphire",
+      "drop",
+      "elegant",
+      "ceylon"
+    ],
     "details": {
       "gemWeightCt": 1.8,
       "chainLength": "16 inches",
@@ -50,8 +60,8 @@
   {
     "slug": "vintage-ruby-solitaire-pendant",
     "name": "Vintage Ruby Solitaire Pendant",
-    "price": 320000,
-    "currency": "LKR",
+    "price": 1067,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Ruby",
     "style": "Solitaire",
@@ -63,7 +73,12 @@
     "sku": "CEP-RS-003",
     "inStock": true,
     "addedAt": "2024-12-18T12:15:00Z",
-    "tags": ["ruby", "solitaire", "vintage", "collectors"],
+    "tags": [
+      "ruby",
+      "solitaire",
+      "vintage",
+      "collectors"
+    ],
     "details": {
       "gemWeightCt": 3.2,
       "chainLength": "20 inches",
@@ -74,8 +89,8 @@
   {
     "slug": "emerald-cut-solitaire-pendant",
     "name": "Emerald Cut Solitaire Pendant",
-    "price": 275000,
-    "currency": "LKR",
+    "price": 917,
+    "currency": "USD",
     "metal": "Platinum",
     "primaryGem": "Emerald",
     "style": "Solitaire",
@@ -87,7 +102,12 @@
     "sku": "CEP-ES-004",
     "inStock": true,
     "addedAt": "2024-12-17T09:45:00Z",
-    "tags": ["emerald", "emerald-cut", "platinum", "solitaire"],
+    "tags": [
+      "emerald",
+      "emerald-cut",
+      "platinum",
+      "solitaire"
+    ],
     "details": {
       "gemWeightCt": 2.1,
       "chainLength": "18 inches",
@@ -98,8 +118,8 @@
   {
     "slug": "art-deco-emerald-pendant",
     "name": "Art Deco Emerald Pendant",
-    "price": 380000,
-    "currency": "LKR",
+    "price": 1267,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Emerald",
     "style": "Vintage",
@@ -111,7 +131,12 @@
     "sku": "CEP-EV-005",
     "inStock": true,
     "addedAt": "2024-12-16T14:20:00Z",
-    "tags": ["emerald", "art-deco", "vintage", "rose-gold"],
+    "tags": [
+      "emerald",
+      "art-deco",
+      "vintage",
+      "rose-gold"
+    ],
     "details": {
       "gemWeightCt": 2.8,
       "chainLength": "16 inches",
@@ -122,8 +147,8 @@
   {
     "slug": "emerald-drop-geometric-pendant",
     "name": "Emerald Drop Geometric Pendant",
-    "price": 225000,
-    "currency": "LKR",
+    "price": 750,
+    "currency": "USD",
     "metal": "14K White Gold",
     "primaryGem": "Emerald",
     "style": "Geometric",
@@ -135,7 +160,12 @@
     "sku": "CEP-ED-006",
     "inStock": true,
     "addedAt": "2024-12-15T11:10:00Z",
-    "tags": ["emerald", "geometric", "modern", "minimalist"],
+    "tags": [
+      "emerald",
+      "geometric",
+      "modern",
+      "minimalist"
+    ],
     "details": {
       "gemWeightCt": 1.6,
       "chainLength": "18 inches",
@@ -146,8 +176,8 @@
   {
     "slug": "royal-blue-sapphire-pendant",
     "name": "Royal Blue Sapphire Pendant",
-    "price": 295000,
-    "currency": "LKR",
+    "price": 983,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Blue Sapphire",
     "style": "Solitaire",
@@ -159,7 +189,12 @@
     "sku": "CEP-BS-007",
     "inStock": true,
     "addedAt": "2024-12-14T16:35:00Z",
-    "tags": ["sapphire", "royal-blue", "investment", "ceylon"],
+    "tags": [
+      "sapphire",
+      "royal-blue",
+      "investment",
+      "ceylon"
+    ],
     "details": {
       "gemWeightCt": 2.9,
       "chainLength": "20 inches",
@@ -170,8 +205,8 @@
   {
     "slug": "sunshine-yellow-sapphire-pendant",
     "name": "Sunshine Yellow Sapphire Pendant",
-    "price": 165000,
-    "currency": "LKR",
+    "price": 550,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Yellow Sapphire",
     "style": "Solitaire",
@@ -183,7 +218,12 @@
     "sku": "CEP-YS-008",
     "inStock": true,
     "addedAt": "2024-12-13T13:25:00Z",
-    "tags": ["sapphire", "yellow", "warm", "golden"],
+    "tags": [
+      "sapphire",
+      "yellow",
+      "warm",
+      "golden"
+    ],
     "details": {
       "gemWeightCt": 1.9,
       "chainLength": "16 inches",
@@ -194,8 +234,8 @@
   {
     "slug": "romantic-pink-sapphire-pendant",
     "name": "Romantic Pink Sapphire Pendant",
-    "price": 210000,
-    "currency": "LKR",
+    "price": 700,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Pink Sapphire",
     "style": "Halo",
@@ -207,7 +247,12 @@
     "sku": "CEP-PS-009",
     "inStock": true,
     "addedAt": "2024-12-12T08:50:00Z",
-    "tags": ["sapphire", "pink", "romantic", "diamonds"],
+    "tags": [
+      "sapphire",
+      "pink",
+      "romantic",
+      "diamonds"
+    ],
     "details": {
       "gemWeightCt": 1.5,
       "chainLength": "18 inches",
@@ -218,8 +263,8 @@
   {
     "slug": "pure-white-sapphire-pendant",
     "name": "Pure White Sapphire Pendant",
-    "price": 145000,
-    "currency": "LKR",
+    "price": 483,
+    "currency": "USD",
     "metal": "Platinum",
     "primaryGem": "White Sapphire",
     "style": "Solitaire",
@@ -231,7 +276,12 @@
     "sku": "CEP-WS-010",
     "inStock": true,
     "addedAt": "2024-12-11T17:15:00Z",
-    "tags": ["sapphire", "white", "brilliant", "value"],
+    "tags": [
+      "sapphire",
+      "white",
+      "brilliant",
+      "value"
+    ],
     "details": {
       "gemWeightCt": 2.3,
       "chainLength": "20 inches",

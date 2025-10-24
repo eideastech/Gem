@@ -16,7 +16,13 @@
     "addedAt": "2024-01-01T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-TOP-001",
-    "tags": ["topaz", "sky-blue", "sterling-silver", "resizable", "solitaire"],
+    "tags": [
+      "topaz",
+      "sky-blue",
+      "sterling-silver",
+      "resizable",
+      "solitaire"
+    ],
     "details": {
       "gemWeightCt": 0.87,
       "ringSize": "Resizable 5-9",
@@ -40,7 +46,13 @@
     "addedAt": "2024-01-02T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-RUB-002",
-    "tags": ["ruby", "sterling-silver", "premium", "red", "classic"],
+    "tags": [
+      "ruby",
+      "sterling-silver",
+      "premium",
+      "red",
+      "classic"
+    ],
     "details": {
       "gemWeightCt": 0.65,
       "ringSize": "Size 7",
@@ -64,7 +76,13 @@
     "addedAt": "2024-01-03T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-CIT-003",
-    "tags": ["citrine", "yellow", "sterling-silver", "custom", "925"],
+    "tags": [
+      "citrine",
+      "yellow",
+      "sterling-silver",
+      "custom",
+      "925"
+    ],
     "details": {
       "gemWeightCt": 1.25,
       "ringSize": "Size 7",
@@ -88,7 +106,14 @@
     "addedAt": "2024-01-04T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-AME-004",
-    "tags": ["amethyst", "purple", "white-gold", "engagement", "emerald-cut", "diamond"],
+    "tags": [
+      "amethyst",
+      "purple",
+      "white-gold",
+      "engagement",
+      "emerald-cut",
+      "diamond"
+    ],
     "details": {
       "gemWeightCt": 3.12,
       "ringSize": "Size 6",
@@ -112,7 +137,12 @@
     "addedAt": "2024-01-05T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-AQU-005",
-    "tags": ["aquamarine", "blue", "sterling-silver", "resizable"],
+    "tags": [
+      "aquamarine",
+      "blue",
+      "sterling-silver",
+      "resizable"
+    ],
     "details": {
       "gemWeightCt": 0.87,
       "ringSize": "Resizable 5-9",
@@ -136,7 +166,13 @@
     "addedAt": "2024-01-06T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-RUB-006",
-    "tags": ["ruby", "red", "sterling-silver", "three-stone", "diamond"],
+    "tags": [
+      "ruby",
+      "red",
+      "sterling-silver",
+      "three-stone",
+      "diamond"
+    ],
     "details": {
       "gemWeightCt": 0.85,
       "ringSize": "Size 7",
@@ -160,7 +196,12 @@
     "addedAt": "2024-01-07T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-SAP-007",
-    "tags": ["sapphire", "blue", "sterling-silver", "solitaire"],
+    "tags": [
+      "sapphire",
+      "blue",
+      "sterling-silver",
+      "solitaire"
+    ],
     "details": {
       "gemWeightCt": 0.95,
       "ringSize": "Size 6",
@@ -184,7 +225,12 @@
     "addedAt": "2024-01-08T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-SAP-008",
-    "tags": ["sapphire", "blue", "sterling-silver", "1-carat"],
+    "tags": [
+      "sapphire",
+      "blue",
+      "sterling-silver",
+      "1-carat"
+    ],
     "details": {
       "gemWeightCt": 1.00,
       "ringSize": "Size 7",
@@ -208,7 +254,13 @@
     "addedAt": "2024-01-09T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-RUB-009",
-    "tags": ["ruby", "red", "sterling-silver", "premium", "minimalist"],
+    "tags": [
+      "ruby",
+      "red",
+      "sterling-silver",
+      "premium",
+      "minimalist"
+    ],
     "details": {
       "gemWeightCt": 1.00,
       "ringSize": "Size 6",
@@ -232,7 +284,12 @@
     "addedAt": "2024-01-10T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-SAP-010",
-    "tags": ["sapphire", "blue", "sterling-silver", "minimalist"],
+    "tags": [
+      "sapphire",
+      "blue",
+      "sterling-silver",
+      "minimalist"
+    ],
     "details": {
       "gemWeightCt": 1.20,
       "ringSize": "Size 7",
@@ -256,7 +313,13 @@
     "addedAt": "2024-01-11T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-TOP-011",
-    "tags": ["topaz", "blue", "sterling-silver", "emerald-cut", "diamond"],
+    "tags": [
+      "topaz",
+      "blue",
+      "sterling-silver",
+      "emerald-cut",
+      "diamond"
+    ],
     "details": {
       "gemWeightCt": 1.05,
       "ringSize": "Size 6",
@@ -280,7 +343,12 @@
     "addedAt": "2024-01-12T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-CHR-012",
-    "tags": ["chrome-diopside", "green", "sterling-silver", "statement"],
+    "tags": [
+      "chrome-diopside",
+      "green",
+      "sterling-silver",
+      "statement"
+    ],
     "details": {
       "gemWeightCt": 1.50,
       "ringSize": "Size 7",
@@ -304,7 +372,14 @@
     "addedAt": "2024-01-13T00:00:00Z",
     "isFeatured": true,
     "sku": "SR-TAN-013",
-    "tags": ["tanzanite", "purple", "blue", "sterling-silver", "halo", "diamond"],
+    "tags": [
+      "tanzanite",
+      "purple",
+      "blue",
+      "sterling-silver",
+      "halo",
+      "diamond"
+    ],
     "details": {
       "gemWeightCt": 1.50,
       "ringSize": "Size 7",
@@ -328,7 +403,13 @@
     "addedAt": "2024-01-14T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-GAR-014",
-    "tags": ["garnet", "red", "sterling-silver", "twist", "diamond"],
+    "tags": [
+      "garnet",
+      "red",
+      "sterling-silver",
+      "twist",
+      "diamond"
+    ],
     "details": {
       "gemWeightCt": 2.05,
       "ringSize": "Size 7",
@@ -352,7 +433,12 @@
     "addedAt": "2024-01-15T00:00:00Z",
     "isFeatured": false,
     "sku": "SR-CHR-015",
-    "tags": ["chrome-diopside", "green", "sterling-silver", "solitaire"],
+    "tags": [
+      "chrome-diopside",
+      "green",
+      "sterling-silver",
+      "solitaire"
+    ],
     "details": {
       "gemWeightCt": 2.15,
       "ringSize": "Size 6",

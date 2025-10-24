@@ -13,7 +13,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": true,
-    "images": ["/images/jewelry/ruby-jewelry/vintage-ruby-cocktail-ring.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/vintage-ruby-cocktail-ring.webp"
+    ],
     "description": "Stunning vintage cocktail ring featuring a vibrant ruby centerstone with elegant gold setting and accent stones.",
     "details": {
       "caratWeight": "2.5 ct",
@@ -23,7 +25,13 @@
       "origin": "Myanmar (Burma)",
       "setting": "Prong"
     },
-    "tags": ["ruby", "cocktail ring", "vintage", "gold", "statement ring"],
+    "tags": [
+      "ruby",
+      "cocktail ring",
+      "vintage",
+      "gold",
+      "statement ring"
+    ],
     "altText": "Luxury Vintage Ruby Cocktail Ring"
   },
   {
@@ -40,7 +48,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": false,
-    "images": ["/images/jewelry/ruby-jewelry/thai-ruby-tennis-necklace.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/thai-ruby-tennis-necklace.webp"
+    ],
     "description": "Elegant tennis necklace showcasing Thai rubies surrounded by brilliant diamonds in white gold.",
     "details": {
       "caratWeight": "3.2 ct total",
@@ -51,7 +61,13 @@
       "setting": "Halo",
       "length": "16 inches"
     },
-    "tags": ["ruby", "tennis necklace", "thai ruby", "white gold", "diamonds"],
+    "tags": [
+      "ruby",
+      "tennis necklace",
+      "thai ruby",
+      "white gold",
+      "diamonds"
+    ],
     "altText": "Luxury Thai Ruby Tennis Necklace"
   },
   {
@@ -68,7 +84,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": true,
-    "images": ["/images/jewelry/ruby-jewelry/ruby-diamond-bracelet.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/ruby-diamond-bracelet.webp"
+    ],
     "description": "Exquisite tennis bracelet featuring oval rubies encircled by brilliant diamonds in white gold.",
     "details": {
       "caratWeight": "8.5 ct total",
@@ -79,7 +97,13 @@
       "setting": "Halo",
       "length": "7.5 inches"
     },
-    "tags": ["ruby", "diamond", "bracelet", "tennis bracelet", "white gold"],
+    "tags": [
+      "ruby",
+      "diamond",
+      "bracelet",
+      "tennis bracelet",
+      "white gold"
+    ],
     "altText": "Luxury Ruby Diamond Bracelet"
   },
   {
@@ -96,7 +120,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": true,
-    "images": ["/images/jewelry/ruby-jewelry/star-ruby-pendant.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/star-ruby-pendant.webp"
+    ],
     "description": "Rare star ruby pendant showcasing the mesmerizing asterism effect in elegant yellow gold setting.",
     "details": {
       "caratWeight": "6.8 ct",
@@ -106,7 +132,13 @@
       "origin": "Sri Lanka",
       "setting": "Bezel"
     },
-    "tags": ["star ruby", "pendant", "yellow gold", "rare", "asterism"],
+    "tags": [
+      "star ruby",
+      "pendant",
+      "yellow gold",
+      "rare",
+      "asterism"
+    ],
     "altText": "Luxury Star Ruby Pendant"
   },
   {
@@ -123,7 +155,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": false,
-    "images": ["/images/jewelry/ruby-jewelry/ruby-drop-earrings.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/ruby-drop-earrings.webp"
+    ],
     "description": "Sophisticated drop earrings featuring oval rubies surrounded by diamonds with elegant leverback closures.",
     "details": {
       "caratWeight": "1.4 ct total",
@@ -133,7 +167,13 @@
       "origin": "Myanmar (Burma)",
       "setting": "Halo"
     },
-    "tags": ["ruby", "drop earrings", "white gold", "diamonds", "leverback"],
+    "tags": [
+      "ruby",
+      "drop earrings",
+      "white gold",
+      "diamonds",
+      "leverback"
+    ],
     "altText": "Luxury Ruby Drop Earrings"
   },
   {
@@ -150,7 +190,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": false,
-    "images": ["/images/jewelry/ruby-jewelry/ruby-eternity-band.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/ruby-eternity-band.webp"
+    ],
     "description": "Timeless eternity band alternating brilliant rubies and diamonds in white gold setting.",
     "details": {
       "caratWeight": "0.9 ct total",
@@ -160,7 +202,13 @@
       "origin": "Thailand",
       "setting": "Shared Prong"
     },
-    "tags": ["ruby", "eternity band", "white gold", "diamonds", "wedding band"],
+    "tags": [
+      "ruby",
+      "eternity band",
+      "white gold",
+      "diamonds",
+      "wedding band"
+    ],
     "altText": "Luxury Ruby Eternity Band"
   },
   {
@@ -177,7 +225,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": true,
-    "images": ["/images/jewelry/ruby-jewelry/ruby-flower-brooch.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/ruby-flower-brooch.webp"
+    ],
     "description": "Magnificent vintage floral brooch with cushion-cut rubies and brilliant diamonds in intricate white gold design.",
     "details": {
       "caratWeight": "12.5 ct total",
@@ -188,7 +238,14 @@
       "setting": "Prong",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "brooch", "flower", "vintage", "white gold", "diamonds"],
+    "tags": [
+      "ruby",
+      "brooch",
+      "flower",
+      "vintage",
+      "white gold",
+      "diamonds"
+    ],
     "altText": "Luxury Ruby Flower Brooch"
   },
   {
@@ -205,7 +262,9 @@
     "inStock": true,
     "addedAt": "2025-10-15",
     "isFeatured": false,
-    "images": ["/images/jewelry/ruby-jewelry/ruby-cufflinks.webp"],
+    "images": [
+      "/images/jewelry/ruby-jewelry/ruby-cufflinks.webp"
+    ],
     "description": "Luxurious cufflinks featuring square-cut rubies surrounded by brilliant diamonds in white gold.",
     "details": {
       "caratWeight": "2.8 ct total",
@@ -215,7 +274,13 @@
       "origin": "Mozambique",
       "setting": "Halo"
     },
-    "tags": ["ruby", "cufflinks", "white gold", "diamonds", "men's jewelry"],
+    "tags": [
+      "ruby",
+      "cufflinks",
+      "white gold",
+      "diamonds",
+      "men's jewelry"
+    ],
     "altText": "Luxury Ruby Cufflinks"
   }
 ]

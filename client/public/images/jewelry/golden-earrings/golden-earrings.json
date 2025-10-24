@@ -2,19 +2,26 @@
   {
     "slug": "emerald-stud-18k-yellow-gold",
     "name": "18K Yellow Gold 2.80 ct Emerald Stud Earrings",
-    "price": 2450000,
-    "currency": "LKR",
+    "price": 8167,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Emerald",
     "style": "Stud",
-    "images": ["/images/jewelry/golden-earrings/emerald-stud.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/emerald-stud.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/emerald-stud.webp",
     "description": "Exquisite 18K yellow gold stud earrings featuring stunning 2.80-carat emeralds in classic round cut with secure post backs.",
     "inStock": true,
     "addedAt": "2024-01-15T00:00:00Z",
     "isFeatured": true,
     "sku": "GE-EM-18KY-001",
-    "tags": ["emerald", "yellow-gold", "stud", "luxury"],
+    "tags": [
+      "emerald",
+      "yellow-gold",
+      "stud",
+      "luxury"
+    ],
     "details": {
       "gemWeightCt": "2.80",
       "cut": "Round",
@@ -30,19 +37,26 @@
   {
     "slug": "ruby-drop-18k-white-gold",
     "name": "18K White Gold 3.40 ct Ruby Drop Earrings",
-    "price": 2985000,
-    "currency": "LKR",
+    "price": 9950,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Ruby",
     "style": "Drop",
-    "images": ["/images/jewelry/golden-earrings/ruby-drop.jpg"],
+    "images": [
+      "/images/jewelry/golden-earrings/ruby-drop.jpg"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/ruby-drop.jpg",
     "description": "Elegant 18K white gold drop earrings featuring vibrant 3.40-carat oval rubies with diamond accents in a sophisticated drop design.",
     "inStock": true,
     "addedAt": "2024-01-16T00:00:00Z",
     "isFeatured": true,
     "sku": "GE-RU-18KW-002",
-    "tags": ["ruby", "white-gold", "drop", "luxury"],
+    "tags": [
+      "ruby",
+      "white-gold",
+      "drop",
+      "luxury"
+    ],
     "details": {
       "gemWeightCt": "3.40",
       "cut": "Oval",
@@ -58,19 +72,26 @@
   {
     "slug": "sapphire-halo-18k-rose-gold",
     "name": "18K Rose Gold 2.95 ct Sapphire Halo Earrings",
-    "price": 1875000,
-    "currency": "LKR",
+    "price": 6250,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Sapphire",
     "style": "Halo",
-    "images": ["/images/jewelry/golden-earrings/sapphire-halo.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/sapphire-halo.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/sapphire-halo.webp",
     "description": "Beautiful 18K rose gold halo earrings showcasing brilliant 2.95-carat blue sapphires surrounded by sparkling diamond halos.",
     "inStock": true,
     "addedAt": "2024-01-17T00:00:00Z",
     "isFeatured": true,
     "sku": "GE-SA-18KR-003",
-    "tags": ["sapphire", "rose-gold", "halo", "diamonds"],
+    "tags": [
+      "sapphire",
+      "rose-gold",
+      "halo",
+      "diamonds"
+    ],
     "details": {
       "gemWeightCt": "2.95",
       "cut": "Round Brilliant",
@@ -86,19 +107,26 @@
   {
     "slug": "tanzanite-chandelier-18k-white-gold",
     "name": "18K White Gold 4.20 ct Tanzanite Chandelier Earrings",
-    "price": 3250000,
-    "currency": "LKR",
+    "price": 10833,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Tanzanite",
     "style": "Chandelier",
-    "images": ["/images/jewelry/golden-earrings/luxury_golden_earrin_a9b2b1e5.jpg"],
+    "images": [
+      "/images/jewelry/golden-earrings/luxury_golden_earrin_a9b2b1e5.jpg"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/luxury_golden_earrin_a9b2b1e5.jpg",
     "description": "Magnificent 18K white gold chandelier earrings featuring rare 4.20-carat tanzanites with intricate diamond details in a dramatic design.",
     "inStock": true,
     "addedAt": "2024-01-18T00:00:00Z",
     "isFeatured": true,
     "sku": "GE-TZ-18KW-004",
-    "tags": ["tanzanite", "white-gold", "chandelier", "rare"],
+    "tags": [
+      "tanzanite",
+      "white-gold",
+      "chandelier",
+      "rare"
+    ],
     "details": {
       "gemWeightCt": "4.20",
       "cut": "Cushion",
@@ -114,19 +142,26 @@
   {
     "slug": "emerald-huggie-18k-yellow-gold",
     "name": "18K Yellow Gold 1.85 ct Emerald Huggie Earrings",
-    "price": 1685000,
-    "currency": "LKR",
+    "price": 5617,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Emerald",
     "style": "Huggie",
-    "images": ["/images/jewelry/golden-earrings/emerald-huggie.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/emerald-huggie.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/emerald-huggie.webp",
     "description": "Sophisticated 18K yellow gold huggie earrings featuring brilliant 1.85-carat emeralds in a modern close-fitting design.",
     "inStock": true,
     "addedAt": "2024-01-19T00:00:00Z",
     "isFeatured": false,
     "sku": "GE-EM-18KY-005",
-    "tags": ["emerald", "yellow-gold", "huggie", "modern"],
+    "tags": [
+      "emerald",
+      "yellow-gold",
+      "huggie",
+      "modern"
+    ],
     "details": {
       "gemWeightCt": "1.85",
       "cut": "Emerald Cut",
@@ -142,19 +177,26 @@
   {
     "slug": "tsavorite-cluster-18k-white-gold",
     "name": "18K White Gold 3.60 ct Tsavorite Cluster Earrings",
-    "price": 2180000,
-    "currency": "LKR",
+    "price": 7267,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Tsavorite",
     "style": "Cluster",
-    "images": ["/images/jewelry/golden-earrings/tsavorite-cluster.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/tsavorite-cluster.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/tsavorite-cluster.webp",
     "description": "Stunning 18K white gold cluster earrings featuring rare 3.60-carat tsavorite garnets in an elegant floral cluster arrangement.",
     "inStock": true,
     "addedAt": "2024-01-20T00:00:00Z",
     "isFeatured": false,
     "sku": "GE-TS-18KW-006",
-    "tags": ["tsavorite", "white-gold", "cluster", "rare"],
+    "tags": [
+      "tsavorite",
+      "white-gold",
+      "cluster",
+      "rare"
+    ],
     "details": {
       "gemWeightCt": "3.60",
       "cut": "Round Brilliant",
@@ -170,19 +212,26 @@
   {
     "slug": "tourmaline-vintage-18k-rose-gold",
     "name": "18K Rose Gold 2.75 ct Tourmaline Vintage Earrings",
-    "price": 1565000,
-    "currency": "LKR",
+    "price": 5217,
+    "currency": "USD",
     "metal": "18K Rose Gold",
     "primaryGem": "Tourmaline",
     "style": "Vintage",
-    "images": ["/images/jewelry/golden-earrings/tourmaline-vintage.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/tourmaline-vintage.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/tourmaline-vintage.webp",
     "description": "Charming 18K rose gold vintage-style earrings featuring beautiful 2.75-carat pink tourmalines with intricate milgrain detailing.",
     "inStock": true,
     "addedAt": "2024-01-21T00:00:00Z",
     "isFeatured": false,
     "sku": "GE-TO-18KR-007",
-    "tags": ["tourmaline", "rose-gold", "vintage", "milgrain"],
+    "tags": [
+      "tourmaline",
+      "rose-gold",
+      "vintage",
+      "milgrain"
+    ],
     "details": {
       "gemWeightCt": "2.75",
       "cut": "Oval",
@@ -198,19 +247,26 @@
   {
     "slug": "citrine-geometric-18k-yellow-gold",
     "name": "18K Yellow Gold 4.50 ct Citrine Geometric Earrings",
-    "price": 1245000,
-    "currency": "LKR",
+    "price": 4150,
+    "currency": "USD",
     "metal": "18K Yellow Gold",
     "primaryGem": "Citrine",
     "style": "Geometric",
-    "images": ["/images/jewelry/golden-earrings/citrine-geometric.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/citrine-geometric.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/citrine-geometric.webp",
     "description": "Modern 18K yellow gold geometric earrings featuring vibrant 4.50-carat citrines in contemporary angular settings.",
     "inStock": true,
     "addedAt": "2024-01-22T00:00:00Z",
     "isFeatured": false,
     "sku": "GE-CI-18KY-008",
-    "tags": ["citrine", "yellow-gold", "geometric", "modern"],
+    "tags": [
+      "citrine",
+      "yellow-gold",
+      "geometric",
+      "modern"
+    ],
     "details": {
       "gemWeightCt": "4.50",
       "cut": "Emerald Cut",
@@ -226,19 +282,26 @@
   {
     "slug": "amethyst-teardrop-18k-white-gold",
     "name": "18K White Gold 3.85 ct Amethyst Teardrop Earrings",
-    "price": 1485000,
-    "currency": "LKR",
+    "price": 4950,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Amethyst",
     "style": "Teardrop",
-    "images": ["/images/jewelry/golden-earrings/amethyst-teardrop.webp"],
+    "images": [
+      "/images/jewelry/golden-earrings/amethyst-teardrop.webp"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/amethyst-teardrop.webp",
     "description": "Elegant 18K white gold teardrop earrings featuring magnificent 3.85-carat amethysts in graceful pear-shaped settings.",
     "inStock": true,
     "addedAt": "2024-01-23T00:00:00Z",
     "isFeatured": false,
     "sku": "GE-AM-18KW-009",
-    "tags": ["amethyst", "white-gold", "teardrop", "elegant"],
+    "tags": [
+      "amethyst",
+      "white-gold",
+      "teardrop",
+      "elegant"
+    ],
     "details": {
       "gemWeightCt": "3.85",
       "cut": "Pear",
@@ -254,19 +317,26 @@
   {
     "slug": "sapphire-tennis-18k-white-gold",
     "name": "18K White Gold 5.25 ct Sapphire Tennis Earrings",
-    "price": 3685000,
-    "currency": "LKR",
+    "price": 12283,
+    "currency": "USD",
     "metal": "18K White Gold",
     "primaryGem": "Sapphire",
     "style": "Tennis",
-    "images": ["/images/jewelry/golden-earrings/luxury_golden_earrin_fa12895f.jpg"],
+    "images": [
+      "/images/jewelry/golden-earrings/luxury_golden_earrin_fa12895f.jpg"
+    ],
     "thumbnail": "/images/jewelry/golden-earrings/luxury_golden_earrin_fa12895f.jpg",
     "description": "Spectacular 18K white gold tennis earrings featuring a continuous line of 5.25-carat blue sapphires in graduated sizes.",
     "inStock": true,
     "addedAt": "2024-01-24T00:00:00Z",
     "isFeatured": true,
     "sku": "GE-SA-18KW-010",
-    "tags": ["sapphire", "white-gold", "tennis", "graduated"],
+    "tags": [
+      "sapphire",
+      "white-gold",
+      "tennis",
+      "graduated"
+    ],
     "details": {
       "gemWeightCt": "5.25",
       "cut": "Round Brilliant",

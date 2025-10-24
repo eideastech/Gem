@@ -34,10 +34,6 @@ export default function BraceletDetailPage() {
     }
     return `${currency} ${price.toLocaleString()}`;
   };
-      return `$${price.toLocaleString()}`;
-    }
-    return `${currency} ${price.toLocaleString()}`;
-  };
 
   const getMetalColorClass = (metal: string) => {
     const metalLower = metal.toLowerCase();

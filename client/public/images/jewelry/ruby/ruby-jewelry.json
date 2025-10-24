@@ -22,7 +22,16 @@
       "setting": "Halo",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "engagement", "white gold", "luxury", "burmese", "oval", "halo"],
+    "tags": [
+      "ruby",
+      "red",
+      "engagement",
+      "white gold",
+      "luxury",
+      "burmese",
+      "oval",
+      "halo"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -49,7 +58,16 @@
       "length": "16 inches",
       "certification": "AGL Certified"
     },
-    "tags": ["ruby", "red", "tennis", "necklace", "yellow gold", "luxury", "thai", "round"],
+    "tags": [
+      "ruby",
+      "red",
+      "tennis",
+      "necklace",
+      "yellow gold",
+      "luxury",
+      "thai",
+      "round"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -76,7 +94,16 @@
       "setting": "Four Prong",
       "certification": "Gübelin Certified"
     },
-    "tags": ["ruby", "red", "stud", "earrings", "platinum", "luxury", "mozambique", "cushion"],
+    "tags": [
+      "ruby",
+      "red",
+      "stud",
+      "earrings",
+      "platinum",
+      "luxury",
+      "mozambique",
+      "cushion"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -103,7 +130,16 @@
       "length": "7 inches",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "diamond", "bracelet", "rose gold", "luxury", "oval", "alternating"],
+    "tags": [
+      "ruby",
+      "red",
+      "diamond",
+      "bracelet",
+      "rose gold",
+      "luxury",
+      "oval",
+      "alternating"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -130,7 +166,16 @@
       "setting": "Cluster",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "vintage", "cocktail", "yellow gold", "cluster", "emerald cut", "statement"],
+    "tags": [
+      "ruby",
+      "red",
+      "vintage",
+      "cocktail",
+      "yellow gold",
+      "cluster",
+      "emerald cut",
+      "statement"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -156,7 +201,16 @@
       "setting": "Bezel",
       "certification": "AGL Certified"
     },
-    "tags": ["ruby", "red", "star", "pendant", "silver", "cabochon", "asterism", "myanmar"],
+    "tags": [
+      "ruby",
+      "red",
+      "star",
+      "pendant",
+      "silver",
+      "cabochon",
+      "asterism",
+      "myanmar"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -182,7 +236,16 @@
       "setting": "Three Stone",
       "certification": "Gübelin Certified"
     },
-    "tags": ["ruby", "red", "pigeon blood", "platinum", "luxury", "cushion", "burmese", "investment"],
+    "tags": [
+      "ruby",
+      "red",
+      "pigeon blood",
+      "platinum",
+      "luxury",
+      "cushion",
+      "burmese",
+      "investment"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -208,7 +271,16 @@
       "setting": "Lever Back",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "drop", "earrings", "white gold", "pear", "diamond", "elegant"],
+    "tags": [
+      "ruby",
+      "red",
+      "drop",
+      "earrings",
+      "white gold",
+      "pear",
+      "diamond",
+      "elegant"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -234,7 +306,16 @@
       "setting": "Channel",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "eternity", "band", "yellow gold", "round", "channel", "wedding"],
+    "tags": [
+      "ruby",
+      "red",
+      "eternity",
+      "band",
+      "yellow gold",
+      "round",
+      "channel",
+      "wedding"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -260,7 +341,16 @@
       "setting": "Prong and Pavé",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "flower", "brooch", "rose gold", "diamond", "artistic", "vintage"],
+    "tags": [
+      "ruby",
+      "red",
+      "flower",
+      "brooch",
+      "rose gold",
+      "diamond",
+      "artistic",
+      "vintage"
+    ],
     "inStock": true,
     "isFeatured": false
   },
@@ -286,7 +376,16 @@
       "length": "18 inches",
       "certification": "Gübelin Certified"
     },
-    "tags": ["ruby", "red", "statement", "necklace", "platinum", "diamond", "graduated", "luxury"],
+    "tags": [
+      "ruby",
+      "red",
+      "statement",
+      "necklace",
+      "platinum",
+      "diamond",
+      "graduated",
+      "luxury"
+    ],
     "inStock": true,
     "isFeatured": true
   },
@@ -312,7 +411,16 @@
       "setting": "Bezel",
       "certification": "GIA Certified"
     },
-    "tags": ["ruby", "red", "cufflinks", "white gold", "oval", "formal", "men", "luxury"],
+    "tags": [
+      "ruby",
+      "red",
+      "cufflinks",
+      "white gold",
+      "oval",
+      "formal",
+      "men",
+      "luxury"
+    ],
     "inStock": true,
     "isFeatured": false
   }
