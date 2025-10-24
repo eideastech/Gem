@@ -1,10 +1,11 @@
 import { Link } from "wouter";
 import { Filter, Grid, List, ChevronDown, Upload } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { ObjectUploader } from "@/components/ObjectUploader";
 import type { UploadResult } from "@uppy/core";
 import { useToast } from "@/hooks/use-toast";
+import { ImageViewer } from "@/components/ImageViewer";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
 import padparadschaSapphireImage from "@assets/pad-sap_1756208350600.webp";
 import pinkSapphireImage from "@assets/pink-saper_1756208607238.webp";
@@ -50,7 +51,52 @@ export default function CeylonBlueSapphire() {
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
   const [uploadedImages, setUploadedImages] = useState<string[]>([]);
+  const [hoveredProduct, setHoveredProduct] = useState<number | null>(null);
+  const [hoveredElement, setHoveredElement] = useState<HTMLElement | null>(null);
+  const [isMobile, setIsMobile] = useState(false);
+  const hoverTimerRef = useRef<NodeJS.Timeout | null>(null);
   const { toast } = useToast();
+
+  // Detect mobile devices
+  useEffect(() => {
+    const checkMobile = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    checkMobile();
+    window.addEventListener("resize", checkMobile);
+    return () => window.removeEventListener("resize", checkMobile);
+  }, []);
+
+  const handleProductHover = (productId: number, element: HTMLElement) => {
+    if (isMobile) return; // Don't show on hover for mobile
+    
+    // Clear any existing timer
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+    }
+    
+    // Set a small delay before showing viewer
+    hoverTimerRef.current = setTimeout(() => {
+      setHoveredProduct(productId);
+      setHoveredElement(element);
+    }, 300);
+  };
+
+  const handleProductLeave = () => {
+    if (hoverTimerRef.current) {
+      clearTimeout(hoverTimerRef.current);
+    }
+    setHoveredProduct(null);
+    setHoveredElement(null);
+  };
+
+  const handleProductClick = (e: React.MouseEvent, productId: number, element: HTMLElement) => {
+    if (isMobile) {
+      e.preventDefault();
+      setHoveredProduct(productId);
+      setHoveredElement(element);
+    }
+  };
 
   // Handle getting upload parameters
   const handleGetUploadParameters = async () => {
@@ -429,12 +475,18 @@ export default function CeylonBlueSapphire() {
                 href={`/gems/blue-sapphire/ceylon-blue-sapphire-${sapphire.carat.replace('.', '-')}-cts`}
                 className={`gem-tile ${viewMode === "list" ? "flex" : ""} block hover:shadow-xl transition-shadow duration-200 cursor-pointer`}
                 data-testid={`gem-card-${sapphire.id}`}
+                onClick={(e) => handleProductClick(e, sapphire.id, e.currentTarget)}
               >
                 {viewMode === "grid" ? (
                   // Grid View - Large Image Display Layout
                   <>
                     {/* Large Image Section */}
-                    <div className="gem-tile-image-container">
+                    <div 
+                      className="gem-tile-image-container"
+                      onMouseEnter={(e) => handleProductHover(sapphire.id, e.currentTarget)}
+                      onMouseLeave={handleProductLeave}
+                      data-testid={`gem-image-container-${sapphire.id}`}
+                    >
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
@@ -482,7 +534,12 @@ export default function CeylonBlueSapphire() {
                 ) : (
                   // List View - Horizontal Layout with Large Image
                   <>
-                    <div className="gem-tile-image-container-list">
+                    <div 
+                      className="gem-tile-image-container-list"
+                      onMouseEnter={(e) => handleProductHover(sapphire.id, e.currentTarget)}
+                      onMouseLeave={handleProductLeave}
+                      data-testid={`gem-image-container-${sapphire.id}`}
+                    >
                       <img 
                         src={sapphire.image} 
                         alt={sapphire.name}
@@ -588,6 +645,20 @@ export default function CeylonBlueSapphire() {
           </button>
         </div>
       </div>
+
+      {/* Image Viewer */}
+      {hoveredProduct !== null && hoveredElement && (
+        <ImageViewer
+          images={[ceylonSapphires.find(s => s.id === hoveredProduct)?.image || ""]}
+          initialIndex={0}
+          onClose={() => {
+            setHoveredProduct(null);
+            setHoveredElement(null);
+          }}
+          triggerElement={hoveredElement}
+          isMobile={isMobile}
+        />
+      )}
     </div>
   );
 }
