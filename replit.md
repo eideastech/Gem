@@ -6,6 +6,16 @@ Manidara (operated by Luminous Nexus Pvt Ltd) is a luxury e-commerce platform de
 
 ## Recent Changes (October 2025)
 
+### Interactive Image Viewer (October 24, 2025)
+Implemented interactive image viewer across all product collection pages:
+- **Desktop**: Hover over product images for 300ms to open zoom viewer with pan/drag support
+- **Mobile**: Tap product images to open fullscreen viewer
+- **Features**: Mouse wheel zoom (1x-4x), click-and-drag panning, keyboard navigation (arrows, Escape)
+- **Smart Positioning**: Fixed viewport positioning with collision detection, auto-adapts to viewport size
+- **Shared Hook**: All components use `useImageViewer` hook for consistent behavior and proper cleanup
+- **Pages**: Available on all Ceylon Gems and Jewelry collection pages (not on detail pages)
+- **Components**: `ImageViewer.tsx`, `useImageViewer.ts` hook, integrated in `MinimalProductCard.tsx`
+
 ### USD Currency Standardization (October 24, 2025)
 All product pricing standardized to USD format across the entire application:
 - **JSON Data Files**: Converted all 24 product data files from LKR to USD (~300:1 conversion ratio)
