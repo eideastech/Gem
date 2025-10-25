@@ -6,6 +6,18 @@ Manidara (operated by Luminous Nexus Pvt Ltd) is a luxury e-commerce platform de
 
 ## Recent Changes (October 2025)
 
+### Location-Based Price Visibility (October 25, 2025)
+Implemented geolocation-based price visibility that hides prices for users from Sri Lanka:
+- **IP-Based Detection**: Uses ipapi.co free API to detect user's country
+- **Conservative Approach**: Prices hidden by default until geolocation confirms non-LK location
+- **Error Handling**: On API failure, prices remain hidden to ensure policy compliance
+- **No Price Flash**: Initialization with 'UNKNOWN' state prevents brief exposure of prices
+- **USD Format**: All prices display in clean USD format ($X,XXX)
+- **Coverage**: Applied across all product cards (MinimalProductCard, ProductCard) and 23+ detail pages
+- **Components**: `LocationContext.tsx`, `geolocation.ts`, integrated throughout jewelry and gem pages
+- **Testing**: E2E tests confirm no price flash, correct price display, and proper error handling
+- **Architect Recommendations**: Consider localStorage caching, monitor API reliability, add automated failure tests
+
 ### Product Image Magnifier on Detail Pages (October 24, 2025)
 Implemented interactive image magnifier for jewelry detail pages with in-place zoom and pan capabilities:
 - **Desktop**: Hover over product images to activate magnified lens view with smooth zoom/pan
