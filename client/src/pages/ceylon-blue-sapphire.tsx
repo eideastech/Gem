@@ -1,10 +1,7 @@
 import { Link } from "wouter";
-import { Filter, Grid, List, ChevronDown, Upload } from "lucide-react";
+import { Filter, Grid, List, ChevronDown } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { ObjectUploader } from "@/components/ObjectUploader";
-import type { UploadResult } from "@uppy/core";
-import { useToast } from "@/hooks/use-toast";
 import { ImageViewer } from "@/components/ImageViewer";
 import { useImageViewer } from "@/hooks/use-image-viewer";
 import ceylonSapphireImage from "@assets/Obrazek_04.12.2022_v_21.04_1755801061035.webp";
@@ -51,9 +48,7 @@ export default function CeylonBlueSapphire() {
   const [sortBy, setSortBy] = useState("featured");
   const [viewMode, setViewMode] = useState("grid");
   const [showFilters, setShowFilters] = useState(false);
-  const [uploadedImages, setUploadedImages] = useState<string[]>([]);
   const [hoveredProduct, setHoveredProduct] = useState<number | null>(null);
-  const { toast } = useToast();
   
   const { 
     showViewer, 
@@ -78,76 +73,6 @@ export default function CeylonBlueSapphire() {
   const onProductClick = (e: React.MouseEvent, productId: number, element: HTMLElement) => {
     setHoveredProduct(productId);
     handleClick(e, element);
-  };
-
-  // Handle getting upload parameters
-  const handleGetUploadParameters = async () => {
-    try {
-      const response = await fetch("/api/gems/upload", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-      });
-      
-      if (!response.ok) {
-        throw new Error("Failed to get upload URL");
-      }
-      
-      const data = await response.json();
-      return {
-        method: "PUT" as const,
-        url: data.uploadURL,
-      };
-    } catch (error) {
-      console.error("Error getting upload parameters:", error);
-      toast({
-        title: "Upload Error",
-        description: "Failed to prepare upload. Please try again.",
-        variant: "destructive",
-      });
-      throw error;
-    }
-  };
-
-  // Handle upload completion
-  const handleUploadComplete = async (result: UploadResult<Record<string, unknown>, Record<string, unknown>>) => {
-    try {
-      if (result.successful && result.successful.length > 0) {
-        const uploadedFile = result.successful[0];
-        const imageURL = uploadedFile.uploadURL;
-        
-        // Set image metadata on the server
-        const response = await fetch("/api/gems/images", {
-          method: "PUT",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({ imageURL }),
-        });
-        
-        if (!response.ok) {
-          throw new Error("Failed to set image metadata");
-        }
-        
-        const data = await response.json();
-        
-        // Add to uploaded images list for preview
-        setUploadedImages(prev => [...prev, data.objectPath]);
-        
-        toast({
-          title: "Upload Successful",
-          description: "Your gem image has been uploaded and is now available in the showcase.",
-        });
-      }
-    } catch (error) {
-      console.error("Error handling upload completion:", error);
-      toast({
-        title: "Upload Error",
-        description: "Upload completed but failed to process. Please try again.",
-        variant: "destructive",
-      });
-    }
   };
 
   return (
@@ -563,61 +488,6 @@ export default function CeylonBlueSapphire() {
               </Link>
             ))}
           </div>
-        </div>
-
-        {/* Gem Image Upload Section */}
-        <div className="border-t border-gray-200 mt-12 pt-8">
-          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6 mb-8">
-            <div className="text-center">
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Add Your Sapphire to the Showcase</h3>
-              <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
-                Upload high-quality images of your Ceylon Blue Sapphires to showcase them in our professional gallery. 
-                Share your precious gemstones with fellow collectors and enthusiasts.
-              </p>
-              
-              <div className="flex justify-center">
-                <ObjectUploader
-                  maxNumberOfFiles={1}
-                  maxFileSize={10485760} // 10MB
-                  onGetUploadParameters={handleGetUploadParameters}
-                  onComplete={handleUploadComplete}
-                  buttonClassName="bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-3 rounded-lg transition-all duration-200 hover:shadow-md flex items-center gap-2"
-                >
-                  <Upload size={20} />
-                  Upload Sapphire Image
-                </ObjectUploader>
-              </div>
-              
-              <div className="mt-4 text-sm text-gray-500">
-                Supported formats: JPG, PNG, WebP • Max size: 10MB
-              </div>
-            </div>
-          </div>
-
-          {/* Uploaded Images Preview */}
-          {uploadedImages.length > 0 && (
-            <div className="mb-8">
-              <h4 className="text-lg font-semibold text-gray-900 mb-4">Recently Uploaded</h4>
-              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-                {uploadedImages.map((imagePath, index) => (
-                  <div key={index} className="bg-white rounded-lg shadow-md overflow-hidden" data-testid={`uploaded-image-${index}`}>
-                    <img 
-                      src={imagePath} 
-                      alt={`Uploaded sapphire ${index + 1}`}
-                      className="w-full h-32 object-cover"
-                      onError={(e) => {
-                        // Fallback for object storage images
-                        e.currentTarget.src = imagePath.startsWith('/objects/') ? imagePath : `/objects/${imagePath}`;
-                      }}
-                    />
-                    <div className="p-2">
-                      <p className="text-xs text-gray-600">Recently Added</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
         </div>
 
         {/* Load More Button */}
