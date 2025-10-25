@@ -138,8 +138,6 @@ export default function BraceletDetailPage() {
     );
   }
 
-  const convertedPrice = Math.round(bracelet.price / 300); // LKR to USD conversion
-
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-8">
@@ -196,14 +194,13 @@ export default function BraceletDetailPage() {
               <h1 className="text-3xl font-bold text-gray-900 mb-2" data-testid="bracelet-title">
                 {bracelet.name}
               </h1>
-              <div className="flex items-center gap-4 mb-6">
-                <span className="text-2xl font-bold text-gray-900" data-testid="bracelet-price">
-                  ${convertedPrice.toLocaleString()}
-                </span>
-                <span className="text-lg text-gray-500" data-testid="bracelet-price-lkr">
-                  {formatPrice(bracelet.price, bracelet.currency)}
-                </span>
-              </div>
+              {showPrices && (
+                <div className="flex items-center gap-4 mb-6">
+                  <span className="text-2xl font-bold text-gray-900" data-testid="bracelet-price">
+                    {formatPrice(bracelet.price, bracelet.currency)}
+                  </span>
+                </div>
+              )}
             </div>
 
             {/* Badges */}

@@ -18,19 +18,24 @@ export async function detectUserLocation(): Promise<{ country: string; countryCo
     
     return {
       country: data.country_name || 'Unknown',
-      countryCode: data.country_code || 'XX',
+      countryCode: data.country_code || 'UNKNOWN',
     };
   } catch (error) {
     console.error('Geolocation detection error:', error);
-    // Default to showing prices if detection fails
+    // Default to hiding prices if detection fails (conservative approach)
     return {
       country: 'Unknown',
-      countryCode: 'XX',
+      countryCode: 'UNKNOWN',
     };
   }
 }
 
-export function shouldShowPrices(countryCode: string): boolean {
+export function shouldShowPrices(countryCode: string, isLoading: boolean): boolean {
+  // Hide prices while loading or if country code is not yet determined
+  if (isLoading || !countryCode || countryCode === 'UNKNOWN') {
+    return false;
+  }
+  
   // Hide prices for Sri Lanka (LK)
   return countryCode !== 'LK';
 }

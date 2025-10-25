@@ -10,7 +10,7 @@ const LocationContext = createContext<LocationContextType | undefined>(undefined
 export function LocationProvider({ children }: { children: ReactNode }) {
   const [locationData, setLocationData] = useState<LocationData>({
     country: '',
-    countryCode: '',
+    countryCode: 'UNKNOWN',
     isLoading: true,
     error: null,
   });
@@ -26,9 +26,10 @@ export function LocationProvider({ children }: { children: ReactNode }) {
           error: null,
         });
       } catch (error) {
+        // Conservatively hide prices on error
         setLocationData({
           country: 'Unknown',
-          countryCode: 'XX',
+          countryCode: 'UNKNOWN',
           isLoading: false,
           error: 'Failed to detect location',
         });
@@ -38,7 +39,7 @@ export function LocationProvider({ children }: { children: ReactNode }) {
     fetchLocation();
   }, []);
 
-  const showPrices = shouldShowPrices(locationData.countryCode);
+  const showPrices = shouldShowPrices(locationData.countryCode, locationData.isLoading);
 
   return (
     <LocationContext.Provider value={{ ...locationData, showPrices }}>

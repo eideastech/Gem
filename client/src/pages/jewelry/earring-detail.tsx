@@ -126,8 +126,6 @@ export default function EarringDetailPage() {
     );
   }
 
-  const convertedPrice = Math.round(earring.price / 300); // LKR to USD conversion
-
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-8">
@@ -186,14 +184,13 @@ export default function EarringDetailPage() {
               >
                 {earring.name}
               </h1>
-              <div className="flex items-center gap-4 mb-4">
-                <span className="text-3xl font-bold text-gray-900" data-testid="earring-price">
-                  ${convertedPrice.toLocaleString()}
-                </span>
-                <span className="text-sm text-gray-500">
-                  ({formatPrice(earring.price, earring.currency)})
-                </span>
-              </div>
+              {showPrices && (
+                <div className="flex items-center gap-4 mb-4">
+                  <span className="text-3xl font-bold text-gray-900" data-testid="earring-price">
+                    {formatPrice(earring.price, earring.currency)}
+                  </span>
+                </div>
+              )}
               
               {/* Stock Status */}
               <div className="flex items-center gap-2 mb-6">

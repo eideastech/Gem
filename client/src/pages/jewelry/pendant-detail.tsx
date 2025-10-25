@@ -126,8 +126,6 @@ export default function PendantDetailPage() {
     );
   }
 
-  const convertedPrice = Math.round(pendant.price / 300); // LKR to USD conversion
-
   return (
     <div className="min-h-screen bg-white">
       <div className="container mx-auto px-4 py-8">
@@ -182,14 +180,13 @@ export default function PendantDetailPage() {
               <h1 className="text-3xl font-bold text-gray-900 mb-2" data-testid="pendant-title">
                 {pendant.name}
               </h1>
-              <div className="flex items-center gap-3 mb-4">
-                <span className="text-3xl font-bold text-gray-900" data-testid="pendant-price">
-                  ${convertedPrice.toLocaleString()}
-                </span>
-                <span className="text-lg text-gray-500">
-                  ({formatPrice(pendant.price, pendant.currency)})
-                </span>
-              </div>
+              {showPrices && (
+                <div className="flex items-center gap-3 mb-4">
+                  <span className="text-3xl font-bold text-gray-900" data-testid="pendant-price">
+                    {formatPrice(pendant.price, pendant.currency)}
+                  </span>
+                </div>
+              )}
             </div>
 
             {/* Badges */}
