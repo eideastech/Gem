@@ -8,10 +8,12 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
 import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
+import { useLocation } from "@/contexts/LocationContext";
 
 export default function EarringDetailPage() {
   const [match, params] = useRoute('/jewelry/earrings/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
+  const { showPrices } = useLocation();
   const slug = params?.slug;
 
   // Fetch earrings data

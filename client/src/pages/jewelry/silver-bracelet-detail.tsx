@@ -9,6 +9,7 @@ import { Skeleton } from '@/components/ui/skeleton'
 import { ChevronLeft, ChevronRight, Star, Share2 } from 'lucide-react'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MinimalProductCard from '@/components/MinimalProductCard'
+import { useLocation } from "@/contexts/LocationContext";
 
 interface SilverBracelet {
   slug: string;
@@ -37,6 +38,7 @@ export default function SilverBraceletDetail() {
   const [, params] = useRoute('/jewelry/silver-bracelets/:slug')
   const [currentImageIndex, setCurrentImageIndex] = useState(0)
   const [quantity, setQuantity] = useState(1)
+  const { showPrices } = useLocation();
   
   const { data: bracelets, isLoading } = useQuery<SilverBracelet[]>({
     queryKey: ['/images/jewelry/silver-bracelets/silver-bracelets.json'],
@@ -189,9 +191,11 @@ export default function SilverBraceletDetail() {
               {bracelet.name}
             </h1>
             <div className="flex items-center space-x-4 mb-4">
-              <span className="text-2xl font-bold text-blue-600" data-testid={`bracelet-price-${bracelet.slug}`}>
-                {formatPrice(bracelet.price, bracelet.currency)}
-              </span>
+              {showPrices && (
+                <span className="text-2xl font-bold text-blue-600" data-testid={`bracelet-price-${bracelet.slug}`}>
+                  {formatPrice(bracelet.price, bracelet.currency)}
+                </span>
+              )}
               {!bracelet.inStock && (
                 <Badge variant="secondary">Out of Stock</Badge>
               )}

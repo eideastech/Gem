@@ -7,11 +7,13 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { useLocation } from "@/contexts/LocationContext";
 
 export default function GoldenBraceletDetailPage() {
   const [match, params] = useRoute('/jewelry/golden-bracelets/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const slug = params?.slug;
+  const { showPrices } = useLocation();
 
   // Fetch golden bracelets data
   const { data: bracelets = [], isLoading, error } = useQuery<Bracelet[]>({
@@ -178,9 +180,11 @@ export default function GoldenBraceletDetailPage() {
               </div>
             </div>
 
-            <div className="border-t border-b py-4">
-              <p className="text-4xl font-bold text-gray-900">{formatPrice(bracelet.price, bracelet.currency)}</p>
-            </div>
+            {showPrices && (
+              <div className="border-t border-b py-4">
+                <p className="text-4xl font-bold text-gray-900">{formatPrice(bracelet.price, bracelet.currency)}</p>
+              </div>
+            )}
 
             <div className="space-y-4">
               <div className="flex flex-wrap gap-2">

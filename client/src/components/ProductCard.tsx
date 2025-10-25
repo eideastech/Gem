@@ -1,11 +1,14 @@
 import { Link } from "wouter";
 import type { Ring } from "@shared/schema";
+import { useLocation } from "@/contexts/LocationContext";
 
 interface ProductCardProps {
   ring: Ring;
 }
 
 export default function ProductCard({ ring }: ProductCardProps) {
+  const { showPrices } = useLocation();
+  
   const formatPrice = (price: number, currency: string) => {
     if (currency === "USD") {
       return `$${price.toLocaleString()}`;
@@ -109,21 +112,23 @@ export default function ProductCard({ ring }: ProductCardProps) {
             </span>
           </div>
           
-          {/* Price */}
-          <div className="flex items-center justify-between">
-            <p 
-              className="text-xl font-bold text-gray-900"
-              data-testid={`ring-price-${ring.slug}`}
-            >
-              {formatPrice(ring.price, ring.currency)}
-            </p>
-            
-            {ring.details?.gemWeightCt && (
-              <span className="text-sm text-gray-500">
-                {ring.details.gemWeightCt} ct
-              </span>
-            )}
-          </div>
+          {/* Price - Hidden for Sri Lanka */}
+          {showPrices && (
+            <div className="flex items-center justify-between">
+              <p 
+                className="text-xl font-bold text-gray-900"
+                data-testid={`ring-price-${ring.slug}`}
+              >
+                {formatPrice(ring.price, ring.currency)}
+              </p>
+              
+              {ring.details?.gemWeightCt && (
+                <span className="text-sm text-gray-500">
+                  {ring.details.gemWeightCt} ct
+                </span>
+              )}
+            </div>
+          )}
           
           {/* Ring Size if available */}
           {ring.details?.ringSize && (

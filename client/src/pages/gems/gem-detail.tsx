@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Award, CheckCircle, Shield, Zap } from "lucide-react";
+import { useLocation } from "@/contexts/LocationContext";
 
 interface GemProduct {
   id: number;
@@ -41,6 +42,7 @@ export default function GemDetailPage() {
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const gemType = params?.type || "";
   const slug = params?.slug || "";
+  const { showPrices } = useLocation();
   
   const gemInfo = gemTypeRoutes[gemType];
 
@@ -212,9 +214,11 @@ export default function GemDetailPage() {
               <h1 className="text-3xl font-bold text-gray-900 mb-2" data-testid="gem-name">
                 {gem.name}
               </h1>
-              <p className="text-2xl font-bold text-blue-600" data-testid="gem-price">
-                {formatPrice(gem.price)}
-              </p>
+              {showPrices && (
+                <p className="text-2xl font-bold text-blue-600" data-testid="gem-price">
+                  {formatPrice(gem.price)}
+                </p>
+              )}
             </div>
 
             {/* Key Details Badges */}

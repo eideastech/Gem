@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { useLocation } from "@/contexts/LocationContext";
 
 interface RedGemstoneJewelry {
   slug: string;
@@ -36,6 +37,7 @@ export default function RedGemstoneJewelryDetailPage() {
   const [match, params] = useRoute('/jewelry/red-gemstone-jewelry/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const slug = params?.slug;
+  const { showPrices } = useLocation();
 
   // Fetch red gemstone jewelry data
   const { data: jewelry = [], isLoading, error } = useQuery<RedGemstoneJewelry[]>({
@@ -227,9 +229,11 @@ export default function RedGemstoneJewelryDetailPage() {
               </h1>
               
               <div className="flex items-center gap-4 mb-6">
-                <span className="text-3xl font-bold text-gray-900">
-                  {formatPrice(item.price, item.currency)}
-                </span>
+                {showPrices && (
+                  <span className="text-3xl font-bold text-gray-900">
+                    {formatPrice(item.price, item.currency)}
+                  </span>
+                )}
                 {item.inStock ? (
                   <div className="flex items-center text-green-600">
                     <CheckCircle className="h-5 w-5 mr-1" />

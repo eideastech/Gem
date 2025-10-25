@@ -4,6 +4,7 @@ import { ArrowLeft, Heart, Star, Shield, Truck, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'wouter';
+import { useLocation } from "@/contexts/LocationContext";
 
 interface SapphireJewelry {
   slug: string;
@@ -33,6 +34,7 @@ interface SapphireJewelry {
 
 export default function SapphireJewelryDetailPage() {
   const { slug } = useParams();
+  const { showPrices } = useLocation();
 
   const { data: jewelry = [], isLoading } = useQuery<SapphireJewelry[]>({
     queryKey: ['/images/jewelry/sapphire/sapphire-jewelry.json'],
@@ -138,9 +140,11 @@ export default function SapphireJewelryDetailPage() {
                   </div>
                   <span className="text-sm text-gray-600">(12 reviews)</span>
                 </div>
-                <p className="text-3xl font-bold text-blue-900" data-testid="product-price">
-                  ${product.price.toLocaleString()}
-                </p>
+                {showPrices && (
+                  <p className="text-3xl font-bold text-blue-900" data-testid="product-price">
+                    ${product.price.toLocaleString()}
+                  </p>
+                )}
               </div>
 
               {/* Stock Status */}

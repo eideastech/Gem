@@ -4,6 +4,7 @@ import { ArrowLeft, Heart, Star, Shield, Truck, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'wouter';
+import { useLocation } from "@/contexts/LocationContext";
 
 interface TanzaniteJewelry {
   slug: string;
@@ -33,6 +34,7 @@ interface TanzaniteJewelry {
 
 export default function TanzaniteJewelryDetailPage() {
   const { slug } = useParams();
+  const { showPrices } = useLocation();
 
   const { data: jewelry = [], isLoading } = useQuery<TanzaniteJewelry[]>({
     queryKey: ['/images/jewelry/tanzanite/tanzanite-jewelry.json'],
@@ -151,10 +153,12 @@ export default function TanzaniteJewelryDetailPage() {
                   {product.name}
                 </h1>
                 
-                <div className="text-3xl font-bold text-purple-600 mb-4" data-testid={`product-price-${product.slug}`}>
-                  {product.currency === 'USD' ? '$' : product.currency + ' '}
-                  {product.price.toLocaleString()}
-                </div>
+                {showPrices && (
+                  <div className="text-3xl font-bold text-purple-600 mb-4" data-testid={`product-price-${product.slug}`}>
+                    {product.currency === 'USD' ? '$' : product.currency + ' '}
+                    {product.price.toLocaleString()}
+                  </div>
+                )}
               </div>
 
               {/* Product Description */}

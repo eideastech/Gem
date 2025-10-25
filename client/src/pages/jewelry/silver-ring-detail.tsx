@@ -7,11 +7,13 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { useLocation } from "@/contexts/LocationContext";
 
 export default function SilverRingDetailPage() {
   const [match, params] = useRoute('/jewelry/silver-rings/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const slug = params?.slug;
+  const { showPrices } = useLocation();
 
   // Fetch silver rings data
   const { data: rings = [], isLoading, error } = useQuery<Ring[]>({
@@ -189,9 +191,11 @@ export default function SilverRingDetailPage() {
                 </Badge>
                 <Badge variant="outline">{ring.style}</Badge>
               </div>
-              <div className="text-3xl font-bold text-gray-900 mb-4" data-testid="ring-detail-price">
-                {formatPrice(ring.price, ring.currency)}
-              </div>
+              {showPrices && (
+                <div className="text-3xl font-bold text-gray-900 mb-4" data-testid="ring-detail-price">
+                  {formatPrice(ring.price, ring.currency)}
+                </div>
+              )}
             </div>
 
             <p className="text-gray-600 leading-relaxed">{ring.description}</p>

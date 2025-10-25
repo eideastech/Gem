@@ -4,6 +4,7 @@ import { ArrowLeft, Heart, Star, Shield, Truck, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'wouter';
+import { useLocation } from "@/contexts/LocationContext";
 
 interface BrownGemstoneJewelry {
   slug: string;
@@ -54,6 +55,7 @@ interface BrownGemstoneJewelry {
 
 export default function BrownGemstoneJewelryDetailPage() {
   const { slug } = useParams();
+  const { showPrices } = useLocation();
 
   const { data: jewelry = [], isLoading } = useQuery<BrownGemstoneJewelry[]>({
     queryKey: ['/images/jewelry/brown-gemstone/brown-gemstone-jewelry.json'],
@@ -163,9 +165,11 @@ export default function BrownGemstoneJewelryDetailPage() {
                 <h1 className="text-3xl font-bold text-amber-900 mb-2" data-testid="product-title">
                   {product.name}
                 </h1>
-                <p className="text-2xl font-semibold text-amber-700" data-testid="product-price">
-                  ${product.price.toLocaleString()} {product.currency}
-                </p>
+                {showPrices && (
+                  <p className="text-2xl font-semibold text-amber-700" data-testid="product-price">
+                    ${product.price.toLocaleString()} {product.currency}
+                  </p>
+                )}
               </div>
 
               <div className="prose prose-amber max-w-none">

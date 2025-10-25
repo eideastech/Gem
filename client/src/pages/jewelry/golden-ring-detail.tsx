@@ -7,11 +7,13 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { useLocation } from "@/contexts/LocationContext";
 
 export default function GoldenRingDetailPage() {
   const [match, params] = useRoute('/jewelry/golden-rings/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const slug = params?.slug;
+  const { showPrices } = useLocation();
 
   // Fetch golden rings data
   const { data: rings = [], isLoading, error } = useQuery<Ring[]>({
@@ -218,9 +220,11 @@ export default function GoldenRingDetailPage() {
               </div>
 
               <div className="flex items-baseline gap-4 mb-6">
-                <span className="text-4xl font-bold text-gray-900" data-testid="product-price">
-                  {formatPrice(ring.price, ring.currency)}
-                </span>
+                {showPrices && (
+                  <span className="text-4xl font-bold text-gray-900" data-testid="product-price">
+                    {formatPrice(ring.price, ring.currency)}
+                  </span>
+                )}
                 {ring.inStock ? (
                   <Badge className="bg-green-100 text-green-800 hover:bg-green-100" data-testid="in-stock-badge">
                     <CheckCircle className="w-3 h-3 mr-1" />

@@ -4,6 +4,7 @@ import { ArrowLeft, Heart, Star, Shield, Truck, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'wouter';
+import { useLocation } from "@/contexts/LocationContext";
 
 interface GarnetJewelry {
   slug: string;
@@ -33,6 +34,7 @@ interface GarnetJewelry {
 
 export default function GarnetJewelryDetailPage() {
   const { slug } = useParams();
+  const { showPrices } = useLocation();
 
   const { data: jewelry = [], isLoading } = useQuery<GarnetJewelry[]>({
     queryKey: ['/images/jewelry/garnet/garnet-jewelry.json'],
@@ -147,14 +149,16 @@ export default function GarnetJewelryDetailPage() {
               </div>
 
               {/* Price */}
-              <div className="border-t border-b border-gray-200 py-6">
-                <div className="text-3xl font-bold text-red-900" data-testid={`product-price-${product.slug}`}>
-                  ${product.price.toLocaleString()} {product.currency}
+              {showPrices && (
+                <div className="border-t border-b border-gray-200 py-6">
+                  <div className="text-3xl font-bold text-red-900" data-testid={`product-price-${product.slug}`}>
+                    ${product.price.toLocaleString()} {product.currency}
+                  </div>
+                  <p className="text-sm text-gray-600 mt-1">
+                    Price includes authentication and certification
+                  </p>
                 </div>
-                <p className="text-sm text-gray-600 mt-1">
-                  Price includes authentication and certification
-                </p>
-              </div>
+              )}
 
               {/* Product Details */}
               <div className="space-y-4">

@@ -7,11 +7,13 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { useLocation } from "@/contexts/LocationContext";
 
 export default function GoldenEarringDetailPage() {
   const [match, params] = useRoute('/jewelry/golden-earrings/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const slug = params?.slug;
+  const { showPrices } = useLocation();
 
   // Fetch golden earrings data
   const { data: earrings = [], isLoading, error } = useQuery<Ring[]>({
@@ -171,9 +173,11 @@ export default function GoldenEarringDetailPage() {
                 </Badge>
                 <Badge variant="outline">{earring.style}</Badge>
               </div>
-              <div className="text-3xl font-bold text-gray-900 mb-4" data-testid="earring-detail-price">
-                {formatPrice(earring.price, earring.currency)}
-              </div>
+              {showPrices && (
+                <div className="text-3xl font-bold text-gray-900 mb-4" data-testid="earring-detail-price">
+                  {formatPrice(earring.price, earring.currency)}
+                </div>
+              )}
             </div>
 
             <p className="text-gray-600 leading-relaxed">{earring.description}</p>

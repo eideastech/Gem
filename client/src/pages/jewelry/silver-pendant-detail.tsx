@@ -10,6 +10,7 @@ import { Skeleton } from '@/components/ui/skeleton'
 import Breadcrumbs from '@/components/Breadcrumbs'
 import MinimalProductCard from '@/components/MinimalProductCard'
 import { ArrowLeft, Heart, Share2, Shield, Truck, Award } from 'lucide-react'
+import { useLocation } from "@/contexts/LocationContext";
 
 // Error Boundary to catch React errors
 class ErrorBoundary extends Component<
@@ -66,6 +67,7 @@ function SilverPendantDetailPageContent() {
   const [, params] = useRoute('/jewelry/silver-pendants/:slug')
   const [selectedImageIndex, setSelectedImageIndex] = useState(0)
   const slug = params?.slug
+  const { showPrices } = useLocation();
 
   const { data: pendants = [], isLoading } = useQuery<Pendant[]>({
     queryKey: ['silver-pendants'],
@@ -228,9 +230,11 @@ function SilverPendantDetailPageContent() {
               <h1 className="text-3xl font-bold text-gray-900 mb-2" data-testid="pendant-name">
                 {pendant.name}
               </h1>
-              <p className="text-2xl font-bold text-gray-900" data-testid="pendant-price">
-                {formatPrice(pendant.price, pendant.currency)}
-              </p>
+              {showPrices && (
+                <p className="text-2xl font-bold text-gray-900" data-testid="pendant-price">
+                  {formatPrice(pendant.price, pendant.currency)}
+                </p>
+              )}
             </div>
 
             <div className="flex gap-2">

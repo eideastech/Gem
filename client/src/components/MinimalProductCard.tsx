@@ -3,6 +3,7 @@ import { useState, useRef } from "react";
 import type { Ring, Earring, Pendant, Bracelet } from "@shared/schema";
 import { ImageViewer } from "@/components/ImageViewer";
 import { useImageViewer } from "@/hooks/use-image-viewer";
+import { useLocation } from "@/contexts/LocationContext";
 
 interface MinimalProductCardProps {
   ring: Ring | Earring | Pendant | Bracelet;
@@ -12,6 +13,7 @@ interface MinimalProductCardProps {
 export default function MinimalProductCard({ ring, productType = 'rings' }: MinimalProductCardProps) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const imageContainerRef = useRef<HTMLDivElement>(null);
+  const { showPrices } = useLocation();
   
   const { 
     showViewer, 
@@ -104,13 +106,15 @@ export default function MinimalProductCard({ ring, productType = 'rings' }: Mini
             {ring.name}
           </h3>
           
-          {/* Price */}
-          <p 
-            className="text-lg font-semibold text-gray-900"
-            data-testid={`${productPrefix}-price-${ring.slug}`}
-          >
-            {formatPrice(ring.price, ring.currency)}
-          </p>
+          {/* Price - Hidden for Sri Lanka */}
+          {showPrices && (
+            <p 
+              className="text-lg font-semibold text-gray-900"
+              data-testid={`${productPrefix}-price-${ring.slug}`}
+            >
+              {formatPrice(ring.price, ring.currency)}
+            </p>
+          )}
           
           {/* Metal and Gem Info - Subtle */}
           <div className="mt-1 text-xs text-gray-500">

@@ -4,6 +4,7 @@ import { ArrowLeft, Heart, Star, Shield, Truck, RotateCcw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Link } from 'wouter';
+import { useLocation } from "@/contexts/LocationContext";
 
 interface RubyJewelry {
   slug: string;
@@ -33,6 +34,7 @@ interface RubyJewelry {
 
 export default function RubyJewelryDetailPage() {
   const { slug } = useParams();
+  const { showPrices } = useLocation();
 
   const { data: jewelry = [], isLoading } = useQuery<RubyJewelry[]>({
     queryKey: ['/images/jewelry/ruby-jewelry/ruby-jewelry.json'],
@@ -134,9 +136,11 @@ export default function RubyJewelryDetailPage() {
                   {product.name}
                 </h1>
                 <div className="flex items-center gap-4">
-                  <span className="text-3xl font-bold text-red-600" data-testid="product-price">
-                    ${product.price.toLocaleString()}
-                  </span>
+                  {showPrices && (
+                    <span className="text-3xl font-bold text-red-600" data-testid="product-price">
+                      ${product.price.toLocaleString()}
+                    </span>
+                  )}
                   {product.inStock ? (
                     <Badge variant="secondary" className="bg-green-100 text-green-800">
                       In Stock

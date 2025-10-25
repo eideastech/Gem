@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Suspense } from "react";
 import Navigation from "@/components/navigation";
+import { LocationProvider } from "@/contexts/LocationContext";
 import "./i18n";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
@@ -159,20 +160,22 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <Suspense fallback={<div className="min-h-screen bg-pearl flex items-center justify-center">
-          <div className="text-center">
-            <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-sapphire mx-auto"></div>
-            <p className="text-charcoal mt-2">Loading...</p>
-          </div>
-        </div>}>
-          <Navigation />
-          <main className="min-h-screen bg-pearl">
-            <Toaster />
-            <Router />
-          </main>
-        </Suspense>
-      </TooltipProvider>
+      <LocationProvider>
+        <TooltipProvider>
+          <Suspense fallback={<div className="min-h-screen bg-pearl flex items-center justify-center">
+            <div className="text-center">
+              <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-sapphire mx-auto"></div>
+              <p className="text-charcoal mt-2">Loading...</p>
+            </div>
+          </div>}>
+            <Navigation />
+            <main className="min-h-screen bg-pearl">
+              <Toaster />
+              <Router />
+            </main>
+          </Suspense>
+        </TooltipProvider>
+      </LocationProvider>
     </QueryClientProvider>
   );
 }
