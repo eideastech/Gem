@@ -222,12 +222,12 @@ function GoldenRingsPageContent() {
 
   // Gemstone categories matching sosnagems.com reference
   const gemstoneCategories = [
-    { name: "Emerald Rings", slug: "emerald", image: "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png" },
-    { name: "Ruby Rings", slug: "ruby", image: "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png" },
-    { name: "Sapphire Rings", slug: "sapphire", image: "/images/jewelry/golden-rings/vintage_yellow_sapphire_ring_e73d310d.png" },
-    { name: "Diamond Rings", slug: "diamond", image: "/images/jewelry/golden-rings/Pink_sapphire_vintage_ring_b97d0db0.png" },
-    { name: "Padparadscha Rings", slug: "padparadscha", image: "/images/jewelry/golden-rings/padparadscha_sapphire_ring_2c40b85f.png" },
-    { name: "Tourmaline Rings", slug: "tourmaline", image: "/images/jewelry/golden-rings/Emerald_ring_yellow_gold_0deaa2ac.png" },
+    { name: "Emerald Rings", slug: "emerald", image: "/images/jewelry/golden-rings/category-emerald.webp" },
+    { name: "Ruby Rings", slug: "ruby", image: "/images/jewelry/golden-rings/category-ruby.webp" },
+    { name: "Sapphire Rings", slug: "sapphire", image: "/images/jewelry/golden-rings/category-sapphire.webp" },
+    { name: "Diamond Rings", slug: "diamond", image: "/images/jewelry/golden-rings/category-diamond.webp" },
+    { name: "Padparadscha Rings", slug: "padparadscha", image: "/images/jewelry/golden-rings/category-padparadscha.webp" },
+    { name: "Tourmaline Rings", slug: "tourmaline", image: "/images/jewelry/golden-rings/category-tourmaline.webp" },
   ];
 
   return (
