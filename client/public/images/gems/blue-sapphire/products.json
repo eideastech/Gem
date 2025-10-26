@@ -5,7 +5,10 @@
     "name": "Ceylon Blue Sapphire - 2.05 cts",
     "carat": "2.05",
     "image": "/images/gems/blue-sapphire/2_1756262879295.jpg",
-    "images": ["/images/gems/blue-sapphire/2_1756262879295.jpg"],
+    "images": [
+      "/images/gems/blue-sapphire/2_1756262879295.jpg",
+      "/images/gems/blue-sapphire/ceylon-blue-sapphire-2.05ct-image2.webp"
+    ],
     "price": "$11,813",
     "dimensions": "8.50 x 6.80 x 4.20 mm",
     "origin": "Sri Lanka (Ceylon)",
