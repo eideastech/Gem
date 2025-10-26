@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import type { Gem, JewelryPiece } from "@shared/schema";
+import { Link } from "wouter";
 import HeroSlideshow from "@/components/hero-slideshow";
 import JewelryShowcase from "@/components/jewelry-showcase";
 import GemstoneShowcase from "@/components/gemstone-showcase";
@@ -245,11 +246,36 @@ export default function Home() {
             <div>
               <h4 className="text-lg font-semibold mb-4" data-testid="footer-gemstones-title">Gemstones</h4>
               <ul className="space-y-2">
-                <li><a href="#gems" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-sapphire">Ceylon Blue Sapphire</a></li>
-                <li><a href="#gems" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-padparadscha">Padparadscha Sapphire</a></li>
-                <li><a href="#gems" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-ruby">Ceylon Ruby</a></li>
-                <li><a href="#gems" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-cats-eye">Cat's Eye</a></li>
-                <li><a href="#gems" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-star-sapphire">Star Sapphire</a></li>
+                <li>
+                  <Link href="/gemstones" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-gemstones">
+                    Gemstones
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gemstones/ceylon-blue-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-sapphire">
+                    Ceylon Blue Sapphire
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gemstones/padparadscha-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-padparadscha">
+                    Padparadscha Sapphire
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gemstones/ceylon-ruby" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-ruby">
+                    Ceylon Ruby
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gemstones/cats-eye" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-cats-eye">
+                    Cat's Eye
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/gemstones/star-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-star-sapphire">
+                    Star Sapphire
+                  </Link>
+                </li>
               </ul>
             </div>
             
@@ -257,11 +283,36 @@ export default function Home() {
             <div>
               <h4 className="text-lg font-semibold mb-4" data-testid="footer-services-title">Services</h4>
               <ul className="space-y-2">
-                <li><a href="#contact" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-consultation">Investment Consultation</a></li>
-                <li><a href="#jewelry" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-custom">Custom Jewelry</a></li>
-                <li><a href="#contact" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-authentication">Gem Authentication</a></li>
-                <li><a href="#contact" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-appraisal">Appraisal Services</a></li>
-                <li><a href="#contact" className="text-gray-300 hover:text-gold transition-colors duration-200" data-testid="footer-link-collection">Collection Management</a></li>
+                <li>
+                  <Link href="/services" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-services">
+                    Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/investment-consultation" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-consultation">
+                    Investment Consultation
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/custom-jewelry" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-custom">
+                    Custom Jewelry
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/gem-authentication" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-authentication">
+                    Gem Authentication
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/appraisal-services" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-appraisal">
+                    Appraisal Services
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/collection-management" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-collection">
+                    Collection Management
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>
