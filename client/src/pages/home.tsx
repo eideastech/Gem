@@ -247,32 +247,27 @@ export default function Home() {
               <h4 className="text-lg font-semibold mb-4" data-testid="footer-gemstones-title">Gemstones</h4>
               <ul className="space-y-2">
                 <li>
-                  <Link href="/gemstones" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-gemstones">
-                    Gemstones
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/gemstones/ceylon-blue-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-sapphire">
+                  <Link href="/ceylon-blue-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-sapphire">
                     Ceylon Blue Sapphire
                   </Link>
                 </li>
                 <li>
-                  <Link href="/gemstones/padparadscha-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-padparadscha">
+                  <Link href="/padparadscha-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-padparadscha">
                     Padparadscha Sapphire
                   </Link>
                 </li>
                 <li>
-                  <Link href="/gemstones/ceylon-ruby" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-ruby">
+                  <Link href="/ceylon-ruby" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-ruby">
                     Ceylon Ruby
                   </Link>
                 </li>
                 <li>
-                  <Link href="/gemstones/cats-eye" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-cats-eye">
+                  <Link href="/ceylon-cats-eye" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-cats-eye">
                     Cat's Eye
                   </Link>
                 </li>
                 <li>
-                  <Link href="/gemstones/star-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-star-sapphire">
+                  <Link href="/ceylon-star-sapphire" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-star-sapphire">
                     Star Sapphire
                   </Link>
                 </li>
@@ -284,32 +279,27 @@ export default function Home() {
               <h4 className="text-lg font-semibold mb-4" data-testid="footer-services-title">Services</h4>
               <ul className="space-y-2">
                 <li>
-                  <Link href="/services" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-services">
-                    Services
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/services/investment-consultation" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-consultation">
+                  <Link href="/contact" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-consultation">
                     Investment Consultation
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/custom-jewelry" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-custom">
+                  <Link href="/jewelry" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-custom">
                     Custom Jewelry
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/gem-authentication" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-authentication">
+                  <Link href="/contact" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-authentication">
                     Gem Authentication
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/appraisal-services" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-appraisal">
+                  <Link href="/contact" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-appraisal">
                     Appraisal Services
                   </Link>
                 </li>
                 <li>
-                  <Link href="/services/collection-management" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-collection">
+                  <Link href="/contact" className="text-gray-300 hover:text-gold transition-all duration-200 hover:translate-x-1 inline-block" data-testid="footer-link-collection">
                     Collection Management
                   </Link>
                 </li>
