@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import luxuryGemstoneJewelry from "@assets/main image1_1760546384534.webp";
+import ceylonSapphiresBanner from "@assets/ceylon-sapphires-banner.webp";
 import emeraldImage2 from "@assets/ChatGPT Image Aug 21, 2025, 11_37_40 PM_1755799986318.png";
 import ceylonGemsHero from "@assets/Gemini_Generated_Image_hibeihhibeihhibe_1761153825023.webp";
 import jewelryModelShowcase from "@assets/Gemini_Generated_Image_t9hb9ft9hb9ft9hb_1760528572701.webp";
@@ -24,12 +24,12 @@ const slides = [
     buttonColor: "bg-emerald hover:bg-green-700"
   },
   {
-    image: luxuryGemstoneJewelry,
-    alt: "Luxury Ceylon Gemstone Collection",
-    title: "Exquisite Gemstone Collection",
-    subtitle: "Radiant sapphires, emeralds, and rubies - each stone a masterpiece of nature's artistry",
-    buttonText: "Explore Collection",
-    buttonLink: "#gems",
+    image: ceylonSapphiresBanner,
+    alt: "Ceylon Sapphires - Experience the Essence of Luxury",
+    title: "Ceylon Sapphires",
+    subtitle: "Experience the Essence of Luxury - Sri Lanka's Finest Hand-Selected Gems",
+    buttonText: "Shop Now",
+    buttonLink: "/ceylon-blue-sapphire",
     buttonColor: "bg-sapphire hover:bg-blue-700"
   },
   {
