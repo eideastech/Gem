@@ -14,18 +14,19 @@ Restructured the cushion-blue-sapphire-solitaire ring detail page with professio
   1. Title + badges (featured, star rating 4.0/5, SKU)
   2. Price display ($417 or "Price available on request")
   3. Options (Ring Size swatches: 6, 7, 8, 9)
-  4. Features block (4-5 bullet points with checkmarks)
-  5. Description (short summary, truncated to 200 chars)
-  6. Specifications (compact two-column grid: Primary Gem, Carat, Metal, Style)
+  4. Description (full text, no truncation)
+  5. Specifications (compact two-column grid: Primary Gem, Carat, Metal, Style)
+  6. Features block (4-5 bullet points with checkmarks)
   7. Add to Cart section (quantity stepper + Add to Cart + Buy Now buttons)
-  8. Assurance rows (2×2 grid: Free Shipping, Delivery 5-7 Days, Returns 30 Days, Security Verified)
+  8. Service info grid (6 items in 2-column layout: Free Shipping, Delivery 5-7 Days, Returns 30 Days, Security Verified, Authentic Ceylon Gems, Quality Guaranteed)
+- **More Items Section**: Full-width "More Items You May Like" grid at bottom with 4 recommended products
 - **White Space Optimization**: Reduced section margins to 12px, total gaps 24px
 - **Sticky Purchase Panel**: Stays visible while scrolling through product information
 - **Fullscreen Lightbox**: Dedicated button to view images fullscreen with keyboard navigation (←/→/Escape)
-- **Compact Spacing**: Service rows in 2-column grid layout, tight vertical rhythm (12-16px gaps)
+- **Compact Spacing**: All sections use tight vertical rhythm (12-16px gaps)
 - **CSS File**: `client/src/styles/ring-detail-optimized.css` with scoped body[data-page] selector
-- **Testing**: E2E tests confirm correct section order, no horizontal overflow, responsive behavior
-- **Architect Approved**: Layout matches specifications with efficient space utilization
+- **Testing**: E2E tests confirm correct section order, 6 service items, no horizontal overflow, responsive behavior
+- **Architect Approved**: Layout matches specifications with fully utilized right column and no white space gaps
 
 ### Location-Based Price Visibility (October 25, 2025)
 Implemented geolocation-based price visibility that hides prices for users from Sri Lanka:

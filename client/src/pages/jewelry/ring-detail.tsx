@@ -331,45 +331,12 @@ export default function RingDetailPage() {
               </div>
             )}
 
-            {/* Features Block (Optimized Route Only) */}
-            {isOptimizedRoute && (
-              <div className="ring-detail-section">
-                <h3 className="text-lg font-semibold mb-3">Features</h3>
-                <ul className="space-y-2 text-sm text-gray-700">
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Hand-selected Ceylon gemstone with exceptional clarity</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Certified authentic by international gemological institute</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Premium {ring.metal} setting with expert craftsmanship</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Investment-grade quality suitable for collection</span>
-                  </li>
-                  {ring.details?.gemWeightCt && (
-                    <li className="flex items-start">
-                      <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>{ring.details.gemWeightCt} carat total weight</span>
-                    </li>
-                  )}
-                </ul>
-              </div>
-            )}
-
-            {/* Description (Short - Optimized Route) */}
+            {/* Description - FULL (Optimized Route) */}
             {isOptimizedRoute ? (
               <div className="ring-detail-section">
                 <h3 className="text-lg font-semibold mb-3">Description</h3>
                 <p className="ring-detail-description" data-testid="ring-description">
-                  {ring.description.length > 200 
-                    ? ring.description.substring(0, 200) + '...' 
-                    : ring.description}
+                  {ring.description}
                 </p>
               </div>
             ) : (
@@ -457,6 +424,37 @@ export default function RingDetailPage() {
                   </div>
                 </CardContent>
               </Card>
+            )}
+
+            {/* Features Block (Optimized Route Only) - After Specifications */}
+            {isOptimizedRoute && (
+              <div className="ring-detail-section">
+                <h3 className="text-lg font-semibold mb-3">Features</h3>
+                <ul className="space-y-2 text-sm text-gray-700">
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Hand-selected Ceylon gemstone with exceptional clarity</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Certified authentic by international gemological institute</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Premium {ring.metal} setting with expert craftsmanship</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Investment-grade quality suitable for collection</span>
+                  </li>
+                  {ring.details?.gemWeightCt && (
+                    <li className="flex items-start">
+                      <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>{ring.details.gemWeightCt} carat total weight</span>
+                    </li>
+                  )}
+                </ul>
+              </div>
             )}
 
             {/* Sticky Purchase Panel (Optimized Route) or Action Buttons (Default) */}
@@ -548,7 +546,7 @@ export default function RingDetailPage() {
               </div>
             )}
 
-            {/* Assurance Rows / Service Info (Optimized Route Only) - At Bottom */}
+            {/* Service Info Grid - 6 items in 2 columns (Optimized Route Only) */}
             {isOptimizedRoute && (
               <div className="ring-detail-services ring-detail-section">
                 <div className="ring-detail-service-row">
@@ -571,22 +569,34 @@ export default function RingDetailPage() {
                   <span className="ring-detail-service-text">Security</span>
                   <span className="ring-detail-service-value">Verified</span>
                 </div>
+                <div className="ring-detail-service-row">
+                  <Zap className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Authentic Ceylon Gems</span>
+                  <span className="ring-detail-service-value"></span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <CheckCircle className="h-4 w-4 ring-detail-service-icon text-green-500" />
+                  <span className="ring-detail-service-text">Quality Guaranteed</span>
+                  <span className="ring-detail-service-value"></span>
+                </div>
               </div>
             )}
 
-            {/* Trust Signals */}
-            <div className={isOptimizedRoute ? 'bg-blue-50 rounded-lg ring-detail-trust' : 'bg-blue-50 p-4 rounded-lg'}>
-              <div className="flex items-center space-x-4 text-sm text-blue-800">
-                <div className="flex items-center">
-                  <Zap className="h-4 w-4 mr-1" />
-                  <span>Authentic Ceylon Gems</span>
-                </div>
-                <div className="flex items-center">
-                  <CheckCircle className="h-4 w-4 mr-1" />
-                  <span>Quality Guaranteed</span>
+            {/* Trust Signals (Default Route Only) */}
+            {!isOptimizedRoute && (
+              <div className="bg-blue-50 p-4 rounded-lg">
+                <div className="flex items-center space-x-4 text-sm text-blue-800">
+                  <div className="flex items-center">
+                    <Zap className="h-4 w-4 mr-1" />
+                    <span>Authentic Ceylon Gems</span>
+                  </div>
+                  <div className="flex items-center">
+                    <CheckCircle className="h-4 w-4 mr-1" />
+                    <span>Quality Guaranteed</span>
+                  </div>
                 </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
 
