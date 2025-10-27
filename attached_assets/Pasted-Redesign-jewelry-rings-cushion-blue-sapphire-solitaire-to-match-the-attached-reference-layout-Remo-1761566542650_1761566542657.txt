@@ -1,0 +1,83 @@
+Redesign /jewelry/rings/cushion-blue-sapphire-solitaire to match the attached reference layout. Remove all blank/white gaps and use full content width on normal laptops.
+
+Page Container
+
+Max width: 1320px centered; padding: 16–20px; no unnecessary margins.
+
+2-column grid on ≥1280px:
+
+Left (Gallery Area ~62%)
+
+Right (Info/Buy Box ~38%)
+
+Stack vertically on ≤1024px (Gallery above, Info below). No horizontal scrollbars anywhere.
+
+Gallery (Left)
+
+Main image large, centered, no internal scroll; wrapper height 600–640px on laptop; object-fit: contain.
+
+Vertical thumbnail rail on the far left (like the screenshot):
+
+5–7 thumbnails visible without scrolling; if more exist, use wrap to next row below the main image, not a scrollbar.
+
+Thumb size: 88–104px; gap 8–10px; highlight active thumb with a thin border + subtle shadow.
+
+Add hover zoom on main image; click opens lightbox; arrows/swipe navigate all images.
+
+Reserve intrinsic ratio to prevent CLS (no flashing gaps while images load).
+
+Info / Buy Box (Right)
+
+Title (H1), star rating, reviews inline.
+
+Price row large and bold (e.g., LKR format like the screenshot).
+
+Options (Color/Variant) as square swatches with clear selection state.
+
+Service rows (Shipping, Delivery date, Returns, Security) as compact list with left icons.
+
+Sticky purchase panel (on laptop): quantity selector + Add to Cart / Buy Now fixed within the right column so it stays visible while scrolling the page content. Do not overlap footer.
+
+Related / More Items
+
+Show “More Items” grid on the first page load (no extra scrolling inside the section):
+
+≥1280px: 4 columns; 1024–1279px: 3; ≤768px: 2.
+
+No internal scrollbars; use normal page scroll only. Preload first row images, lazy-load the rest.
+
+Spacing & No-Whitespace Rules
+
+Remove/trim any margins >24px between sections.
+
+Collapse empty placeholders (no fixed heights that create gaps).
+
+Ensure thumbnails and badges do not push content and do not create blank bands.
+
+Keep all alignment tight and consistent, like the reference.
+
+Performance & Accessibility
+
+Use responsive images (srcset/sizes); lazy-load non-hero images.
+
+Keyboard navigable thumbnails and lightbox; alt text for all images.
+
+Maintain breadcrumbs and SEO content.
+
+Scoping
+
+Scope all styles to this page only (e.g., body[data-page="cushion-blue-sapphire-solitaire"] …) so other pages remain unchanged.
+
+Acceptance Criteria
+
+On a 13–15″ laptop (1280–1440px):
+
+No blank white bands anywhere.
+
+Vertical thumbnail rail visible without scrolling; main image fully visible (600–640px tall).
+
+Right buy box clean, compact, and sticky inside the column.
+
+“More Items” grid visible on load with no internal scrollbars.
+
+No layout shift while images load.”

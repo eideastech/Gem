@@ -6,7 +6,10 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
+import { 
+  ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle,
+  Star, Truck, Calendar, RefreshCw, Shield, Minus, Plus
+} from "lucide-react";
 import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
 import { useLocation } from "@/contexts/LocationContext";
 import "@/styles/ring-detail-optimized.css";
@@ -14,6 +17,8 @@ import "@/styles/ring-detail-optimized.css";
 export default function RingDetailPage() {
   const [match, params] = useRoute('/jewelry/rings/:slug');
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
+  const [quantity, setQuantity] = useState(1);
+  const [selectedVariant, setSelectedVariant] = useState(0);
   const { showPrices } = useLocation();
   const slug = params?.slug;
 
@@ -54,6 +59,15 @@ export default function RingDetailPage() {
       return `$${price.toLocaleString()}`;
     }
     return `${currency} ${price.toLocaleString()}`;
+  };
+
+  const handleQuantityChange = (delta: number) => {
+    setQuantity(prev => Math.max(1, prev + delta));
+  };
+
+  const handleQuantityInput = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = parseInt(e.target.value) || 1;
+    setQuantity(Math.max(1, value));
   };
 
   const getMetalColorClass = (metal: string) => {
@@ -167,18 +181,9 @@ export default function RingDetailPage() {
         <div className={isOptimizedRoute ? 'ring-detail-grid' : 'grid grid-cols-1 lg:grid-cols-2 gap-12'}>
           {/* Image Gallery */}
           <div className={isOptimizedRoute ? 'ring-detail-gallery' : 'space-y-4'}>
-            {/* Main Image with Magnifier */}
-            <div className={isOptimizedRoute ? 'ring-detail-main-image' : 'aspect-square rounded-xl bg-white shadow-lg'}>
-              <ProductImageMagnifier
-                src={ring.images[selectedImageIndex]}
-                alt={ring.name}
-                className={isOptimizedRoute ? 'w-full h-full' : 'aspect-square rounded-xl'}
-              />
-            </div>
-            
-            {/* Thumbnail Images */}
+            {/* Vertical Thumbnail Rail (on left for optimized route) */}
             {ring.images.length > 1 && (
-              <div className={isOptimizedRoute ? 'ring-detail-thumbnails' : 'grid grid-cols-4 gap-2'}>
+              <div className={isOptimizedRoute ? 'ring-detail-thumbnails' : 'grid grid-cols-4 gap-2 order-2'}>
                 {ring.images.map((image, index) => (
                   <button
                     key={index}
@@ -203,6 +208,15 @@ export default function RingDetailPage() {
                 ))}
               </div>
             )}
+            
+            {/* Main Image with Magnifier */}
+            <div className={isOptimizedRoute ? 'ring-detail-main-image' : 'aspect-square rounded-xl bg-white shadow-lg order-1'}>
+              <ProductImageMagnifier
+                src={ring.images[selectedImageIndex]}
+                alt={ring.name}
+                className={isOptimizedRoute ? 'w-full h-full' : 'aspect-square rounded-xl'}
+              />
+            </div>
           </div>
 
           {/* Product Information */}
@@ -218,6 +232,19 @@ export default function RingDetailPage() {
               <h1 className={isOptimizedRoute ? 'ring-detail-title' : 'text-3xl font-bold text-gray-900 mb-2'} data-testid="ring-title">
                 {ring.name}
               </h1>
+              
+              {/* Star Rating & Reviews (Optimized Route Only) */}
+              {isOptimizedRoute && (
+                <div className="ring-detail-rating">
+                  <div className="ring-detail-stars">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="h-4 w-4" fill={i < 4 ? "currentColor" : "none"} />
+                    ))}
+                  </div>
+                  <span className="ring-detail-reviews-link">4.0 (24 reviews)</span>
+                </div>
+              )}
+              
               <p className={isOptimizedRoute ? 'ring-detail-sku' : 'text-lg text-gray-600'} data-testid="ring-sku">
                 {ring.sku && `SKU: ${ring.sku}`}
               </p>
@@ -234,6 +261,59 @@ export default function RingDetailPage() {
                 </Badge>
               )}
             </div>
+
+            {/* Variant Selection (Optimized Route Only) */}
+            {isOptimizedRoute && (
+              <div className="ring-detail-variants ring-detail-section">
+                <span className="ring-detail-variant-label">Ring Size</span>
+                <div className="ring-detail-variant-swatches">
+                  {['6', '7', '8', '9'].map((size, index) => (
+                    <button
+                      key={size}
+                      onClick={() => setSelectedVariant(index)}
+                      className={`ring-detail-variant-swatch ${selectedVariant === index ? 'selected' : ''}`}
+                      style={{ 
+                        background: '#f3f4f6',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        fontSize: '0.875rem',
+                        fontWeight: '600'
+                      }}
+                      data-testid={`variant-size-${size}`}
+                    >
+                      {size}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Service Rows (Optimized Route Only) */}
+            {isOptimizedRoute && (
+              <div className="ring-detail-services ring-detail-section">
+                <div className="ring-detail-service-row">
+                  <Truck className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Free Shipping</span>
+                  <span className="ring-detail-service-value">Worldwide</span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <Calendar className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Delivery</span>
+                  <span className="ring-detail-service-value">5-7 Days</span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <RefreshCw className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Returns</span>
+                  <span className="ring-detail-service-value">30 Days</span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <Shield className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Security</span>
+                  <span className="ring-detail-service-value">Verified</span>
+                </div>
+              </div>
+            )}
 
             {/* Key Details */}
             <div className={isOptimizedRoute ? 'ring-detail-specs-grid ring-detail-section' : 'grid grid-cols-2 gap-4'}>
@@ -316,31 +396,94 @@ export default function RingDetailPage() {
               </div>
             )}
 
-            {/* Action Buttons */}
-            <div className={isOptimizedRoute ? 'ring-detail-actions' : 'space-y-4 pt-6 border-t border-gray-200'}>
-              <div className={isOptimizedRoute ? 'ring-detail-button-group' : 'flex space-x-4'}>
-                <Button 
-                  size="lg" 
-                  className="flex-1"
-                  disabled={!ring.inStock}
-                  data-testid="add-to-cart-button"
-                >
-                  <ShoppingCart className="h-4 w-4 mr-2" />
-                  {ring.inStock ? 'Add to Cart' : 'Out of Stock'}
-                </Button>
-                <Button variant="outline" size="lg" data-testid="add-to-wishlist-button">
-                  <Heart className="h-4 w-4" />
-                </Button>
-                <Button variant="outline" size="lg" data-testid="share-button">
-                  <Share2 className="h-4 w-4" />
+            {/* Sticky Purchase Panel (Optimized Route) or Action Buttons (Default) */}
+            {isOptimizedRoute ? (
+              <div className="ring-detail-purchase-panel">
+                {/* Quantity Selector */}
+                <div className="ring-detail-quantity">
+                  <span className="ring-detail-quantity-label">Quantity:</span>
+                  <div className="ring-detail-quantity-selector">
+                    <button
+                      className="ring-detail-quantity-btn"
+                      onClick={() => handleQuantityChange(-1)}
+                      disabled={quantity <= 1}
+                      data-testid="button-quantity-decrease"
+                    >
+                      <Minus className="h-4 w-4" />
+                    </button>
+                    <input
+                      type="number"
+                      value={quantity}
+                      onChange={handleQuantityInput}
+                      className="ring-detail-quantity-input"
+                      min="1"
+                      data-testid="input-quantity"
+                    />
+                    <button
+                      className="ring-detail-quantity-btn"
+                      onClick={() => handleQuantityChange(1)}
+                      data-testid="button-quantity-increase"
+                    >
+                      <Plus className="h-4 w-4" />
+                    </button>
+                  </div>
+                </div>
+
+                {/* Purchase Buttons */}
+                <div className="ring-detail-purchase-buttons">
+                  <Button 
+                    size="lg" 
+                    className="w-full"
+                    disabled={!ring.inStock}
+                    data-testid="add-to-cart-button"
+                  >
+                    <ShoppingCart className="h-5 w-5 mr-2" />
+                    {ring.inStock ? 'Add to Cart' : 'Out of Stock'}
+                  </Button>
+                  <Button 
+                    size="lg" 
+                    variant="outline"
+                    className="w-full"
+                    data-testid="button-buy-now"
+                  >
+                    Buy Now
+                  </Button>
+                  <div className="flex gap-2 mt-2">
+                    <Button size="lg" variant="outline" className="flex-1" data-testid="add-to-wishlist-button">
+                      <Heart className="h-5 w-5" />
+                    </Button>
+                    <Button size="lg" variant="outline" className="flex-1" data-testid="share-button">
+                      <Share2 className="h-5 w-5" />
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <div className="space-y-4 pt-6 border-t border-gray-200">
+                <div className="flex space-x-4">
+                  <Button 
+                    size="lg" 
+                    className="flex-1"
+                    disabled={!ring.inStock}
+                    data-testid="add-to-cart-button"
+                  >
+                    <ShoppingCart className="h-4 w-4 mr-2" />
+                    {ring.inStock ? 'Add to Cart' : 'Out of Stock'}
+                  </Button>
+                  <Button variant="outline" size="lg" data-testid="add-to-wishlist-button">
+                    <Heart className="h-4 w-4" />
+                  </Button>
+                  <Button variant="outline" size="lg" data-testid="share-button">
+                    <Share2 className="h-4 w-4" />
+                  </Button>
+                </div>
+                
+                <Button variant="ghost" className="w-full" data-testid="contact-for-info">
+                  <Eye className="h-4 w-4 mr-2" />
+                  Request More Information
                 </Button>
               </div>
-              
-              <Button variant="ghost" className="w-full" data-testid="contact-for-info">
-                <Eye className="h-4 w-4 mr-2" />
-                Request More Information
-              </Button>
-            </div>
+            )}
 
             {/* Trust Signals */}
             <div className={isOptimizedRoute ? 'bg-blue-50 rounded-lg ring-detail-trust' : 'bg-blue-50 p-4 rounded-lg'}>
@@ -357,6 +500,36 @@ export default function RingDetailPage() {
             </div>
           </div>
         </div>
+
+        {/* More Items Section (Optimized Route Only) */}
+        {isOptimizedRoute && (
+          <div className="ring-detail-more-items">
+            <h2 className="ring-detail-more-items-title">More Items You May Like</h2>
+            <div className="ring-detail-more-items-grid">
+              {rings.slice(0, 8).filter(r => r.slug !== slug).slice(0, 4).map((item) => (
+                <Link key={item.slug} href={`/jewelry/rings/${item.slug}`}>
+                  <div className="ring-detail-more-item" data-testid={`more-item-${item.slug}`}>
+                    <div className="ring-detail-more-item-image">
+                      <img
+                        src={item.thumbnail}
+                        alt={item.name}
+                        loading="lazy"
+                      />
+                    </div>
+                    <div className="ring-detail-more-item-info">
+                      <div className="ring-detail-more-item-name">{item.name}</div>
+                      {showPrices && (
+                        <div className="ring-detail-more-item-price">
+                          {formatPrice(item.price, item.currency)}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );

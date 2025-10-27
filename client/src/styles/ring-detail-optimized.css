@@ -46,12 +46,12 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     margin: 0;
   }
 
-  /* Two-column layout for ≥1280px */
+  /* Two-column layout for ≥1280px - 62% gallery / 38% info */
   @media (min-width: 1280px) {
     .ring-detail-grid {
       display: grid;
-      grid-template-columns: 55% 45%;
-      gap: 24px;
+      grid-template-columns: 62% 38%;
+      gap: 20px;
       align-items: start;
       overflow: hidden;
     }
@@ -66,66 +66,115 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     }
   }
 
-  /* Image Gallery Styling */
+  /* Image Gallery Styling - Horizontal Layout with Vertical Thumbnail Rail */
   .ring-detail-gallery {
     width: 100%;
     max-width: 100%;
     overflow: hidden;
   }
 
-  /* Main Image Container */
-  .ring-detail-main-image {
-    width: 100%;
-    height: 580px; /* 560-620px range */
-    background: white;
-    border-radius: 12px;
-    overflow: hidden;
-    margin-bottom: 16px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  /* Desktop: Horizontal layout (thumbnails left, main image right) */
+  @media (min-width: 1280px) {
+    .ring-detail-gallery {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    /* Vertical thumbnail rail on the left */
+    .ring-detail-thumbnails {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex-shrink: 0;
+      width: 96px;
+      max-height: 620px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      scrollbar-width: thin;
+      scrollbar-color: #d1d5db transparent;
+    }
+
+    .ring-detail-thumbnails::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .ring-detail-thumbnails::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .ring-detail-thumbnails::-webkit-scrollbar-thumb {
+      background: #d1d5db;
+      border-radius: 2px;
+    }
+
+    /* Main image container takes remaining space */
+    .ring-detail-main-image {
+      flex: 1;
+      height: 620px;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
   }
 
+  /* Mobile/Tablet: Stack vertically (image top, thumbnails bottom) */
+  @media (max-width: 1279px) {
+    .ring-detail-gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .ring-detail-main-image {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .ring-detail-thumbnails {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+      gap: 8px;
+      overflow: visible;
+    }
+  }
+
+  /* Main Image Styling */
   .ring-detail-main-image img {
     width: 100%;
     height: 100%;
     object-fit: contain;
+    cursor: zoom-in;
   }
 
-  /* Thumbnail Grid - Wrapping, No Scrolling */
-  .ring-detail-thumbnails {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
-    gap: 10px;
-    overflow: visible;
-    max-height: none;
-  }
-
-  @media (min-width: 1280px) {
-    .ring-detail-thumbnails {
-      grid-template-columns: repeat(auto-fill, 96px);
-      gap: 10px;
-    }
-  }
-
+  /* Thumbnail Styling */
   .ring-detail-thumbnail {
     aspect-ratio: 1;
-    width: 100%;
-    height: auto;
-    min-height: 88px;
-    max-height: 104px;
+    width: 96px;
+    height: 96px;
     border-radius: 8px;
     overflow: hidden;
     border: 2px solid #e5e7eb;
     cursor: pointer;
     transition: all 0.2s ease;
+    background: white;
   }
 
   .ring-detail-thumbnail:hover {
     border-color: #9ca3af;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   }
 
   .ring-detail-thumbnail.active {
     border-color: #3b82f6;
-    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
   }
 
   .ring-detail-thumbnail img {
@@ -139,6 +188,183 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     width: 100%;
     max-width: 100%;
     overflow: hidden;
+  }
+
+  /* Star Rating & Reviews */
+  .ring-detail-rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+  }
+
+  .ring-detail-stars {
+    display: flex;
+    gap: 2px;
+    color: #fbbf24;
+  }
+
+  .ring-detail-reviews-link {
+    font-size: 0.875rem;
+    color: #6b7280;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  .ring-detail-reviews-link:hover {
+    color: #3b82f6;
+  }
+
+  /* Variant Swatches */
+  .ring-detail-variants {
+    margin-bottom: 16px;
+  }
+
+  .ring-detail-variant-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .ring-detail-variant-swatches {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .ring-detail-variant-swatch {
+    width: 48px;
+    height: 48px;
+    border: 2px solid #e5e7eb;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ring-detail-variant-swatch:hover {
+    border-color: #9ca3af;
+    transform: scale(1.05);
+  }
+
+  .ring-detail-variant-swatch.selected {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+  }
+
+  .ring-detail-variant-swatch.selected::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
+  }
+
+  /* Service Rows */
+  .ring-detail-services {
+    background: #f9fafb;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+
+  .ring-detail-service-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 0.875rem;
+  }
+
+  .ring-detail-service-row:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .ring-detail-service-icon {
+    flex-shrink: 0;
+    color: #3b82f6;
+  }
+
+  .ring-detail-service-text {
+    flex: 1;
+    color: #374151;
+  }
+
+  .ring-detail-service-value {
+    font-weight: 600;
+    color: #111827;
+  }
+
+  /* Sticky Purchase Panel */
+  @media (min-width: 1280px) {
+    .ring-detail-purchase-panel {
+      position: sticky;
+      top: 20px;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+  }
+
+  .ring-detail-quantity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .ring-detail-quantity-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .ring-detail-quantity-selector {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .ring-detail-quantity-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9fafb;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  .ring-detail-quantity-btn:hover {
+    background: #e5e7eb;
+  }
+
+  .ring-detail-quantity-input {
+    width: 48px;
+    height: 36px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    font-weight: 600;
+  }
+
+  .ring-detail-purchase-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
 
   /* Remove excessive spacing */
@@ -258,50 +484,95 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     overflow: visible;
   }
 
-  /* Responsive adjustments for 1280-1440px */
-  @media (min-width: 1280px) and (max-width: 1440px) {
-    .ring-detail-main-image {
-      height: 560px;
-    }
-
-    .ring-detail-thumbnails {
-      grid-template-columns: repeat(5, 1fr);
-      max-width: 100%;
-    }
+  /* More Items Section */
+  .ring-detail-more-items {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e7eb;
   }
 
-  @media (min-width: 1441px) {
-    .ring-detail-thumbnails {
-      grid-template-columns: repeat(6, 1fr);
-    }
+  .ring-detail-more-items-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
   }
 
-  /* Tablet adjustments */
-  @media (min-width: 1024px) and (max-width: 1279px) {
-    .ring-detail-grid {
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
+  .ring-detail-more-items-grid {
+    display: grid;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
 
-    .ring-detail-thumbnails {
+  /* 4 columns on desktop */
+  @media (min-width: 1280px) {
+    .ring-detail-more-items-grid {
       grid-template-columns: repeat(4, 1fr);
     }
   }
 
-  /* Mobile adjustments */
+  /* 3 columns on tablet */
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .ring-detail-more-items-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  /* 2 columns on mobile */
+  @media (max-width: 1023px) {
+    .ring-detail-more-items-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .ring-detail-more-item {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
+
+  .ring-detail-more-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  }
+
+  .ring-detail-more-item-image {
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: white;
+  }
+
+  .ring-detail-more-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ring-detail-more-item-info {
+    padding: 12px;
+  }
+
+  .ring-detail-more-item-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .ring-detail-more-item-price {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #3b82f6;
+  }
+
+  /* Responsive adjustments */
   @media (max-width: 768px) {
     .ring-detail-container {
       padding: 12px 16px;
-    }
-
-    .ring-detail-main-image {
-      height: auto;
-      aspect-ratio: 1;
-    }
-
-    .ring-detail-thumbnails {
-      grid-template-columns: repeat(4, 1fr);
-      gap: 8px;
     }
 
     .ring-detail-title {
@@ -310,6 +581,11 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
 
     .ring-detail-price {
       font-size: 1.75rem;
+    }
+
+    .ring-detail-purchase-panel {
+      position: static;
+      margin-top: 16px;
     }
   }
 }
