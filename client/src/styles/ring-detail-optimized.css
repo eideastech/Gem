@@ -46,12 +46,12 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     margin: 0;
   }
 
-  /* Two-column layout for ≥1280px - 62% gallery / 38% info */
+  /* Two-column layout for ≥1280px - 56% gallery / 44% info */
   @media (min-width: 1280px) {
     .ring-detail-grid {
       display: grid;
-      grid-template-columns: 62% 38%;
-      gap: 20px;
+      grid-template-columns: 56% 44%;
+      gap: 24px;
       align-items: start;
       overflow: hidden;
     }
@@ -218,13 +218,13 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
 
   /* Variant Swatches */
   .ring-detail-variants {
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
 
   .ring-detail-variant-label {
     font-size: 0.875rem;
     font-weight: 600;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
     display: block;
   }
 
@@ -266,24 +266,29 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     text-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
   }
 
-  /* Service Rows */
+  /* Service Rows - Compact two-column layout */
   .ring-detail-services {
     background: #f9fafb;
     border-radius: 8px;
-    padding: 12px;
-    margin-bottom: 16px;
+    padding: 10px;
+    margin-bottom: 12px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
   }
 
   .ring-detail-service-row {
     display: flex;
     align-items: center;
-    gap: 12px;
-    padding: 8px 0;
-    font-size: 0.875rem;
+    gap: 8px;
+    padding: 6px 8px;
+    font-size: 0.8125rem;
+    background: white;
+    border-radius: 6px;
   }
 
   .ring-detail-service-row:not(:last-child) {
-    border-bottom: 1px solid #e5e7eb;
+    border-bottom: none;
   }
 
   .ring-detail-service-icon {
@@ -306,11 +311,11 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     .ring-detail-purchase-panel {
       position: sticky;
       top: 20px;
-      background: white;
+      background: #f9fafb;
       border: 1px solid #e5e7eb;
       border-radius: 12px;
       padding: 16px;
-      margin-top: 16px;
+      margin-top: 8px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
   }
@@ -367,13 +372,13 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     gap: 8px;
   }
 
-  /* Remove excessive spacing */
+  /* Compact spacing between sections */
   .ring-detail-section {
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
 
   .ring-detail-section-border {
-    padding-top: 16px;
+    padding-top: 12px;
     border-top: 1px solid #e5e7eb;
   }
 
@@ -381,25 +386,30 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
   .ring-detail-specs-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-    margin-bottom: 16px;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  
+  .ring-detail-specs-grid > div {
+    padding: 10px;
   }
 
   /* Header spacing */
   .ring-detail-header {
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
 
   .ring-detail-title {
-    font-size: 1.875rem;
+    font-size: 1.75rem;
     font-weight: 700;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
     line-height: 1.2;
   }
 
   .ring-detail-sku {
-    font-size: 1rem;
+    font-size: 0.875rem;
     color: #6b7280;
+    margin-top: 4px;
   }
 
   /* Price styling */

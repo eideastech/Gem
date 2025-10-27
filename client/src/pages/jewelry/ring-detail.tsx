@@ -359,20 +359,20 @@ export default function RingDetailPage() {
 
             {/* Key Details */}
             <div className={isOptimizedRoute ? 'ring-detail-specs-grid ring-detail-section' : 'grid grid-cols-2 gap-4'}>
-              <div className={`p-3 rounded-lg ${getMetalColorClass(ring.metal)}`}>
+              <div className={`rounded-lg ${isOptimizedRoute ? '' : 'p-3'} ${getMetalColorClass(ring.metal)}`}>
                 <div className="text-sm font-medium">Metal</div>
                 <div className="font-semibold">{ring.metal}</div>
               </div>
-              <div className={`p-3 rounded-lg ${getGemColorClass(ring.primaryGem)}`}>
+              <div className={`rounded-lg ${isOptimizedRoute ? '' : 'p-3'} ${getGemColorClass(ring.primaryGem)}`}>
                 <div className="text-sm font-medium">Primary Gem</div>
                 <div className="font-semibold">{ring.primaryGem}</div>
               </div>
-              <div className="p-3 rounded-lg bg-gray-50 text-gray-700">
+              <div className={`rounded-lg bg-gray-50 text-gray-700 ${isOptimizedRoute ? '' : 'p-3'}`}>
                 <div className="text-sm font-medium">Style</div>
                 <div className="font-semibold">{ring.style}</div>
               </div>
               {ring.details?.gemWeightCt && (
-                <div className="p-3 rounded-lg bg-gray-50 text-gray-700">
+                <div className={`rounded-lg bg-gray-50 text-gray-700 ${isOptimizedRoute ? '' : 'p-3'}`}>
                   <div className="text-sm font-medium">Carat Weight</div>
                   <div className="font-semibold">{ring.details.gemWeightCt} ct</div>
                 </div>
