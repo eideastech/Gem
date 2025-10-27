@@ -8,7 +8,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { 
   ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle,
-  Star, Truck, Calendar, RefreshCw, Shield, Minus, Plus
+  Star, Truck, Calendar, RefreshCw, Shield, Minus, Plus, Maximize2,
+  ChevronLeft, ChevronRight, X
 } from "lucide-react";
 import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
 import { useLocation } from "@/contexts/LocationContext";
@@ -19,6 +20,7 @@ export default function RingDetailPage() {
   const [selectedImageIndex, setSelectedImageIndex] = useState(0);
   const [quantity, setQuantity] = useState(1);
   const [selectedVariant, setSelectedVariant] = useState(0);
+  const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const { showPrices } = useLocation();
   const slug = params?.slug;
 
@@ -69,6 +71,37 @@ export default function RingDetailPage() {
     const value = parseInt(e.target.value) || 1;
     setQuantity(Math.max(1, value));
   };
+
+  const openLightbox = () => setIsLightboxOpen(true);
+  const closeLightbox = () => setIsLightboxOpen(false);
+
+  const navigateLightbox = (direction: 'prev' | 'next') => {
+    if (!ring) return;
+    const totalImages = ring.images.length;
+    if (direction === 'prev') {
+      setSelectedImageIndex((prev) => (prev === 0 ? totalImages - 1 : prev - 1));
+    } else {
+      setSelectedImageIndex((prev) => (prev === totalImages - 1 ? 0 : prev + 1));
+    }
+  };
+
+  // Keyboard navigation for lightbox
+  useEffect(() => {
+    if (!isLightboxOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        closeLightbox();
+      } else if (e.key === 'ArrowLeft') {
+        navigateLightbox('prev');
+      } else if (e.key === 'ArrowRight') {
+        navigateLightbox('next');
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isLightboxOpen, ring]);
 
   const getMetalColorClass = (metal: string) => {
     const metalLower = metal.toLowerCase();
@@ -210,12 +243,21 @@ export default function RingDetailPage() {
             )}
             
             {/* Main Image with Magnifier */}
-            <div className={isOptimizedRoute ? 'ring-detail-main-image' : 'aspect-square rounded-xl bg-white shadow-lg order-1'}>
+            <div className={isOptimizedRoute ? 'ring-detail-main-image relative' : 'aspect-square rounded-xl bg-white shadow-lg order-1 relative'}>
               <ProductImageMagnifier
                 src={ring.images[selectedImageIndex]}
                 alt={ring.name}
                 className={isOptimizedRoute ? 'w-full h-full' : 'aspect-square rounded-xl'}
               />
+              {/* Fullscreen Button */}
+              <button
+                onClick={openLightbox}
+                className="absolute top-4 left-4 bg-white/80 hover:bg-white text-gray-700 p-2 rounded-lg shadow-md transition-all z-10"
+                data-testid="open-lightbox-button"
+                title="View fullscreen"
+              >
+                <Maximize2 className="h-5 w-5" />
+              </button>
             </div>
           </div>
 
@@ -531,6 +573,66 @@ export default function RingDetailPage() {
           </div>
         )}
       </div>
+
+      {/* Lightbox Modal */}
+      {isLightboxOpen && (
+        <div 
+          className="fixed inset-0 z-50 bg-black bg-opacity-90 flex items-center justify-center"
+          onClick={closeLightbox}
+          data-testid="lightbox-modal"
+        >
+          {/* Close Button */}
+          <button
+            className="absolute top-4 right-4 text-white hover:text-gray-300 transition-colors z-50"
+            onClick={closeLightbox}
+            data-testid="lightbox-close"
+          >
+            <X className="h-8 w-8" />
+          </button>
+
+          {/* Previous Arrow */}
+          <button
+            className="absolute left-4 text-white hover:text-gray-300 transition-colors z-50"
+            onClick={(e) => {
+              e.stopPropagation();
+              navigateLightbox('prev');
+            }}
+            data-testid="lightbox-prev"
+          >
+            <ChevronLeft className="h-12 w-12" />
+          </button>
+
+          {/* Image Container */}
+          <div 
+            className="relative max-w-6xl max-h-[90vh] w-full h-full flex items-center justify-center px-16"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <img
+              src={ring.images[selectedImageIndex]}
+              alt={`${ring.name} - Image ${selectedImageIndex + 1}`}
+              className="max-w-full max-h-full object-contain"
+              data-testid="lightbox-image"
+            />
+            
+            {/* Image Counter */}
+            <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 text-white bg-black bg-opacity-50 px-4 py-2 rounded">
+              {selectedImageIndex + 1} / {ring.images.length}
+            </div>
+          </div>
+
+          {/* Next Arrow */}
+          <button
+            className="absolute right-4 text-white hover:text-gray-300 transition-colors z-50"
+            onClick={(e) => {
+              e.stopPropagation();
+              navigateLightbox('next');
+            }}
+            data-testid="lightbox-next"
+          >
+            <ChevronRight className="h-12 w-12" />
+          </button>
+        </div>
+      )}
     </div>
   );
 }
