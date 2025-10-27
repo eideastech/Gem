@@ -331,111 +331,132 @@ export default function RingDetailPage() {
               </div>
             )}
 
-            {/* Service Rows (Optimized Route Only) */}
+            {/* Features Block (Optimized Route Only) */}
             {isOptimizedRoute && (
-              <div className="ring-detail-services ring-detail-section">
-                <div className="ring-detail-service-row">
-                  <Truck className="h-4 w-4 ring-detail-service-icon" />
-                  <span className="ring-detail-service-text">Free Shipping</span>
-                  <span className="ring-detail-service-value">Worldwide</span>
-                </div>
-                <div className="ring-detail-service-row">
-                  <Calendar className="h-4 w-4 ring-detail-service-icon" />
-                  <span className="ring-detail-service-text">Delivery</span>
-                  <span className="ring-detail-service-value">5-7 Days</span>
-                </div>
-                <div className="ring-detail-service-row">
-                  <RefreshCw className="h-4 w-4 ring-detail-service-icon" />
-                  <span className="ring-detail-service-text">Returns</span>
-                  <span className="ring-detail-service-value">30 Days</span>
-                </div>
-                <div className="ring-detail-service-row">
-                  <Shield className="h-4 w-4 ring-detail-service-icon" />
-                  <span className="ring-detail-service-text">Security</span>
-                  <span className="ring-detail-service-value">Verified</span>
-                </div>
+              <div className="ring-detail-section">
+                <h3 className="text-lg font-semibold mb-3">Features</h3>
+                <ul className="space-y-2 text-sm text-gray-700">
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Hand-selected Ceylon gemstone with exceptional clarity</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Certified authentic by international gemological institute</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Premium {ring.metal} setting with expert craftsmanship</span>
+                  </li>
+                  <li className="flex items-start">
+                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                    <span>Investment-grade quality suitable for collection</span>
+                  </li>
+                  {ring.details?.gemWeightCt && (
+                    <li className="flex items-start">
+                      <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
+                      <span>{ring.details.gemWeightCt} carat total weight</span>
+                    </li>
+                  )}
+                </ul>
               </div>
             )}
 
-            {/* Key Details */}
-            <div className={isOptimizedRoute ? 'ring-detail-specs-grid ring-detail-section' : 'grid grid-cols-2 gap-4'}>
-              <div className={`rounded-lg ${isOptimizedRoute ? '' : 'p-3'} ${getMetalColorClass(ring.metal)}`}>
-                <div className="text-sm font-medium">Metal</div>
-                <div className="font-semibold">{ring.metal}</div>
+            {/* Description (Short - Optimized Route) */}
+            {isOptimizedRoute ? (
+              <div className="ring-detail-section">
+                <h3 className="text-lg font-semibold mb-3">Description</h3>
+                <p className="ring-detail-description" data-testid="ring-description">
+                  {ring.description.length > 200 
+                    ? ring.description.substring(0, 200) + '...' 
+                    : ring.description}
+                </p>
               </div>
-              <div className={`rounded-lg ${isOptimizedRoute ? '' : 'p-3'} ${getGemColorClass(ring.primaryGem)}`}>
-                <div className="text-sm font-medium">Primary Gem</div>
-                <div className="font-semibold">{ring.primaryGem}</div>
+            ) : (
+              <div className="border-t border-gray-200 pt-6">
+                <h3 className="text-lg font-semibold mb-3">Description</h3>
+                <p className="text-gray-600 leading-relaxed" data-testid="ring-description">
+                  {ring.description}
+                </p>
               </div>
-              <div className={`rounded-lg bg-gray-50 text-gray-700 ${isOptimizedRoute ? '' : 'p-3'}`}>
-                <div className="text-sm font-medium">Style</div>
-                <div className="font-semibold">{ring.style}</div>
-              </div>
-              {ring.details?.gemWeightCt && (
-                <div className={`rounded-lg bg-gray-50 text-gray-700 ${isOptimizedRoute ? '' : 'p-3'}`}>
-                  <div className="text-sm font-medium">Carat Weight</div>
-                  <div className="font-semibold">{ring.details.gemWeightCt} ct</div>
-                </div>
-              )}
-            </div>
+            )}
 
-            {/* Description */}
-            <div className={isOptimizedRoute ? 'ring-detail-section ring-detail-section-border' : 'border-t border-gray-200 pt-6'}>
-              <h3 className="text-lg font-semibold mb-3">Description</h3>
-              <p className={isOptimizedRoute ? 'ring-detail-description' : 'text-gray-600 leading-relaxed'} data-testid="ring-description">
-                {ring.description}
-              </p>
-            </div>
-
-            {/* Specifications */}
-            <Card className={isOptimizedRoute ? 'ring-detail-section' : ''}>
-              <CardContent className={isOptimizedRoute ? 'ring-detail-specs-card' : 'p-6'}>
-                <h3 className="text-lg font-semibold mb-4">Specifications</h3>
-                <div className="space-y-3">
+            {/* Specifications - Compact Two-Column List (Optimized Route) */}
+            {isOptimizedRoute ? (
+              <div className="ring-detail-section">
+                <h3 className="text-lg font-semibold mb-3">Specifications</h3>
+                <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
+                  <div>
+                    <span className="text-gray-600">Primary Gem:</span>
+                    <div className="font-medium">{ring.primaryGem}</div>
+                  </div>
+                  {ring.details?.gemWeightCt && (
+                    <div>
+                      <span className="text-gray-600">Carat:</span>
+                      <div className="font-medium">{ring.details.gemWeightCt} ct</div>
+                    </div>
+                  )}
+                  <div>
+                    <span className="text-gray-600">Metal:</span>
+                    <div className="font-medium">{ring.metal}</div>
+                  </div>
+                  <div>
+                    <span className="text-gray-600">Style:</span>
+                    <div className="font-medium">{ring.style}</div>
+                  </div>
                   {ring.details?.ringSize && (
-                    <div className="flex justify-between">
+                    <div>
                       <span className="text-gray-600">Ring Size:</span>
-                      <span className="font-medium">{ring.details.ringSize}</span>
+                      <div className="font-medium">{ring.details.ringSize}</div>
                     </div>
                   )}
                   {ring.details?.certificate && (
-                    <div className="flex justify-between items-center">
+                    <div>
                       <span className="text-gray-600">Certificate:</span>
-                      <div className="flex items-center">
-                        <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
-                        <span className="font-medium">{ring.details.certificate}</span>
+                      <div className="font-medium flex items-center">
+                        <CheckCircle className="h-3 w-3 text-green-500 mr-1" />
+                        {ring.details.certificate}
                       </div>
                     </div>
                   )}
-                  <div className="flex justify-between">
-                    <span className="text-gray-600">In Stock:</span>
-                    <div className="flex items-center">
-                      {ring.inStock ? (
-                        <>
-                          <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
-                          <span className="font-medium text-green-600">Available</span>
-                        </>
-                      ) : (
-                        <span className="font-medium text-red-600">Out of Stock</span>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Tags */}
-            {ring.tags && ring.tags.length > 0 && (
-              <div className={isOptimizedRoute ? 'ring-detail-section' : ''}>
-                <h3 className="text-lg font-semibold mb-3">Features</h3>
-                <div className={isOptimizedRoute ? 'ring-detail-tags' : 'flex flex-wrap gap-2'}>
-                  {ring.tags.map((tag, index) => (
-                    <Badge key={index} variant="secondary">
-                      {tag}
-                    </Badge>
-                  ))}
                 </div>
               </div>
+            ) : (
+              <Card>
+                <CardContent className="p-6">
+                  <h3 className="text-lg font-semibold mb-4">Specifications</h3>
+                  <div className="space-y-3">
+                    {ring.details?.ringSize && (
+                      <div className="flex justify-between">
+                        <span className="text-gray-600">Ring Size:</span>
+                        <span className="font-medium">{ring.details.ringSize}</span>
+                      </div>
+                    )}
+                    {ring.details?.certificate && (
+                      <div className="flex justify-between items-center">
+                        <span className="text-gray-600">Certificate:</span>
+                        <div className="flex items-center">
+                          <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
+                          <span className="font-medium">{ring.details.certificate}</span>
+                        </div>
+                      </div>
+                    )}
+                    <div className="flex justify-between">
+                      <span className="text-gray-600">In Stock:</span>
+                      <div className="flex items-center">
+                        {ring.inStock ? (
+                          <>
+                            <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
+                            <span className="font-medium text-green-600">Available</span>
+                          </>
+                        ) : (
+                          <span className="font-medium text-red-600">Out of Stock</span>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
             )}
 
             {/* Sticky Purchase Panel (Optimized Route) or Action Buttons (Default) */}
@@ -524,6 +545,32 @@ export default function RingDetailPage() {
                   <Eye className="h-4 w-4 mr-2" />
                   Request More Information
                 </Button>
+              </div>
+            )}
+
+            {/* Assurance Rows / Service Info (Optimized Route Only) - At Bottom */}
+            {isOptimizedRoute && (
+              <div className="ring-detail-services ring-detail-section">
+                <div className="ring-detail-service-row">
+                  <Truck className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Free Shipping</span>
+                  <span className="ring-detail-service-value">Worldwide</span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <Calendar className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Delivery</span>
+                  <span className="ring-detail-service-value">5-7 Days</span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <RefreshCw className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Returns</span>
+                  <span className="ring-detail-service-value">30 Days</span>
+                </div>
+                <div className="ring-detail-service-row">
+                  <Shield className="h-4 w-4 ring-detail-service-icon" />
+                  <span className="ring-detail-service-text">Security</span>
+                  <span className="ring-detail-service-value">Verified</span>
+                </div>
               </div>
             )}
 

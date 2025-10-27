@@ -1,0 +1,65 @@
+On /jewelry/rings/cushion-blue-sapphire-solitaire, remove the unused white area on the right side and make the page fully shoppable with a compact right column. Also move the Description snippet to the right column and align everything cleanly.
+
+Layout
+
+Page container: max-width 1320px, centered, padding 16–20px.
+
+Two columns on ≥1280px: Gallery 60–62% (left) / Details & Buy 38–40% (right).
+
+No extra whitespace to the right of the buy column; remove any max-width/min-height that creates gaps.
+
+Right Column (Shoppable / Sticky)
+
+Make this column a sticky buy box (sticks within its column; stops before footer).
+
+Order inside the column:
+
+Title + badges (Featured, rating).
+
+Price row (or “Price available on request”) in large, bold style.
+
+Options (Ring size) in compact buttons.
+
+Service rows (Shipping, Delivery, Returns, Security) in a tight 2×2 grid.
+
+Short Description snippet (2–3 lines) that used to be below—move it here under services.
+
+Quantity + Add to Cart / Buy Now buttons.
+
+Align texts and controls to the same left edge; consistent vertical gaps 12–16px.
+
+Gallery (Left)
+
+Keep vertical thumbnails on the far left; main image centered, no internal scroll.
+
+Image wrapper height 600–640px on laptop; object-fit: contain.
+
+Thumbnails 88–100px, wrap to second row if more—no scrollbars.
+
+Spacing / White Space
+
+Remove any margins >24px causing blank bands on the right or between sections.
+
+Collapse empty placeholders; avoid fixed heights that create gaps.
+
+Description & Specs (Global)
+
+Under the main section (full width), keep the long Description and Specifications as content blocks.
+
+The short description excerpt must remain in the right column (see above).
+
+Performance & A11y
+
+Use srcset/sizes, lazy-load non-hero images.
+
+Keyboard focusable thumbnails and buttons; alt text present.
+
+Acceptance Criteria
+
+On a 13–15″ laptop (1280–1440px):
+
+No white empty area on the right of the product info.
+
+Right column is sticky and includes the short description.
+
+All elements align cleanly; no internal scrollbars; layout matches the attached reference style.”

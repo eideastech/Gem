@@ -1,0 +1,51 @@
+Here’s a clear **AI prompt** you can paste:
+
+---
+
+**Prompt:**
+“On `/jewelry/rings/cushion-blue-sapphire-solitaire`, build a structured **right-side column** with the following sections and align it perfectly with the left gallery:
+
+### Layout
+
+* Two-column grid on ≥1280px: **Left (Gallery 60–62%)** / **Right (Info & Buy 38–40%)**.
+* Container max-width **1320px** centered; padding **16–20px**.
+* Align top edges of left and right columns; use equal vertical rhythm (**12–16px gaps**).
+
+### Right Column (stack in this exact order)
+
+1. **Title + badges** (featured, rating, SKU).
+2. **Price row** (or “Price available on request”) — bold, large.
+3. **Options** (Ring Size, Metal, etc.) as compact buttons/swatches.
+4. **Features** block (3–6 bullet points).
+5. **Description (short)** — 2–4 lines summary.
+6. **Specifications** — small two-column list (e.g., Primary Gem, Carat, Metal, Style).
+7. **Add to Cart section** — quantity stepper + primary “Add to Cart” and secondary “Buy Now”.
+8. **Assurance rows** — Shipping, Delivery ETA, Returns, Security (icons) in a tight 2×2 grid.
+
+* Make the right column **sticky within its column** (stops before footer).
+
+### Gallery (Left)
+
+* Main image 600–640px high, `object-fit: contain`, centered.
+* Vertical thumbnails on far left; 5–7 visible without scrolling; wrap if more.
+
+### Spacing & Alignment
+
+* Remove any extra white space/margins >24px creating gaps.
+* All section headings (Features, Description, Specifications) same font size/weight; left-aligned with price row.
+* Buttons equal height; grid and text baselines line up with the gallery top.
+
+### Performance & A11y
+
+* Responsive images with `srcset/sizes`; lazy-load non-hero.
+* Keyboard focusable controls; alt text on images.
+
+### Acceptance Criteria
+
+* On a 13–15″ laptop (1280–1440px):
+
+  * Right column shows **Features, Description, Specifications, and Add to Cart** in the order above.
+  * Perfect left/right alignment; no blank white space; no internal scrollbars.
+  * Sticky buy box stays visible while reading details.”
+
+---
