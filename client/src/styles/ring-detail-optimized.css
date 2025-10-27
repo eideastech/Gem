@@ -1,0 +1,295 @@
+/* Scoped styles for cushion-blue-sapphire-solitaire product detail page */
+/* Optimized for laptop viewports (1280-1440px) with full-width content and minimal white space */
+
+[data-page="cushion-blue-sapphire-solitaire"] {
+  /* Full-width container */
+  .ring-detail-container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 16px 20px;
+  }
+
+  /* Remove excessive spacing */
+  .ring-detail-nav {
+    padding: 12px 20px;
+    margin-bottom: 0;
+  }
+
+  .ring-detail-main {
+    padding: 20px 0;
+    margin: 0;
+  }
+
+  /* Two-column layout for ≥1280px */
+  @media (min-width: 1280px) {
+    .ring-detail-grid {
+      display: grid;
+      grid-template-columns: 55% 45%;
+      gap: 24px;
+      align-items: start;
+    }
+  }
+
+  /* Stack on ≤1024px */
+  @media (max-width: 1024px) {
+    .ring-detail-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+  }
+
+  /* Image Gallery Styling */
+  .ring-detail-gallery {
+    width: 100%;
+  }
+
+  /* Main Image Container */
+  .ring-detail-main-image {
+    width: 100%;
+    height: 580px; /* 560-620px range */
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  .ring-detail-main-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  /* Thumbnail Grid - Wrapping, No Scrolling */
+  .ring-detail-thumbnails {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+    gap: 10px;
+    overflow: visible;
+    max-height: none;
+  }
+
+  @media (min-width: 1280px) {
+    .ring-detail-thumbnails {
+      grid-template-columns: repeat(auto-fill, 96px);
+      gap: 10px;
+    }
+  }
+
+  .ring-detail-thumbnail {
+    aspect-ratio: 1;
+    width: 100%;
+    height: auto;
+    min-height: 88px;
+    max-height: 104px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #e5e7eb;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .ring-detail-thumbnail:hover {
+    border-color: #9ca3af;
+  }
+
+  .ring-detail-thumbnail.active {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+  }
+
+  .ring-detail-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Product Details Section */
+  .ring-detail-info {
+    width: 100%;
+  }
+
+  /* Remove excessive spacing */
+  .ring-detail-section {
+    margin-bottom: 16px;
+  }
+
+  .ring-detail-section-border {
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  /* Compact spacing for details grid */
+  .ring-detail-specs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  /* Header spacing */
+  .ring-detail-header {
+    margin-bottom: 16px;
+  }
+
+  .ring-detail-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .ring-detail-sku {
+    font-size: 1rem;
+    color: #6b7280;
+  }
+
+  /* Price styling */
+  .ring-detail-price {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  /* Description */
+  .ring-detail-description {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    color: #4b5563;
+  }
+
+  /* Specifications card - compact */
+  .ring-detail-specs-card {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  .ring-detail-specs-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+  }
+
+  .ring-detail-specs-item:not(:last-child) {
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  /* Tags/Features - compact */
+  .ring-detail-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  /* Action buttons - compact */
+  .ring-detail-actions {
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 16px;
+  }
+
+  .ring-detail-button-group {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  /* Trust signals - compact */
+  .ring-detail-trust {
+    padding: 12px;
+    margin-top: 16px;
+  }
+
+  /* Breadcrumb - compact */
+  .ring-detail-breadcrumb {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-top: 8px;
+  }
+
+  /* Back button - compact */
+  .ring-detail-back {
+    margin-bottom: 8px;
+  }
+
+  /* Remove max margins */
+  .ring-detail-container > * {
+    max-width: 100%;
+  }
+
+  /* Ensure no overflow scrolling */
+  .ring-detail-gallery,
+  .ring-detail-thumbnails,
+  .ring-detail-info {
+    overflow: visible;
+  }
+
+  /* Responsive adjustments for 1280-1440px */
+  @media (min-width: 1280px) and (max-width: 1440px) {
+    .ring-detail-main-image {
+      height: 560px;
+    }
+
+    .ring-detail-thumbnails {
+      grid-template-columns: repeat(5, 1fr);
+      max-width: 100%;
+    }
+  }
+
+  @media (min-width: 1441px) {
+    .ring-detail-thumbnails {
+      grid-template-columns: repeat(6, 1fr);
+    }
+  }
+
+  /* Tablet adjustments */
+  @media (min-width: 1024px) and (max-width: 1279px) {
+    .ring-detail-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .ring-detail-thumbnails {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  /* Mobile adjustments */
+  @media (max-width: 768px) {
+    .ring-detail-container {
+      padding: 12px 16px;
+    }
+
+    .ring-detail-main-image {
+      height: auto;
+      aspect-ratio: 1;
+    }
+
+    .ring-detail-thumbnails {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .ring-detail-title {
+      font-size: 1.5rem;
+    }
+
+    .ring-detail-price {
+      font-size: 1.75rem;
+    }
+  }
+}
+
+/* Prevent CLS - reserve space for images */
+[data-page="cushion-blue-sapphire-solitaire"] .ring-detail-main-image,
+[data-page="cushion-blue-sapphire-solitaire"] .ring-detail-thumbnail {
+  contain: layout style paint;
+}
+
+/* Performance optimization */
+[data-page="cushion-blue-sapphire-solitaire"] .ring-detail-thumbnail img {
+  content-visibility: auto;
+}

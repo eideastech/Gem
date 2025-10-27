@@ -9,6 +9,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { ArrowLeft, Heart, Share2, ShoppingCart, Eye, Zap, Award, CheckCircle } from "lucide-react";
 import { ProductImageMagnifier } from "@/components/ProductImageMagnifier";
 import { useLocation } from "@/contexts/LocationContext";
+import "@/styles/ring-detail-optimized.css";
 
 export default function RingDetailPage() {
   const [match, params] = useRoute('/jewelry/rings/:slug');
@@ -31,12 +32,22 @@ export default function RingDetailPage() {
   // Find the specific ring
   const ring = rings.find(r => r.slug === slug);
 
-  // Update document title when ring is found
+  // Update document title and data-page attribute when ring is found
   useEffect(() => {
     if (ring) {
       document.title = `${ring.name} | Ceylon Gemstone Collection`;
+      
+      // Add data-page attribute for scoped styling on specific product
+      if (slug === 'cushion-blue-sapphire-solitaire') {
+        document.body.setAttribute('data-page', 'cushion-blue-sapphire-solitaire');
+      }
     }
-  }, [ring]);
+    
+    // Cleanup on unmount
+    return () => {
+      document.body.removeAttribute('data-page');
+    };
+  }, [ring, slug]);
 
   const formatPrice = (price: number, currency: string) => {
     if (currency === "USD") {
@@ -126,20 +137,22 @@ export default function RingDetailPage() {
     );
   }
 
+  const isOptimizedRoute = slug === 'cushion-blue-sapphire-solitaire';
+
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Navigation */}
-      <div className="bg-white border-b">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div className={`bg-white border-b ${isOptimizedRoute ? 'ring-detail-nav' : ''}`}>
+        <div className={isOptimizedRoute ? 'ring-detail-container' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4'}>
           <Link href="/jewelry/rings">
-            <Button variant="ghost" className="mb-4" data-testid="back-to-collection">
+            <Button variant="ghost" className={isOptimizedRoute ? 'ring-detail-back' : 'mb-4'} data-testid="back-to-collection">
               <ArrowLeft className="h-4 w-4 mr-2" />
               Back to Ring Collection
             </Button>
           </Link>
           
           {/* Breadcrumb */}
-          <nav className="text-sm text-gray-500" data-testid="breadcrumb">
+          <nav className={isOptimizedRoute ? 'ring-detail-breadcrumb' : 'text-sm text-gray-500'} data-testid="breadcrumb">
             <Link href="/" className="hover:text-gray-700">Home</Link>
             {' / '}
             <Link href="/jewelry/rings" className="hover:text-gray-700">Rings</Link>
@@ -150,37 +163,41 @@ export default function RingDetailPage() {
       </div>
 
       {/* Main Content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+      <div className={isOptimizedRoute ? 'ring-detail-container ring-detail-main' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8'}>
+        <div className={isOptimizedRoute ? 'ring-detail-grid' : 'grid grid-cols-1 lg:grid-cols-2 gap-12'}>
           {/* Image Gallery */}
-          <div className="space-y-4">
+          <div className={isOptimizedRoute ? 'ring-detail-gallery' : 'space-y-4'}>
             {/* Main Image with Magnifier */}
-            <div className="aspect-square rounded-xl bg-white shadow-lg">
+            <div className={isOptimizedRoute ? 'ring-detail-main-image' : 'aspect-square rounded-xl bg-white shadow-lg'}>
               <ProductImageMagnifier
                 src={ring.images[selectedImageIndex]}
                 alt={ring.name}
-                className="aspect-square rounded-xl"
+                className={isOptimizedRoute ? 'w-full h-full' : 'aspect-square rounded-xl'}
               />
             </div>
             
             {/* Thumbnail Images */}
             {ring.images.length > 1 && (
-              <div className="grid grid-cols-4 gap-2">
+              <div className={isOptimizedRoute ? 'ring-detail-thumbnails' : 'grid grid-cols-4 gap-2'}>
                 {ring.images.map((image, index) => (
                   <button
                     key={index}
                     onClick={() => setSelectedImageIndex(index)}
-                    className={`aspect-square overflow-hidden rounded-lg border-2 transition-all ${
-                      selectedImageIndex === index 
-                        ? 'border-blue-500 shadow-md' 
-                        : 'border-gray-200 hover:border-gray-300'
-                    }`}
+                    className={isOptimizedRoute 
+                      ? `ring-detail-thumbnail ${selectedImageIndex === index ? 'active' : ''}`
+                      : `aspect-square overflow-hidden rounded-lg border-2 transition-all ${
+                        selectedImageIndex === index 
+                          ? 'border-blue-500 shadow-md' 
+                          : 'border-gray-200 hover:border-gray-300'
+                      }`
+                    }
                     data-testid={`ring-thumbnail-${index}`}
                   >
                     <img
                       src={image}
                       alt={`${ring.name} view ${index + 1}`}
                       className="w-full h-full object-cover"
+                      loading={index > 2 ? "lazy" : undefined}
                     />
                   </button>
                 ))}
@@ -189,27 +206,27 @@ export default function RingDetailPage() {
           </div>
 
           {/* Product Information */}
-          <div className="space-y-6">
+          <div className={isOptimizedRoute ? 'ring-detail-info' : 'space-y-6'}>
             {/* Header */}
-            <div>
+            <div className={isOptimizedRoute ? 'ring-detail-header' : ''}>
               {ring.isFeatured && (
                 <Badge className="mb-2 bg-gradient-to-r from-yellow-400 to-yellow-600">
                   <Award className="h-3 w-3 mr-1" />
                   Featured
                 </Badge>
               )}
-              <h1 className="text-3xl font-bold text-gray-900 mb-2" data-testid="ring-title">
+              <h1 className={isOptimizedRoute ? 'ring-detail-title' : 'text-3xl font-bold text-gray-900 mb-2'} data-testid="ring-title">
                 {ring.name}
               </h1>
-              <p className="text-lg text-gray-600" data-testid="ring-sku">
+              <p className={isOptimizedRoute ? 'ring-detail-sku' : 'text-lg text-gray-600'} data-testid="ring-sku">
                 {ring.sku && `SKU: ${ring.sku}`}
               </p>
             </div>
 
             {/* Price */}
-            <div className="border-t border-gray-200 pt-6">
-              <p className="text-3xl font-bold text-gray-900" data-testid="ring-price">
-                {formatPrice(ring.price, ring.currency)}
+            <div className={isOptimizedRoute ? 'ring-detail-section ring-detail-section-border' : 'border-t border-gray-200 pt-6'}>
+              <p className={isOptimizedRoute ? 'ring-detail-price' : 'text-3xl font-bold text-gray-900'} data-testid="ring-price">
+                {showPrices ? formatPrice(ring.price, ring.currency) : 'Price available on request'}
               </p>
               {!ring.inStock && (
                 <Badge variant="destructive" className="mt-2">
@@ -219,7 +236,7 @@ export default function RingDetailPage() {
             </div>
 
             {/* Key Details */}
-            <div className="grid grid-cols-2 gap-4">
+            <div className={isOptimizedRoute ? 'ring-detail-specs-grid ring-detail-section' : 'grid grid-cols-2 gap-4'}>
               <div className={`p-3 rounded-lg ${getMetalColorClass(ring.metal)}`}>
                 <div className="text-sm font-medium">Metal</div>
                 <div className="font-semibold">{ring.metal}</div>
@@ -241,16 +258,16 @@ export default function RingDetailPage() {
             </div>
 
             {/* Description */}
-            <div className="border-t border-gray-200 pt-6">
+            <div className={isOptimizedRoute ? 'ring-detail-section ring-detail-section-border' : 'border-t border-gray-200 pt-6'}>
               <h3 className="text-lg font-semibold mb-3">Description</h3>
-              <p className="text-gray-600 leading-relaxed" data-testid="ring-description">
+              <p className={isOptimizedRoute ? 'ring-detail-description' : 'text-gray-600 leading-relaxed'} data-testid="ring-description">
                 {ring.description}
               </p>
             </div>
 
             {/* Specifications */}
-            <Card>
-              <CardContent className="p-6">
+            <Card className={isOptimizedRoute ? 'ring-detail-section' : ''}>
+              <CardContent className={isOptimizedRoute ? 'ring-detail-specs-card' : 'p-6'}>
                 <h3 className="text-lg font-semibold mb-4">Specifications</h3>
                 <div className="space-y-3">
                   {ring.details?.ringSize && (
@@ -287,9 +304,9 @@ export default function RingDetailPage() {
 
             {/* Tags */}
             {ring.tags && ring.tags.length > 0 && (
-              <div>
+              <div className={isOptimizedRoute ? 'ring-detail-section' : ''}>
                 <h3 className="text-lg font-semibold mb-3">Features</h3>
-                <div className="flex flex-wrap gap-2">
+                <div className={isOptimizedRoute ? 'ring-detail-tags' : 'flex flex-wrap gap-2'}>
                   {ring.tags.map((tag, index) => (
                     <Badge key={index} variant="secondary">
                       {tag}
@@ -300,8 +317,8 @@ export default function RingDetailPage() {
             )}
 
             {/* Action Buttons */}
-            <div className="space-y-4 pt-6 border-t border-gray-200">
-              <div className="flex space-x-4">
+            <div className={isOptimizedRoute ? 'ring-detail-actions' : 'space-y-4 pt-6 border-t border-gray-200'}>
+              <div className={isOptimizedRoute ? 'ring-detail-button-group' : 'flex space-x-4'}>
                 <Button 
                   size="lg" 
                   className="flex-1"
@@ -326,7 +343,7 @@ export default function RingDetailPage() {
             </div>
 
             {/* Trust Signals */}
-            <div className="bg-blue-50 p-4 rounded-lg">
+            <div className={isOptimizedRoute ? 'bg-blue-50 rounded-lg ring-detail-trust' : 'bg-blue-50 p-4 rounded-lg'}>
               <div className="flex items-center space-x-4 text-sm text-blue-800">
                 <div className="flex items-center">
                   <Zap className="h-4 w-4 mr-1" />
