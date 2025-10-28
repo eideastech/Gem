@@ -293,7 +293,7 @@ export default function RingDetailPage() {
             </div>
 
             {/* Price */}
-            <div className={isOptimizedRoute ? 'ring-detail-section ring-detail-section-border' : 'border-t border-gray-200 pt-6'}>
+            <div className={isOptimizedRoute ? 'ring-detail-section' : 'border-t border-gray-200 pt-6'}>
               <p className={isOptimizedRoute ? 'ring-detail-price' : 'text-3xl font-bold text-gray-900'} data-testid="ring-price">
                 {showPrices ? formatPrice(ring.price, ring.currency) : 'Price available on request'}
               </p>
@@ -334,7 +334,7 @@ export default function RingDetailPage() {
             {/* Description - FULL (Optimized Route) */}
             {isOptimizedRoute ? (
               <div className="ring-detail-section">
-                <h3 className="text-lg font-semibold mb-3">Description</h3>
+                <h3 className="ring-detail-section-heading">Description</h3>
                 <p className="ring-detail-description" data-testid="ring-description">
                   {ring.description}
                 </p>
@@ -351,7 +351,7 @@ export default function RingDetailPage() {
             {/* Specifications - Compact Two-Column List (Optimized Route) */}
             {isOptimizedRoute ? (
               <div className="ring-detail-section">
-                <h3 className="text-lg font-semibold mb-3">Specifications</h3>
+                <h3 className="ring-detail-section-heading">Specifications</h3>
                 <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
                   <div>
                     <span className="text-gray-600">Primary Gem:</span>
@@ -429,8 +429,8 @@ export default function RingDetailPage() {
             {/* Features Block (Optimized Route Only) - After Specifications */}
             {isOptimizedRoute && (
               <div className="ring-detail-section">
-                <h3 className="text-lg font-semibold mb-3">Features</h3>
-                <ul className="space-y-2 text-sm text-gray-700">
+                <h3 className="ring-detail-section-heading">Features</h3>
+                <ul className="ring-detail-features-list">
                   <li className="flex items-start">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
                     <span>Hand-selected Ceylon gemstone with exceptional clarity</span>

@@ -26,6 +26,12 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
 }
 
 [data-page="cushion-blue-sapphire-solitaire"] {
+  /* Reset all default margins and padding - ULTRA COMPACT */
+  h1, h2, h3, h4, h5, h6, p, ul, ol, li {
+    margin: 0;
+    padding: 0;
+  }
+
   /* Full-width container - ULTRA COMPACT */
   .ring-detail-container {
     max-width: min(1320px, calc(100vw - 16px));
@@ -387,6 +393,34 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     border-top: 1px solid #e5e7eb;
   }
 
+  /* Section headings - ULTRA COMPACT */
+  .ring-detail-section-heading {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: #111827;
+  }
+
+  /* Features list - ULTRA COMPACT */
+  .ring-detail-features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .ring-detail-features-list li {
+    display: flex;
+    align-items: flex-start;
+    font-size: 0.8125rem;
+    color: #4b5563;
+  }
+
+  .ring-detail-features-list .lucide {
+    flex-shrink: 0;
+    margin-right: 6px;
+    margin-top: 2px;
+  }
+
   /* ULTRA COMPACT spacing for details grid */
   .ring-detail-specs-grid {
     display: grid;
@@ -407,21 +441,24 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
   .ring-detail-title {
     font-size: 1.75rem;
     font-weight: 700;
-    margin-bottom: 4px;
+    margin: 0 0 4px 0;
+    padding: 0;
     line-height: 1.1;
   }
 
   .ring-detail-sku {
     font-size: 0.8125rem;
     color: #6b7280;
-    margin-top: 2px;
+    margin: 2px 0 0 0;
+    padding: 0;
   }
 
   /* Price styling - ULTRA COMPACT */
   .ring-detail-price {
     font-size: 2rem;
     font-weight: 700;
-    margin-bottom: 6px;
+    margin: 0 0 6px 0;
+    padding: 0;
   }
 
   /* Description - ULTRA COMPACT */
@@ -429,6 +466,8 @@ body[data-page="cushion-blue-sapphire-solitaire"] header > div {
     font-size: 0.875rem;
     line-height: 1.5;
     color: #4b5563;
+    margin: 0;
+    padding: 0;
   }
 
   /* Specifications card - ULTRA COMPACT */
