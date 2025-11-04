@@ -24,6 +24,10 @@ export default function RingDetailPage() {
   const { showPrices } = useLocation();
   const slug = params?.slug;
 
+  // Check if this is the optimized route variant
+  const isOptimizedRoute = slug?.endsWith('-optimized') || false;
+  const baseSlug = isOptimizedRoute && slug ? slug.replace('-optimized', '') : slug;
+
   // Fetch rings data
   const { data: rings = [], isLoading, error } = useQuery<Ring[]>({
     queryKey: ['/images/jewelry/rings/rings.json'],
@@ -36,17 +40,18 @@ export default function RingDetailPage() {
     },
   });
 
-  // Find the specific ring
-  const ring = rings.find(r => r.slug === slug);
+  // Find the specific ring using baseSlug (without -optimized suffix)
+  const ring = rings.find(r => r.slug === baseSlug);
 
   // Update document title and data-page attribute when ring is found
   useEffect(() => {
     if (ring) {
       document.title = `${ring.name} | Ceylon Gemstone Collection`;
       
-      // Add data-page attribute for scoped styling on specific product
-      if (slug === 'cushion-blue-sapphire-solitaire') {
-        document.body.setAttribute('data-page', 'cushion-blue-sapphire-solitaire');
+      // Add data-page attribute for scoped styling
+      if (baseSlug === 'cushion-blue-sapphire-solitaire') {
+        // Use optimized CSS for both default and -optimized routes
+        document.body.setAttribute('data-page', 'ring-detail-optimized');
       }
     }
     
@@ -54,7 +59,7 @@ export default function RingDetailPage() {
     return () => {
       document.body.removeAttribute('data-page');
     };
-  }, [ring, slug]);
+  }, [ring, baseSlug]);
 
   const formatPrice = (price: number, currency: string) => {
     if (currency === "USD") {
@@ -183,8 +188,6 @@ export default function RingDetailPage() {
       </div>
     );
   }
-
-  const isOptimizedRoute = slug === 'cushion-blue-sapphire-solitaire';
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -525,7 +528,7 @@ export default function RingDetailPage() {
 
         {/* BELOW THE FOLD - Description, Specifications, Features (Optimized Route Only) */}
         {isOptimizedRoute && (
-          <div className="mt-8 space-y-6">
+          <div className="mt-24 space-y-6">
             {/* Description */}
             <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100">
               <h3 className="text-xl font-semibold mb-4">Description</h3>
