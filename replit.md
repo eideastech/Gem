@@ -4,29 +4,46 @@
 
 Manidara (operated by Luminous Nexus Pvt Ltd) is a luxury e-commerce platform dedicated to authentic Sri Lankan gemstones and handcrafted jewelry. It targets European collectors and investors, offering premium Ceylon sapphires, rubies, padparadscha, and other gems. The platform emphasizes the investment value and authenticity of these gemstones, providing a sophisticated shopping experience complemented by consultation services.
 
-## Recent Changes (October 2025)
+## Recent Changes (November 2025)
 
-### Optimized Ring Detail Page Layout (October 27, 2025)
-Restructured the cushion-blue-sapphire-solitaire ring detail page with professional e-commerce layout:
-- **Grid Layout**: 56% gallery / 44% info panel at ≥1280px, max-width 1320px
-- **Vertical Thumbnail Rail**: 5-7 thumbnails on far left of gallery, 88-104px each
-- **Structured Right Column** (exact section order):
-  1. Title + badges (featured, star rating 4.0/5, SKU)
-  2. Price display ($417 or "Price available on request")
-  3. Options (Ring Size swatches: 6, 7, 8, 9)
-  4. Description (full text, no truncation)
-  5. Specifications (compact two-column grid: Primary Gem, Carat, Metal, Style)
-  6. Features block (4-5 bullet points with checkmarks)
-  7. Add to Cart section (quantity stepper + Add to Cart + Buy Now buttons)
-  8. Service info grid (6 items in 2-column layout: Free Shipping, Delivery 5-7 Days, Returns 30 Days, Security Verified, Authentic Ceylon Gems, Quality Guaranteed)
-- **More Items Section**: Full-width "More Items You May Like" grid at bottom with 4 recommended products
-- **White Space Optimization**: Reduced section margins to 12px, total gaps 24px
-- **Sticky Purchase Panel**: Stays visible while scrolling through product information
-- **Fullscreen Lightbox**: Dedicated button to view images fullscreen with keyboard navigation (←/→/Escape)
-- **Compact Spacing**: All sections use tight vertical rhythm (12-16px gaps)
-- **CSS File**: `client/src/styles/ring-detail-optimized.css` with scoped body[data-page] selector
-- **Testing**: E2E tests confirm correct section order, 6 service items, no horizontal overflow, responsive behavior
-- **Architect Approved**: Layout matches specifications with fully utilized right column and no white space gaps
+### Above-the-Fold Ring Detail Optimization (November 4, 2025)
+Optimized cushion-blue-sapphire-solitaire ring detail page for laptop screens (1366×768) with all essential purchase information visible without scrolling:
+
+**Layout Structure:**
+- **Grid Layout**: 55% gallery / 45% info panel at ≥1280px, max-width 1280px
+- **Main Image**: Reduced to min(48vh, 400px) ≈ 368px on 768px viewport, object-fit: contain
+- **Vertical Thumbnail Rail**: 5-7 thumbnails (88px each) on left side of gallery
+- **Container Spacing**: 16px padding, 20px grid gap, 12-16px section gaps
+
+**Above the Fold (Essential Purchase Info):**
+1. Product title + Featured badge
+2. Star rating (4.0/5) + Review count
+3. SKU
+4. Price display ($417 or "Price available on request")
+5. Ring Size selector (6, 7, 8, 9)
+6. Quantity selector (stepper)
+7. Add to Cart + Buy Now buttons
+8. Service info grid (6 items): Free Shipping, Delivery 5-7 Days, Returns 30 Days, Security Verified, Authentic Ceylon Gems, Quality Guaranteed
+
+**Below the Fold (Long Content):**
+- Description (full text in white card with 96px top margin)
+- Specifications (2-column grid in white card)
+- Features (bullet list in white card)
+- More Items section (4 recommended products)
+
+**Technical Implementation:**
+- **Optimized Route**: `/jewelry/rings/cushion-blue-sapphire-solitaire-optimized` (appends `-optimized` suffix)
+- **Route Handling**: Component detects suffix, extracts base slug for product lookup
+- **CSS Scoping**: `body[data-page="ring-detail-optimized"]` attribute for scoped styling
+- **CSS File**: `client/src/styles/ring-detail-optimized.css`
+- **Fallback**: Default route `/jewelry/rings/cushion-blue-sapphire-solitaire` unchanged
+
+**Testing & Validation:**
+- E2E tests confirm all purchase controls visible without scrolling on 1366×768
+- Main image ~367px height, fits within viewport
+- Description/Specs/Features require scrolling (below 768px fold)
+- No horizontal overflow, clean professional layout
+- Architect approved: Implementation meets all objectives
 
 ### Location-Based Price Visibility (October 25, 2025)
 Implemented geolocation-based price visibility that hides prices for users from Sri Lanka:
