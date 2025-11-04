@@ -118,17 +118,14 @@ export function ProductImageMagnifier({ src, alt, className = "" }: ProductImage
     setIsPanning(false);
   };
 
-  const handleMouseEnter = () => {
-    if (!isMobile) {
-      setIsZoomed(true);
-    }
-  };
-
-  const handleMouseLeave = () => {
+  const handleClick = (e: MouseEvent<HTMLDivElement>) => {
     if (!isMobile && !isPanning) {
-      setIsZoomed(false);
-      setZoom(2);
-      setPosition({ x: 0, y: 0 });
+      e.preventDefault();
+      setIsZoomed(!isZoomed);
+      if (isZoomed) {
+        setZoom(2);
+        setPosition({ x: 0, y: 0 });
+      }
     }
   };
 
@@ -170,12 +167,11 @@ export function ProductImageMagnifier({ src, alt, className = "" }: ProductImage
   return (
     <div
       ref={containerRef}
-      className={`relative overflow-hidden cursor-crosshair select-none ${className}`}
+      className={`relative overflow-hidden ${isZoomed ? 'cursor-crosshair' : 'cursor-pointer'} select-none ${className}`}
       onMouseMove={handleMouseMove}
       onMouseDown={handleMouseDown}
       onMouseUp={handleMouseUp}
-      onMouseEnter={handleMouseEnter}
-      onMouseLeave={handleMouseLeave}
+      onClick={handleClick}
       onTouchStart={handleTouchStart}
       onTouchMove={handleTouchMove}
       data-testid="product-image-magnifier"
@@ -204,11 +200,11 @@ export function ProductImageMagnifier({ src, alt, className = "" }: ProductImage
         </div>
       )}
       
-      {/* Instructions overlay for mobile */}
-      {!isZoomed && isMobile && (
-        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+      {/* Instructions overlay */}
+      {!isZoomed && (
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-0 hover:opacity-100 transition-opacity">
           <div className="bg-black/50 text-white px-4 py-2 rounded-lg text-sm">
-            Tap to zoom
+            {isMobile ? "Tap to zoom" : "Click to zoom"}
           </div>
         </div>
       )}
