@@ -331,15 +331,8 @@ export default function RingDetailPage() {
               </div>
             )}
 
-            {/* Description - FULL (Optimized Route) */}
-            {isOptimizedRoute ? (
-              <div className="ring-detail-section">
-                <h3 className="ring-detail-section-heading">Description</h3>
-                <p className="ring-detail-description" data-testid="ring-description">
-                  {ring.description}
-                </p>
-              </div>
-            ) : (
+            {/* Description (DEFAULT ROUTE ONLY - keep in right column) */}
+            {!isOptimizedRoute && (
               <div className="border-t border-gray-200 pt-6">
                 <h3 className="text-lg font-semibold mb-3">Description</h3>
                 <p className="text-gray-600 leading-relaxed" data-testid="ring-description">
@@ -348,47 +341,8 @@ export default function RingDetailPage() {
               </div>
             )}
 
-            {/* Specifications - Compact Two-Column List (Optimized Route) */}
-            {isOptimizedRoute ? (
-              <div className="ring-detail-section">
-                <h3 className="ring-detail-section-heading">Specifications</h3>
-                <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
-                  <div>
-                    <span className="text-gray-600">Primary Gem:</span>
-                    <div className="font-medium">{ring.primaryGem}</div>
-                  </div>
-                  {ring.details?.gemWeightCt && (
-                    <div>
-                      <span className="text-gray-600">Carat:</span>
-                      <div className="font-medium">{ring.details.gemWeightCt} ct</div>
-                    </div>
-                  )}
-                  <div>
-                    <span className="text-gray-600">Metal:</span>
-                    <div className="font-medium">{ring.metal}</div>
-                  </div>
-                  <div>
-                    <span className="text-gray-600">Style:</span>
-                    <div className="font-medium">{ring.style}</div>
-                  </div>
-                  {ring.details?.ringSize && (
-                    <div>
-                      <span className="text-gray-600">Ring Size:</span>
-                      <div className="font-medium">{ring.details.ringSize}</div>
-                    </div>
-                  )}
-                  {ring.details?.certificate && (
-                    <div>
-                      <span className="text-gray-600">Certificate:</span>
-                      <div className="font-medium flex items-center">
-                        <CheckCircle className="h-3 w-3 text-green-500 mr-1" />
-                        {ring.details.certificate}
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </div>
-            ) : (
+            {/* Specifications (DEFAULT ROUTE ONLY - keep in right column) */}
+            {!isOptimizedRoute && (
               <Card>
                 <CardContent className="p-6">
                   <h3 className="text-lg font-semibold mb-4">Specifications</h3>
@@ -426,38 +380,7 @@ export default function RingDetailPage() {
               </Card>
             )}
 
-            {/* Features Block (Optimized Route Only) - After Specifications */}
-            {isOptimizedRoute && (
-              <div className="ring-detail-section">
-                <h3 className="ring-detail-section-heading">Features</h3>
-                <ul className="ring-detail-features-list">
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Hand-selected Ceylon gemstone with exceptional clarity</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Certified authentic by international gemological institute</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Premium {ring.metal} setting with expert craftsmanship</span>
-                  </li>
-                  <li className="flex items-start">
-                    <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                    <span>Investment-grade quality suitable for collection</span>
-                  </li>
-                  {ring.details?.gemWeightCt && (
-                    <li className="flex items-start">
-                      <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
-                      <span>{ring.details.gemWeightCt} carat total weight</span>
-                    </li>
-                  )}
-                </ul>
-              </div>
-            )}
-
-            {/* Sticky Purchase Panel (Optimized Route) or Action Buttons (Default) */}
+            {/* Purchase Panel (Optimized Route) or Action Buttons (Default) */}
             {isOptimizedRoute ? (
               <div className="ring-detail-purchase-panel">
                 {/* Quantity Selector */}
@@ -599,6 +522,88 @@ export default function RingDetailPage() {
             )}
           </div>
         </div>
+
+        {/* BELOW THE FOLD - Description, Specifications, Features (Optimized Route Only) */}
+        {isOptimizedRoute && (
+          <div className="mt-8 space-y-6">
+            {/* Description */}
+            <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100">
+              <h3 className="text-xl font-semibold mb-4">Description</h3>
+              <p className="text-gray-700 leading-relaxed" data-testid="ring-description">
+                {ring.description}
+              </p>
+            </div>
+
+            {/* Specifications */}
+            <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100">
+              <h3 className="text-xl font-semibold mb-4">Specifications</h3>
+              <div className="grid grid-cols-2 gap-x-8 gap-y-4 text-sm">
+                <div>
+                  <span className="text-gray-600">Primary Gem:</span>
+                  <div className="font-medium text-gray-900">{ring.primaryGem}</div>
+                </div>
+                {ring.details?.gemWeightCt && (
+                  <div>
+                    <span className="text-gray-600">Carat:</span>
+                    <div className="font-medium text-gray-900">{ring.details.gemWeightCt} ct</div>
+                  </div>
+                )}
+                <div>
+                  <span className="text-gray-600">Metal:</span>
+                  <div className="font-medium text-gray-900">{ring.metal}</div>
+                </div>
+                <div>
+                  <span className="text-gray-600">Style:</span>
+                  <div className="font-medium text-gray-900">{ring.style}</div>
+                </div>
+                {ring.details?.ringSize && (
+                  <div>
+                    <span className="text-gray-600">Ring Size:</span>
+                    <div className="font-medium text-gray-900">{ring.details.ringSize}</div>
+                  </div>
+                )}
+                {ring.details?.certificate && (
+                  <div>
+                    <span className="text-gray-600">Certificate:</span>
+                    <div className="font-medium text-gray-900 flex items-center">
+                      <CheckCircle className="h-4 w-4 text-green-500 mr-1" />
+                      {ring.details.certificate}
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+
+            {/* Features */}
+            <div className="bg-white rounded-lg p-6 shadow-sm border border-gray-100">
+              <h3 className="text-xl font-semibold mb-4">Features</h3>
+              <ul className="space-y-3">
+                <li className="flex items-start">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                  <span className="text-gray-700">Hand-selected Ceylon gemstone with exceptional clarity</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                  <span className="text-gray-700">Certified authentic by international gemological institute</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                  <span className="text-gray-700">Premium {ring.metal} setting with expert craftsmanship</span>
+                </li>
+                <li className="flex items-start">
+                  <CheckCircle className="h-5 w-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                  <span className="text-gray-700">Investment-grade quality suitable for collection</span>
+                </li>
+                {ring.details?.gemWeightCt && (
+                  <li className="flex items-start">
+                    <CheckCircle className="h-5 w-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                    <span className="text-gray-700">{ring.details.gemWeightCt} carat total weight</span>
+                  </li>
+                )}
+              </ul>
+            </div>
+          </div>
+        )}
 
         {/* More Items Section (Optimized Route Only) */}
         {isOptimizedRoute && (
