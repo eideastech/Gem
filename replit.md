@@ -6,6 +6,42 @@ Manidara, operated by Luminous Nexus Pvt Ltd, is a luxury e-commerce platform sp
 ## User Preferences
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes (November 2025)
+
+### Navigation Click-Based Interaction Fix (November 6, 2025)
+Fixed navigation menu interaction issues where menus weren't responding reliably to user input. Converted from hover-only to click-based dropdowns for improved reliability.
+
+**Problem Addressed:**
+- Desktop menus didn't respond reliably to mouse movements
+- Hover-only dropdowns caused unintended activations
+- Users reported "menu not working properly when mouse move"
+
+**Click-Based Interaction:**
+- **Desktop Dropdowns**: Click to toggle open/close (previously hover-only)
+- **Single Dropdown Rule**: Only one dropdown can be open at a time
+- **Click-Outside Detection**: Clicking outside dropdown closes it automatically
+- **Visual Feedback**: Chevron icon rotates 180° when dropdown is open
+- **Touch-Friendly**: Minimum 40px touch target size for menu buttons
+
+**Z-Index Layering:**
+- **Main Navigation**: Fixed positioning with z-[10000]
+- **Desktop Dropdowns**: Fixed positioning with z-[11000]
+- **Mobile Menu**: Fixed positioning with z-[11000]
+- **Main Content**: Added padding-top (pt-24 md:pt-32) to offset fixed header
+
+**Accessibility:**
+- Added aria-expanded, aria-controls, aria-haspopup on menu buttons
+- Added role="menu" on dropdown panels
+- Escape key closes all menus
+- Proper keyboard navigation support
+
+**Testing Results:**
+- E2E tests confirm click-based dropdowns work reliably
+- Only one dropdown opens at a time
+- Click-outside detection works properly
+- Mobile menu has scroll lock and auto-closes
+- Architect approved with no blocking issues
+
 ## System Architecture
 
 ### Frontend Architecture
@@ -25,7 +61,7 @@ A sophisticated design system reflecting luxury gemstone commerce is implemented
 
 ### UI/UX Decisions
 The platform features professional e-commerce styling with consistent white background imagery for products. Detailed product pages include filtering, sorting, and responsive layouts. Dedicated collection pages for various jewelry types and gemstone categories adhere to a consistent, elegant template. Homepage sections like "Why Choose Us" and "Discover Our Jewelry Cabinet" are designed for visual appeal, showcasing authenticity, quality, and the breadth of the collection. The "Island of Gems Heritage" section highlights the unique provenance of Ceylon gems with a refined two-column layout. Specific features include:
-- **Navigation/Header**: Sticky navigation with high z-index for menus to appear above all content. Mobile menu includes scroll lock and auto-closes on navigation.
+- **Navigation/Header**: Fixed positioning (z-[10000]) with click-based dropdowns (z-[11000]). Desktop menus use click to toggle, mobile menu includes scroll lock and auto-closes on navigation. Only one dropdown can be open at a time. Aria attributes ensure accessibility.
 - **Product Image Interaction**: Click-to-zoom for product detail pages, while collection pages use hover-activated image viewers (desktop) or tap-to-fullscreen (mobile).
 - **Above-the-Fold Optimization**: Specific product detail pages are optimized to show all essential purchase information without scrolling on common laptop screen sizes.
 - **Location-Based Price Visibility**: Prices are hidden for users from Sri Lanka based on IP detection via ipapi.co, ensuring compliance.
