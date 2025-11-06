@@ -89,8 +89,38 @@ export default function Navigation() {
     return () => window.removeEventListener('keydown', handleEscape);
   }, []);
 
+  // Click outside to close dropdowns
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      const target = e.target as HTMLElement;
+      // Close dropdowns if clicking outside navigation
+      if (!target.closest('nav')) {
+        setIsCeylonGemsDropdownOpen(false);
+        setIsJewelryDropdownOpen(false);
+      }
+    };
+    
+    if (isCeylonGemsDropdownOpen || isJewelryDropdownOpen) {
+      document.addEventListener('click', handleClickOutside);
+      return () => document.removeEventListener('click', handleClickOutside);
+    }
+  }, [isCeylonGemsDropdownOpen, isJewelryDropdownOpen]);
+
+  // Toggle dropdowns (click-based with optional hover)
+  const toggleCeylonGemsDropdown = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    setIsCeylonGemsDropdownOpen(!isCeylonGemsDropdownOpen);
+    setIsJewelryDropdownOpen(false); // Close other dropdown
+  };
+
+  const toggleJewelryDropdown = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    setIsJewelryDropdownOpen(!isJewelryDropdownOpen);
+    setIsCeylonGemsDropdownOpen(false); // Close other dropdown
+  };
+
   return (
-    <nav className="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-[9999]">
+    <nav className="bg-white shadow-sm border-b border-gray-100 fixed top-0 left-0 right-0 z-[10000]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24 md:h-32">
           {/* Logo */}
@@ -108,21 +138,24 @@ export default function Navigation() {
           {/* Main Navigation */}
           <div className="hidden md:flex items-center space-x-4 lg:space-x-6">
             <LanguageSwitcher />
-            <div 
-              className="relative group"
-              onMouseEnter={() => setIsCeylonGemsDropdownOpen(true)}
-              onMouseLeave={() => setIsCeylonGemsDropdownOpen(false)}
-            >
+            <div className="relative group">
               <button 
-                className="text-charcoal hover:text-emerald font-medium text-base lg:text-lg transition-colors duration-200 flex items-center"
+                onClick={toggleCeylonGemsDropdown}
+                className="text-charcoal hover:text-emerald font-medium text-base lg:text-lg transition-colors duration-200 flex items-center min-h-[40px] px-3"
                 data-testid="nav-ceylon-gems"
+                aria-expanded={isCeylonGemsDropdownOpen}
+                aria-controls="ceylon-gems-dropdown"
+                aria-haspopup="true"
               >
-                {t('nav.ceylonGems')} <ChevronDown className="ml-1 h-4 w-4" />
+                {t('nav.ceylonGems')} <ChevronDown className={`ml-1 h-4 w-4 transition-transform ${isCeylonGemsDropdownOpen ? 'rotate-180' : ''}`} />
               </button>
               
               {/* Ceylon Gems Mega Menu */}
               {isCeylonGemsDropdownOpen && (
-              <div className={`fixed top-24 md:top-32 left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible z-[10000]`}>
+              <div 
+                id="ceylon-gems-dropdown"
+                role="menu"
+                className={`fixed top-24 md:top-32 left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible z-[11000]`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                     
@@ -391,21 +424,24 @@ export default function Navigation() {
               </div>
               )}
             </div>
-            <div 
-              className="relative group"
-              onMouseEnter={() => setIsJewelryDropdownOpen(true)}
-              onMouseLeave={() => setIsJewelryDropdownOpen(false)}
-            >
+            <div className="relative group">
               <button 
-                className="menu-item text-charcoal hover:text-gold font-medium text-base lg:text-lg transition-colors duration-200 flex items-center"
+                onClick={toggleJewelryDropdown}
+                className="menu-item text-charcoal hover:text-gold font-medium text-base lg:text-lg transition-colors duration-200 flex items-center min-h-[40px] px-3"
                 data-testid="nav-jewelry"
+                aria-expanded={isJewelryDropdownOpen}
+                aria-controls="jewelry-dropdown"
+                aria-haspopup="true"
               >
-                Jewelry <ChevronDown className="ml-1 h-4 w-4" />
+                Jewelry <ChevronDown className={`ml-1 h-4 w-4 transition-transform ${isJewelryDropdownOpen ? 'rotate-180' : ''}`} />
               </button>
               
               {/* Jewelry Mega Menu */}
               {isJewelryDropdownOpen && (
-              <div className={`navigation-dropdown fixed top-24 md:top-32 left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible z-[10000]`}>
+              <div 
+                id="jewelry-dropdown"
+                role="menu"
+                className={`navigation-dropdown fixed top-24 md:top-32 left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible z-[11000]`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
                     

@@ -169,7 +169,7 @@ function App() {
             </div>
           </div>}>
             <Navigation />
-            <main className="min-h-screen bg-pearl">
+            <main className="min-h-screen bg-pearl pt-24 md:pt-32">
               <Toaster />
               <Router />
             </main>

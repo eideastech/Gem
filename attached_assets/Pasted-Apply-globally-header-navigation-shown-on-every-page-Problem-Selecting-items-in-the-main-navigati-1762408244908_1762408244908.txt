@@ -1,0 +1,119 @@
+Apply globally (header/navigation shown on every page)
+
+Problem
+Selecting items in the main navigation (top menu / dropdowns / hamburger) doesn’t work reliably: clicks don’t trigger, dropdowns don’t open, or links don’t navigate.
+
+Required Fixes
+1) Ensure top header is on top & clickable
+
+Header container: position: fixed; top: 0; left: 0; right: 0; z-index: 10000; background: #fff;
+
+Add padding-top to <main> to offset fixed header (e.g., pt-16).
+
+Remove any overlay above the header: no element should have z-index > 10000.
+
+2) Remove blockers on clicks
+
+Ensure no invisible element covers the nav: remove/adjust any banner, gallery, or hero with
+
+position: relative/absolute/fixed + large height
+
+pointer-events: auto
+
+If you keep overlays, set them to pointer-events: none when not active.
+
+3) Dropdown & mobile drawer behavior
+
+Desktop dropdown:
+
+Open on click (and optionally on hover), close on click-outside or Esc.
+
+Dropdown panel: position: fixed; z-index: 11000; (or portal to document.body) to avoid clipping.
+
+Mobile hamburger:
+
+Drawer: fixed inset-0 z-[11000]; lock body scroll while open (document.body.style.overflow='hidden'), restore on close.
+
+Close on route change, backdrop click, and Esc.
+
+4) Event handling (no swallowed clicks)
+
+Do not call event.preventDefault() on menu items unless required (e.g., toggling a submenu). For actual links, allow default navigation.
+
+Avoid stopPropagation() unless absolutely necessary.
+
+Use event delegation on the nav root where possible; ensure each item has a unique, stable selector.
+
+5) Correct link components
+
+Use proper <a href="..."> or framework links (e.g., Next <Link href="...">), not onClick only.
+
+For items with submenus: first click toggles submenu, second click on a link navigates.
+
+6) Focus, keyboard, and accessibility
+
+Each menu button has aria-expanded and aria-controls.
+
+Trap focus inside open drawer/dropdown; restore focus to the toggle on close.
+
+Keyboard:
+
+Enter/Space opens submenu.
+
+ArrowDown/ArrowUp moves focus in submenu.
+
+Esc closes.
+
+7) CSS utilities (Tailwind examples)
+
+Header: fixed top-0 left-0 right-0 z-[10000] bg-white
+
+Main: pt-16
+
+Dropdown: fixed top-16 z-[11000] (or portal)
+
+Disable hidden overlays: add pointer-events-none when inactive.
+
+Increase hit-areas: menu items min-h-[40px] px-3 (touch friendly).
+
+8) Remove clipping
+
+Do not set overflow: hidden on page-level wrappers near the header.
+
+Keep overflow-hidden only on inner carousel viewports.
+
+9) State & SSR safety
+
+Initialize menu state closed on first render to prevent hydration mismatches.
+
+Guard browser-only code with typeof window !== 'undefined'.
+
+Acceptance Criteria
+
+Clicking any main nav item always triggers the correct action (open submenu or navigate).
+
+Desktop dropdowns and the mobile drawer open above content and are not clipped.
+
+No invisible overlays block header clicks.
+
+Navigation works with mouse, touch, and keyboard.
+
+On route change, any open menu/drawer closes automatically.
+
+QA Checklist
+
+Test on laptop (1280–1440px), tablet, and mobile.
+
+Test items with/without submenus.
+
+Verify cart drawer vs. menu: only one overlay open at a time.
+
+Check long page with hero/gallery right under header (no overlap/block).
+
+Deliverables
+
+Updated header/nav components, styles, and event logic.
+
+Removal or adjustment of blocking overlays.
+
+Comments explaining the changes for future maintenance.
