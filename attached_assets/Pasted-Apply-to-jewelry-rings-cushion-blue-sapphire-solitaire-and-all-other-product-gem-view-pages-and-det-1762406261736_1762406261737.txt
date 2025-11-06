@@ -1,0 +1,88 @@
+Apply to /jewelry/rings/cushion-blue-sapphire-solitaire and all other product/gem view pages and detail pages. Ensure the global header/navigation behaves the same across the entire site.
+
+Goal
+When the user clicks/taps the menu (desktop dropdowns and mobile hamburger), the menu must open and be visible above the page content and image galleries. The header should be persistent and consistent across routes.
+
+Tasks
+
+Use a single site-wide layout
+
+Ensure all view pages render inside the common Layout that includes <Header/Navbar/>.
+
+If any page bypasses the Layout, wrap it with the global Layout.
+
+Z-index & positioning (menu must appear on top)
+
+Header container: position: sticky (or fixed), top: 0, z-index: 9999, solid background (e.g., white) so it doesn’t appear transparent over images.
+
+Menu panel / dropdowns / mobile drawer: position: fixed (preferred) or absolute with z-index: 10000+.
+
+Ensure no page element overlays the header (no higher z-index on galleries or modals).
+
+Prevent clipping by parent containers
+
+On product/gallery wrappers near the top of the page, remove or override overflow: hidden that could clip dropdowns.
+
+If overflow is required for carousels, scope it to inner elements, not the top page wrapper.
+
+If needed, render dropdowns via a portal (to document.body) so they are never clipped by ancestors.
+
+Mobile menu behavior
+
+Hamburger toggle opens a full-height, scroll-locking drawer.
+
+Close menu on route change; also close on Esc and backdrop click.
+
+Prevent body scroll while open (document.body.style.overflow = 'hidden'), restore on close.
+
+Hydration/SSR safety
+
+Avoid SSR/CSR mismatch for open state: initialize menu state to closed on first render; guard browser-only code with typeof window !== 'undefined'.
+
+If using Next.js/App Router, ensure header renders client components where needed.
+
+CSS utilities (Tailwind example)
+
+Header: fixed top-0 left-0 right-0 z-[10000] bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/70
+
+Main content: add top padding to offset fixed header (e.g., pt-16).
+
+Dropdown panel: fixed z-[11000]
+
+Ensure product gallery wrappers don’t have overflow-hidden at the page level; use it only inside the slider viewport.
+
+Accessibility
+
+Focus trap inside the open menu; restore focus to the menu button on close.
+
+aria-expanded toggles correctly on the menu button.
+
+Acceptance Criteria
+
+On /jewelry/rings/cushion-blue-sapphire-solitaire and any product detail page:
+
+Clicking the menu (desktop and mobile) opens a visible menu over the page.
+
+The menu is not clipped by image galleries or containers.
+
+Scrolling the page keeps the header visible (sticky/fixed).
+
+Navigating to another route closes the menu automatically.
+
+No layout shift, and no element overlaps the header.
+
+Regression Tests
+
+Test with long product titles, tall image galleries, and carousels.
+
+Test on 1280–1440px laptop, tablet widths, and mobile.
+
+Verify the cart drawer and the menu don’t collide (only one overlay at a time).
+
+Deliverables
+
+Updated Layout/Header components and styles.
+
+Page wrappers adjusted to remove problematic overflow near the top.
+
+Simple README note in code commenting what changed and why.

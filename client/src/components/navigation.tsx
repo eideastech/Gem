@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link } from "wouter";
+import { useState, useEffect } from "react";
+import { Link, useLocation } from "wouter";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import LanguageSwitcher from "./language-switcher";
@@ -52,12 +52,45 @@ import peridotJewelryImage from "@assets/ChatGPT Image Aug 25, 2025, 11_56_45 AM
 
 export default function Navigation() {
   const { t } = useTranslation();
+  const [location] = useLocation();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isCeylonGemsDropdownOpen, setIsCeylonGemsDropdownOpen] = useState(false);
   const [isJewelryDropdownOpen, setIsJewelryDropdownOpen] = useState(false);
 
+  // Close mobile menu on route change
+  useEffect(() => {
+    setIsMenuOpen(false);
+    setIsCeylonGemsDropdownOpen(false);
+    setIsJewelryDropdownOpen(false);
+  }, [location]);
+
+  // Scroll lock for mobile menu
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [isMenuOpen]);
+
+  // Close menu on Escape key
+  useEffect(() => {
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsMenuOpen(false);
+        setIsCeylonGemsDropdownOpen(false);
+        setIsJewelryDropdownOpen(false);
+      }
+    };
+    window.addEventListener('keydown', handleEscape);
+    return () => window.removeEventListener('keydown', handleEscape);
+  }, []);
+
   return (
-    <nav className="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+    <nav className="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-[9999]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24 md:h-32">
           {/* Logo */}
@@ -89,7 +122,7 @@ export default function Navigation() {
               
               {/* Ceylon Gems Mega Menu */}
               {isCeylonGemsDropdownOpen && (
-              <div className={`absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible`}>
+              <div className={`fixed top-24 md:top-32 left-1/2 transform -translate-x-1/2 w-screen max-w-5xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible z-[10000]`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                     
@@ -372,7 +405,7 @@ export default function Navigation() {
               
               {/* Jewelry Mega Menu */}
               {isJewelryDropdownOpen && (
-              <div className={`navigation-dropdown absolute top-full left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible`}>
+              <div className={`navigation-dropdown fixed top-24 md:top-32 left-1/2 transform -translate-x-1/2 w-screen max-w-6xl bg-white shadow-luxury rounded-lg transition-all duration-300 opacity-100 visible z-[10000]`}>
                 <div className="p-6">
                   <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
                     
@@ -613,7 +646,7 @@ export default function Navigation() {
       
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className="mobile-nav md:hidden bg-white border-t border-gray-100">
+        <div className="mobile-nav md:hidden fixed top-24 left-0 right-0 bottom-0 bg-white border-t border-gray-100 z-[10000] overflow-y-auto">
           <div className="px-4 py-2 space-y-1">
             <div className="border-b border-gray-100 pb-2 mb-2">
               <p className="mobile-nav px-4 py-2 text-charcoal">Ceylon Gems</p>
