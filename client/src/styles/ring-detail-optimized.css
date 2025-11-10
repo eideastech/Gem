@@ -72,51 +72,25 @@ body[data-page="ring-detail-optimized"] header > div {
     }
   }
 
-  /* Image Gallery Styling - Horizontal Layout with Vertical Thumbnail Rail */
+  /* Image Gallery Styling - Vertical Stack with Horizontal Thumbnails Below */
   .ring-detail-gallery {
     width: 100%;
     max-width: 100%;
     overflow: hidden;
   }
 
-  /* Desktop: Horizontal layout (thumbnails left, main image right) - ULTRA COMPACT */
+  /* Desktop: Vertical layout (main image top, thumbnails bottom centered) - ULTRA COMPACT */
   @media (min-width: 1280px) {
     .ring-detail-gallery {
       display: flex;
-      gap: 8px;
-      align-items: flex-start;
-    }
-
-    /* Vertical thumbnail rail on the left */
-    .ring-detail-thumbnails {
-      display: flex;
       flex-direction: column;
-      gap: 6px;
-      flex-shrink: 0;
-      width: 88px;
-      max-height: 620px;
-      overflow-y: auto;
-      overflow-x: hidden;
-      scrollbar-width: thin;
-      scrollbar-color: #d1d5db transparent;
-    }
-
-    .ring-detail-thumbnails::-webkit-scrollbar {
-      width: 4px;
-    }
-
-    .ring-detail-thumbnails::-webkit-scrollbar-track {
-      background: transparent;
-    }
-
-    .ring-detail-thumbnails::-webkit-scrollbar-thumb {
-      background: #d1d5db;
-      border-radius: 2px;
+      gap: 10px;
+      align-items: center;
     }
 
     /* Main image container - ABOVE THE FOLD optimized */
     .ring-detail-main-image {
-      flex: 1;
+      width: 100%;
       height: min(48vh, 400px);
       max-height: min(48vh, 400px);
       background: white;
@@ -127,6 +101,17 @@ body[data-page="ring-detail-optimized"] header > div {
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+
+    /* Horizontal thumbnail strip below main image */
+    .ring-detail-thumbnails {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 100%;
+      overflow: visible;
     }
   }
 
@@ -168,31 +153,38 @@ body[data-page="ring-detail-optimized"] header > div {
   /* Thumbnail Styling - ULTRA COMPACT */
   .ring-detail-thumbnail {
     aspect-ratio: 1;
-    width: 88px;
-    height: 88px;
-    border-radius: 4px;
+    width: 96px;
+    height: 96px;
+    border-radius: 6px;
     overflow: hidden;
     border: 2px solid #e5e7eb;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: all 0.3s ease;
     background: white;
+    flex-shrink: 0;
   }
 
   .ring-detail-thumbnail:hover {
     border-color: #9ca3af;
-    transform: none;
-    box-shadow: none;
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   }
 
   .ring-detail-thumbnail.active {
     border-color: #3b82f6;
     box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+    transform: scale(1.05);
   }
 
   .ring-detail-thumbnail img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    transition: opacity 0.3s ease;
+  }
+
+  .ring-detail-thumbnail:hover img {
+    opacity: 0.9;
   }
 
   /* Product Details Section */

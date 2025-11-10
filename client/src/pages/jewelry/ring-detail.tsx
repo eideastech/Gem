@@ -144,11 +144,11 @@ export default function RingDetailPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Image Gallery Skeleton */}
-            <div className="space-y-4">
-              <Skeleton className="aspect-square w-full rounded-xl" />
-              <div className="grid grid-cols-4 gap-2">
+            <div className="flex flex-col">
+              <Skeleton className="aspect-square w-full rounded-xl mb-3" />
+              <div className="flex justify-center gap-2">
                 {Array.from({ length: 4 }).map((_, i) => (
-                  <Skeleton key={i} className="aspect-square rounded-lg" />
+                  <Skeleton key={i} className="w-20 h-20 rounded-lg flex-shrink-0" />
                 ))}
               </div>
             </div>
@@ -216,37 +216,9 @@ export default function RingDetailPage() {
       <div className={isOptimizedRoute ? 'ring-detail-container ring-detail-main' : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8'}>
         <div className={isOptimizedRoute ? 'ring-detail-grid' : 'grid grid-cols-1 lg:grid-cols-2 gap-12'}>
           {/* Image Gallery */}
-          <div className={isOptimizedRoute ? 'ring-detail-gallery' : 'space-y-4'}>
-            {/* Vertical Thumbnail Rail (on left for optimized route) */}
-            {ring.images.length > 1 && (
-              <div className={isOptimizedRoute ? 'ring-detail-thumbnails' : 'grid grid-cols-4 gap-2 order-2'}>
-                {ring.images.map((image, index) => (
-                  <button
-                    key={index}
-                    onClick={() => setSelectedImageIndex(index)}
-                    className={isOptimizedRoute 
-                      ? `ring-detail-thumbnail ${selectedImageIndex === index ? 'active' : ''}`
-                      : `aspect-square overflow-hidden rounded-lg border-2 transition-all ${
-                        selectedImageIndex === index 
-                          ? 'border-blue-500 shadow-md' 
-                          : 'border-gray-200 hover:border-gray-300'
-                      }`
-                    }
-                    data-testid={`ring-thumbnail-${index}`}
-                  >
-                    <img
-                      src={image}
-                      alt={`${ring.name} view ${index + 1}`}
-                      className="w-full h-full object-cover"
-                      loading={index > 2 ? "lazy" : undefined}
-                    />
-                  </button>
-                ))}
-              </div>
-            )}
-            
+          <div className={isOptimizedRoute ? 'ring-detail-gallery' : 'flex flex-col'}>
             {/* Main Image with Magnifier */}
-            <div className={isOptimizedRoute ? 'ring-detail-main-image relative' : 'aspect-square rounded-xl bg-white shadow-lg order-1 relative'}>
+            <div className={isOptimizedRoute ? 'ring-detail-main-image relative' : 'aspect-square rounded-xl bg-white shadow-lg relative mb-3'}>
               <ProductImageMagnifier
                 src={ring.images[selectedImageIndex]}
                 alt={ring.name}
@@ -262,6 +234,34 @@ export default function RingDetailPage() {
                 <Maximize2 className="h-5 w-5" />
               </button>
             </div>
+            
+            {/* Horizontal Thumbnail Strip (below main image) */}
+            {ring.images.length > 1 && (
+              <div className={isOptimizedRoute ? 'ring-detail-thumbnails' : 'flex justify-center gap-2'}>
+                {ring.images.map((image, index) => (
+                  <button
+                    key={index}
+                    onClick={() => setSelectedImageIndex(index)}
+                    className={isOptimizedRoute 
+                      ? `ring-detail-thumbnail ${selectedImageIndex === index ? 'active' : ''}`
+                      : `w-20 h-20 overflow-hidden rounded-lg border-2 transition-all duration-300 flex-shrink-0 ${
+                        selectedImageIndex === index 
+                          ? 'border-blue-500 shadow-md scale-105' 
+                          : 'border-gray-200 hover:border-gray-400 hover:shadow-sm'
+                      }`
+                    }
+                    data-testid={`ring-thumbnail-${index}`}
+                  >
+                    <img
+                      src={image}
+                      alt={`${ring.name} view ${index + 1}`}
+                      className="w-full h-full object-cover transition-opacity duration-300 hover:opacity-90"
+                      loading={index > 2 ? "lazy" : undefined}
+                    />
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
 
           {/* Product Information */}
